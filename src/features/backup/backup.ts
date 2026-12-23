@@ -16,7 +16,9 @@ const BackupSchema = z.object({
       color: z.string(),
       createdAt: z.number(),
       ageBand: z.enum(['3-5', '5-7', '7-9']).optional(),
-      avatar: z.object({ animal: z.string(), accessory: z.string() }).optional(),
+      // `frame` (rarity) and `gamesWon` are newer; older backups lack them, older app versions strip them.
+      avatar: z.object({ animal: z.string(), accessory: z.string(), frame: z.string().optional() }).optional(),
+      gamesWon: z.number().optional(),
       // learner model (v4); absent in older backups → kids / A1 / parenting on restore.
       // Older app versions strip these unknown keys (zod object default), so new files still restore there.
       group: z.enum(LEARNER_GROUPS).optional(),

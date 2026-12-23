@@ -2,7 +2,8 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { audienceOf, type LearnerGroup } from '@/shared/learner'
-import { addDays, computeStreak, dayKey, recordActivity } from './activity'
+import { addDays, dayKey, recordActivity } from './activity'
+import { computeStreak } from './streak'
 import { db, type Favorite, type Progress } from '@/shared/db'
 import { useSettings } from '@/shared/settings'
 
@@ -108,12 +109,12 @@ export function useGroupT() {
 /** Daily-use streak of the active child. */
 export function useStreak() {
   const profileId = useSettings((s) => s.activeProfileId)
-  const days = useLiveQuery(
-    async () => (profileId == null ? [] : (await db.activity.where({ profileId }).toArray()).map((a) => a.day)),
+  const res = useLiveQuery(
+    async () => ({ profileId, days: profileId == null ? [] : (await db.activity.where({ profileId }).toArray()).map((a) => a.day) }),
     [profileId],
-    [] as string[],
   )
-  return computeStreak(days)
+  // `ready`: false until this profile's rows are in (the milestone toast must not read a stale/fake 0)
+  return useMemo(() => ({ ...computeStreak(res?.days ?? []), ready: res?.profileId === profileId }), [res, profileId])
 }
 
 /** "Bé nói được" moments of the active child, newest first. */

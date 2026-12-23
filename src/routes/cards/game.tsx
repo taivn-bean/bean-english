@@ -12,7 +12,7 @@ import { buildRounds, canPlay, choicesFor, GAME_ROUNDS, starsFor, type Round } f
 import { sfxFanfare, sfxRight, sfxWrong } from '@/features/cards/sfx'
 import { Avatar } from '@/features/profile/Avatar'
 import { useActiveProfile, useAudience, useGroupT } from '@/features/profile/useProfile'
-import { recordActivity } from '@/features/profile/activity'
+import { recordActivity, recordGameWon } from '@/features/profile/activity'
 import { play, stop, usePlaying } from '@/features/audio/audio'
 import { deckQuery, type Word } from '@/features/content/content'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
@@ -107,7 +107,10 @@ function GamePage() {
       later(NEXT_MS, () => {
         setGame((g) => g && { ...g, idx: next, wrong: [], solved: false })
         if (next < game.rounds.length) void play(game.rounds[next].answer.audio)
-        else sfxFanfare()
+        else {
+          sfxFanfare()
+          void recordGameWon(profileId)
+        }
       })
     })
   }

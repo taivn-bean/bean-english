@@ -2,11 +2,14 @@
 import Dexie, { type EntityTable, type Table } from 'dexie'
 
 import type { AgeBand } from '@/features/content/content'
+import type { Rarity } from './rarity'
 import { type CefrLevel, type Goal, LEGACY_LEARNER, type LearnerGroup } from './learner'
 
-export type AvatarAnimal = 'cat' | 'dog' | 'bunny' | 'bear' | 'panda' | 'fox'
-export type AvatarAccessory = 'none' | 'bow' | 'glasses' | 'party-hat' | 'crown'
-export type AvatarConfig = { animal: AvatarAnimal; accessory: AvatarAccessory }
+export type AvatarAnimal = 'cat' | 'dog' | 'bunny' | 'bear' | 'panda' | 'fox' | 'mouse' | 'koala' | 'pig' | 'tiger' | 'lion'
+export type AvatarAccessory =
+  | 'none' | 'flower' | 'bow' | 'glasses' | 'headphones' | 'party-hat' | 'star-clip' | 'crown' | 'wizard-hat' | 'halo'
+/** `frame`: rarity-tier ring around the avatar (unlocked by earning a sticker of that tier). Not indexed → no schema bump. */
+export type AvatarConfig = { animal: AvatarAnimal; accessory: AvatarAccessory; frame?: Rarity }
 
 /**
  * One learner (AA-01). `group`/`level`/`goals` are set on every row since v4 (older rows are migrated;
@@ -26,6 +29,8 @@ export type Profile = {
   ageBand?: AgeBand
   avatar?: AvatarConfig
   onboarding?: boolean
+  /** "Listen & pick" games finished (stickers); missing = 0 */
+  gamesWon?: number
 }
 
 /** Progress of one child on one phrase. */

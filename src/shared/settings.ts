@@ -20,6 +20,8 @@ type Settings = {
   shuffleCards: boolean
   /** sticker ids each child has already been shown (profileId → ids) */
   stickersSeen: Record<number, string[]>
+  /** streak milestone (days) last celebrated with a toast, per profile; lowered when a run ends */
+  streakToastSeen: Record<number, number>
   /** daily reminder time "HH:MM" (whether it's on = the browser's push subscription) */
   reminderTime: string
   /** feature tours already shown (finished or skipped) */
@@ -52,6 +54,7 @@ export const useSettings = create<Settings>()(
       lastTopicId: null,
       shuffleCards: true,
       stickersSeen: {},
+      streakToastSeen: {},
       reminderTime: '19:30',
       toursSeen: [],
       set: (patch) => set(patch),
