@@ -10,7 +10,7 @@ import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { OfflineTag } from '@/features/offline/OfflineStatus'
 import { useCardMap } from '@/features/cards/useCards'
 import { formatMB, useTopicOffline } from '@/features/offline/useOfflineStatus'
-import { useAgeFilter } from '@/features/profile/useProfile'
+import { useAudience } from '@/features/profile/useProfile'
 import { play, usePlaying } from '@/features/audio/audio'
 import { isLearned } from '@/features/cards/cards'
 import { canPlay, choicesFor } from '@/features/cards/game'
@@ -34,13 +34,13 @@ function DeckPage() {
   const summary = index.decks.find((d) => d.id === deckId)
   const lang = useSettings((s) => s.lang)
   const showIpa = useSettings((s) => s.showIpa)
-  const { band, fits } = useAgeFilter()
+  const { ageBand: band, fits } = useAudience()
   const cards = useCardMap(deckId)
   const playing = usePlaying()
   const { offline, downloading } = useTopicOffline(summary)
   const [openId, setOpenId] = useState<string | null>(null)
 
-  const words = deck.words.filter((w) => fits(w.ages))
+  const words = deck.words.filter((w) => fits(w))
   const learned = words.filter((w) => isLearned(cards.get(w.id))).length
   const today = dayKey()
   const due = [...cards.values()].filter((c) => c.due <= today).length

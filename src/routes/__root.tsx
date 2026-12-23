@@ -1,6 +1,6 @@
 import { type QueryClient, useQuery } from '@tanstack/react-query'
-import { createRootRouteWithContext, Outlet } from '@tanstack/react-router'
-import { useEffect } from 'react'
+import { createRootRouteWithContext, Outlet, useLocation, useNavigate } from '@tanstack/react-router'
+import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { BottomNav, ErrorState } from '@/shared/ui/Layout'
 import { PlaylistBar } from '@/features/audio/PlaylistBar'
@@ -13,6 +13,7 @@ import { db, ensureDefaultProfile, requestPersistentStorage } from '@/shared/db'
 import { useSettings } from '@/shared/settings'
 import { useDueCount } from '@/features/cards/useCards'
 import { useAppBadge } from '@/features/cards/useAppBadge'
+import { useActiveProfile } from '@/features/profile/useProfile'
 import { NewStickerPopup } from '@/features/rewards/NewStickerPopup'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -36,6 +37,19 @@ function RootLayout() {
     requestPersistentStorage()
   }, [])
 
+  // Fresh install: the first profile waits for "who is learning?" (existing profiles are never sent here).
+  // Once per profile: right after finishing, the live query can still report the old flag for a moment.
+  const active = useActiveProfile()
+  const pendingId = active?.onboarding ? active.id : null
+  const onOnboarding = useLocation({ select: (l) => l.pathname === '/onboarding' })
+  const navigate = useNavigate()
+  const redirectedFor = useRef<number | null>(null)
+  useEffect(() => {
+    if (pendingId == null || onOnboarding || redirectedFor.current === pendingId) return
+    redirectedFor.current = pendingId
+    navigate({ to: '/onboarding', replace: true })
+  }, [pendingId, onOnboarding, navigate])
+
   // Offline audio: pull new patches for downloaded topics, drop packs no longer needed.
   const { data: index } = useQuery(contentIndexQuery)
   useEffect(() => {
@@ -57,7 +71,7 @@ function RootLayout() {
       <PlaylistBar />
       <UpdateBanner />
       <NewStickerPopup />
-      <BottomNav badges={{ '/cards': dueCards }} />
+      {!onOnboarding && <BottomNav badges={{ '/cards': dueCards }} />}
     </div>
   )
 }

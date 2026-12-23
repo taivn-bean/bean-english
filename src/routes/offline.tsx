@@ -6,11 +6,12 @@ import { useTranslation } from 'react-i18next'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 import { formatMB, useTopicOffline } from '@/features/offline/useOfflineStatus'
-import { useAgeFilter } from '@/features/profile/useProfile'
-import { AGE_BANDS, contentIndexQuery, type AgeBand, type ContentIndex, type TopicMeta } from '@/features/content/content'
+import { useAudience, useAudienceLabel } from '@/features/profile/useProfile'
+import { type CefrLevel, cefrRange } from '@/shared/learner'
+import { AGE_BANDS, contentIndexQuery, type AgeBand, type ContentIndex, type TopicMeta, type TopicSummary } from '@/features/content/content'
 import { audioCacheBytes, downloadTopics, isTopicOffline, packItems, pendingBytes, removeTopics, topicBytes, useOffline, type PackItem } from '@/features/offline/offline'
 
-type Row = PackItem & TopicMeta & { ages: AgeBand[] }
+type Row = PackItem & TopicMeta & { ages: AgeBand[]; cefrs: CefrLevel[] }
 import { useSettings } from '@/shared/settings'
 
 export const Route = createFileRoute('/offline')({
@@ -21,15 +22,19 @@ export const Route = createFileRoute('/offline')({
 function OfflinePage() {
   const { t } = useTranslation()
   const { data: index } = useSuspenseQuery(contentIndexQuery)
-  const { band } = useAgeFilter()
+  const { fits } = useAudience(true)
+  const mine = useAudienceLabel(true)
   const cached = useOffline((s) => s.cached)
   const busy = useOffline((s) => Object.keys(s.downloading).length > 0)
 
   const done = index.topics.filter((tp) => isTopicOffline(tp, cached))
   const download = (topics: PackItem[]) => downloadTopics(topics.filter((tp) => !isTopicOffline(tp, cached))).catch(() => {})
-  const bandTopics = index.topics.filter((tp) => tp.ages.includes(band))
+  const bandTopics = index.topics.filter(fits)
   const decks = index.decks ?? []
-  const bandDecks = decks.filter((d) => d.ages.includes(band))
+  const bandDecks = decks.filter(fits)
+  // non-kids topics (no age band) are listed per home-screen section
+  const sections = new Map<string, TopicSummary[]>()
+  for (const tp of index.topics) if (!tp.ages.length) sections.set(tp.section ?? 'other', [...(sections.get(tp.section ?? 'other') ?? []), tp])
   const decksDone = decks.filter((d) => isTopicOffline(d, cached)).length
 
   return (
@@ -42,7 +47,7 @@ function OfflinePage() {
           <p className="text-sm">{t('offline.used', { size: formatMB(audioCacheBytes(index)) })}</p>
           <div className="grid grid-cols-2 gap-2">
             <BulkButton disabled={busy || !navigator.onLine} onClick={() => download(bandTopics)}>
-              <CloudDownload size={18} /> {t('offline.downloadBand', { band: t(`age.band.${band}`), size: formatMB(pendingBytes(bandTopics, index, cached)) })}
+              <CloudDownload size={18} /> {t('offline.downloadBand', { band: mine, size: formatMB(pendingBytes(bandTopics, index, cached)) })}
             </BulkButton>
             <BulkButton disabled={busy || !navigator.onLine} onClick={() => download(index.topics)}>
               <CloudDownload size={18} /> {t('offline.downloadAll', { size: formatMB(pendingBytes(index.topics, index, cached)) })}
@@ -74,6 +79,16 @@ function OfflinePage() {
             </section>
           )
         })}
+        {[...sections].map(([section, topics]) => (
+          <section key={section} className="space-y-2">
+            <h2 className="text-sm font-semibold text-muted">{t(`section.${section}`)}</h2>
+            <ul className="space-y-2">
+              {topics.map((tp) => (
+                <PackRow key={tp.id} topic={tp} index={index} />
+              ))}
+            </ul>
+          </section>
+        ))}
 
         {decks.length > 0 && (
           <section className="space-y-2">
@@ -82,7 +97,7 @@ function OfflinePage() {
               <span className="text-xs text-muted">{t('offline.topicsDone', { done: decksDone, total: decks.length })}</span>
             </div>
             <BulkButton disabled={busy || !navigator.onLine} onClick={() => download(bandDecks)}>
-              <CloudDownload size={18} /> {t('offline.downloadBand', { band: t(`age.band.${band}`), size: formatMB(pendingBytes(bandDecks, index, cached)) })}
+              <CloudDownload size={18} /> {t('offline.downloadBand', { band: mine, size: formatMB(pendingBytes(bandDecks, index, cached)) })}
             </BulkButton>
             <ul className="space-y-2">
               {decks.map((d) => (
@@ -107,7 +122,7 @@ function PackRow({ topic, index }: { topic: Row; index: ContentIndex }) {
         <p className="truncate text-sm font-semibold">{lang === 'vi' ? topic.titleVi : topic.titleEn}</p>
         <p className="flex items-center gap-1 text-xs text-muted">
           {offline && <CircleCheck size={12} className="text-leaf-600" />}
-          {formatMB(topicBytes(topic, index))} · {topic.ages.join(', ')}
+          {formatMB(topicBytes(topic, index))} · {topic.ages.length ? topic.ages.join(', ') : cefrRange(topic.cefrs)}
         </p>
         {downloading && <ProgressBar value={progress} total={1} />}
       </div>

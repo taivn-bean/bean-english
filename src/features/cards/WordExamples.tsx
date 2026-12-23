@@ -1,18 +1,18 @@
 import clsx from 'clsx'
 import { Volume2 } from 'lucide-react'
 import type { MouseEvent } from 'react'
-import { useTranslation } from 'react-i18next'
+import { useGroupT } from '@/features/profile/useProfile'
 import { play, playSequence, usePlaying } from '@/features/audio/audio'
 import type { Word } from '@/features/content/content'
 
 /** The 5 example sentences of a word, each tappable, plus "play all". */
 export function WordExamples({ word, guard = (fn) => () => fn() }: { word: Word; guard?: (fn: () => void) => (e: MouseEvent) => void }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const playing = usePlaying()
   return (
     <>
       <div className="flex items-center justify-between">
-        <h3 className="text-sm font-semibold text-muted">{t('cards.examples')}</h3>
+        <h3 className="text-sm font-semibold text-muted">{tg('cards.examples')}</h3>
         <button
           onClick={guard(() => void playSequence(`card-${word.id}`, word.examples.map((e) => ({ key: e.audio, title: e.en })), { gapMs: 900, label: word.en }))}
           className="min-h-9 rounded-full bg-leaf-100 px-3 text-xs font-semibold text-leaf-700"

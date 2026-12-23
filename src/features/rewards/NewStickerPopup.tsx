@@ -1,6 +1,6 @@
 import { useRouterState } from '@tanstack/react-router'
 import { AnimatePresence, m } from 'motion/react'
-import { useTranslation } from 'react-i18next'
+import { useGroupT } from '@/features/profile/useProfile'
 import { Confetti } from '@/features/cards/Celebration'
 import { useTourActive } from '@/features/tour/tourState'
 import { spring } from '@/shared/ui/motion'
@@ -13,7 +13,7 @@ import { markStickersSeen, useStickers } from './useStickers'
  * the sticker fly into place (see StickerAlbum).
  */
 export function NewStickerPopup() {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const { fresh, profileId } = useStickers()
   const path = useRouterState({ select: (s) => s.location.pathname })
   const touring = useTourActive((s) => s.active)
@@ -39,7 +39,7 @@ export function NewStickerPopup() {
             transition={spring.bouncy}
           >
             <p id="sticker-title" className="text-lg font-bold">
-              {t('rewards.newTitle', { count: fresh.length })}
+              {tg('rewards.newTitle', { count: fresh.length })}
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {fresh.slice(0, 6).map((s, i) => (

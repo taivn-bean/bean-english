@@ -4,6 +4,7 @@ import clsx from 'clsx'
 import { CircleHelp, Download, Monitor, Moon, Sun, Upload } from 'lucide-react'
 import { type ChangeEvent, type ReactNode, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useGroupT } from '@/features/profile/useProfile'
 import { PageHeader } from '@/shared/ui/Layout'
 import { OfflineStatus } from '@/features/offline/OfflineStatus'
 import { InstallHint } from '@/features/pwa/PwaPrompts'
@@ -17,7 +18,7 @@ import { FeatureTour } from '@/features/tour/FeatureTour'
 export const Route = createFileRoute('/settings')({ component: SettingsPage })
 
 function SettingsPage() {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const s = useSettings()
   const { data: index } = useQuery(contentIndexQuery)
 
@@ -53,7 +54,7 @@ function SettingsPage() {
         <label className="flex min-h-12 items-center justify-between gap-3 rounded-2xl border border-line bg-surface px-4 py-2">
           <span>
             <span className="block font-medium">{t('age.showAll')}</span>
-            <span className="block text-xs text-muted">{t('age.showAllHint')}</span>
+            <span className="block text-xs text-muted">{tg('age.showAllHint')}</span>
           </span>
           <input type="checkbox" checked={s.showAllAges} onChange={(e) => s.set({ showAllAges: e.target.checked })} className="size-6 shrink-0 accent-leaf-500" />
         </label>

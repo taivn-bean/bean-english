@@ -9,7 +9,7 @@ import { WordVisual } from '@/features/cards/WordVisual'
 import { ErrorState, PageHeader, ProgressBar, Skeleton } from '@/shared/ui/Layout'
 import { Pressable } from '@/shared/ui/Pressable'
 import { useDecks } from '@/features/cards/useCards'
-import { useActiveProfile, useAgeFilter } from '@/features/profile/useProfile'
+import { useActiveProfile, useAudience, useGroupT } from '@/features/profile/useProfile'
 import { Avatar } from '@/features/profile/Avatar'
 import { Confetti, Mascot } from '@/features/cards/Celebration'
 import { SwipeCard } from '@/features/cards/SwipeCard'
@@ -37,7 +37,7 @@ function StudyPage() {
   const lang = useSettings((s) => s.lang)
   const shuffled = useSettings((s) => s.shuffleCards)
   const setSettings = useSettings((s) => s.set)
-  const { fits } = useAgeFilter()
+  const { fits } = useAudience()
   const { data: oneDeck, isError: deckError } = useQuery({ ...deckQuery(deckId ?? ''), enabled: !!deckId })
 
   // Build the queue once per session (it must not change while the child is answering).
@@ -206,7 +206,7 @@ function StudyPage() {
 
 /** Front: picture + "listen" — the child hears the word and guesses. */
 function Front({ word, icon, playing }: { word: Word; icon: string; playing: boolean }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   return (
     <>
       <WordVisual emoji={word.emoji} icon={icon} size={120} alive />
@@ -220,7 +220,7 @@ function Front({ word, icon, playing }: { word: Word; icon: string; playing: boo
       >
         <Volume2 size={40} />
       </button>
-      <p className="text-sm text-muted">{t('cards.frontHint')}</p>
+      <p className="text-sm text-muted">{tg('cards.frontHint')}</p>
     </>
   )
 }
@@ -252,7 +252,7 @@ function Back({ word, icon, playing }: { word: Word; icon: string; playing: stri
 }
 
 function Finished({ total, known, empty, deckId }: { total: number; known: number; empty: boolean; deckId?: string }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const profile = useActiveProfile()
   return (
     <section className="flex flex-col items-center gap-4 rounded-3xl border border-line bg-surface p-6 text-center">
@@ -265,7 +265,7 @@ function Finished({ total, known, empty, deckId }: { total: number; known: numbe
         )}
       </div>
       <p className="text-xl font-bold">{empty ? t('cards.nothingToStudy') : t('cards.doneTitle')}</p>
-      {!empty && <p className="text-muted">{t('cards.doneDesc', { total, known })}</p>}
+      {!empty && <p className="text-muted">{tg('cards.doneDesc', { total, known })}</p>}
       <div className="flex w-full flex-col gap-2">
         {deckId && (
           <Link to="/cards/$deckId" params={{ deckId }} className="flex min-h-12 items-center justify-center rounded-2xl bg-leaf-500 font-semibold text-white">
@@ -273,7 +273,7 @@ function Finished({ total, known, empty, deckId }: { total: number; known: numbe
           </Link>
         )}
         <Link to="/avatar" className="flex min-h-12 items-center justify-center rounded-2xl bg-leaf-100 font-semibold text-leaf-700">
-          {t('cards.backToAvatar')}
+          {tg('cards.backToAvatar')}
         </Link>
       </div>
     </section>

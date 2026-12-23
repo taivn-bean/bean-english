@@ -24,7 +24,8 @@
       "afternoon": "afternoon",
       "evening": "evening",
       "night": "night"
-    }
+    },
+    "greeting_learner": "Hi {{name}}! What shall we learn today?"
   },
   "topic": {
     "phrases": "Phrases",
@@ -37,14 +38,19 @@
     "favorite": "Favorite",
     "parentLearned": "I know it",
     "childSaid": "Child said it",
-    "swapWord": "Swap word"
+    "swapWord": "Swap word",
+    "reply": "Reply",
+    "parentLearned_learner": "Understood",
+    "childSaid_learner": "I can say it"
   },
   "dialogue": {
     "playAll": "Play all",
     "stop": "Stop",
     "mom": "Mom",
     "dad": "Dad",
-    "child": "Child"
+    "child": "Child",
+    "A": "A",
+    "B": "B"
   },
   "favorites": {
     "title": "Favorite phrases",
@@ -69,7 +75,15 @@
     "manageProfiles": "Manage children's profiles",
     "switchChild": "Choose child",
     "week": "Last 7 days",
-    "weekTotal": "{{count}} activities"
+    "weekTotal": "{{count}} activities",
+    "title_learner": "My progress",
+    "parentLearned_learner": "Understood",
+    "childSaid_learner": "Can say it",
+    "profiles_learner": "Learners",
+    "addProfile_learner": "Add learner",
+    "namePlaceholder_learner": "Display name",
+    "manageProfiles_learner": "Manage profiles",
+    "switchChild_learner": "Choose profile"
   },
   "settings": {
     "title": "Settings",
@@ -102,7 +116,8 @@
     "error": "Couldn't load data",
     "retry": "Retry",
     "defaultChild": "Kiddo",
-    "close": "Close"
+    "close": "Close",
+    "defaultChild_learner": "Friend"
   },
   "search": {
     "title": "Search",
@@ -154,7 +169,8 @@
     },
     "showAll": "Show content for all ages",
     "showAllHint": "By default only phrases for the selected child's age are shown.",
-    "empty": "No phrases for {{band}} in this topic yet."
+    "empty": "No phrases for {{band}} in this topic yet.",
+    "showAllHint_learner": "By default only content for your group and level (±1) is shown."
   },
   "avatar": {
     "title": "Avatar & streak",
@@ -227,7 +243,13 @@
     "swipeHint": "Tip: swipe right = Got it · swipe left = Not yet",
     "cheer": "Great job!",
     "shuffle": "Shuffle cards",
-    "hearWord": "Hear the word"
+    "hearWord": "Hear the word",
+    "otherDecks": "More decks",
+    "noDecks": "No word decks for your group yet. Turn on “Show content for all ages” in Settings to see the existing decks.",
+    "frontHint_learner": "Listen and guess what it is!",
+    "examples_learner": "5 example sentences",
+    "doneDesc_learner": "Reviewed {{total}} words, remembered {{known}} times.",
+    "backToAvatar_learner": "Back to my page"
   },
   "today": {
     "title": "{{name}}'s day",
@@ -248,7 +270,9 @@
       "learned": "Learn {{count}} words",
       "bestStreak": "{{count}}-day streak",
       "childSaid": "Say {{count}} phrases"
-    }
+    },
+    "title_learner": "Sticker album",
+    "newTitle_learner": "{{count}} new sticker(s)! 🎉"
   },
   "reminder": {
     "title": "Daily reminder",
@@ -277,11 +301,13 @@
     "home": {
       "home-today": {
         "title": "Today",
-        "body": "Start each day here: review the word cards due, continue the topic you were on, and see your child's streak."
+        "body": "Start each day here: review the word cards due, continue the topic you were on, and see your child's streak.",
+        "body_learner": "Today's goal, your streak, card review and the topic you were on."
       },
       "home-search": {
         "title": "Quick search",
-        "body": "Type Vietnamese or English (e.g. đói, bath, sleep) to find the phrase you need right now."
+        "body": "Type Vietnamese or English (e.g. đói, bath, sleep) to find the phrase you need right now.",
+        "body_learner": "Search phrases in Vietnamese or English — accents optional."
       },
       "home-suggested": {
         "title": "Ideas for right now",
@@ -289,25 +315,31 @@
       },
       "home-topic": {
         "title": "Topics",
-        "body": "Each topic has phrases and short dialogues. The green bar shows how many you've learned."
+        "body": "Each topic has phrases and short dialogues. The green bar shows how many you've learned.",
+        "body_learner": "Each topic has phrases and short dialogues. The green bar shows how many you've understood."
       },
       "home-avatar": {
         "title": "Your child's corner",
-        "body": "Tap the avatar to see the streak, stickers, word cards and to change the avatar."
+        "body": "Tap the avatar to see the streak, stickers, word cards and to change the avatar.",
+        "title_learner": "Your corner",
+        "body_learner": "Tap the avatar to see your streak, stickers and change your look."
       }
     },
     "topic": {
       "topic-tabs": {
         "title": "Phrases & dialogues",
-        "body": "Switch between single phrases and short parent–child dialogues."
+        "body": "Switch between single phrases and short parent–child dialogues.",
+        "body_learner": "Switch between single phrases and short two-person dialogues (A and B)."
       },
       "phrase-play": {
         "title": "Tap to listen",
-        "body": "Tap a phrase to hear it, then say it to your child. Orange phrases are for your child to say."
+        "body": "Tap a phrase to hear it, then say it to your child. Orange phrases are for your child to say.",
+        "body_learner": "Tap a phrase to hear it, then say it back."
       },
       "phrase-actions": {
         "title": "Track progress",
-        "body": "✓ I know it · 💬 my child said it · ☆ save to favorites. Progress is kept per child."
+        "body": "✓ I know it · 💬 my child said it · ☆ save to favorites. Progress is kept per child.",
+        "body_learner": "✓ Understood · 💬 I can say it · ☆ save to favorites. Progress is kept per profile."
       },
       "phrase-slots": {
         "title": "Swap a word",
@@ -315,7 +347,8 @@
       },
       "topic-play-all": {
         "title": "Play the whole topic",
-        "body": "Plays every phrase in a row — handy when your hands are busy."
+        "body": "Plays every phrase in a row — handy when your hands are busy.",
+        "body_learner": "Play every phrase in the topic — hands-free listening on the go."
       },
       "topic-offline": {
         "title": "Use offline",
@@ -377,11 +410,15 @@
     "progress": {
       "progress-child": {
         "title": "Each child",
-        "body": "More than one child? Tap to switch — each has their own progress. The gear adds or edits profiles."
+        "body": "More than one child? Tap to switch — each has their own progress. The gear adds or edits profiles.",
+        "title_learner": "Selected profile",
+        "body_learner": "Progress is kept per profile. Tap to switch."
       },
       "progress-stats": {
         "title": "Totals",
-        "body": "Phrases you know, phrases your child said, words learned and the current streak."
+        "body": "Phrases you know, phrases your child said, words learned and the current streak.",
+        "title_learner": "Totals",
+        "body_learner": "Phrases understood, phrases you can say, words learned and your streak."
       },
       "progress-week": {
         "title": "Last 7 days",
@@ -405,7 +442,9 @@
     "settings": {
       "settings-profiles": {
         "title": "Child profiles",
-        "body": "Add a child with name and age — content is filtered to their age."
+        "body": "Add a child with name and age — content is filtered to their age.",
+        "title_learner": "Learner profiles",
+        "body_learner": "Add learners and pick their group and level — content is filtered per profile."
       },
       "settings-reminder": {
         "title": "Daily reminder",
@@ -422,6 +461,20 @@
       "settings-tour": {
         "title": "Show tips again",
         "body": "Want to see these tips again? Tap here any time."
+      },
+      "settings-learner": {
+        "title": "Learner",
+        "body": "Change the selected profile's group, age or level and goals — content updates right away."
+      }
+    },
+    "onboarding": {
+      "onboarding-who": {
+        "title": "Who's learning?",
+        "body": "Pick a group — Bean shows topics and phrases that fit. Change it any time in Settings."
+      },
+      "onboarding-skip": {
+        "title": "Not now?",
+        "body": "Tap Skip to keep using Bean as before (a kids profile). You can choose later."
       }
     }
   },
@@ -442,6 +495,74 @@
     "doneGreat": "Amazing! 🎉",
     "doneGood": "Well done! Play again?",
     "doneDesc": "Right on the first try {{firstTry}} of {{total}} times.",
-    "again": "Play again"
+    "again": "Play again",
+    "introTitle_learner": "Listen, then tap the right picture!",
+    "introDesc_learner": "Each round the app says an English word and you tap the matching picture. {{rounds}} rounds.",
+    "parentTip_learner": "Tip: say the word out loud before you tap.",
+    "doneDesc_learner": "Right on the first try {{firstTry}} of {{total}} times."
+  },
+  "section": {
+    "common-phrases": "Common phrases",
+    "other": "More topics"
+  },
+  "register": {
+    "casual": "Casual",
+    "neutral": "Neutral",
+    "formal": "Formal"
+  },
+  "learner": {
+    "who": "Who is learning",
+    "level": "Level",
+    "goals": "Goals",
+    "group": {
+      "kids": "Kids",
+      "teens": "Teens",
+      "students": "University students",
+      "adults": "Working adults"
+    },
+    "groupDesc": {
+      "kids": "Parents learn phrases to use with a 3–9 year old",
+      "teens": "Ages 10–17: school, friends, hobbies",
+      "students": "University: presentations, group work, interviews",
+      "adults": "Work, everyday conversation, travel"
+    },
+    "levelDesc": {
+      "A1": "Beginner — greetings, very short sentences",
+      "A2": "Elementary — simple everyday conversation",
+      "B1": "Intermediate — get by at work and when travelling",
+      "B2": "Upper-intermediate — discuss and give opinions fluently",
+      "C1": "Advanced — nuanced, formal when needed"
+    },
+    "levelExample": {
+      "A1": "Hi, I'm Lan. Nice to meet you.",
+      "A2": "Could I have a coffee, please?",
+      "B1": "Sorry, could you say that again?",
+      "B2": "I see your point, but I'm not sure I agree.",
+      "C1": "I'd appreciate it if you could get back to me by Friday."
+    },
+    "goal": {
+      "daily-life": "Everyday life",
+      "school": "School",
+      "work": "Work",
+      "travel": "Travel",
+      "exam": "Exams (IELTS…)",
+      "parenting": "Talking with my child"
+    }
+  },
+  "onboarding": {
+    "step": "Step {{n}} of {{total}}",
+    "skip": "Skip",
+    "whoTitle": "Who's learning with Bean?",
+    "whoDesc": "Bean picks content that fits the learner. You can change this in Settings.",
+    "levelTitle": "How's your English?",
+    "levelDesc": "Pick one — no test. Bean shows phrases at this level and one step either side.",
+    "goalsTitle": "What are you learning for?",
+    "goalsDesc": "Pick any, or none.",
+    "ageTitle": "How old is your child?",
+    "ageDesc": "Phrases and word cards will fit this age.",
+    "name": "Display name (optional)",
+    "nameKids": "Child's name (optional)",
+    "namePlaceholder": "A nickname is fine",
+    "done": "Start learning"
   }
 }

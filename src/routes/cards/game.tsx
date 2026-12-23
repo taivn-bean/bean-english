@@ -11,7 +11,7 @@ import { useCardMap } from '@/features/cards/useCards'
 import { buildRounds, canPlay, choicesFor, GAME_ROUNDS, starsFor, type Round } from '@/features/cards/game'
 import { sfxFanfare, sfxRight, sfxWrong } from '@/features/cards/sfx'
 import { Avatar } from '@/features/profile/Avatar'
-import { useActiveProfile, useAgeFilter } from '@/features/profile/useProfile'
+import { useActiveProfile, useAudience, useGroupT } from '@/features/profile/useProfile'
 import { recordActivity } from '@/features/profile/activity'
 import { play, stop, usePlaying } from '@/features/audio/audio'
 import { deckQuery, type Word } from '@/features/content/content'
@@ -49,7 +49,7 @@ function GamePage() {
   const { data: deck } = useSuspenseQuery(deckQuery(deckId))
   const lang = useSettings((s) => s.lang)
   const profileId = useSettings((s) => s.activeProfileId)
-  const { band, fits } = useAgeFilter()
+  const { ageBand: band, fits } = useAudience()
   const studied = useCardMap(deckId)
   const playing = usePlaying()
   const [game, setGame] = useState<Game | null>(null)
@@ -72,7 +72,7 @@ function GamePage() {
     timer.current = setTimeout(() => mine === token.current && fn(), ms)
   }
 
-  const words = deck.words.filter((w) => fits(w.ages))
+  const words = deck.words.filter((w) => fits(w))
   const choices = choicesFor(band)
   const playable = canPlay(words, choices)
   const deckTitle = lang === 'vi' ? deck.titleVi : deck.titleEn
@@ -195,14 +195,14 @@ function GamePage() {
 }
 
 function Intro({ playable, onStart, deckId }: { playable: boolean; onStart: () => void; deckId: string }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   return (
     <section className="flex flex-col items-center gap-4 rounded-3xl border border-line bg-surface p-6 text-center">
       <span className="grid size-24 place-items-center rounded-full bg-leaf-100 text-leaf-700">
         <Ear size={52} />
       </span>
-      <p className="text-xl font-bold">{t('game.introTitle')}</p>
-      <p className="text-muted">{playable ? t('game.introDesc', { rounds: GAME_ROUNDS }) : t('game.notEnough')}</p>
+      <p className="text-xl font-bold">{tg('game.introTitle')}</p>
+      <p className="text-muted">{playable ? tg('game.introDesc', { rounds: GAME_ROUNDS }) : t('game.notEnough')}</p>
       {playable ? (
         <Pressable
           onClick={onStart}
@@ -215,13 +215,13 @@ function Intro({ playable, onStart, deckId }: { playable: boolean; onStart: () =
           {t('cards.backToDeck')}
         </Link>
       )}
-      <p className="text-xs text-muted">{t('game.parentTip')}</p>
+      <p className="text-xs text-muted">{tg('game.parentTip')}</p>
     </section>
   )
 }
 
 function Finished({ firstTry, total, onAgain, deckId }: { firstTry: number; total: number; onAgain: () => void; deckId: string }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const profile = useActiveProfile()
   const stars = starsFor(firstTry, total)
   return (
@@ -239,7 +239,7 @@ function Finished({ firstTry, total, onAgain, deckId }: { firstTry: number; tota
         ))}
       </p>
       <p className="text-xl font-bold">{t(stars === 3 ? 'game.doneGreat' : 'game.doneGood')}</p>
-      <p className="text-muted">{t('game.doneDesc', { firstTry, total })}</p>
+      <p className="text-muted">{tg('game.doneDesc', { firstTry, total })}</p>
       <div className="flex w-full flex-col gap-2">
         <Pressable onClick={onAgain} className="flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-leaf-500 font-semibold text-white active:brightness-90">
           <RotateCcw size={18} /> {t('game.again')}

@@ -5,7 +5,7 @@ import { Play } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { PageHeader } from '@/shared/ui/Layout'
 import { play, playSequence, useAudioState } from '@/features/audio/audio'
-import { topicQuery } from '@/features/content/content'
+import { type Speaker, topicQuery } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { FeatureTour } from '@/features/tour/FeatureTour'
 
@@ -21,7 +21,10 @@ const SPEAKER_STYLE = {
   mom: 'bg-leaf-500',
   dad: 'bg-[#6aa9e9]',
   child: 'bg-peach',
-} as const
+  // neutral roles (non-kids content): A left, B right like the child
+  A: 'bg-leaf-500',
+  B: 'bg-peach',
+} as const satisfies Record<Speaker, string>
 
 function DialoguePage() {
   const { t } = useTranslation()
@@ -42,7 +45,7 @@ function DialoguePage() {
       />
       <main className="space-y-3 px-4">
         {dialogue.lines.map((line, i) => {
-          const isChild = line.speaker === 'child'
+          const isChild = line.speaker === 'child' || line.speaker === 'B'
           return (
             <div key={line.id} data-tour={i === 0 ? 'dialogue-line' : undefined} className={clsx('flex items-end gap-2', isChild && 'flex-row-reverse')}>
               <span className={clsx('grid size-10 shrink-0 place-items-center rounded-full text-xs font-bold text-white', SPEAKER_STYLE[line.speaker])}>

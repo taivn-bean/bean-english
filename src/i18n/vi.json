@@ -24,7 +24,8 @@
       "afternoon": "buổi chiều",
       "evening": "buổi tối",
       "night": "đêm nay"
-    }
+    },
+    "greeting_learner": "Chào {{name}}! Hôm nay học gì nào?"
   },
   "topic": {
     "phrases": "Mẫu câu",
@@ -37,14 +38,19 @@
     "favorite": "Yêu thích",
     "parentLearned": "Ba mẹ thuộc",
     "childSaid": "Bé nói được",
-    "swapWord": "Đổi từ"
+    "swapWord": "Đổi từ",
+    "reply": "Đáp lại",
+    "parentLearned_learner": "Đã hiểu",
+    "childSaid_learner": "Đã nói được"
   },
   "dialogue": {
     "playAll": "Phát cả đoạn",
     "stop": "Dừng",
     "mom": "Mẹ",
     "dad": "Ba",
-    "child": "Bé"
+    "child": "Bé",
+    "A": "A",
+    "B": "B"
   },
   "favorites": {
     "title": "Câu yêu thích",
@@ -69,7 +75,15 @@
     "manageProfiles": "Quản lý hồ sơ các bé",
     "switchChild": "Chọn bé",
     "week": "7 ngày qua",
-    "weekTotal": "{{count}} lượt học"
+    "weekTotal": "{{count}} lượt học",
+    "title_learner": "Tiến độ học",
+    "parentLearned_learner": "Đã hiểu",
+    "childSaid_learner": "Đã nói được",
+    "profiles_learner": "Hồ sơ người học",
+    "addProfile_learner": "Thêm người học",
+    "namePlaceholder_learner": "Tên hiển thị",
+    "manageProfiles_learner": "Quản lý hồ sơ",
+    "switchChild_learner": "Chọn hồ sơ"
   },
   "settings": {
     "title": "Cài đặt",
@@ -102,7 +116,8 @@
     "error": "Không tải được dữ liệu",
     "retry": "Thử lại",
     "defaultChild": "Bé",
-    "close": "Đóng"
+    "close": "Đóng",
+    "defaultChild_learner": "Bạn"
   },
   "search": {
     "title": "Tìm câu",
@@ -154,7 +169,8 @@
     },
     "showAll": "Hiện nội dung mọi độ tuổi",
     "showAllHint": "Mặc định chỉ hiện câu hợp với độ tuổi của bé đang chọn.",
-    "empty": "Chủ đề này chưa có câu cho {{band}}."
+    "empty": "Chủ đề này chưa có câu cho {{band}}.",
+    "showAllHint_learner": "Mặc định chỉ hiện nội dung cho nhóm và trình độ của bạn (kề 1 bậc)."
   },
   "avatar": {
     "title": "Avatar & chuỗi ngày",
@@ -227,7 +243,13 @@
     "swipeHint": "Mẹo: vuốt phải = Nhớ rồi · vuốt trái = Chưa nhớ",
     "cheer": "Giỏi quá!",
     "shuffle": "Trộn thẻ",
-    "hearWord": "Nghe lại từ"
+    "hearWord": "Nghe lại từ",
+    "otherDecks": "Bộ thẻ khác",
+    "noDecks": "Chưa có bộ thẻ cho nhóm của bạn. Bật “Hiện nội dung mọi độ tuổi” trong Cài đặt để xem các bộ thẻ hiện có.",
+    "frontHint_learner": "Nghe rồi đoán xem là gì nhé!",
+    "examples_learner": "5 câu ví dụ",
+    "doneDesc_learner": "Đã ôn {{total}} từ, nhớ được {{known}} lần.",
+    "backToAvatar_learner": "Về trang của bạn"
   },
   "today": {
     "title": "Hôm nay của {{name}}",
@@ -248,7 +270,9 @@
       "learned": "Thuộc {{count}} từ",
       "bestStreak": "Chuỗi {{count}} ngày",
       "childSaid": "Nói {{count}} câu"
-    }
+    },
+    "title_learner": "Sticker của bạn",
+    "newTitle_learner": "Bạn nhận được {{count}} sticker mới! 🎉"
   },
   "reminder": {
     "title": "Nhắc học mỗi ngày",
@@ -277,11 +301,13 @@
     "home": {
       "home-today": {
         "title": "Việc hôm nay",
-        "body": "Mỗi ngày bắt đầu ở đây: ôn thẻ từ đến hạn, học tiếp chủ đề đang dở, và xem chuỗi ngày học của bé."
+        "body": "Mỗi ngày bắt đầu ở đây: ôn thẻ từ đến hạn, học tiếp chủ đề đang dở, và xem chuỗi ngày học của bé.",
+        "body_learner": "Mục tiêu hôm nay, chuỗi ngày học, ôn thẻ từ và học tiếp chủ đề đang dở."
       },
       "home-search": {
         "title": "Tìm câu nhanh",
-        "body": "Gõ tiếng Việt hoặc tiếng Anh (vd: đói, tắm, sleep) để tìm ngay câu cần nói với bé."
+        "body": "Gõ tiếng Việt hoặc tiếng Anh (vd: đói, tắm, sleep) để tìm ngay câu cần nói với bé.",
+        "body_learner": "Tìm câu bằng tiếng Việt hoặc tiếng Anh, gõ không dấu cũng được."
       },
       "home-suggested": {
         "title": "Gợi ý theo giờ",
@@ -289,25 +315,31 @@
       },
       "home-topic": {
         "title": "Chủ đề",
-        "body": "Mỗi chủ đề có mẫu câu và hội thoại ngắn. Thanh xanh cho biết ba mẹ đã thuộc bao nhiêu câu."
+        "body": "Mỗi chủ đề có mẫu câu và hội thoại ngắn. Thanh xanh cho biết ba mẹ đã thuộc bao nhiêu câu.",
+        "body_learner": "Mỗi chủ đề có mẫu câu và hội thoại ngắn. Thanh xanh cho biết bạn đã hiểu bao nhiêu câu."
       },
       "home-avatar": {
         "title": "Góc của bé",
-        "body": "Chạm vào avatar để xem chuỗi ngày học, sticker, thẻ từ và đổi hình cho bé."
+        "body": "Chạm vào avatar để xem chuỗi ngày học, sticker, thẻ từ và đổi hình cho bé.",
+        "title_learner": "Góc của bạn",
+        "body_learner": "Chạm vào avatar để xem chuỗi ngày học, sticker và đổi hình đại diện."
       }
     },
     "topic": {
       "topic-tabs": {
         "title": "Mẫu câu & Hội thoại",
-        "body": "Chuyển giữa các câu lẻ và những đoạn hội thoại ngắn giữa ba mẹ và bé."
+        "body": "Chuyển giữa các câu lẻ và những đoạn hội thoại ngắn giữa ba mẹ và bé.",
+        "body_learner": "Chuyển giữa các câu lẻ và những đoạn hội thoại ngắn hai người (A và B)."
       },
       "phrase-play": {
         "title": "Chạm để nghe",
-        "body": "Chạm vào câu để nghe giọng đọc chuẩn, rồi nói lại với bé. Câu viền cam là câu dành cho bé nói."
+        "body": "Chạm vào câu để nghe giọng đọc chuẩn, rồi nói lại với bé. Câu viền cam là câu dành cho bé nói.",
+        "body_learner": "Chạm vào câu để nghe, rồi nói lại theo."
       },
       "phrase-actions": {
         "title": "Đánh dấu tiến độ",
-        "body": "✓ Ba mẹ đã thuộc · 💬 Bé đã nói được · ☆ Lưu vào Yêu thích. Tiến độ lưu riêng cho từng bé."
+        "body": "✓ Ba mẹ đã thuộc · 💬 Bé đã nói được · ☆ Lưu vào Yêu thích. Tiến độ lưu riêng cho từng bé.",
+        "body_learner": "✓ Đã hiểu · 💬 Đã nói được · ☆ Lưu vào Yêu thích. Tiến độ lưu riêng cho từng hồ sơ."
       },
       "phrase-slots": {
         "title": "Đổi từ",
@@ -315,7 +347,8 @@
       },
       "topic-play-all": {
         "title": "Phát cả chủ đề",
-        "body": "Phát lần lượt mọi câu — tiện khi tay đang bận bế bé hay nấu ăn."
+        "body": "Phát lần lượt mọi câu — tiện khi tay đang bận bế bé hay nấu ăn.",
+        "body_learner": "Phát lần lượt mọi câu trong chủ đề — nghe rảnh tay khi đi đường hay làm việc nhà."
       },
       "topic-offline": {
         "title": "Dùng không cần mạng",
@@ -377,11 +410,15 @@
     "progress": {
       "progress-child": {
         "title": "Từng bé",
-        "body": "Có nhiều bé? Chạm để chuyển, mỗi bé có tiến độ riêng. Bánh răng để thêm hoặc sửa hồ sơ."
+        "body": "Có nhiều bé? Chạm để chuyển, mỗi bé có tiến độ riêng. Bánh răng để thêm hoặc sửa hồ sơ.",
+        "title_learner": "Hồ sơ đang chọn",
+        "body_learner": "Tiến độ lưu riêng cho từng hồ sơ. Chạm để đổi hồ sơ."
       },
       "progress-stats": {
         "title": "Con số tổng",
-        "body": "Số câu ba mẹ thuộc, câu bé nói được, số từ bé đã thuộc và chuỗi ngày học."
+        "body": "Số câu ba mẹ thuộc, câu bé nói được, số từ bé đã thuộc và chuỗi ngày học.",
+        "title_learner": "Con số tổng",
+        "body_learner": "Số câu đã hiểu, câu đã nói được, số từ đã thuộc và chuỗi ngày học."
       },
       "progress-week": {
         "title": "7 ngày qua",
@@ -405,7 +442,9 @@
     "settings": {
       "settings-profiles": {
         "title": "Hồ sơ bé",
-        "body": "Thêm bé, đặt tên và độ tuổi — nội dung tự lọc theo tuổi của bé."
+        "body": "Thêm bé, đặt tên và độ tuổi — nội dung tự lọc theo tuổi của bé.",
+        "title_learner": "Hồ sơ người học",
+        "body_learner": "Thêm người học, chọn nhóm và trình độ — nội dung lọc theo hồ sơ."
       },
       "settings-reminder": {
         "title": "Nhắc học mỗi ngày",
@@ -422,6 +461,20 @@
       "settings-tour": {
         "title": "Xem lại hướng dẫn",
         "body": "Muốn xem lại các hướng dẫn như thế này? Bấm ở đây bất cứ lúc nào."
+      },
+      "settings-learner": {
+        "title": "Người học",
+        "body": "Đổi nhóm, độ tuổi hoặc trình độ và mục tiêu của hồ sơ đang chọn — nội dung đổi theo ngay."
+      }
+    },
+    "onboarding": {
+      "onboarding-who": {
+        "title": "Ai đang học?",
+        "body": "Chọn một nhóm — Bean sẽ hiện chủ đề và câu hợp với người học. Đổi lại bất cứ lúc nào trong Cài đặt."
+      },
+      "onboarding-skip": {
+        "title": "Chưa muốn chọn?",
+        "body": "Bấm Bỏ qua để dùng như cũ (hồ sơ trẻ em). Bạn có thể chọn lại sau."
       }
     }
   },
@@ -442,6 +495,74 @@
     "doneGreat": "Tuyệt vời! 🎉",
     "doneGood": "Giỏi lắm! Chơi lại nữa nha",
     "doneDesc": "Bé chọn đúng ngay {{firstTry}}/{{total}} lần.",
-    "again": "Chơi lại"
+    "again": "Chơi lại",
+    "introTitle_learner": "Nghe rồi chạm đúng hình nhé!",
+    "introDesc_learner": "Mỗi lượt app đọc một từ tiếng Anh, bạn chạm vào hình đúng. Có {{rounds}} lượt.",
+    "parentTip_learner": "Mẹo: nói to từ đó theo app rồi hãy chọn.",
+    "doneDesc_learner": "Chọn đúng ngay {{firstTry}}/{{total}} lần."
+  },
+  "section": {
+    "common-phrases": "Câu thông dụng",
+    "other": "Chủ đề khác"
+  },
+  "register": {
+    "casual": "Thân mật",
+    "neutral": "Trung tính",
+    "formal": "Trang trọng"
+  },
+  "learner": {
+    "who": "Ai học",
+    "level": "Trình độ",
+    "goals": "Mục tiêu",
+    "group": {
+      "kids": "Trẻ em",
+      "teens": "Thiếu niên",
+      "students": "Sinh viên",
+      "adults": "Người đi làm"
+    },
+    "groupDesc": {
+      "kids": "Ba mẹ học câu để nói với bé 3–9 tuổi",
+      "teens": "10–17 tuổi: trường lớp, bạn bè, sở thích",
+      "students": "Đại học: thuyết trình, làm nhóm, phỏng vấn",
+      "adults": "Công việc, giao tiếp hằng ngày, du lịch"
+    },
+    "levelDesc": {
+      "A1": "Mới bắt đầu — chào hỏi, câu rất ngắn",
+      "A2": "Sơ cấp — nói chuyện đơn giản hằng ngày",
+      "B1": "Trung cấp — xoay xở được khi đi làm, đi du lịch",
+      "B2": "Khá — thảo luận, nêu ý kiến trôi chảy",
+      "C1": "Thành thạo — tinh tế, trang trọng khi cần"
+    },
+    "levelExample": {
+      "A1": "Hi, I'm Lan. Nice to meet you.",
+      "A2": "Could I have a coffee, please?",
+      "B1": "Sorry, could you say that again?",
+      "B2": "I see your point, but I'm not sure I agree.",
+      "C1": "I'd appreciate it if you could get back to me by Friday."
+    },
+    "goal": {
+      "daily-life": "Giao tiếp hằng ngày",
+      "school": "Trường lớp",
+      "work": "Công việc",
+      "travel": "Du lịch",
+      "exam": "Thi cử (IELTS…)",
+      "parenting": "Nói với con"
+    }
+  },
+  "onboarding": {
+    "step": "Bước {{n}}/{{total}}",
+    "skip": "Bỏ qua",
+    "whoTitle": "Ai sẽ học cùng Bean?",
+    "whoDesc": "Bean chọn nội dung hợp với người học. Đổi lại được trong Cài đặt.",
+    "levelTitle": "Tiếng Anh của bạn ở mức nào?",
+    "levelDesc": "Tự chọn, không cần làm bài kiểm tra. Bean hiện câu ở mức này và kề 1 bậc.",
+    "goalsTitle": "Bạn học để làm gì?",
+    "goalsDesc": "Chọn bao nhiêu cũng được, hoặc bỏ qua.",
+    "ageTitle": "Bé mấy tuổi?",
+    "ageDesc": "Câu nói và thẻ từ sẽ hợp với độ tuổi này.",
+    "name": "Tên hiển thị (không bắt buộc)",
+    "nameKids": "Tên bé (không bắt buộc)",
+    "namePlaceholder": "Biệt danh cũng được",
+    "done": "Bắt đầu học"
   }
 }

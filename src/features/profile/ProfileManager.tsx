@@ -1,42 +1,34 @@
+import { Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { Check, Pencil, Trash2, UserPlus } from 'lucide-react'
 import { type FormEvent, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { AGE_BANDS } from '@/features/content/content'
-import { db, PROFILE_COLORS, type Profile } from '@/shared/db'
+import { db, type Profile } from '@/shared/db'
+import { learnerOf } from '@/shared/learner'
 import { useSettings } from '@/shared/settings'
 import { Avatar } from './Avatar'
-import { useProfiles } from './useProfile'
+import { AgeBandPicker, GoalPicker, GroupPicker, LevelPicker } from './LearnerPickers'
+import { useGroupT, useProfiles } from './useProfile'
 
-/** Children's profiles: switch, rename, delete, add + the active child's age band. Lives in Settings. */
+/** Learner profiles: switch, rename, delete, add (via onboarding) + the active one's group/level/goals. Lives in Settings. */
 export function ProfileManager() {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const profiles = useProfiles()
   const { activeProfileId, set } = useSettings()
-  const [editing, setEditing] = useState<number | 'new' | null>(null)
+  const [editing, setEditing] = useState<number | null>(null)
   const [name, setName] = useState('')
   const active = profiles.find((p) => p.id === activeProfileId)
 
-  const startEdit = (p?: Profile) => {
-    setEditing(p?.id ?? 'new')
-    setName(p?.name ?? '')
+  const startEdit = (p: Profile) => {
+    setEditing(p.id)
+    setName(p.name)
   }
 
   const save = async (e: FormEvent) => {
     e.preventDefault()
     const trimmed = name.trim()
     if (!trimmed) return
-    if (editing === 'new') {
-      const id = await db.profiles.add({
-        name: trimmed,
-        color: PROFILE_COLORS[profiles.length % PROFILE_COLORS.length],
-        createdAt: Date.now(),
-        ageBand: '3-5',
-      } as Profile)
-      set({ activeProfileId: id })
-    } else if (editing != null) {
-      await db.profiles.update(editing, { name: trimmed })
-    }
+    if (editing != null) await db.profiles.update(editing, { name: trimmed })
     setEditing(null)
   }
 
@@ -54,7 +46,7 @@ export function ProfileManager() {
 
   return (
     <section className="space-y-2">
-      <h2 className="text-sm font-semibold text-muted">{t('progress.profiles')}</h2>
+      <h2 className="text-sm font-semibold text-muted">{tg('progress.profiles')}</h2>
       <ul className="space-y-2">
         {profiles.map((p) => (
           <li key={p.id} className={clsx('flex items-center gap-2 rounded-2xl border p-2', p.id === activeProfileId ? 'border-leaf-400 bg-leaf-50' : 'border-line bg-surface')}>
@@ -79,59 +71,65 @@ export function ProfileManager() {
             )}
           </li>
         ))}
-        {active && <AgeBandPicker profile={active} />}
+        {active && <LearnerSettings profile={active} />}
         <li className="flex rounded-2xl border border-dashed border-leaf-200 p-2">
-          {editing === 'new' ? (
-            <NameForm name={name} setName={setName} onSubmit={save} onCancel={() => setEditing(null)} />
-          ) : (
-            <button onClick={() => startEdit()} className="flex min-h-11 flex-1 items-center gap-2 px-2 font-semibold text-leaf-600">
-              <UserPlus size={20} /> {t('progress.addProfile')}
-            </button>
-          )}
+          <Link to="/onboarding" search={{ new: true }} className="flex min-h-11 flex-1 items-center gap-2 px-2 font-semibold text-leaf-600">
+            <UserPlus size={20} /> {tg('progress.addProfile')}
+          </Link>
         </li>
       </ul>
     </section>
   )
 }
 
-/** Manual age band for the selected child (drives which phrases/topics are shown). */
-function AgeBandPicker({ profile }: { profile: Profile }) {
+/** Who the selected profile is: group, then age band (kids) or CEFR level + goals. Changes apply at once. */
+function LearnerSettings({ profile }: { profile: Profile }) {
   const { t } = useTranslation()
-  const current = profile.ageBand ?? '3-5'
+  const learner = learnerOf(profile)
+  const update = (patch: Partial<Profile>) => db.profiles.update(profile.id, patch)
   return (
-    <li className="space-y-2 rounded-2xl border border-line bg-surface p-3">
+    <li className="space-y-3 rounded-2xl border border-line bg-surface p-3" data-tour="settings-learner">
       <p className="text-sm font-semibold">
-        {t('age.label')}: {profile.name}
+        {t('learner.who')}: {profile.name}
       </p>
-      <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label={t('age.label')}>
-        {AGE_BANDS.map((b) => (
-          <button
-            key={b}
-            role="radio"
-            aria-checked={current === b}
-            onClick={() => db.profiles.update(profile.id, { ageBand: b })}
-            className={clsx(
-              'min-h-11 rounded-xl border text-sm font-semibold',
-              current === b ? 'border-leaf-500 bg-leaf-500 text-white' : 'border-line bg-leaf-50 text-ink',
-            )}
-          >
-            {t(`age.band.${b}`)}
-          </button>
-        ))}
-      </div>
+      <GroupPicker compact value={learner.group} onChange={(group) => update({ group })} />
+      {learner.group === 'kids' ? (
+        <Labeled label={t('age.label')}>
+          <AgeBandPicker value={learner.ageBand} onChange={(ageBand) => update({ ageBand })} />
+        </Labeled>
+      ) : (
+        <>
+          <Labeled label={t('learner.level')}>
+            <LevelPicker compact value={learner.level} onChange={(level) => update({ level })} />
+            <p className="text-xs text-muted">{t(`learner.levelDesc.${learner.level}`)}</p>
+          </Labeled>
+          <Labeled label={t('learner.goals')}>
+            <GoalPicker value={learner.goals} onChange={(goals) => update({ goals })} />
+          </Labeled>
+        </>
+      )}
     </li>
   )
 }
 
+function Labeled({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="space-y-2">
+      <p className="text-xs font-semibold text-muted">{label}</p>
+      {children}
+    </div>
+  )
+}
+
 function NameForm({ name, setName, onSubmit, onCancel }: { name: string; setName: (v: string) => void; onSubmit: (e: FormEvent) => void; onCancel: () => void }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   return (
     <form onSubmit={onSubmit} className="flex flex-1 gap-2">
       <input
         autoFocus
         value={name}
         onChange={(e) => setName(e.target.value)}
-        placeholder={t('progress.namePlaceholder')}
+        placeholder={tg('progress.namePlaceholder')}
         maxLength={30}
         className="min-h-11 min-w-0 flex-1 rounded-xl border border-line bg-surface px-3 text-base"
       />

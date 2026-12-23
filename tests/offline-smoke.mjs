@@ -8,8 +8,8 @@ const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, de
 // Feature tours would cover the page on first visit: mark them all as seen (before the app's first load).
 await ctx.addInitScript(() => {
   if (localStorage.getItem('bean-settings')) return
-  const toursSeen = ['home', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings']
-  localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen }, version: 1 }))
+  const toursSeen = ['home', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings', 'onboarding']
+  localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen, activeProfileId: 1 }, version: 1 }))
 })
 const page = await ctx.newPage()
 // The new-sticker popup can show up whenever a milestone is reached: just dismiss it.
@@ -19,6 +19,37 @@ page.on('pageerror', (e) => errors.push(e.message))
 page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
 
 const check = (name, ok) => console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`)
+
+// AA-02: an existing user on DB v3 (Dexie v3 = IndexedDB v30): 2 child profiles without learner fields,
+// progress, a card and activity. Seeded from a static file of the same origin, before the app ever runs.
+await page.goto(`${base}/manifest.webmanifest`)
+await page.evaluate(
+  () =>
+    new Promise((resolve, reject) => {
+      const req = indexedDB.open('bean-english', 30)
+      req.onupgradeneeded = () => {
+        const db = req.result
+        const store = (name, keyPath, indexes, auto = false) => {
+          const s = db.createObjectStore(name, { keyPath, autoIncrement: auto })
+          for (const [n, k] of indexes) s.createIndex(n, k)
+          return s
+        }
+        const profiles = store('profiles', 'id', [['createdAt', 'createdAt']], true)
+        const progress = store('progress', ['profileId', 'phraseId'], [['profileId', 'profileId'], ['[profileId+topicId]', ['profileId', 'topicId']]])
+        store('favorites', ['profileId', 'phraseId'], [['profileId', 'profileId'], ['createdAt', 'createdAt']])
+        const activity = store('activity', ['profileId', 'day'], [['profileId', 'profileId']])
+        const cards = store('cards', ['profileId', 'wordId'], [['profileId', 'profileId'], ['[profileId+deckId]', ['profileId', 'deckId']], ['[profileId+due]', ['profileId', 'due']]])
+        profiles.add({ id: 1, name: 'Bi', color: '#7cc576', createdAt: 1, ageBand: '3-5' })
+        profiles.add({ id: 2, name: 'Na', color: '#f2a65a', createdAt: 2, ageBand: '5-7' })
+        progress.add({ profileId: 1, phraseId: 'bedtime-001', topicId: 'bedtime', parentLearned: true, childSaid: false, updatedAt: 1 })
+        progress.add({ profileId: 2, phraseId: 'mealtime-001', topicId: 'mealtime', parentLearned: true, childSaid: true, updatedAt: 1 })
+        cards.add({ profileId: 1, wordId: 'v-animals-001', deckId: 'v-animals', box: 2, due: '2099-01-01', reviews: 3, lapses: 0, updatedAt: 1 })
+        activity.add({ profileId: 1, day: '2026-01-01', count: 4 })
+      }
+      req.onsuccess = () => (req.result.close(), resolve())
+      req.onerror = () => reject(req.error)
+    }),
+)
 
 await page.goto(base)
 await page.evaluate(() => navigator.serviceWorker.ready)
@@ -45,6 +76,30 @@ await page.goto(base)
 await page.locator('a[href^="/topics/"]').first().waitFor()
 const topicCount = await page.locator('a[href^="/topics/"]').count()
 check(`home renders online (${topicCount} topics)`, topicCount >= 10)
+check('existing user not sent to onboarding', !page.url().includes('/onboarding'))
+const migrated = await page.evaluate(
+  () =>
+    new Promise((resolve) => {
+      const req = indexedDB.open('bean-english')
+      req.onsuccess = async () => {
+        const db = req.result
+        const all = (name) => new Promise((r) => (db.transaction(name).objectStore(name).getAll().onsuccess = (e) => r(e.target.result)))
+        const [profiles, progress, cards, activity] = await Promise.all(['profiles', 'progress', 'cards', 'activity'].map(all))
+        resolve({ version: db.version, profiles, progress: progress.length, cards: cards.length, activity: activity.length })
+        db.close()
+      }
+    }),
+)
+check(
+  `DB v3 → v4 keeps data, profiles become kids/A1/parenting (${JSON.stringify({ ...migrated, profiles: migrated.profiles.map((p) => [p.name, p.group, p.level, p.goals?.join(), p.ageBand]) })})`,
+  migrated.version === 40 &&
+    migrated.profiles.length === 2 &&
+    migrated.profiles.every((p) => p.group === 'kids' && p.level === 'A1' && p.goals?.join() === 'parenting' && !p.onboarding) &&
+    migrated.profiles[1].ageBand === '5-7' &&
+    migrated.progress === 2 && migrated.cards === 1 && migrated.activity === 1,
+)
+const kidsTopics = await page.locator('a[href^="/topics/cp-"]').count()
+check(`kids profile sees no common-phrases topics (${kidsTopics})`, kidsTopics === 0)
 await page.screenshot({ path: `${outDir}/home.png` })
 
 await ctx.setOffline(true)
@@ -91,6 +146,34 @@ if (firstDeck) {
   check('flash-card study offline', await page.getByRole('button', { name: 'Nhớ rồi' }).isVisible())
   await page.screenshot({ path: `${outDir}/card.png` })
   errors.splice(before, Infinity, ...errors.slice(before).filter((e) => !e.includes('ERR_INTERNET_DISCONNECTED')))
+}
+
+// AA-07 / AA-06: fresh install → onboarding → working adult at B1 in 3 taps; sees only adult content in range.
+{
+  const fresh = await browser.newContext({ viewport: { width: 390, height: 844 } })
+  await fresh.addInitScript(() => {
+    if (!localStorage.getItem('bean-settings')) localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen: ['home', 'onboarding'] }, version: 1 }))
+  })
+  const p = await fresh.newPage()
+  p.on('pageerror', (e) => errors.push(e.message))
+  await p.goto(base)
+  await p.waitForURL(/\/onboarding/, { timeout: 5000 }).catch(() => {})
+  check('fresh install opens onboarding', p.url().includes('/onboarding'))
+  await p.getByRole('radio', { name: /Người đi làm/ }).click()
+  await p.getByRole('radio', { name: /^B1/ }).click()
+  await p.getByRole('button', { name: 'Bắt đầu học' }).click()
+  await p.waitForURL((u) => u.pathname === '/', { timeout: 5000 }).catch(() => {})
+  await p.locator('a[href^="/topics/"]').first().waitFor({ timeout: 5000 }).catch(() => {})
+  const hrefs = await p.locator('a[href^="/topics/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+  check(`adult B1 home: only common phrases (${hrefs.length} links)`, hrefs.length > 0 && hrefs.every((h) => h.startsWith('/topics/cp-')))
+  check('adult copy has no "bé" on home', !/(^|[^a-zà-ỹ])bé([^a-zà-ỹ]|$)/i.test(await p.locator('main').first().innerText()))
+  await p.screenshot({ path: `${outDir}/home-adult.png` })
+  await p.goto(`${base}/topics/cp-softeners`)
+  await p.locator('article').first().waitFor({ timeout: 5000 }).catch(() => {})
+  const levels = await p.locator('article span.rounded-full').allInnerTexts()
+  check(`adult B1 topic shows A2–B2 only (${[...new Set(levels.filter((l) => /^[ABC][12]$/.test(l)))].join(',')})`, levels.length > 0 && !levels.some((l) => l === 'A1' || l === 'C1'))
+  await p.screenshot({ path: `${outDir}/topic-adult.png` })
+  await fresh.close()
 }
 
 check(`no console errors ${errors.length ? JSON.stringify(errors) : ''}`, errors.length === 0)

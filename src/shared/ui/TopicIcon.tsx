@@ -3,6 +3,7 @@ import {
   ShieldCheck, Shirt, ShoppingCart, Smile, Sparkles, Sunrise, Thermometer, Toothbrush, Trees, Utensils,
   School, BookA, CalendarClock, Users, Dice5, Lightbulb, NotebookPen, Trophy, Handshake, TabletSmartphone, CalendarDays, MessageSquareQuote, PiggyBank,
   Apple, Fish, House, CookingPot, Footprints, ArrowLeftRight, MapPin, Sun, Briefcase, Clock, Music, Stethoscope, Zap, Move, ChefHat, Rocket, Building2, Plane,
+  Feather, HandHelping, Phone, Coffee, Signpost,
 } from 'lucide-react'
 
 // Explicit map keeps the bundle small (no dynamic import of all icons). Add new topic icons here.
@@ -62,6 +63,12 @@ const ICONS: Record<string, LucideIcon> = {
   'building-2': Building2,
   'plane': Plane,
   'smile': Smile,
+  // common phrases (all-ages)
+  'feather': Feather,
+  'hand-helping': HandHelping,
+  'phone': Phone,
+  'coffee': Coffee,
+  'signpost': Signpost,
 }
 
 export function TopicIcon({ name, ...props }: { name: string } & LucideProps) {

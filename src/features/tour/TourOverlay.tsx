@@ -1,7 +1,7 @@
 import clsx from 'clsx'
 import { X } from 'lucide-react'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { useGroupT } from '@/features/profile/useProfile'
 import { useTourActive } from './tourState'
 import { findTarget, TOURS, type TourId } from './tours'
 
@@ -55,7 +55,7 @@ function stickyBottom() {
  * `onClose(seen)`: seen = finished or skipped (false only if nothing on the page could be shown).
  */
 export default function TourOverlay({ id, onClose }: { id: TourId; onClose: (seen: boolean) => void }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   // targets present when the tour starts (optional steps missing on this page are dropped)
   const [steps] = useState(() => TOURS[id].filter((target) => findTarget(target)))
   const [i, setI] = useState(0)
@@ -186,10 +186,10 @@ export default function TourOverlay({ id, onClose }: { id: TourId; onClose: (see
                 >
                   <p className="text-xs font-semibold text-leaf-600">{t('tour.step', { n: n + 1, total: steps.length })}</p>
                   <h2 id={n === i ? 'tour-title' : undefined} className="text-lg leading-tight font-bold">
-                    {t(`tour.${id}.${s}.title`)}
+                    {tg(`tour.${id}.${s}.title`)}
                   </h2>
                   <p id={n === i ? 'tour-body' : undefined} className="text-[15px] leading-snug text-muted">
-                    {t(`tour.${id}.${s}.body`)}
+                    {tg(`tour.${id}.${s}.body`)}
                   </p>
                 </div>
               ))}

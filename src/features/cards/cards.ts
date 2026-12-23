@@ -5,7 +5,7 @@
 // later in the same session). A word counts as learned from LEARNED_BOX (survived 1 → 3 → 7 days).
 import Dexie from 'dexie'
 import { addDays, dayKey, recordActivity } from '@/features/profile/activity'
-import type { AgeBand, Word } from '@/features/content/content'
+import type { Word } from '@/features/content/content'
 import { db, type Card } from '@/shared/db'
 
 export const INTERVALS = [1, 3, 7, 14, 30, 60]
@@ -63,11 +63,11 @@ export function shuffle<T>(items: readonly T[]): T[] {
 export function deckQueue(
   words: Word[],
   cards: Map<string, Card>,
-  fits: (ages: readonly AgeBand[]) => boolean,
+  fits: (w: Word) => boolean,
   due: Card[],
   random = false,
 ) {
-  const fresh = words.filter((w) => !cards.has(w.id) && fits(w.ages))
+  const fresh = words.filter((w) => !cards.has(w.id) && fits(w))
   const picked = (random ? shuffle(fresh) : fresh).slice(0, NEW_PER_SESSION).map((w) => w.id)
   const queue = [...due.map((c) => c.wordId), ...picked]
   return random ? shuffle(queue) : queue

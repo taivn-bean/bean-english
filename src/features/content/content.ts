@@ -3,8 +3,10 @@
 // switch to a remote content source later (phase 2) without touching UI code.
 import { queryOptions } from '@tanstack/react-query'
 import { registerAudio } from '@/features/audio/audio'
+import type { CefrLevel, LearnerGroup, Register } from '@/shared/learner'
 
-export type Speaker = 'mom' | 'dad' | 'child'
+/** kids dialogues: mom/dad/child · other groups: neutral roles A and B */
+export type Speaker = 'mom' | 'dad' | 'child' | 'A' | 'B'
 
 export const AGE_BANDS = ['3-5', '5-7', '7-9'] as const
 export type AgeBand = (typeof AGE_BANDS)[number]
@@ -12,43 +14,60 @@ export type AgeBand = (typeof AGE_BANDS)[number]
 /** `audio` fields are clip keys, resolved through the topic's `audio` index (see lib/audio.ts). */
 export type Slot = { en: string; vi: string; fullEn: string; fullVi: string; ipa: string; audio: string }
 
-export type Phrase = {
+/** Audience fields on every built item: `audience` resolved (default kids), `ages` empty outside kids content. */
+export type AudienceFields = { audience: LearnerGroup[]; ages: AgeBand[]; cefr?: CefrLevel }
+
+export type Phrase = AudienceFields & {
   id: string
-  speaker: 'parent' | 'child'
+  /** kids content only */
+  speaker?: 'parent' | 'child'
   level: 1 | 2 | 3
-  ages: AgeBand[]
+  register?: Register
   en: string
   vi: string
   ipa?: string
   audio?: string
   slots?: Slot[]
+  noteVi?: string
+  reply?: { en: string; vi: string; ipa: string; audio: string }
 }
 
 export type DialogueLine = { id: string; speaker: Speaker; en: string; vi: string; ipa: string; audio: string }
-export type Dialogue = { id: string; titleEn: string; titleVi: string; ages: AgeBand[]; lines: DialogueLine[] }
+export type Dialogue = AudienceFields & { id: string; titleEn: string; titleVi: string; lines: DialogueLine[] }
 
-export type TopicMeta = { id: string; order: number; icon: string; titleEn: string; titleVi: string }
+export type TopicMeta = {
+  id: string
+  order: number
+  icon: string
+  titleEn: string
+  titleVi: string
+  descriptionVi?: string
+  /** home-screen heading the topic is grouped under; none = main list */
+  section?: string
+}
+/** Summary audience: groups and CEFR levels present in a topic/deck. */
+type SummaryAudience = { audience: LearnerGroup[]; cefrs: CefrLevel[] }
 /** Where a topic's clips live: pack URLs + clip key → [packIdx, byteOffset, byteLength]. */
 export type AudioIndex = { packs: string[]; index: Record<string, [number, number, number]> }
-export type TopicSummary = TopicMeta & {
+export type TopicSummary = TopicMeta & SummaryAudience & {
   phraseIds: string[]
   dialogueCount: number
   ages: AgeBand[]
   phrasesByAge: Record<AgeBand, string[]>
+  phrasesByCefr: Record<CefrLevel, string[]>
   /** audio pack URLs this topic needs offline */
   packs: string[]
 }
 export type Topic = TopicMeta & { audio: AudioIndex; phrases: Phrase[]; dialogues: Dialogue[] }
 /** Vocabulary flash-card deck (content/vocab). Same meta shape as a topic, so offline/pack UI is shared. */
-export type DeckSummary = TopicMeta & { wordCount: number; ages: AgeBand[]; wordsByAge: Record<AgeBand, number>; packs: string[] }
+export type DeckSummary = TopicMeta & SummaryAudience & { wordCount: number; ages: AgeBand[]; wordsByAge: Record<AgeBand, number>; packs: string[] }
 export type WordExample = { en: string; vi: string; ipa: string; audio: string }
-export type Word = {
+export type Word = AudienceFields & {
   id: string
   en: string
   vi: string
   pos: string
   emoji?: string
-  ages: AgeBand[]
   ipa: string
   audio: string
   examples: WordExample[]

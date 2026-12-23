@@ -13,7 +13,8 @@ export const TOURS = {
   study: ['study-card', 'study-flip', 'study-shuffle'],
   progress: ['progress-child', 'progress-stats', 'progress-week'],
   avatar: ['avatar-streak', 'avatar-stickers', 'avatar-look'],
-  settings: ['settings-profiles', 'settings-reminder', 'settings-offline', 'settings-backup', 'settings-tour'],
+  onboarding: ['onboarding-who', 'onboarding-skip'],
+  settings: ['settings-profiles', 'settings-learner', 'settings-reminder', 'settings-offline', 'settings-backup', 'settings-tour'],
 } as const satisfies Record<string, readonly string[]>
 
 export type TourId = keyof typeof TOURS

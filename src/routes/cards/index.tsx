@@ -1,10 +1,10 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 import { DeckGrid, ReviewButton } from '@/features/cards/CardsSection'
 import { PageHeader } from '@/shared/ui/Layout'
 import { useCardStats } from '@/features/cards/useCards'
-import { useAgeFilter } from '@/features/profile/useProfile'
+import { useAudience } from '@/features/profile/useProfile'
 import { AGE_BANDS, contentIndexQuery } from '@/features/content/content'
 import { FeatureTour } from '@/features/tour/FeatureTour'
 
@@ -13,13 +13,14 @@ export const Route = createFileRoute('/cards/')({
   component: DecksPage,
 })
 
-/** All vocabulary decks for the child's age band, grouped by the youngest band they start at. */
+/** Vocabulary decks for the active learner: kids decks grouped by the youngest band they start at, then the rest. */
 function DecksPage() {
   const { t } = useTranslation()
   const { data: index } = useSuspenseQuery(contentIndexQuery)
-  const { fits } = useAgeFilter()
+  const { fits } = useAudience()
   const stats = useCardStats()
-  const decks = index.decks.filter((d) => fits(d.ages))
+  const decks = index.decks.filter(fits)
+  const ageless = decks.filter((d) => !d.ages.length)
   return (
     <>
       <PageHeader title={t('cards.title')} subtitle={t('cards.learnedTotal', { count: stats.learned })} />
@@ -37,6 +38,17 @@ function DecksPage() {
             </section>
           )
         })}
+        {ageless.length > 0 && (
+          <section className="space-y-2">
+            <h2 className="text-sm font-semibold text-muted">{t('cards.otherDecks')}</h2>
+            <DeckGrid decks={ageless} />
+          </section>
+        )}
+        {!decks.length && (
+          <Link to="/settings" className="block rounded-3xl bg-leaf-50 p-6 text-center text-muted">
+            {t('cards.noDecks')}
+          </Link>
+        )}
       </main>
       <FeatureTour id="cards" />
     </>

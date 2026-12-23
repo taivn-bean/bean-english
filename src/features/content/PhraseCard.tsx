@@ -1,9 +1,8 @@
 import clsx from 'clsx'
-import { Check, Heart, MessageCircleHeart, Star, Volume2 } from 'lucide-react'
+import { Check, CornerDownRight, Heart, Lightbulb, MessageCircleHeart, Star, Volume2 } from 'lucide-react'
 import { m } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
-import { toggleFavorite, toggleProgress } from '@/features/profile/useProfile'
+import { toggleFavorite, toggleProgress, useGroupT } from '@/features/profile/useProfile'
 import { play, useAudioState } from '@/features/audio/audio'
 import type { Phrase } from './content'
 import type { Progress } from '@/shared/db'
@@ -19,7 +18,7 @@ type Props = {
 }
 
 export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const { showIpa, activeProfileId, showAllAges } = useSettings()
   const { current: playing, sequenceId } = useAudioState()
   const ref = useRef<HTMLElement>(null)
@@ -30,6 +29,9 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
   const ipa = slot?.ipa ?? phrase.ipa
   const isPlaying = audioKey != null && playing === audioKey
   const isChild = phrase.speaker === 'child'
+  const register = phrase.register && phrase.register !== 'neutral' ? phrase.register : null
+  const ageChips = showAllAges ? phrase.ages : []
+  const replyPlaying = phrase.reply != null && playing === phrase.reply.audio
 
   // Hands-free playlist: keep the phrase being read on screen.
   useEffect(() => {
@@ -64,15 +66,16 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
             {isPlaying ? <SoundWave /> : <Volume2 size={22} />}
           </span>
           <span className="min-w-0 flex-1">
-            {(isChild || showAllAges) && (
+            {(isChild || ageChips.length > 0 || phrase.cefr || register) && (
               <span className="mb-1 flex flex-wrap gap-1">
                 {isChild && <span className="rounded-full bg-peach/20 px-2 py-0.5 text-xs font-semibold text-peach">{t('topic.childSays')}</span>}
-                {showAllAges &&
-                  phrase.ages.map((b) => (
-                    <span key={b} className="rounded-full bg-leaf-100 px-2 py-0.5 text-xs font-semibold text-leaf-700">
-                      {b}
-                    </span>
-                  ))}
+                {ageChips.map((b) => (
+                  <span key={b} className="rounded-full bg-leaf-100 px-2 py-0.5 text-xs font-semibold text-leaf-700">
+                    {b}
+                  </span>
+                ))}
+                {phrase.cefr && <span className="rounded-full bg-leaf-100 px-2 py-0.5 text-xs font-semibold text-leaf-700">{phrase.cefr}</span>}
+                {register && <span className="rounded-full bg-peach/15 px-2 py-0.5 text-xs font-semibold text-peach">{t(`register.${register}`)}</span>}
               </span>
             )}
             <span lang="en" className="block text-[1.4rem] leading-snug font-semibold">
@@ -86,15 +89,20 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
               {slot && <span className="font-semibold text-ink">{slot.vi}</span>}
               {viAfter}
             </span>
+            {phrase.noteVi && (
+              <span lang="vi" className="mt-1 flex gap-1 text-sm text-muted">
+                <Lightbulb size={14} className="mt-0.5 shrink-0 text-peach" aria-hidden /> {phrase.noteVi}
+              </span>
+            )}
           </span>
         </button>
 
         {/* compact actions column: parent learned · child said · favorite (legend on the topic page) */}
         <div className="flex shrink-0 flex-col gap-1" data-tour="phrase-actions">
-          <IconToggle active={!!progress?.parentLearned} onClick={() => toggle('parentLearned')} label={t('phrase.parentLearned')} tone="leaf">
+          <IconToggle active={!!progress?.parentLearned} onClick={() => toggle('parentLearned')} label={tg('phrase.parentLearned')} tone="leaf">
             <Check size={20} strokeWidth={2.5} />
           </IconToggle>
-          <IconToggle active={!!progress?.childSaid} onClick={() => toggle('childSaid')} label={t('phrase.childSaid')} tone="peach">
+          <IconToggle active={!!progress?.childSaid} onClick={() => toggle('childSaid')} label={tg('phrase.childSaid')} tone="peach">
             <MessageCircleHeart size={20} />
           </IconToggle>
           <IconToggle
@@ -138,6 +146,20 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
             </button>
           ))}
         </div>
+      )}
+
+      {phrase.reply && (
+        <button
+          onClick={() => play(phrase.reply!.audio)}
+          aria-label={`${t('phrase.reply')}: ${phrase.reply.en}`}
+          className={clsx('mt-2 ml-1 flex items-start gap-2 rounded-2xl bg-leaf-50 px-3 py-2 text-left', replyPlaying && 'is-playing')}
+        >
+          <CornerDownRight size={18} className="mt-0.5 shrink-0 text-leaf-600" aria-hidden />
+          <span className="min-w-0">
+            <span lang="en" className="block font-semibold">{phrase.reply.en}</span>
+            <span className="block text-sm text-muted">{phrase.reply.vi}</span>
+          </span>
+        </button>
       )}
     </article>
   )

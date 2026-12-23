@@ -2,14 +2,13 @@ import { Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { BookOpen, CircleCheck, Flame, Layers } from 'lucide-react'
 import { m } from 'motion/react'
-import { useTranslation } from 'react-i18next'
 import { useCardStats } from '@/features/cards/useCards'
 import { MAX_REVIEW } from '@/features/cards/cards'
 import type { TopicSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 import { useCountUp } from '@/shared/ui/motion'
-import { useActiveProfile, useStreak, useWeekActivity } from './useProfile'
+import { useActiveProfile, useGroupT, useStreak, useWeekActivity } from './useProfile'
 
 /** Things done with the child today (plays, marks, card reviews) that fill the daily ring. */
 const DAILY_GOAL = 5
@@ -19,7 +18,7 @@ const DAILY_GOAL = 5
  * topic (or the first suggestion for this time of day).
  */
 export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallback?: TopicSummary }) {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const lang = useSettings((s) => s.lang)
   const lastTopicId = useSettings((s) => s.lastTopicId)
   const profile = useActiveProfile()
@@ -38,7 +37,7 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
       <div className="flex items-center justify-between gap-2">
         <GoalRing done={doneToday} goal={DAILY_GOAL} label={t('today.goal', { done: Math.min(doneToday, DAILY_GOAL), goal: DAILY_GOAL })} />
         <h2 id="today-title" className="min-w-0 flex-1 font-bold">
-          {t('today.title', { name: profile?.name ?? t('common.defaultChild') })}
+          {t('today.title', { name: profile?.name ?? tg('common.defaultChild') })}
         </h2>
         <Link
           to="/avatar"

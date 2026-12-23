@@ -7,7 +7,7 @@ import { useTranslation } from 'react-i18next'
 import { PageHeader, Skeleton } from '@/shared/ui/Layout'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { useTopics } from '@/features/content/useContent'
-import { useAgeFilter, useFavorites, useProgressMap } from '@/features/profile/useProfile'
+import { useAudience, useFavorites, useProgressMap } from '@/features/profile/useProfile'
 import type { Phrase, Topic } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 
@@ -54,7 +54,7 @@ function SearchPage() {
   const { topics, isLoading } = useTopics()
   const progress = useProgressMap()
   const favIds = new Set(useFavorites().map((f) => f.phraseId))
-  const { band, showAll } = useAgeFilter()
+  const { fits } = useAudience()
 
   const search = useMemo(() => (isLoading ? null : buildIndex(topics)), [isLoading, topics])
   const results = useMemo(() => {
@@ -66,13 +66,14 @@ function SearchPage() {
     const exact = (p: Phrase) => [p.en, p.vi, ...(p.slots?.flatMap((s) => [s.fullEn, s.fullVi]) ?? [])].some(isExact)
     const hits = search.index.search(query).flatMap((r) => {
       const hit = search.phrases.get(String(r.id))
-      return hit && (showAll || hit.phrase.ages.includes(band)) ? [{ ...hit, score: r.score, exact: exact(hit.phrase) }] : []
+      // search everything (AA-06); content for the active learner ranks first
+      return hit ? [{ ...hit, score: r.score, exact: exact(hit.phrase), mine: fits(hit.phrase) }] : []
     })
     // Typed with accents (e.g. "tắm") and there are exact matches → don't show tạm/tâm/tam.
     const typedAccents = fold(query) !== query
     const pool = typedAccents && hits.some((h) => h.exact) ? hits.filter((h) => h.exact) : hits
-    return pool.sort((a, b) => Number(b.exact) - Number(a.exact) || b.score - a.score).slice(0, 60)
-  }, [search, q, band, showAll])
+    return pool.sort((a, b) => Number(b.mine) - Number(a.mine) || Number(b.exact) - Number(a.exact) || b.score - a.score).slice(0, 60)
+  }, [search, q, fits])
 
   const setQ = (value: string) => navigate({ search: { q: value || undefined }, replace: true })
 

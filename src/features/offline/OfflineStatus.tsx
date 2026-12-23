@@ -5,7 +5,7 @@ import { CircleCheck, CloudDownload, CloudOff, Loader } from 'lucide-react'
 import { m } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useAgeFilter } from '@/features/profile/useProfile'
+import { useAudience, useAudienceLabel } from '@/features/profile/useProfile'
 import { formatMB, useAppShellReady, useTopicOffline } from './useOfflineStatus'
 import { contentIndexQuery } from '@/features/content/content'
 import { downloadTopics, isTopicOffline, pendingBytes, useOffline, type PackItem } from './offline'
@@ -52,22 +52,23 @@ export function OfflineTag({ topic, className }: { topic: PackItem; className?: 
   )
 }
 
-/** Home banner: offer to download the child's age band when some of it isn't offline yet. */
+/** Home banner: offer to download the learner's content (kids: the age band) when some of it isn't offline yet. */
 export function OfflineSuggestion() {
   const { t } = useTranslation()
   const { data: index } = useQuery(contentIndexQuery)
-  const { band } = useAgeFilter()
+  const { fits } = useAudience(true)
+  const label = useAudienceLabel(true)
   const cached = useOffline((s) => s.cached)
   const busy = useOffline((s) => Object.keys(s.downloading).length > 0)
   if (!index || typeof caches === 'undefined') return null
-  const topics = index.topics.filter((tp) => tp.ages.includes(band) && !isTopicOffline(tp, cached))
+  const topics = index.topics.filter((tp) => fits(tp) && !isTopicOffline(tp, cached))
   if (!topics.length) return null
   const bytes = pendingBytes(topics, index, cached)
   return (
     <div className="flex items-center gap-3 rounded-2xl border border-leaf-200 bg-leaf-50 p-3 text-sm">
       <CloudDownload size={22} className="shrink-0 text-leaf-600" />
       <span className="min-w-0 flex-1">
-        <span className="block font-semibold">{t('offline.suggestTitle', { band: t(`age.band.${band}`) })}</span>
+        <span className="block font-semibold">{t('offline.suggestTitle', { band: label })}</span>
         <span className="block text-xs text-muted">{t('offline.suggestDesc', { count: topics.length, size: formatMB(bytes) })}</span>
       </span>
       <button

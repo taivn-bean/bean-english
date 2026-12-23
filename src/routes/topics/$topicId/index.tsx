@@ -14,7 +14,7 @@ import { OfflineTag } from '@/features/offline/OfflineStatus'
 import { PlayAllButton } from '@/features/audio/PlaylistBar'
 import { useTopicOffline, useTopicSummary } from '@/features/offline/useOfflineStatus'
 import { downloadTopics } from '@/features/offline/offline'
-import { useAgeFilter, useFavorites, useProgressMap } from '@/features/profile/useProfile'
+import { useAudience, useAudienceLabel, useFavorites, useProgressMap } from '@/features/profile/useProfile'
 import { topicQuery, toPlaylist } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { FeatureTour } from '@/features/tour/FeatureTour'
@@ -38,9 +38,10 @@ function TopicPage() {
   const progress = useProgressMap(topicId)
   const favorites = useFavorites()
   const favIds = new Set(favorites.map((f) => f.phraseId))
-  const { band, fits } = useAgeFilter()
-  const phrases = topic.phrases.filter((p) => fits(p.ages))
-  const dialogues = topic.dialogues.filter((d) => fits(d.ages))
+  const { fits } = useAudience()
+  const audienceLabel = useAudienceLabel()
+  const phrases = topic.phrases.filter((p) => fits(p))
+  const dialogues = topic.dialogues.filter((d) => fits(d))
   const summary = useTopicSummary(topicId)
   const { offline, downloading } = useTopicOffline(summary)
   const setSettings = useSettings((s) => s.set)
@@ -76,6 +77,7 @@ function TopicPage() {
       </div>
 
       <m.main key={tab} {...list} className="space-y-3 px-4">
+        {lang === 'vi' && topic.descriptionVi && <p className="text-sm text-muted">{topic.descriptionVi}</p>}
         {summary && !offline && (
           <div className="flex items-center justify-between gap-2 rounded-2xl bg-leaf-50 px-3 py-2" data-tour="topic-offline">
             <OfflineTag topic={summary} />
@@ -87,7 +89,7 @@ function TopicPage() {
           </div>
         )}
         {(tab === 'phrases' ? phrases : dialogues).length === 0 && (
-          <p className="rounded-3xl bg-leaf-50 p-6 text-center text-muted">{t('age.empty', { band: t(`age.band.${band}`) })}</p>
+          <p className="rounded-3xl bg-leaf-50 p-6 text-center text-muted">{t('age.empty', { band: audienceLabel })}</p>
         )}
         {tab === 'phrases' && phrases.length > 0 && <PhraseLegend />}
         {tab === 'phrases'

@@ -13,7 +13,8 @@ import { PhraseLegend } from '@/features/content/PhraseLegend'
 import { InstallHint } from '@/features/pwa/PwaPrompts'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 import { useTopics } from '@/features/content/useContent'
-import { useActiveProfile, useAgeFilter, useFavorites, useProgressMap } from '@/features/profile/useProfile'
+import { useActiveProfile, useAudience, useAudienceLabel, useFavorites, useGroupT, useProgressMap } from '@/features/profile/useProfile'
+import { visiblePhraseIds } from '@/shared/learner'
 import { TodayCard } from '@/features/profile/TodayCard'
 import { contentIndexQuery, type TopicSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
@@ -26,7 +27,7 @@ export const Route = createFileRoute('/')({
 })
 
 function Home() {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const suggestedList = useStagger('home-suggested')
   const picksList = useStagger('home-picks')
   const topicsList = useStagger('home-topics')
@@ -35,19 +36,25 @@ function Home() {
   const profile = useActiveProfile()
   const progress = useProgressMap()
   const favIds = new Set(useFavorites().map((f) => f.phraseId))
-  const { band, showAll, fits } = useAgeFilter()
-  const topics = data.topics.filter((tp) => fits(tp.ages))
-  const idsFor = (tp: TopicSummary) => (showAll ? tp.phraseIds : tp.phrasesByAge[band])
+  const aud = useAudience()
+  const { fits } = aud
+  const audienceLabel = useAudienceLabel()
+  const topics = data.topics.filter(fits)
+  // topics grouped by home-screen section, in topic order (main list = no section)
+  const sections = new Map<string, TopicSummary[]>()
+  for (const tp of topics) sections.set(tp.section ?? '', [...(sections.get(tp.section ?? '') ?? []), tp])
 
   const { period, topicIds } = useMemo(() => suggestNow(), [])
-  const suggested = topicIds.flatMap((id) => topics.find((tp) => tp.id === id) ?? [])
+  // time-of-day schedule is kids routines; other learners (or an empty slot) get their first topics
+  const scheduled = topicIds.flatMap((id) => topics.find((tp) => tp.id === id) ?? [])
+  const suggested = scheduled.length ? scheduled : topics.slice(0, 4)
   const { topics: suggestedTopics } = useTopics(suggested.map((tp) => tp.id))
   const ready = suggestedTopics.length === suggested.length
   const picks = useMemo(
-    () => (ready ? dailyPicks(suggestedTopics, progress, period, (p) => fits(p.ages)) : []),
+    () => (ready ? dailyPicks(suggestedTopics, progress, period, fits) : []),
     // Computed once when topics are loaded: marking a pick as learned shouldn't make it jump away.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [ready, period, band, showAll],
+    [ready, period, aud],
   )
 
   return (
@@ -59,10 +66,10 @@ function Home() {
           </Link>
           <div className="min-w-0">
             <p className="text-sm text-muted">{t('app.name')}</p>
-            <h1 className="text-xl leading-tight font-bold">{t('home.greeting', { name: profile?.name ?? t('common.defaultChild') })}</h1>
+            <h1 className="text-xl leading-tight font-bold">{tg('home.greeting', { name: profile?.name ?? tg('common.defaultChild') })}</h1>
             <span className="mt-1 flex flex-wrap gap-1.5">
               <Link to="/progress" className="rounded-full bg-leaf-100 px-2.5 py-0.5 text-xs font-semibold text-leaf-700">
-                {showAll ? t('age.showAll') : t(`age.band.${band}`)}
+                {audienceLabel}
               </Link>
             </span>
           </div>
@@ -109,15 +116,17 @@ function Home() {
           )}
         </section>
 
-        <section className="space-y-3">
-          <h2 className="text-sm font-semibold text-muted">{t('home.allTopics')}</h2>
-          <m.ul {...topicsList} className="grid grid-cols-2 gap-3">
-            {topics.map((topic, i) => {
-              const ids = idsFor(topic)
-              return <TopicCard key={topic.id} first={i === 0} topic={topic} total={ids.length} learned={ids.filter((id) => progress.get(id)?.parentLearned).length} />
-            })}
-          </m.ul>
-        </section>
+        {[...sections].map(([section, list], si) => (
+          <section key={section} className="space-y-3">
+            <h2 className="text-sm font-semibold text-muted">{section ? t(`section.${section}`) : t('home.allTopics')}</h2>
+            <m.ul {...topicsList} className="grid grid-cols-2 gap-3">
+              {list.map((topic, i) => {
+                const ids = visiblePhraseIds(topic, aud)
+                return <TopicCard key={topic.id} first={si === 0 && i === 0} topic={topic} total={ids.length} learned={ids.filter((id) => progress.get(id)?.parentLearned).length} />
+              })}
+            </m.ul>
+          </section>
+        ))}
       </main>
       <FeatureTour id="home" />
     </>

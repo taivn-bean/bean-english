@@ -4,7 +4,7 @@ import { CheckCircle2, ChevronRight, Layers } from 'lucide-react'
 import { m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { useCardStats } from './useCards'
-import { useAgeFilter } from '@/features/profile/useProfile'
+import { useAudience } from '@/features/profile/useProfile'
 import { MAX_REVIEW } from './cards'
 import { contentIndexQuery, type DeckSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
@@ -17,10 +17,10 @@ import { TopicIcon } from '@/shared/ui/TopicIcon'
 export function CardsSection() {
   const { t } = useTranslation()
   const { data: index } = useQuery(contentIndexQuery)
-  const { fits } = useAgeFilter()
+  const { fits } = useAudience()
   const stats = useCardStats()
   if (!index?.decks?.length) return null
-  const all = index.decks.filter((d) => fits(d.ages))
+  const all = index.decks.filter((d) => fits(d))
   const started = all.filter((d) => stats.byDeck.has(d.id))
   // decks with cards due first, then most studied; fresh users see the first decks of their band
   const shown = (started.length ? started.sort((a, b) => (stats.byDeck.get(b.id)!.due - stats.byDeck.get(a.id)!.due) || (stats.byDeck.get(b.id)!.studied - stats.byDeck.get(a.id)!.studied)) : all).slice(0, 4)

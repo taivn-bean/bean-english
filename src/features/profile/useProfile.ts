@@ -1,5 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import type { AgeBand } from '@/features/content/content'
+import { useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
+import { audienceOf, type LearnerGroup } from '@/shared/learner'
 import { addDays, computeStreak, dayKey, recordActivity } from './activity'
 import { db, type Favorite, type Progress } from '@/shared/db'
 import { useSettings } from '@/shared/settings'
@@ -67,12 +69,40 @@ export async function toggleFavorite(profileId: number, topicId: string, phraseI
   else await db.favorites.add({ profileId, topicId, phraseId, createdAt: Date.now() })
 }
 
-/** Active child's age band + whether to show every band. `fits(ages)` filters content. */
-export function useAgeFilter() {
+/**
+ * Active learner + content filter (`fits(item)`), honouring the "show everything" setting
+ * unless `ownOnly` (offline suggestions: only what is really the learner's).
+ */
+export function useAudience(ownOnly = false) {
   const profile = useActiveProfile()
-  const showAll = useSettings((s) => s.showAllAges)
-  const band: AgeBand = profile?.ageBand ?? '3-5'
-  return { band, showAll, fits: (ages: readonly AgeBand[]) => showAll || ages.includes(band) }
+  const showAll = useSettings((s) => s.showAllAges) && !ownOnly
+  const { group, level, ageBand } = profile ?? {}
+  return useMemo(() => audienceOf({ group, level, ageBand }, showAll), [group, level, ageBand, showAll])
+}
+
+/** Short label of who the content is for: "3–5 tuổi" for kids, "Người đi làm · B1" otherwise. */
+export function useAudienceLabel(ownOnly = false) {
+  const { t } = useTranslation()
+  const aud = useAudience(ownOnly)
+  if (aud.showAll) return t('age.showAll')
+  return aud.group === 'kids' ? t(`age.band.${aud.ageBand}`) : `${t(`learner.group.${aud.group}`)} · ${aud.level}`
+}
+
+/**
+ * Group-aware copy (AA-08): `tg('progress.title')` uses `progress.title_learner` for teens/students/adults
+ * when that key exists, else the base key (the kids wording). Suffix isn't `_other`: i18next reserves it for plurals.
+ */
+export function groupKey(key: string, group: LearnerGroup) {
+  return group === 'kids' ? key : `${key}_learner`
+}
+export function useGroupT() {
+  const { t, i18n } = useTranslation()
+  const group = useActiveProfile()?.group ?? 'kids'
+  const tg = (key: string, opts: Record<string, unknown> = {}) => {
+    const k = groupKey(key, group)
+    return t(k !== key && i18n.exists(k) ? k : key, opts)
+  }
+  return { t, tg, group, isKids: group === 'kids' }
 }
 
 /** Daily-use streak of the active child. */

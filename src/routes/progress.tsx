@@ -5,10 +5,11 @@ import { BookHeart, Flame, Layers, Settings2 } from 'lucide-react'
 import { m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { useCardStats } from '@/features/cards/useCards'
-import { contentIndexQuery, type TopicSummary } from '@/features/content/content'
+import { contentIndexQuery } from '@/features/content/content'
 import { dayKey } from '@/features/profile/activity'
 import { Avatar } from '@/features/profile/Avatar'
-import { useActiveProfile, useAgeFilter, useProfiles, useProgressMap, useStreak, useWeekActivity } from '@/features/profile/useProfile'
+import { useActiveProfile, useAudience, useAudienceLabel, useGroupT, useProfiles, useProgressMap, useStreak, useWeekActivity } from '@/features/profile/useProfile'
+import { visiblePhraseIds } from '@/shared/learner'
 import { useSettings } from '@/shared/settings'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
@@ -25,13 +26,14 @@ function ProgressPage() {
   const { lang } = useSettings()
   const { data } = useSuspenseQuery(contentIndexQuery)
   const progress = useProgressMap()
-  const { band, showAll, fits } = useAgeFilter()
+  const aud = useAudience()
+  const { tg } = useGroupT()
   const streak = useStreak()
   const cards = useCardStats()
 
-  // Stats count only phrases of the child's age band (or everything with "show all ages").
-  const topics = data.topics.filter((tp) => fits(tp.ages))
-  const idsFor = (tp: TopicSummary) => (showAll ? tp.phraseIds : tp.phrasesByAge[band])
+  // Stats count only the learner's phrases (kids: age band; others: CEFR ±1), or everything with "show all".
+  const topics = data.topics.filter(aud.fits)
+  const idsFor = (tp: (typeof topics)[number]) => visiblePhraseIds(tp, aud)
   const allIds = topics.flatMap(idsFor)
   const total = allIds.length
   const parentTotal = allIds.filter((id) => progress.get(id)?.parentLearned).length
@@ -39,13 +41,13 @@ function ProgressPage() {
 
   return (
     <>
-      <PageHeader title={t('progress.title')} />
+      <PageHeader title={tg('progress.title')} />
       <main className="space-y-5 px-4">
         <ChildHeader />
 
         <section className="grid grid-cols-2 gap-3" data-tour="progress-stats">
-          <Stat label={t('progress.parentLearned')} value={parentTotal} total={total} color="bg-leaf-400" />
-          <Stat label={t('progress.childSaid')} value={childTotal} total={total} color="bg-peach" />
+          <Stat label={tg('progress.parentLearned')} value={parentTotal} total={total} color="bg-leaf-400" />
+          <Stat label={tg('progress.childSaid')} value={childTotal} total={total} color="bg-peach" />
           <Stat label={t('progress.wordsLearned')} value={cards.learned} icon={<Layers size={18} className="text-leaf-600" />} to="/cards" />
           <Stat label={t('streak.current')} value={streak.current} icon={<Flame size={18} className="text-peach" />} to="/avatar" />
         </section>
@@ -99,7 +101,8 @@ function ChildHeader() {
   const profile = useActiveProfile()
   const profiles = useProfiles()
   const { activeProfileId, set } = useSettings()
-  const { band, showAll } = useAgeFilter()
+  const { tg } = useGroupT()
+  const label = useAudienceLabel()
   if (!profile) return null
   return (
     <section className="space-y-3 rounded-3xl border border-line bg-surface p-4" data-tour="progress-child">
@@ -109,14 +112,14 @@ function ChildHeader() {
         </Link>
         <div className="min-w-0 flex-1">
           <p className="truncate text-lg font-bold">{profile.name}</p>
-          <span className="rounded-full bg-leaf-100 px-2.5 py-0.5 text-xs font-semibold text-leaf-700">{showAll ? t('age.showAll') : t(`age.band.${band}`)}</span>
+          <span className="rounded-full bg-leaf-100 px-2.5 py-0.5 text-xs font-semibold text-leaf-700">{label}</span>
         </div>
-        <Link to="/settings" hash="profiles" aria-label={t('progress.manageProfiles')} className="grid size-11 place-items-center rounded-full text-muted active:bg-leaf-100">
+        <Link to="/settings" hash="profiles" aria-label={tg('progress.manageProfiles')} className="grid size-11 place-items-center rounded-full text-muted active:bg-leaf-100">
           <Settings2 size={22} />
         </Link>
       </div>
       {profiles.length > 1 && (
-        <div className="-mx-1 flex gap-2 overflow-x-auto px-1 [scrollbar-width:none]" role="radiogroup" aria-label={t('progress.switchChild')}>
+        <div className="-mx-1 flex gap-2 overflow-x-auto px-1 [scrollbar-width:none]" role="radiogroup" aria-label={tg('progress.switchChild')}>
           {profiles.map((p) => (
             <button
               key={p.id}

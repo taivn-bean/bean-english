@@ -1,7 +1,7 @@
 import clsx from 'clsx'
 import { m } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { useGroupT } from '@/features/profile/useProfile'
 import { spring, staggerItem, useStagger } from '@/shared/ui/motion'
 import { useStickers } from './useStickers'
 
@@ -11,7 +11,7 @@ import { useStickers } from './useStickers'
  * from the popup into its slot (shared `layoutId`) and gets a shimmer.
  */
 export function StickerAlbum() {
-  const { t } = useTranslation()
+  const { t, tg } = useGroupT()
   const list = useStagger('sticker-album')
   const { all, fresh } = useStickers()
   const earned = all.filter((s) => s.earned).length
@@ -31,7 +31,7 @@ export function StickerAlbum() {
     <section className="space-y-3" aria-labelledby="stickers-title">
       <div className="flex items-end justify-between gap-2">
         <h2 id="stickers-title" className="text-lg font-bold">
-          {t('rewards.title')}
+          {tg('rewards.title')}
         </h2>
         <span className="text-xs text-muted">{t('rewards.count', { earned, total: all.length })}</span>
       </div>
