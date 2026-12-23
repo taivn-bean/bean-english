@@ -2,16 +2,31 @@
 import Dexie, { type EntityTable, type Table } from 'dexie'
 
 import type { AgeBand } from '@/features/content/content'
+import { type CefrLevel, type Goal, LEGACY_LEARNER, type LearnerGroup } from './learner'
 
 export type AvatarAnimal = 'cat' | 'dog' | 'bunny' | 'bear' | 'panda' | 'fox'
 export type AvatarAccessory = 'none' | 'bow' | 'glasses' | 'party-hat' | 'crown'
 export type AvatarConfig = { animal: AvatarAnimal; accessory: AvatarAccessory }
 
 /**
- * `ageBand` is chosen by hand (no birthdate stored); older profiles may lack it → treated as 3-5.
+ * One learner (AA-01). `group`/`level`/`goals` are set on every row since v4 (older rows are migrated;
+ * read them through `learnerOf()` anyway, backups from older versions may lack them).
+ * `ageBand` is chosen by hand (no birthdate stored), only meaningful for kids; missing → 3-5.
  * `color` is the avatar background; `avatar` defaults to a cat without accessory.
+ * `onboarding: true` = created but "who is learning?" not answered yet → the app opens /onboarding.
  */
-export type Profile = { id: number; name: string; color: string; createdAt: number; ageBand?: AgeBand; avatar?: AvatarConfig }
+export type Profile = {
+  id: number
+  name: string
+  color: string
+  createdAt: number
+  group: LearnerGroup
+  level: CefrLevel
+  goals: Goal[]
+  ageBand?: AgeBand
+  avatar?: AvatarConfig
+  onboarding?: boolean
+}
 
 /** Progress of one child on one phrase. */
 export type Progress = {
@@ -62,14 +77,33 @@ db.version(1).stores({
 })
 db.version(2).stores({ activity: '[profileId+day], profileId' })
 db.version(3).stores({ cards: '[profileId+wordId], profileId, [profileId+deckId], [profileId+due]' })
+// v4 (AA-02): learner model. Existing profiles become kids / A1 / parenting; no other table changes.
+db.version(4)
+  .stores({})
+  .upgrade((tx) =>
+    tx
+      .table('profiles')
+      .toCollection()
+      .modify((p: Partial<Profile>) => {
+        p.group ??= LEGACY_LEARNER.group
+        p.level ??= LEGACY_LEARNER.level
+        p.goals ??= [...LEGACY_LEARNER.goals]
+      }),
+  )
 
 export const PROFILE_COLORS = ['#7cc576', '#f2a65a', '#6aa9e9', '#e57fa8', '#a58be0', '#e0c04d']
 
+/** First profile, or a new one waiting for onboarding (fresh install). */
 export async function ensureDefaultProfile(defaultName: string) {
-  const first = await db.profiles.orderBy('createdAt').first()
-  if (first) return first.id
-  return db.profiles.add({ name: defaultName, color: PROFILE_COLORS[0], createdAt: Date.now() } as Profile)
+  // rw transaction: concurrent calls (StrictMode double effects) serialize, so only one profile is created
+  return db.transaction('rw', db.profiles, async () => {
+    const first = await db.profiles.orderBy('createdAt').first()
+    return first ? first.id : db.profiles.add(newProfile(defaultName, 0, { onboarding: true }))
+  })
 }
+
+export const newProfile = (name: string, index: number, extra: Partial<Profile> = {}) =>
+  ({ name, color: PROFILE_COLORS[index % PROFILE_COLORS.length], createdAt: Date.now(), ...LEGACY_LEARNER, goals: [...LEGACY_LEARNER.goals], ageBand: '3-5', ...extra }) as Profile
 
 export async function requestPersistentStorage() {
   try {

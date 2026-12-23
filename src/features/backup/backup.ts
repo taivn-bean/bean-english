@@ -2,6 +2,7 @@
 // There is no cloud sync, and iOS may evict web storage, so this is the user's safety net.
 import { z } from 'zod'
 import { db, type Favorite, type Profile, type Progress } from '@/shared/db'
+import { CEFR_LEVELS, GOALS, LEARNER_GROUPS, learnerOf } from '@/shared/learner'
 import { useSettings } from '@/shared/settings'
 
 const BackupSchema = z.object({
@@ -16,6 +17,11 @@ const BackupSchema = z.object({
       createdAt: z.number(),
       ageBand: z.enum(['3-5', '5-7', '7-9']).optional(),
       avatar: z.object({ animal: z.string(), accessory: z.string() }).optional(),
+      // learner model (v4); absent in older backups → kids / A1 / parenting on restore.
+      // Older app versions strip these unknown keys (zod object default), so new files still restore there.
+      group: z.enum(LEARNER_GROUPS).optional(),
+      level: z.enum(CEFR_LEVELS).optional(),
+      goals: z.array(z.enum(GOALS)).optional(),
     }),
   ),
   progress: z.array(
@@ -94,7 +100,7 @@ export async function parseBackup(file: File): Promise<Backup> {
 export async function restoreBackup(data: Backup) {
   await db.transaction('rw', [db.profiles, db.progress, db.favorites, db.activity, db.cards], async () => {
     await Promise.all([db.profiles.clear(), db.progress.clear(), db.favorites.clear(), db.activity.clear(), db.cards.clear()])
-    await db.profiles.bulkPut(data.profiles as Profile[])
+    await db.profiles.bulkPut(data.profiles.map((p) => ({ ...p, ...learnerOf(p), ageBand: p.ageBand }) as Profile))
     await db.progress.bulkPut(data.progress as Progress[])
     await db.favorites.bulkPut(data.favorites as Favorite[])
     await db.activity.bulkPut(data.activity)
