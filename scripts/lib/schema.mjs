@@ -4,31 +4,55 @@ import { z } from 'zod'
 const BLANK = '___'
 const id = (re) => z.string().regex(re)
 
+// ── Learner audience (D35, AA-03) ──
+// `audience` on a topic/deck is the default for its items; an item may narrow it. Missing → ['kids'].
+// Rules (checked in build-content after resolving the default): `ages` only when audience has kids
+// (and then required); `cefr` required when audience has no kids.
+export const LEARNER_GROUPS = ['kids', 'teens', 'students', 'adults']
+export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1']
+const Audience = z.array(z.enum(LEARNER_GROUPS)).min(1)
+const Cefr = z.enum(CEFR_LEVELS)
+/** casual / neutral / formal — drives the Vietnamese pronoun rule (D42), shown as a chip when not neutral. */
+const Register = z.enum(['casual', 'neutral', 'formal'])
+
 export const TopicMeta = z.object({
   id: id(/^[a-z0-9-]+$/),
   order: z.number().int(),
   icon: z.string(),
   titleEn: z.string().min(1),
   titleVi: z.string().min(1),
+  descriptionVi: z.string().optional(),
+  /** groups topics under a heading on the home screen (e.g. "common-phrases"); none = the main list */
+  section: id(/^[a-z0-9-]+$/).optional(),
+  audience: Audience.optional(),
 })
 
 // slot.ipa: optional override for the whole filled sentence
 export const AGE_BANDS = ['3-5', '5-7', '7-9']
 /** Age bands an item suits (one or more). Topics get the union of their phrases' bands. */
 const Ages = z.array(z.enum(AGE_BANDS)).min(1)
+/** Fields every content item may carry for audience filtering. */
+const audienceFields = { ages: Ages.optional(), audience: Audience.optional(), cefr: Cefr.optional() }
 
 const Slot = z.object({ en: z.string().min(1), vi: z.string().min(1), ipa: z.string().optional() })
 
 const Phrase = z
   .object({
     id: id(/^[a-z0-9-]+-\d{3}$/),
-    speaker: z.enum(['parent', 'child']),
-    level: z.union([z.literal(1), z.literal(2), z.literal(3)]),
-    ages: Ages,
+    /** kids content: who says it. Adult content has no speaker (the learner says it). */
+    speaker: z.enum(['parent', 'child']).optional(),
+    /** 1: 1–3 words, 2: 4–6, 3: 7+. Optional outside kids content (derived from word count). */
+    level: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
+    ...audienceFields,
+    register: Register.optional(),
     en: z.string().min(1),
     vi: z.string().min(1),
     slots: z.array(Slot).min(2).max(8).optional(),
     ipa: z.string().optional(),
+    /** short usage tip in Vietnamese */
+    noteVi: z.string().optional(),
+    /** a typical answer (own audio clip `<phraseId>-r`) */
+    reply: z.object({ en: z.string().min(1), vi: z.string().min(1), ipa: z.string().optional() }).optional(),
   })
   .superRefine((p, ctx) => {
     const blanks = (s) => s.split(BLANK).length - 1
@@ -42,11 +66,13 @@ const Dialogue = z.object({
   id: id(/^[a-z0-9-]+-d\d{2}$/),
   titleEn: z.string().min(1),
   titleVi: z.string().min(1),
-  ages: Ages,
+  ...audienceFields,
+  register: Register.optional(),
   lines: z
     .array(
       z.object({
-        speaker: z.enum(['mom', 'dad', 'child']),
+        // kids: mom/dad/child · everyone else: neutral roles A and B (A on the left, B on the right)
+        speaker: z.enum(['mom', 'dad', 'child', 'A', 'B']),
         en: z.string().min(1),
         vi: z.string().min(1),
         ipa: z.string().optional(),
@@ -63,6 +89,27 @@ export const TopicContent = z.object({
 
 export const fill = (template, word) => template.replace(BLANK, word)
 
+/**
+ * Audience rules for one item, after its audience default is resolved. Returns error strings.
+ * kids in audience → `ages` required; otherwise `ages` not allowed and `cefr` required.
+ */
+export function audienceIssues(label, item, audience) {
+  const issues = []
+  if (audience.includes('kids')) {
+    if (!item.ages) issues.push(`${label}: ages required when audience includes kids`)
+  } else {
+    if (item.ages) issues.push(`${label}: ages only allowed when audience includes kids`)
+    if (!item.cefr) issues.push(`${label}: cefr required when audience has no kids`)
+  }
+  return issues
+}
+
+/** Phrase difficulty from its length when not given: 1: 1–3 words, 2: 4–6, 3: 7+. */
+export const levelOf = (en) => {
+  const n = en.trim().split(/\s+/).length
+  return n <= 3 ? 1 : n <= 6 ? 2 : 3
+}
+
 // ── Vocabulary flash-cards: content/vocab.json (deck list) + content/vocab/<deckId>.json ──
 export const DeckMeta = TopicMeta.extend({ id: id(/^v-[a-z0-9-]+$/) })
 
@@ -74,7 +121,7 @@ const Word = z.object({
   vi: z.string().min(1),
   pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'preposition', 'pronoun', 'number', 'phrase', 'other']),
   emoji: z.string().max(16).optional(), // only when it clearly pictures the word; else the deck icon is shown
-  ages: Ages,
+  ...audienceFields,
   ipa: z.string().optional(),
   examples: z.array(Example).length(5),
 }).superRefine((w, ctx) => {

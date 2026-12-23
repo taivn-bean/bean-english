@@ -11,6 +11,12 @@ const CONSONANTS = {
   M: 'm', N: 'n', NG: 'ŋ', P: 'p', R: 'ɹ', S: 's', SH: 'ʃ', T: 't', TH: 'θ', V: 'v',
   W: 'w', Y: 'j', Z: 'z', ZH: 'ʒ',
 }
+/**
+ * Vietnamese names, matched case-sensitively (capitalised only, so "le"/"da" in other words are untouched).
+ * CMU reads them as English words ("Lan" → /læn/); these follow how an English speaker says the Vietnamese name.
+ */
+const NAMES = { Lan: 'lɑn', Le: 'leɪ', Loi: 'lɔɪ', Da: 'dɑ', Nang: 'nɑŋ' }
+
 const LEGAL_2_ONSET = (a, b) => ['L', 'R', 'W', 'Y'].includes(b) || a === 'S'
 
 function arpabetToIpa(arpabet) {
@@ -61,7 +67,7 @@ export function toIpa(sentence) {
     .map((tok) => tok.replace(/^[^a-zA-Z]+/, '').replace(/[^a-zA-Z]+$/, ''))
     .filter(Boolean)
     .map((w) => {
-      const ipa = lookup(w)
+      const ipa = NAMES[w] ?? lookup(w)
       if (!ipa) unknown.push(w)
       return ipa ?? w.toLowerCase()
     })

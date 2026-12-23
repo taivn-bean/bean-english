@@ -52,6 +52,30 @@ Nguồn nội dung (do agent soạn) nằm ở `content/`. Script `scripts/build
 - Chủ đề hiện ở nhóm tuổi nào = hợp các `ages` của câu trong chủ đề. Quy tắc theo tuổi: skill `bean-content-authoring`.
 - Mỗi chủ đề: **≥20 phrases** (~70% parent, ~30% child), **≥25% câu có `slots`**, **≥2 dialogues**. Thêm câu mới thì nối tiếp id, không đánh số lại.
 - `ipa` tuỳ chọn trên phrase / dialogue line / slot (slot: IPA của cả câu đã điền): chỉ điền khi muốn ghi đè IPA tự sinh (từ CMU dict).
+- Tên riêng tiếng Việt (Lan, Le Loi, Da Nang…) có IPA riêng trong `scripts/lib/ipa.mjs` (`NAMES`, phân biệt hoa thường) — thêm tên mới vào đó thay vì ghi đè `ipa` từng câu.
+
+## Người học: `audience` + `cefr` (D35, AA-03)
+Áp dụng cho topic/phrase/dialogue (và deck/word trong vocab). Nội dung cũ không có trường nào → coi là `audience: ["kids"]`, không cần sửa.
+```jsonc
+// content/topics.json
+{ "id": "cp-greetings", "order": 100, "icon": "hand", "titleEn": "Greetings & goodbyes", "titleVi": "Chào hỏi & tạm biệt",
+  "descriptionVi": "…",              // tuỳ chọn, hiện dưới tiêu đề trang chủ đề (giao diện VI)
+  "section": "common-phrases",        // tuỳ chọn: nhóm chủ đề dưới 1 tiêu đề riêng ở trang chủ (i18n `section.<id>`)
+  "audience": ["teens", "students", "adults"] }   // mặc định cho mọi câu/hội thoại trong chủ đề
+
+// content/topics/cp-greetings.json — phrase
+{ "id": "cp-greetings-009", "en": "How's it going?", "vi": "Dạo này sao rồi?",
+  "cefr": "A2",                       // A1|A2|B1|B2|C1 — BẮT BUỘC khi audience không có kids
+  "register": "neutral",              // tuỳ chọn: casual|neutral|formal (chip hiện khi ≠ neutral)
+  "noteVi": "…",                      // tuỳ chọn: mẹo dùng
+  "reply": { "en": "Pretty good, thanks.", "vi": "Cũng ổn, cảm ơn nha." } }  // tuỳ chọn: câu đáp, có audio riêng `<phraseId>-r`
+```
+- `audience?: ("kids"|"teens"|"students"|"adults")[]` trên item ghi đè mặc định của topic/deck (mặc định cuối: `["kids"]`).
+- Có `kids` trong audience → **bắt buộc `ages`**, phrase bắt buộc `speaker` + `level`. Không có `kids` → **không được có `ages`**, **bắt buộc `cefr`**; `speaker` bỏ trống (người học tự nói), `level` tự tính theo số từ nếu thiếu.
+- Hội thoại: kids dùng `mom`/`dad`/`child`; nhóm khác dùng vai trung tính **`A`/`B`** (A bên trái, B bên phải). Build báo lỗi nếu trộn.
+- Build xuất mọi item kèm `audience` (đã giải mặc định) + `ages` (rỗng ngoài kids); summary chủ đề có `audience`, `cefrs` (các bậc có trong chủ đề), `phrasesByCefr`.
+- App lọc qua `audienceOf(profile)` (`src/shared/learner.ts`): kids = theo độ tuổi như cũ; nhóm khác = đúng nhóm + CEFR trong khoảng ±1 bậc. "Hiện nội dung mọi độ tuổi" bỏ lọc.
+- Xưng hô bản dịch cho người lớn (D42): `neutral`/`casual` dùng **mình/bạn**; `formal` dùng **tôi** với **anh/chị**.
 
 ## Audio (sinh tự động) — gói bất biến: base theo chủ đề + patch theo đợt (D26)
 Mỗi câu = 1 clip, key = `<uttId>` (phrase → `<phraseId>`, slot → `<phraseId>-s<n>`, dialogue → `<dialogueId>-l<n>`). Một giọng cho mọi câu (`scripts/voices.json`).

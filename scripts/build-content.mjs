@@ -6,7 +6,7 @@
 import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { AGE_BANDS, DeckContent, DeckMeta, TopicContent, TopicMeta, fill } from './lib/schema.mjs'
+import { AGE_BANDS, CEFR_LEVELS, DeckContent, DeckMeta, LEARNER_GROUPS, TopicContent, TopicMeta, audienceIssues, fill, levelOf } from './lib/schema.mjs'
 import { toIpa } from './lib/ipa.mjs'
 import { PACK_DIR, loadLedger } from './lib/packs.mjs'
 
@@ -56,6 +56,21 @@ const usedPacks = new Set()
 
 const unique = (id) => (seenIds.has(id) ? errors.push(`duplicate id ${id}`) : seenIds.add(id))
 
+/**
+ * Resolve an item's audience (own → topic/deck default → kids), check the audience rules and return the
+ * fields the app filters on: always `audience` + `ages` (empty outside kids content), `cefr` when set.
+ */
+function audienceOf(label, item, fallback) {
+  const audience = item.audience ?? fallback
+  errors.push(...audienceIssues(label, item, audience))
+  return { audience, ages: item.ages ?? [], ...(item.cefr ? { cefr: item.cefr } : {}) }
+}
+/** Summary fields for a topic/deck: groups + CEFR levels present, in canonical order. */
+const summaryAudience = (items) => ({
+  audience: LEARNER_GROUPS.filter((g) => items.some((x) => x.audience.includes(g))),
+  cefrs: CEFR_LEVELS.filter((l) => items.some((x) => x.cefr === l)),
+})
+
 const topics = TopicMeta.array().parse(readJson(join(SRC, 'topics.json'))).sort((a, b) => a.order - b.order)
 
 rmSync(OUT, { recursive: true, force: true })
@@ -81,12 +96,21 @@ for (const meta of topics) {
   const src = parsed.data
   topicKeys = []
   topicId = meta.id
+  const topicAudience = meta.audience ?? ['kids']
 
   const phrases = src.phrases.map((p) => {
     unique(p.id)
-    if (!p.slots) return { ...p, ipa: ipaFor(p.en, p.ipa), audio: addUtt(p.id, p.en) }
-    return {
+    const aud = audienceOf(p.id, p, topicAudience)
+    if (aud.audience.includes('kids') && (!p.speaker || !p.level)) errors.push(`${p.id}: kids phrases need speaker + level`)
+    const base = {
       ...p,
+      ...aud,
+      level: p.level ?? levelOf(p.en),
+      ...(p.reply ? { reply: { ...p.reply, ipa: ipaFor(p.reply.en, p.reply.ipa), audio: addUtt(`${p.id}-r`, p.reply.en) } } : {}),
+    }
+    if (!p.slots) return { ...base, ipa: ipaFor(p.en, p.ipa), audio: addUtt(p.id, p.en) }
+    return {
+      ...base,
       slots: p.slots.map((s, i) => {
         const en = fill(p.en, s.en)
         return { ...s, fullEn: en, fullVi: fill(p.vi, s.vi), ipa: ipaFor(en, s.ipa), audio: addUtt(`${p.id}-s${i}`, en) }
@@ -96,8 +120,14 @@ for (const meta of topics) {
 
   const dialogues = src.dialogues.map((d) => {
     unique(d.id)
+    const aud = audienceOf(d.id, d, topicAudience)
+    const neutralRoles = d.lines.every((l) => l.speaker === 'A' || l.speaker === 'B')
+    const familyRoles = d.lines.every((l) => l.speaker !== 'A' && l.speaker !== 'B')
+    if (aud.audience.includes('kids') ? !familyRoles : !neutralRoles)
+      errors.push(`${d.id}: speakers must be mom/dad/child for kids content, A/B otherwise`)
     return {
       ...d,
+      ...aud,
       lines: d.lines.map((l, i) => {
         const id = `${d.id}-l${i + 1}`
         return { ...l, id, ipa: ipaFor(l.en, l.ipa), audio: addUtt(id, l.en) }
@@ -115,6 +145,8 @@ for (const meta of topics) {
     dialogueCount: dialogues.length,
     // packs this topic needs for offline audio (base + any patches); the app downloads them on demand
     packs: audio.packs,
+    ...summaryAudience([...phrases, ...dialogues]),
+    phrasesByCefr: Object.fromEntries(CEFR_LEVELS.map((l) => [l, phrases.filter((p) => p.cefr === l).map((p) => p.id)])),
     // topic shows up for a band when it has content for it
     ages: AGE_BANDS.filter((b) => [...phrases, ...dialogues].some((x) => x.ages.includes(b))),
     phrasesByAge: Object.fromEntries(AGE_BANDS.map((b) => [b, phrases.filter((p) => p.ages.includes(b)).map((p) => p.id)])),
@@ -136,14 +168,17 @@ for (const meta of deckList) {
   }
   topicKeys = []
   topicId = meta.id
+  const deckAudience = meta.audience ?? ['kids']
   const words = parsed.data.words.map((w) => {
     unique(w.id)
+    const aud = audienceOf(w.id, w, deckAudience)
     // same rule as check-vocab: capitalised names (March) stay distinct from common words (march)
     const hw = (/^[A-Z][a-z]/.test(w.en.trim()) ? "Cap:" : "") + w.en.toLowerCase()
     if (headwords.has(hw)) errors.push(`duplicate word "${w.en}": ${headwords.get(hw)}, ${w.id}`)
     headwords.set(hw, w.id)
     return {
       ...w,
+      ...aud,
       ipa: ipaFor(w.en, w.ipa),
       audio: addUtt(w.id, w.en),
       examples: w.examples.map((e, i) => ({ ...e, ipa: ipaFor(e.en, e.ipa), audio: addUtt(`${w.id}-e${i + 1}`, e.en) })),
@@ -156,6 +191,7 @@ for (const meta of deckList) {
   decks.push({
     ...meta,
     wordCount: words.length,
+    ...summaryAudience(words),
     ages: AGE_BANDS.filter((b) => words.some((w) => w.ages.includes(b))),
     wordsByAge: Object.fromEntries(AGE_BANDS.map((b) => [b, words.filter((w) => w.ages.includes(b)).length])),
     packs: audio.packs,
