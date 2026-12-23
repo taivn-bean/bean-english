@@ -9,7 +9,7 @@ export const TOURS = {
   topic: ['topic-tabs', 'topic-play-all', 'topic-offline', 'phrase-play', 'phrase-actions', 'phrase-slots'],
   dialogue: ['dialogue-line', 'dialogue-play'],
   cards: ['cards-review', 'cards-deck'],
-  deck: ['deck-study', 'deck-offline', 'deck-word'],
+  deck: ['deck-study', 'deck-game', 'deck-offline', 'deck-word'],
   study: ['study-card', 'study-flip', 'study-shuffle'],
   progress: ['progress-child', 'progress-stats', 'progress-week'],
   avatar: ['avatar-streak', 'avatar-stickers', 'avatar-look'],

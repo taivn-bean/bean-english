@@ -142,7 +142,8 @@
     "removeAll": "Xoá toàn bộ audio đã tải",
     "removeAllConfirm": "Xoá toàn bộ audio offline? Khi cần có thể tải lại.",
     "needOnline": "Cần có mạng để tải.",
-    "remove": "Xoá"
+    "remove": "Xoá",
+    "justDownloaded": "Đã tải xong"
   },
   "age": {
     "label": "Độ tuổi",
@@ -234,7 +235,8 @@
     "reviewDone": "Đã ôn xong hôm nay",
     "startCards": "Học từ mới",
     "continue": "Học tiếp",
-    "start": "Bắt đầu với"
+    "start": "Bắt đầu với",
+    "goal": "Hôm nay: {{done}}/{{goal}} hoạt động"
   },
   "rewards": {
     "title": "Sticker của bé",
@@ -345,6 +347,10 @@
         "title": "Học ngay",
         "body": "Bắt đầu một lượt: ôn các thẻ đến hạn trước, rồi thêm từ mới."
       },
+      "deck-game": {
+        "title": "Trò chơi nghe & chọn",
+        "body": "Bé nghe một từ rồi chạm đúng hình — ôn từ mà như chơi."
+      },
       "deck-word": {
         "title": "Xem chi tiết từ",
         "body": "Chạm vào một từ để nghe và xem 5 câu ví dụ nói cùng bé."
@@ -418,5 +424,24 @@
         "body": "Muốn xem lại các hướng dẫn như thế này? Bấm ở đây bất cứ lúc nào."
       }
     }
+  },
+  "game": {
+    "title": "Nghe & chọn",
+    "open": "Chơi nghe & chọn",
+    "introTitle": "Bé nghe rồi chạm đúng hình nhé!",
+    "introDesc": "Mỗi lượt app đọc một từ tiếng Anh, bé chạm vào hình đúng. Có {{rounds}} lượt.",
+    "notEnough": "Bộ thẻ này chưa đủ hình để chơi. Hãy thử bộ khác như Động vật hay Đồ ăn.",
+    "parentTip": "Mẹo cho ba mẹ: để bé tự chọn, chỉ nhắc lại từ khi bé cần.",
+    "start": "Bắt đầu",
+    "hint": "Chạm vào hình đúng",
+    "tryAgain": "Gần đúng rồi, nghe lại nha!",
+    "listenAgain": "Nghe lại từ",
+    "picture": "Hình {{n}}",
+    "stars_one": "{{count}} sao",
+    "stars_other": "{{count}} sao",
+    "doneGreat": "Tuyệt vời! 🎉",
+    "doneGood": "Giỏi lắm! Chơi lại nữa nha",
+    "doneDesc": "Bé chọn đúng ngay {{firstTry}}/{{total}} lần.",
+    "again": "Chơi lại"
   }
 }

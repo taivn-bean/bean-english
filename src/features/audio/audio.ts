@@ -10,10 +10,13 @@ type AudioState = {
   loop: boolean
   /** title of the running playlist */
   label: string
+  /** playlist position: clips finished or playing (1-based while playing) out of `steps` */
+  step: number
+  steps: number
 }
 
 let el: HTMLAudioElement | null = null
-let state: AudioState = { current: null, sequenceId: null, loop: false, label: '' }
+let state: AudioState = { current: null, sequenceId: null, loop: false, label: '', step: 0, steps: 0 }
 let sequenceToken = 0
 const listeners = new Set<() => void>()
 
@@ -130,11 +133,12 @@ export type PlaylistItem = { key: string; title: string }
 export async function playSequence(id: string, items: PlaylistItem[], { loop = false, gapMs = 1200, label = '' } = {}) {
   if (!items.length) return
   const token = ++sequenceToken
-  update({ sequenceId: id, loop, label })
+  update({ sequenceId: id, loop, label, step: 0, steps: items.length })
   setMediaSession(label)
   do {
-    for (const item of items) {
+    for (const [i, item] of items.entries()) {
       if (token !== sequenceToken) return
+      update({ step: i + 1 })
       setMediaSession(label, item.title)
       await playClip(item.key)
       if (token !== sequenceToken) return

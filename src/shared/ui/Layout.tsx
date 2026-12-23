@@ -1,9 +1,12 @@
 import { Link, useRouter } from '@tanstack/react-router'
 import { ChartNoAxesColumn, ChevronLeft, House, Layers, Settings, Star } from 'lucide-react'
+import { m } from 'motion/react'
 import type { ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 
-export function PageHeader({ title, subtitle, back, right }: { title: ReactNode; subtitle?: ReactNode; back?: boolean; right?: ReactNode }) {
+export function PageHeader({
+  title, subtitle, back, right, icon,
+}: { title: ReactNode; subtitle?: ReactNode; back?: boolean; right?: ReactNode; icon?: ReactNode }) {
   const router = useRouter()
   const { t } = useTranslation()
   return (
@@ -18,8 +21,15 @@ export function PageHeader({ title, subtitle, back, right }: { title: ReactNode;
             <ChevronLeft size={28} />
           </button>
         )}
+        {icon && (
+          <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-leaf-100 text-leaf-700">
+            {icon}
+          </span>
+        )}
         <div className="min-w-0 flex-1">
-          <h1 className="truncate text-2xl font-bold">{title}</h1>
+          <h1 className="truncate text-2xl font-bold">
+            <span>{title}</span>
+          </h1>
           {subtitle && <p className="truncate text-sm text-muted">{subtitle}</p>}
         </div>
         {right}
@@ -42,7 +52,7 @@ type TabPath = (typeof tabs)[number]['to']
 export function BottomNav({ badges = {} }: { badges?: Partial<Record<TabPath, number>> }) {
   const { t } = useTranslation()
   return (
-    <nav className="pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/95 backdrop-blur">
+    <nav className="pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/95 backdrop-blur [view-transition-name:bottom-nav]">
       <ul className="mx-auto flex max-w-xl">
         {tabs.map(({ to, icon: Icon, label }) => (
           <li key={to} className="flex-1">
@@ -69,11 +79,36 @@ export function BottomNav({ badges = {} }: { badges?: Partial<Record<TabPath, nu
   )
 }
 
+/** Fill slides in (transform only) when scrolled into view, then springs to new values. */
 export function ProgressBar({ value, total, color = 'bg-leaf-400' }: { value: number; total: number; color?: string }) {
   const pct = total ? Math.round((value / total) * 100) : 0
   return (
     <div className="h-2 overflow-hidden rounded-full bg-leaf-100" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
-      <div className={`h-full rounded-full ${color} transition-[width]`} style={{ width: `${pct}%` }} />
+      <m.div
+        className={`h-full rounded-full ${color}`}
+        initial={{ x: '-100%' }}
+        whileInView={{ x: `${pct - 100}%` }}
+        viewport={{ once: true }}
+      />
+    </div>
+  )
+}
+
+/** Grey placeholder block with a light sweep while something loads. */
+export function Skeleton({ className = '' }: { className?: string }) {
+  return <div aria-hidden className={`skeleton rounded-2xl bg-leaf-100 ${className}`} />
+}
+
+/** Route pending UI (lazy route chunk / content JSON still loading). */
+export function PageSkeleton() {
+  const { t } = useTranslation()
+  return (
+    <div className="pt-safe space-y-3 px-4" role="status" aria-label={t('common.loading')}>
+      <Skeleton className="h-8 w-2/3" />
+      <Skeleton className="h-12" />
+      {[0, 1, 2, 3].map((i) => (
+        <Skeleton key={i} className="h-24 rounded-3xl" />
+      ))}
     </div>
   )
 }

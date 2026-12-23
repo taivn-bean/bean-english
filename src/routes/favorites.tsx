@@ -1,7 +1,9 @@
 import { useQueries, useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
+import { AnimatePresence, m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { PageHeader } from '@/shared/ui/Layout'
+import { staggerItem, useStagger } from '@/shared/ui/motion'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { PlayAllButton } from '@/features/audio/PlaylistBar'
 import { useFavorites, useProgressMap } from '@/features/profile/useProfile'
@@ -14,6 +16,7 @@ export const Route = createFileRoute('/favorites')({
 
 function FavoritesPage() {
   const { t } = useTranslation()
+  const list = useStagger('favorites')
   const favorites = useFavorites()
   const progress = useProgressMap()
   const { data: index } = useSuspenseQuery(contentIndexQuery)
@@ -31,15 +34,20 @@ function FavoritesPage() {
         title={t('favorites.title')}
         right={<PlayAllButton id="favorites" label={t('favorites.title')} items={toPlaylist(favPhrases)} />}
       />
-      <main className="space-y-3 px-4">
+      <m.main {...list} className="space-y-3 px-4">
         {favorites.length === 0 && <p className="rounded-3xl bg-leaf-50 p-6 text-center text-muted">{t('favorites.empty')}</p>}
-        {favorites.map((f) => {
-          const phrase = phrases.get(f.phraseId)
-          return phrase ? (
-            <PhraseCard key={f.phraseId} phrase={phrase} topicId={f.topicId} progress={progress.get(f.phraseId)} favorite />
-          ) : null
-        })}
-      </main>
+        {/* un-starring fades the phrase out (no layout animation: the list can be long) */}
+        <AnimatePresence initial={false}>
+          {favorites.map((f) => {
+            const phrase = phrases.get(f.phraseId)
+            return phrase ? (
+              <m.div key={f.phraseId} variants={staggerItem} exit={{ opacity: 0, transition: { duration: 0.12 } }}>
+                <PhraseCard phrase={phrase} topicId={f.topicId} progress={progress.get(f.phraseId)} favorite />
+              </m.div>
+            ) : null
+          })}
+        </AnimatePresence>
+      </m.main>
     </>
   )
 }

@@ -1,7 +1,7 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import clsx from 'clsx'
-import { ChevronDown, CloudDownload, GraduationCap, Loader, Volume2 } from 'lucide-react'
+import { ChevronDown, CloudDownload, Ear, GraduationCap, Loader, Volume2 } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
@@ -13,6 +13,7 @@ import { formatMB, useTopicOffline } from '@/features/offline/useOfflineStatus'
 import { useAgeFilter } from '@/features/profile/useProfile'
 import { play, usePlaying } from '@/features/audio/audio'
 import { isLearned } from '@/features/cards/cards'
+import { canPlay, choicesFor } from '@/features/cards/game'
 import { contentIndexQuery, deckQuery } from '@/features/content/content'
 import { downloadTopics, topicBytes } from '@/features/offline/offline'
 import { useSettings } from '@/shared/settings'
@@ -33,7 +34,7 @@ function DeckPage() {
   const summary = index.decks.find((d) => d.id === deckId)
   const lang = useSettings((s) => s.lang)
   const showIpa = useSettings((s) => s.showIpa)
-  const { fits } = useAgeFilter()
+  const { band, fits } = useAgeFilter()
   const cards = useCardMap(deckId)
   const playing = usePlaying()
   const { offline, downloading } = useTopicOffline(summary)
@@ -64,6 +65,16 @@ function DeckPage() {
           >
             <GraduationCap size={22} /> {t('cards.study')}
           </Link>
+          {canPlay(words, choicesFor(band)) && (
+            <Link
+              to="/cards/game"
+              search={{ deck: deckId }}
+              data-tour="deck-game"
+              className="flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-leaf-100 font-semibold text-leaf-700 active:brightness-95"
+            >
+              <Ear size={20} /> {t('game.open')}
+            </Link>
+          )}
           {summary && !offline && (
             <div className="flex items-center justify-between gap-2" data-tour="deck-offline">
               <OfflineTag topic={summary} />

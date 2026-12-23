@@ -5,6 +5,8 @@ import { createRoot } from 'react-dom/client'
 import { i18nReady } from '@/i18n'
 import { useSettings } from '@/shared/settings'
 import { applyTheme } from '@/shared/theme'
+import { MotionProvider } from '@/shared/ui/MotionProvider'
+import { PageSkeleton } from '@/shared/ui/Layout'
 import { routeTree } from './routeTree.gen'
 import './styles.css'
 
@@ -20,12 +22,36 @@ const queryClient = new QueryClient({
   },
 })
 
+// Page transitions (View Transitions API, CSS in styles.css): tabs cross-fade, going deeper fades in
+// with a small slide from the right, going back with a small slide from the left. Only where transition *types* are supported
+// (Safari 18.2+): without them every search-param change (typing in search) would cross-fade.
+const TABS = new Set(['/', '/cards', '/favorites', '/progress', '/settings'])
+const depth = (path: string) => path.split('/').filter(Boolean).length
+const historyIndex = (state: unknown) => (state as { __TSR_index?: number } | undefined)?.__TSR_index
+const viewTransitionTypes = 'startViewTransition' in document && !!CSS.supports?.('selector(:active-view-transition-type(a))')
+
 const router = createRouter({
   routeTree,
   context: { queryClient },
   defaultPreload: 'intent',
   defaultPreloadStaleTime: 0,
   scrollRestoration: true,
+  defaultPendingComponent: PageSkeleton,
+  // The view transition only starts once loaders + lazy chunks resolve (content is cached, so that's
+  // usually instant). If anything is slow, show the skeleton almost at once instead of a frozen page,
+  // and never hold the real page back to satisfy a minimum skeleton time.
+  defaultPendingMs: 50,
+  defaultPendingMinMs: 0,
+  defaultViewTransition: viewTransitionTypes && {
+    types: ({ fromLocation: from, toLocation: to, pathChanged }) => {
+      if (!pathChanged || !from) return false
+      if (TABS.has(from.pathname) && TABS.has(to.pathname)) return ['tab']
+      const a = historyIndex(from.state)
+      const b = historyIndex(to.state)
+      const back = a != null && b != null && a !== b ? b < a : depth(to.pathname) < depth(from.pathname)
+      return [back ? 'back' : 'forward']
+    },
+  },
 })
 
 declare module '@tanstack/react-router' {
@@ -51,11 +77,16 @@ setTimeout(hideSplash, 8000)
 applyTheme(useSettings.getState().theme)
 useSettings.subscribe((s, prev) => s.theme !== prev.theme && applyTheme(s.theme))
 
+// iOS Safari only applies :active (the press bounce in styles.css) when a touch listener exists.
+document.addEventListener('touchstart', () => {}, { passive: true })
+
 void i18nReady.then(() =>
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       <QueryClientProvider client={queryClient}>
-        <RouterProvider router={router} />
+        <MotionProvider>
+          <RouterProvider router={router} />
+        </MotionProvider>
       </QueryClientProvider>
     </StrictMode>,
   ),

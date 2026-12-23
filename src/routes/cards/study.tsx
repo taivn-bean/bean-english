@@ -2,14 +2,16 @@ import { useQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { RotateCcw, Shuffle, ThumbsUp, Volume2 } from 'lucide-react'
+import { AnimatePresence } from 'motion/react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
-import { ErrorState, PageHeader, ProgressBar } from '@/shared/ui/Layout'
+import { ErrorState, PageHeader, ProgressBar, Skeleton } from '@/shared/ui/Layout'
+import { Pressable } from '@/shared/ui/Pressable'
 import { useDecks } from '@/features/cards/useCards'
 import { useActiveProfile, useAgeFilter } from '@/features/profile/useProfile'
 import { Avatar } from '@/features/profile/Avatar'
-import { Confetti } from '@/features/cards/Celebration'
+import { Confetti, Mascot } from '@/features/cards/Celebration'
 import { SwipeCard } from '@/features/cards/SwipeCard'
 import { WordExamples } from '@/features/cards/WordExamples'
 import { FeatureTour } from '@/features/tour/FeatureTour'
@@ -73,13 +75,25 @@ function StudyPage() {
   const [pos, setPos] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [known, setKnown] = useState(0)
+  /** direction the last card flew off: 1 = known (right), -1 = again (left) */
+  const [dir, setDir] = useState(1)
   const [retries, setRetries] = useState<Record<string, number>>({})
   const playing = usePlaying()
   useEffect(() => stop, []) // stop audio when leaving
 
   const title = deckId ? (oneDeck ? (lang === 'vi' ? oneDeck.titleVi : oneDeck.titleEn) : '') : t('cards.reviewToday')
   if (deckError || isError) return <ErrorState message={t('cards.loadError')} />
-  if (!queue || (queue.length && isLoading)) return <PageHeader back title={title} />
+  if (!queue || (queue.length && isLoading))
+    return (
+      <>
+        <PageHeader back title={title} />
+        <main className="space-y-4 px-4" role="status" aria-label={t('common.loading')}>
+          <Skeleton className="h-2" />
+          <Skeleton className="min-h-[52dvh] rounded-[2rem]" />
+          <Skeleton className="h-14" />
+        </main>
+      </>
+    )
 
   const current = queue[pos] ? words.get(queue[pos]) : undefined
   const done = pos >= queue.length
@@ -89,6 +103,7 @@ function StudyPage() {
     void rateCard(profileId, current.word, current.deck.id, ok)
     const id = current.word.id
     let next = queue
+    setDir(ok ? 1 : -1)
     if (ok) setKnown((n) => n + 1)
     else if ((retries[id] ?? 0) < MAX_RETRIES) {
       next = [...queue]
@@ -142,7 +157,8 @@ function StudyPage() {
           <Finished total={new Set(queue).size} known={known} empty={!queue.length} deckId={deckId} />
         ) : (
           <>
-            <div data-tour="study-card">
+            <div data-tour="study-card" className="grid">
+            <AnimatePresence custom={dir} initial={false}>
             <SwipeCard
               key={pos}
               flipped={flipped}
@@ -152,30 +168,31 @@ function StudyPage() {
               front={<Front word={current.word} icon={current.deck.icon} playing={playing === current.word.audio} />}
               back={<Back word={current.word} icon={current.deck.icon} playing={playing} />}
             />
+            </AnimatePresence>
             </div>
 
             {!flipped ? (
-              <button
+              <Pressable
                 onClick={() => setFlipped(true)}
                 data-tour="study-flip"
                 className="flex min-h-14 w-full items-center justify-center rounded-2xl bg-leaf-100 text-lg font-semibold text-leaf-700"
               >
                 {t('cards.flip')}
-              </button>
+              </Pressable>
             ) : (
               <div className="grid grid-cols-2 gap-3">
-                <button
+                <Pressable
                   onClick={() => rate(false)}
                   className="flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-peach/20 text-lg font-semibold text-peach active:bg-peach/30"
                 >
                   <RotateCcw size={20} /> {t('cards.again')}
-                </button>
-                <button
+                </Pressable>
+                <Pressable
                   onClick={() => rate(true)}
                   className="flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-leaf-500 text-lg font-semibold text-white active:brightness-90"
                 >
                   <ThumbsUp size={20} /> {t('cards.known')}
-                </button>
+                </Pressable>
                 <p className="col-span-2 text-center text-xs text-muted">{t('cards.swipeHint')}</p>
               </div>
             )}
@@ -192,7 +209,7 @@ function Front({ word, icon, playing }: { word: Word; icon: string; playing: boo
   const { t } = useTranslation()
   return (
     <>
-      <WordVisual emoji={word.emoji} icon={icon} size={120} />
+      <WordVisual emoji={word.emoji} icon={icon} size={120} alive />
       <button
         onClick={(e) => {
           e.stopPropagation()
@@ -242,6 +259,7 @@ function Finished({ total, known, empty, deckId }: { total: number; known: numbe
       {!empty && <Confetti />}
       <div className="animate-bounce-in relative">
         <Avatar avatar={profile?.avatar} color={profile?.color} size={112} title={profile?.name} />
+        {!empty && <Mascot className="absolute -bottom-2 -left-12" />}
         {!empty && (
           <span className="absolute -top-2 -right-16 rounded-2xl rounded-bl-sm bg-peach px-3 py-1.5 text-sm font-bold text-white shadow">{t('cards.cheer')}</span>
         )}

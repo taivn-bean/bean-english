@@ -142,7 +142,8 @@
     "removeAll": "Delete all downloaded audio",
     "removeAllConfirm": "Delete all offline audio? You can download it again later.",
     "needOnline": "You need internet to download.",
-    "remove": "Delete"
+    "remove": "Delete",
+    "justDownloaded": "Downloaded"
   },
   "age": {
     "label": "Age",
@@ -234,7 +235,8 @@
     "reviewDone": "All reviewed today",
     "startCards": "Learn new words",
     "continue": "Continue",
-    "start": "Start with"
+    "start": "Start with",
+    "goal": "Today: {{done}}/{{goal}} activities"
   },
   "rewards": {
     "title": "Sticker album",
@@ -345,6 +347,10 @@
         "title": "Study",
         "body": "Starts a session: cards due first, then new words."
       },
+      "deck-game": {
+        "title": "Listen & pick game",
+        "body": "Your child hears a word and taps the right picture — review that feels like play."
+      },
       "deck-word": {
         "title": "Word details",
         "body": "Tap a word to hear it and see 5 example sentences to use with your child."
@@ -418,5 +424,24 @@
         "body": "Want to see these tips again? Tap here any time."
       }
     }
+  },
+  "game": {
+    "title": "Listen & pick",
+    "open": "Play listen & pick",
+    "introTitle": "Listen, then tap the right picture!",
+    "introDesc": "Each round the app says an English word and your child taps the matching picture. {{rounds}} rounds.",
+    "notEnough": "This deck doesn't have enough pictures to play yet. Try another one, like Animals or Food.",
+    "parentTip": "Tip for parents: let your child choose; only repeat the word when they need it.",
+    "start": "Start",
+    "hint": "Tap the right picture",
+    "tryAgain": "Almost! Listen again.",
+    "listenAgain": "Hear the word again",
+    "picture": "Picture {{n}}",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "doneGreat": "Amazing! 🎉",
+    "doneGood": "Well done! Play again?",
+    "doneDesc": "Right on the first try {{firstTry}} of {{total}} times.",
+    "again": "Play again"
   }
 }

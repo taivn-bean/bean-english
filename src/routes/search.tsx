@@ -1,9 +1,10 @@
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { Search, X } from 'lucide-react'
 import MiniSearch from 'minisearch'
+import { m } from 'motion/react'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
-import { PageHeader } from '@/shared/ui/Layout'
+import { PageHeader, Skeleton } from '@/shared/ui/Layout'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { useTopics } from '@/features/content/useContent'
 import { useAgeFilter, useFavorites, useProgressMap } from '@/features/profile/useProfile'
@@ -101,16 +102,18 @@ function SearchPage() {
 
       <main className="space-y-3 px-4">
         {!q.trim() && <p className="px-1 text-sm text-muted">{t('search.hint')}</p>}
+        {q.trim() && !search && [0, 1, 2].map((i) => <Skeleton key={i} className="h-24 rounded-3xl" />)}
         {q.trim() && search && (
           <p className="px-1 text-sm text-muted">{results.length ? t('search.results', { count: results.length }) : t('search.noResults', { q })}</p>
         )}
+        {/* no layout animation (lists can be long): results that newly appear just fade in */}
         {results.map(({ phrase, topic }) => (
-          <div key={phrase.id} className="space-y-1">
+          <m.div key={phrase.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.15, ease: 'easeOut' }} className="space-y-1">
             <Link to="/topics/$topicId" params={{ topicId: topic.id }} className="px-2 text-xs font-semibold text-leaf-600">
               {lang === 'vi' ? topic.titleVi : topic.titleEn}
             </Link>
             <PhraseCard phrase={phrase} topicId={topic.id} progress={progress.get(phrase.id)} favorite={favIds.has(phrase.id)} />
-          </div>
+          </m.div>
         ))}
       </main>
     </>

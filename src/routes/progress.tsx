@@ -2,6 +2,7 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { BookHeart, Flame, Layers, Settings2 } from 'lucide-react'
+import { m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { useCardStats } from '@/features/cards/useCards'
 import { contentIndexQuery, type TopicSummary } from '@/features/content/content'
@@ -11,6 +12,7 @@ import { useActiveProfile, useAgeFilter, useProfiles, useProgressMap, useStreak,
 import { useSettings } from '@/shared/settings'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
+import { spring, useCountUp } from '@/shared/ui/motion'
 import { FeatureTour } from '@/features/tour/FeatureTour'
 
 export const Route = createFileRoute('/progress')({
@@ -154,16 +156,21 @@ function WeekChart() {
         <span className="text-xs text-muted">{t('progress.weekTotal', { count: totalWeek })}</span>
       </div>
       <ol className="flex h-28 items-end gap-2">
-        {week.map(({ day, count }) => {
-          const [y, m, d] = day.split('-').map(Number)
+        {week.map(({ day, count }, i) => {
+          const [y, mon, d] = day.split('-').map(Number)
           return (
             <li key={day} className="flex h-full flex-1 flex-col items-center justify-end gap-1" aria-label={`${day}: ${count}`}>
               {count > 0 && <span className="text-[10px] text-muted">{count}</span>}
-              <span
-                className={clsx('w-full max-w-8 rounded-t-lg', count ? (day === today ? 'bg-leaf-500' : 'bg-leaf-400') : 'bg-leaf-100')}
+              {/* bars grow up from the baseline when the chart scrolls into view */}
+              <m.span
+                className={clsx('w-full max-w-8 origin-bottom rounded-t-lg', count ? (day === today ? 'bg-leaf-500' : 'bg-leaf-400') : 'bg-leaf-100')}
                 style={{ height: `${count ? Math.max(8, (count / max) * 80) : 4}%` }}
+                initial={{ scaleY: 0 }}
+                whileInView={{ scaleY: 1 }}
+                viewport={{ once: true, amount: 0.6 }}
+                transition={{ ...spring.soft, delay: i * 0.04 }}
               />
-              <span className={clsx('text-[11px]', day === today ? 'font-bold text-leaf-700' : 'text-muted')}>{fmt.format(new Date(y, m - 1, d))}</span>
+              <span className={clsx('text-[11px]', day === today ? 'font-bold text-leaf-700' : 'text-muted')}>{fmt.format(new Date(y, mon - 1, d))}</span>
             </li>
           )
         })}
@@ -180,7 +187,7 @@ function Stat({ label, value, total, color, icon, to }: { label: string; value: 
         {label}
       </p>
       <p className="text-2xl font-bold">
-        {value}
+        <CountUp value={value} />
         {total != null && <span className="text-base font-normal text-muted">/{total}</span>}
       </p>
       {total != null && <ProgressBar value={value} total={total} color={color} />}
@@ -194,4 +201,8 @@ function Stat({ label, value, total, color, icon, to }: { label: string; value: 
   ) : (
     <div className={cls}>{body}</div>
   )
+}
+
+function CountUp({ value }: { value: number }) {
+  return <>{useCountUp(value)}</>
 }

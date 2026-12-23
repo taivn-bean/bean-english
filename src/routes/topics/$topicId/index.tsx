@@ -2,9 +2,12 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { ChevronRight, MessagesSquare } from 'lucide-react'
+import { m } from 'motion/react'
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { PageHeader } from '@/shared/ui/Layout'
+import { TopicIcon } from '@/shared/ui/TopicIcon'
+import { spring, staggerItem, useStagger } from '@/shared/ui/motion'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { PhraseLegend } from '@/features/content/PhraseLegend'
 import { OfflineTag } from '@/features/offline/OfflineStatus'
@@ -29,6 +32,7 @@ function TopicPage() {
   const { t } = useTranslation()
   const { topicId } = Route.useParams()
   const tab = Route.useSearch().tab ?? 'phrases'
+  const list = useStagger(`topic:${topicId}:${tab}`)
   const lang = useSettings((s) => s.lang)
   const { data: topic } = useSuspenseQuery(topicQuery(topicId))
   const progress = useProgressMap(topicId)
@@ -46,6 +50,7 @@ function TopicPage() {
     <>
       <PageHeader
         back
+        icon={<TopicIcon name={topic.icon} size={24} />}
         title={lang === 'vi' ? topic.titleVi : topic.titleEn}
         subtitle={lang === 'vi' ? topic.titleEn : topic.titleVi}
         right={<span data-tour="topic-play-all"><PlayAllButton id={`topic:${topicId}`} label={lang === 'vi' ? topic.titleVi : topic.titleEn} items={toPlaylist(phrases)} /></span>}
@@ -61,15 +66,16 @@ function TopicPage() {
               replace
               role="tab"
               aria-selected={tab === key}
-              className={clsx('rounded-full py-2 text-center text-sm font-semibold', tab === key ? 'bg-surface text-leaf-700 shadow-sm' : 'text-muted')}
+              className={clsx('relative rounded-full py-2 text-center text-sm font-semibold', tab === key ? 'text-leaf-700' : 'text-muted')}
             >
-              {t(`topic.${key}`)}
+              {tab === key && <m.span layoutId="topic-tab-pill" transition={spring.snappy} className="absolute inset-0 rounded-full bg-surface shadow-sm" />}
+              <span className="relative">{t(`topic.${key}`)}</span>
             </Link>
           ))}
         </div>
       </div>
 
-      <main className="space-y-3 px-4">
+      <m.main key={tab} {...list} className="space-y-3 px-4">
         {summary && !offline && (
           <div className="flex items-center justify-between gap-2 rounded-2xl bg-leaf-50 px-3 py-2" data-tour="topic-offline">
             <OfflineTag topic={summary} />
@@ -86,11 +92,13 @@ function TopicPage() {
         {tab === 'phrases' && phrases.length > 0 && <PhraseLegend />}
         {tab === 'phrases'
           ? phrases.map((p) => (
-              <PhraseCard key={p.id} phrase={p} topicId={topicId} progress={progress.get(p.id)} favorite={favIds.has(p.id)} />
+              <m.div key={p.id} variants={staggerItem}>
+                <PhraseCard phrase={p} topicId={topicId} progress={progress.get(p.id)} favorite={favIds.has(p.id)} />
+              </m.div>
             ))
           : dialogues.map((d) => (
+              <m.div key={d.id} variants={staggerItem}>
               <Link
-                key={d.id}
                 to="/topics/$topicId/dialogues/$dialogueId"
                 params={{ topicId, dialogueId: d.id }}
                 className="flex items-center gap-3 rounded-3xl border border-line bg-surface p-4 shadow-sm"
@@ -106,8 +114,9 @@ function TopicPage() {
                 </span>
                 <ChevronRight className="text-muted" />
               </Link>
+              </m.div>
             ))}
-      </main>
+      </m.main>
       <FeatureTour id="topic" />
     </>
   )

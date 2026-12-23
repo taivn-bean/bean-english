@@ -1,13 +1,18 @@
 import { Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { BookOpen, CircleCheck, Flame, Layers } from 'lucide-react'
+import { m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { useCardStats } from '@/features/cards/useCards'
 import { MAX_REVIEW } from '@/features/cards/cards'
 import type { TopicSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
-import { useActiveProfile, useStreak } from './useProfile'
+import { useCountUp } from '@/shared/ui/motion'
+import { useActiveProfile, useStreak, useWeekActivity } from './useProfile'
+
+/** Things done with the child today (plays, marks, card reviews) that fill the daily ring. */
+const DAILY_GOAL = 5
 
 /**
  * Home: the child's day at a glance — streak, today's word-card review, and "continue" the last
@@ -20,6 +25,10 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
   const profile = useActiveProfile()
   const streak = useStreak()
   const cards = useCardStats()
+  const week = useWeekActivity()
+  const doneToday = week.at(-1)?.count ?? 0
+  const streakShown = useCountUp(streak.current)
+  const dueShown = useCountUp(Math.min(cards.due, MAX_REVIEW))
   const last = topics.find((tp) => tp.id === lastTopicId)
   const next = last ?? fallback
   const title = (tp: TopicSummary) => (lang === 'vi' ? tp.titleVi : tp.titleEn)
@@ -27,7 +36,8 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
   return (
     <section className="space-y-3 rounded-3xl border border-leaf-200 bg-leaf-50 p-4" aria-labelledby="today-title" data-tour="home-today">
       <div className="flex items-center justify-between gap-2">
-        <h2 id="today-title" className="font-bold">
+        <GoalRing done={doneToday} goal={DAILY_GOAL} label={t('today.goal', { done: Math.min(doneToday, DAILY_GOAL), goal: DAILY_GOAL })} />
+        <h2 id="today-title" className="min-w-0 flex-1 font-bold">
           {t('today.title', { name: profile?.name ?? t('common.defaultChild') })}
         </h2>
         <Link
@@ -37,13 +47,13 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
             streak.activeToday ? 'bg-peach text-white' : 'bg-peach/15 text-peach',
           )}
         >
-          <Flame size={14} /> {t('streak.chip', { count: streak.current })}
+          <Flame size={14} className={clsx(streak.activeToday && 'animate-flicker')} /> {t('streak.chip', { count: streakShown })}
         </Link>
       </div>
       <div className="grid grid-cols-2 gap-2">
         {cards.due > 0 ? (
           <Link to="/cards/study" className={tileClass(true)}>
-            <Tile icon={<Layers size={22} />} label={t('today.review')} value={t('cards.count', { count: Math.min(cards.due, MAX_REVIEW) })} strong />
+            <Tile icon={<Layers size={22} />} label={t('today.review')} value={t('cards.count', { count: dueShown })} strong />
           </Link>
         ) : (
           <Link to="/cards" className={tileClass()}>
@@ -68,9 +78,29 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
   )
 }
 
+/** Ring that draws itself in up to today's share of the goal; a check when reached. */
+function GoalRing({ done, goal, label }: { done: number; goal: number; label: string }) {
+  const frac = Math.min(1, done / goal)
+  return (
+    <span role="img" aria-label={label} title={label} className="relative grid size-9 shrink-0 place-items-center">
+      <svg viewBox="0 0 36 36" className="absolute inset-0 -rotate-90">
+        <circle cx="18" cy="18" r="15" fill="none" strokeWidth="4" className="stroke-leaf-200" />
+        <m.circle
+          cx="18" cy="18" r="15" fill="none" strokeWidth="4" strokeLinecap="round"
+          className="stroke-leaf-500"
+          initial={{ pathLength: 0 }}
+          animate={{ pathLength: frac, opacity: frac ? 1 : 0 }}
+          transition={{ type: 'spring', stiffness: 90, damping: 20, delay: 0.15 }}
+        />
+      </svg>
+      <span className="text-[11px] font-bold text-leaf-700">{frac >= 1 ? '✓' : done}</span>
+    </span>
+  )
+}
+
 const tileClass = (strong = false) =>
   clsx(
-    'flex min-h-20 flex-col justify-between gap-1 rounded-2xl p-3 active:scale-[0.98]',
+    'flex min-h-20 flex-col justify-between gap-1 rounded-2xl p-3',
     strong ? 'bg-leaf-500 text-white shadow-sm' : 'bg-surface text-leaf-700',
   )
 

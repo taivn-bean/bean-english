@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
 import { CheckCircle2, ChevronRight, Layers } from 'lucide-react'
+import { m } from 'motion/react'
 import { useTranslation } from 'react-i18next'
 import { useCardStats } from './useCards'
 import { useAgeFilter } from '@/features/profile/useProfile'
@@ -8,6 +9,7 @@ import { MAX_REVIEW } from './cards'
 import { contentIndexQuery, type DeckSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { ProgressBar } from '@/shared/ui/Layout'
+import { staggerItem, useStagger } from '@/shared/ui/motion'
 import { OfflineTag } from '@/features/offline/OfflineStatus'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 
@@ -62,12 +64,13 @@ export function ReviewButton({ due, hasCards }: { due: number; hasCards: boolean
 export function DeckGrid({ decks }: { decks: DeckSummary[] }) {
   const lang = useSettings((s) => s.lang)
   const stats = useCardStats()
+  const list = useStagger('deck-grid')
   return (
-    <ul className="grid grid-cols-2 gap-2">
+    <m.ul {...list} className="grid grid-cols-2 gap-2">
       {decks.map((d, i) => {
         const s = stats.byDeck.get(d.id)
         return (
-          <li key={d.id} data-tour={i === 0 ? 'cards-deck' : undefined}>
+          <m.li key={d.id} variants={staggerItem} data-tour={i === 0 ? 'cards-deck' : undefined}>
             <Link
               to="/cards/$deckId"
               params={{ deckId: d.id }}
@@ -86,10 +89,10 @@ export function DeckGrid({ decks }: { decks: DeckSummary[] }) {
                 </span>
               </span>
             </Link>
-          </li>
+          </m.li>
         )
       })}
-    </ul>
+    </m.ul>
   )
 }
 

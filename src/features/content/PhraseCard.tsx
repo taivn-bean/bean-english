@@ -1,5 +1,6 @@
 import clsx from 'clsx'
-import { Check, MessageCircleHeart, Star, Volume2 } from 'lucide-react'
+import { Check, Heart, MessageCircleHeart, Star, Volume2 } from 'lucide-react'
+import { m } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toggleFavorite, toggleProgress } from '@/features/profile/useProfile'
@@ -7,6 +8,8 @@ import { play, useAudioState } from '@/features/audio/audio'
 import type { Phrase } from './content'
 import type { Progress } from '@/shared/db'
 import { useSettings } from '@/shared/settings'
+import { Burst } from '@/shared/ui/Burst'
+import { spring } from '@/shared/ui/motion'
 
 type Props = {
   phrase: Phrase
@@ -36,11 +39,20 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
   const [enBefore, enAfter] = phrase.slots ? phrase.en.split('___') : [phrase.en, '']
   const [viBefore, viAfter] = phrase.slots ? phrase.vi.split('___') : [phrase.vi, '']
 
+  // bumps on each "add to favorites" tap: replays the pop + heart burst (not on un-favorite, not on mount)
+  const [favPops, setFavPops] = useState(0)
+
   const toggle = (field: 'parentLearned' | 'childSaid') =>
     activeProfileId != null && toggleProgress(activeProfileId, topicId, phrase.id, field)
 
   return (
-    <article ref={ref} className={clsx('rounded-3xl border bg-surface p-3 shadow-sm', isChild ? 'border-peach/50' : 'border-line')}>
+    <article
+      ref={ref}
+      className={clsx(
+        'rounded-3xl border p-3 shadow-sm',
+        isPlaying ? 'border-leaf-400 bg-leaf-50' : ['bg-surface', isChild ? 'border-peach/50' : 'border-line'],
+      )}
+    >
       <div className="flex items-start gap-1">
         <button
           onClick={() => audioKey && play(audioKey)}
@@ -49,7 +61,7 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
           data-tour="phrase-play"
         >
           <span className={clsx('mt-0.5 grid size-11 shrink-0 place-items-center rounded-full text-white', isChild ? 'bg-peach' : 'bg-leaf-500')}>
-            <Volume2 size={22} />
+            {isPlaying ? <SoundWave /> : <Volume2 size={22} />}
           </span>
           <span className="min-w-0 flex-1">
             {(isChild || showAllAges) && (
@@ -87,11 +99,22 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
           </IconToggle>
           <IconToggle
             active={favorite}
-            onClick={() => activeProfileId != null && toggleFavorite(activeProfileId, topicId, phrase.id)}
+            onClick={() => {
+              if (activeProfileId == null) return
+              if (!favorite) setFavPops((n) => n + 1)
+              toggleFavorite(activeProfileId, topicId, phrase.id)
+            }}
             label={t('phrase.favorite')}
             tone="star"
           >
-            <Star size={20} className={favorite ? 'fill-current' : undefined} />
+            <m.span key={favPops} className="grid place-items-center" initial={favPops ? { scale: 0.4 } : false} animate={{ scale: 1 }} transition={spring.bouncy}>
+              <Star size={20} className={favorite ? 'fill-current' : undefined} />
+            </m.span>
+            {favPops > 0 && favorite && (
+              <Burst key={favPops} count={6} distance={26} size={11}>
+                <Heart className="fill-rose text-rose" size={11} />
+              </Burst>
+            )}
           </IconToggle>
         </div>
       </div>
@@ -131,7 +154,7 @@ function IconToggle({
       aria-label={label}
       title={label}
       className={clsx(
-        'grid size-10 place-items-center rounded-full transition-colors',
+        'relative grid size-10 place-items-center rounded-full transition-[color,background-color,scale]',
         !active && 'text-muted/70 active:bg-leaf-100',
         active && tone === 'leaf' && 'bg-leaf-500 text-white',
         active && tone === 'peach' && 'bg-peach text-white',
@@ -140,5 +163,16 @@ function IconToggle({
     >
       {children}
     </button>
+  )
+}
+
+/** Three bouncing bars in place of the speaker icon while this phrase is being read. */
+function SoundWave() {
+  return (
+    <span aria-hidden className="flex h-5 items-center gap-[3px]">
+      {[0, 0.2, 0.4, 0.1].map((delay, i) => (
+        <span key={i} className="wave-bar h-full w-[3px] rounded-full bg-white" style={{ animationDelay: `${delay}s` }} />
+      ))}
+    </span>
   )
 }

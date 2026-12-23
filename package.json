@@ -15,7 +15,11 @@
     "test:offline": "node tests/offline-smoke.mjs",
     "audio:compact": "node scripts/build-content.mjs && node scripts/gen-audio.mjs --compact && node scripts/build-content.mjs",
     "test:push": "node tests/webpush.test.ts",
-    "worker:types": "wrangler types worker/worker-configuration.d.ts"
+    "worker:types": "wrangler types worker/worker-configuration.d.ts",
+    "art:prompts": "node scripts/art-prompts.mjs --out scripts/.generated/art-prompts.jsonl",
+    "art": "pnpm art:prompts && ~/.bean-art/bin/python scripts/art/gen_art.py gen scripts/.generated/art-prompts.jsonl",
+    "art:post": "~/.bean-art/bin/python scripts/art/gen_art.py post",
+    "art:view": "~/.bean-art/bin/python scripts/art/viewer.py"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.2",
@@ -26,6 +30,7 @@
     "i18next": "^27.2.3",
     "lucide-react": "^1.77.0",
     "minisearch": "^7.2.0",
+    "motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^18.0.3",

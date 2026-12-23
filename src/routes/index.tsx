@@ -1,10 +1,12 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { Clock, Search } from 'lucide-react'
+import { m } from 'motion/react'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Avatar } from '@/features/profile/Avatar'
 import { ProgressBar } from '@/shared/ui/Layout'
+import { staggerItem, useStagger } from '@/shared/ui/motion'
 import { OfflineSuggestion, OfflineTag } from '@/features/offline/OfflineStatus'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { PhraseLegend } from '@/features/content/PhraseLegend'
@@ -25,6 +27,9 @@ export const Route = createFileRoute('/')({
 
 function Home() {
   const { t } = useTranslation()
+  const suggestedList = useStagger('home-suggested')
+  const picksList = useStagger('home-picks')
+  const topicsList = useStagger('home-topics')
   const lang = useSettings((s) => s.lang)
   const { data } = useSuspenseQuery(contentIndexQuery)
   const profile = useActiveProfile()
@@ -50,7 +55,7 @@ function Home() {
       <header className="pt-safe space-y-3 px-4 pb-2">
         <div className="flex items-center gap-3">
           <Link to="/avatar" aria-label={t('avatar.title')} className="shrink-0" data-tour="home-avatar">
-            <Avatar avatar={profile?.avatar} color={profile?.color} size={56} title={profile?.name} />
+            <Avatar avatar={profile?.avatar} color={profile?.color} size={56} title={profile?.name} greet />
           </Link>
           <div className="min-w-0">
             <p className="text-sm text-muted">{t('app.name')}</p>
@@ -77,9 +82,9 @@ function Home() {
           <h2 className="flex items-center gap-1.5 text-sm font-semibold text-muted">
             <Clock size={16} /> {t('home.suggested')}
           </h2>
-          <ul className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]" data-tour="home-suggested">
+          <m.ul {...suggestedList} className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]" data-tour="home-suggested">
             {suggested.map((topic) => (
-              <li key={topic.id} className="shrink-0">
+              <m.li key={topic.id} variants={staggerItem} className="shrink-0">
                 <Link
                   to="/topics/$topicId"
                   params={{ topicId: topic.id }}
@@ -88,28 +93,30 @@ function Home() {
                   <TopicIcon name={topic.icon} size={18} />
                   {lang === 'vi' ? topic.titleVi : topic.titleEn}
                 </Link>
-              </li>
+              </m.li>
             ))}
-          </ul>
+          </m.ul>
           {picks.length > 0 && (
-            <div className="space-y-3">
+            <m.div {...picksList} className="space-y-3">
               <h3 className="font-bold">{t('home.todayPicks', { period: t(`home.period.${period}`) })}</h3>
               <PhraseLegend />
               {picks.map(({ phrase, topicId }) => (
-                <PhraseCard key={phrase.id} phrase={phrase} topicId={topicId} progress={progress.get(phrase.id)} favorite={favIds.has(phrase.id)} />
+                <m.div key={phrase.id} variants={staggerItem}>
+                  <PhraseCard phrase={phrase} topicId={topicId} progress={progress.get(phrase.id)} favorite={favIds.has(phrase.id)} />
+                </m.div>
               ))}
-            </div>
+            </m.div>
           )}
         </section>
 
         <section className="space-y-3">
           <h2 className="text-sm font-semibold text-muted">{t('home.allTopics')}</h2>
-          <ul className="grid grid-cols-2 gap-3">
+          <m.ul {...topicsList} className="grid grid-cols-2 gap-3">
             {topics.map((topic, i) => {
               const ids = idsFor(topic)
               return <TopicCard key={topic.id} first={i === 0} topic={topic} total={ids.length} learned={ids.filter((id) => progress.get(id)?.parentLearned).length} />
             })}
-          </ul>
+          </m.ul>
         </section>
       </main>
       <FeatureTour id="home" />
@@ -121,16 +128,16 @@ function TopicCard({ topic, learned, total, first }: { topic: TopicSummary; lear
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
   return (
-    <li data-tour={first ? 'home-topic' : undefined}>
+    <m.li variants={staggerItem} data-tour={first ? 'home-topic' : undefined}>
       <Link
         to="/topics/$topicId"
         params={{ topicId: topic.id }}
-        className="flex h-full flex-col gap-2 rounded-3xl border border-line bg-surface p-4 shadow-sm active:scale-[0.98]"
+        className="flex h-full flex-col gap-2 rounded-3xl border border-line bg-surface p-4 shadow-sm"
       >
         <span className="grid size-12 place-items-center rounded-2xl bg-leaf-100 text-leaf-700">
           <TopicIcon name={topic.icon} size={26} />
         </span>
-        <span className="text-base leading-tight font-bold">{lang === 'vi' ? topic.titleVi : topic.titleEn}</span>
+        <span className="self-start text-base leading-tight font-bold">{lang === 'vi' ? topic.titleVi : topic.titleEn}</span>
         <span lang={lang === 'vi' ? 'en' : 'vi'} className="-mt-1 text-xs text-muted">
           {lang === 'vi' ? topic.titleEn : topic.titleVi}
         </span>
@@ -140,6 +147,6 @@ function TopicCard({ topic, learned, total, first }: { topic: TopicSummary; lear
           <span className="block text-xs text-muted">{t('home.learned', { count: learned, total })}</span>
         </span>
       </Link>
-    </li>
+    </m.li>
   )
 }

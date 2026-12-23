@@ -38,6 +38,7 @@
     /* text/icon greens: light on dark backgrounds */
     --color-leaf-600: #7fcb79;
     --color-leaf-700: #a3dc9e;
+    --silhouette-invert: 1;
   }
 }
 :root[data-theme='dark'] {
@@ -53,6 +54,7 @@
   /* text/icon greens: light on dark backgrounds */
   --color-leaf-600: #7fcb79;
   --color-leaf-700: #a3dc9e;
+  --silhouette-invert: 1;
 }
 
 html {
@@ -77,15 +79,23 @@ button {
   padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
 }
 
+/* Playing: a ring that grows and fades around the element (transform + opacity only). */
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-leaf-400) 60%, transparent); }
-  100% { box-shadow: 0 0 0 12px transparent; }
+  from { transform: scale(1); opacity: 0.7; }
+  to { transform: scale(1.08); opacity: 0; }
 }
-.is-playing {
+.is-playing { position: relative; }
+.is-playing::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 3px solid var(--color-leaf-400);
+  pointer-events: none;
   animation: pulse-ring 1s ease-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
-  .is-playing { animation: none; outline: 3px solid var(--color-leaf-400); }
+  .is-playing::after { animation: none; opacity: 1; }
 }
 
 /* Floating bars/toasts sit just above the bottom nav (64px + iPhone home-indicator inset). */
@@ -104,14 +114,6 @@ button {
 @media (prefers-reduced-motion: reduce) { .animate-fade-in { animation: none; } }
 
 /* flash-cards */
-@keyframes card-in {
-  from { transform: scale(0.96); opacity: 0; }
-}
-.animate-card-in { animation: card-in 0.18s ease-out; }
-@keyframes confetti-fall {
-  to { transform: translateY(110vh) rotate(720deg); }
-}
-.confetti-bit { animation: confetti-fall 2.4s ease-in forwards; }
 @keyframes bounce-in {
   0% { transform: scale(0.4); opacity: 0; }
   60% { transform: scale(1.12); opacity: 1; }
@@ -119,5 +121,125 @@ button {
 }
 .animate-bounce-in { animation: bounce-in 0.5s ease-out; }
 @media (prefers-reduced-motion: reduce) {
-  .animate-card-in, .animate-bounce-in { animation: none; }
+  .animate-bounce-in { animation: none; }
+}
+
+/* listen & pick game: wrong picture */
+@keyframes shake {
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+.animate-shake { animation: shake 0.35s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .animate-shake { animation: none; } }
+
+/* ───────── motion pass ───────── */
+:root {
+  /* spring (stiffness 600, damping 30) sampled for CSS; ~8% overshoot, settles in ~350ms */
+  --ease-spring: linear(0, 0.137, 0.414, 0.691, 0.9, 1.025, 1.079, 1.086, 1.068, 1.043, 1.02, 1.004, 0.996, 0.992, 0.993, 0.995, 1);
+}
+
+/* Press feedback on every tappable thing: dip to 0.97, 100ms ease-out down and back, no overshoot.
+   Uses the `scale` property, so it composes with Tailwind transforms; motion components (Pressable,
+   data-pressable) and drag surfaces (data-no-press) handle their own. Pure CSS: never delays the click. */
+@media (prefers-reduced-motion: no-preference) {
+  :where(button, a[href], [role='button'], summary):not(:disabled, [data-pressable], [data-no-press]) {
+    transition-property: scale, color, background-color, border-color, opacity;
+    transition-duration: 100ms;
+    transition-timing-function: ease-out;
+  }
+  :where(button, a[href], [role='button'], summary):not(:disabled, [data-pressable], [data-no-press]):active {
+    scale: 0.97;
+  }
+}
+
+/* Page transitions (types set by the router in main.tsx): ~180ms fade + 10px slide in, old view fades
+   out in 120ms. Only the root snapshot animates; the bottom nav stays put. */
+::view-transition-group(*) { animation-duration: 180ms; animation-timing-function: ease-out; }
+::view-transition-group(bottom-nav) { animation: none; }
+::view-transition-old(bottom-nav), ::view-transition-new(bottom-nav) { animation: none; }
+@keyframes vt-in-right { from { transform: translateX(10px); opacity: 0; } }
+@keyframes vt-in-left { from { transform: translateX(-10px); opacity: 0; } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+@keyframes vt-fade-out { to { opacity: 0; } }
+::view-transition-old(root) { animation: vt-fade-out 120ms ease-out both; }
+html:active-view-transition-type(forward)::view-transition-new(root) { animation: vt-in-right 180ms ease-out both; }
+html:active-view-transition-type(back)::view-transition-new(root) { animation: vt-in-left 180ms ease-out both; }
+html:active-view-transition-type(tab)::view-transition-new(root) { animation: vt-fade-in 180ms ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*) { animation: none !important; }
+  ::view-transition-new(*) { animation: vt-fade-in 150ms ease-out both !important; }
+  ::view-transition-old(*) { animation: vt-fade-out 100ms ease-out both !important; }
+}
+
+/* Locked sticker: flat silhouette (dark on light theme, light on dark theme). */
+.silhouette { filter: brightness(0) invert(var(--silhouette-invert, 0)); opacity: 0.18; }
+
+/* Light sweep: skeletons while loading, new stickers. */
+@keyframes sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+.skeleton, .shimmer { position: relative; overflow: hidden; }
+.skeleton::after, .shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(100deg, transparent 20%, rgb(255 255 255 / 0.45) 50%, transparent 80%);
+  animation: sweep 1.3s ease-in-out infinite;
+}
+.shimmer::after { animation: sweep 0.9s ease-in-out 0.35s 2 both; }
+
+/* Sound wave on the phrase being played. */
+@keyframes wave-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+.wave-bar { transform-origin: center; animation: wave-bar 0.8s ease-in-out infinite; }
+
+/* Word picture: idle "breathing" bob + wiggle on tap. */
+@keyframes bob {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4%) scale(1.03); }
+}
+.animate-bob { animation: bob 2.8s ease-in-out infinite; }
+@keyframes wiggle {
+  20% { transform: rotate(-12deg) scale(1.08); }
+  45% { transform: rotate(10deg) scale(1.08); }
+  70% { transform: rotate(-5deg); }
+}
+.animate-wiggle { animation: wiggle 0.45s ease-in-out; }
+
+/* Streak flame flicker (only when the streak is alive today). */
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0); }
+  25% { transform: scale(1.12, 0.94) rotate(-4deg); }
+  50% { transform: scale(0.95, 1.1) rotate(3deg); }
+  75% { transform: scale(1.08, 0.97) rotate(-2deg); }
+}
+.animate-flicker { transform-origin: 50% 90%; animation: flicker 1.4s ease-in-out infinite; }
+
+/* Game: the right picture pulses as a hint after a wrong tap. */
+@keyframes hint-pulse {
+  0%, 100% { transform: scale(1); }
+  30%, 70% { transform: scale(1.1); }
+}
+.animate-hint { animation: hint-pulse 0.7s ease-in-out 0.25s 2; }
+
+/* Avatar: blink (eyes) and a hello wave (whole face) once a day. */
+@keyframes blink {
+  0%, 96%, 100% { transform: scaleY(1); }
+  98% { transform: scaleY(0.1); }
+}
+.avatar-eyes { transform-box: fill-box; transform-origin: center; animation: blink 5s linear infinite; }
+@keyframes hello-wave {
+  15% { transform: rotate(-14deg); }
+  35% { transform: rotate(12deg); }
+  55% { transform: rotate(-9deg); }
+  75% { transform: rotate(5deg); }
+}
+.animate-wave { transform-origin: 50% 85%; animation: hello-wave 1s ease-in-out 0.3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after, .shimmer::after, .wave-bar, .animate-bob, .animate-wiggle, .animate-flicker, .animate-hint, .animate-wave, .avatar-eyes { animation: none; }
 }

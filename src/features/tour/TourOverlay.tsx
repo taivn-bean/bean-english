@@ -8,7 +8,7 @@ import { findTarget, TOURS, type TourId } from './tours'
 type Box = { top: number; left: number; width: number; height: number }
 const PAD = 6 // spotlight padding around the element
 const GAP = 16 // min space between the element and the card / screen top
-const MOVE_MS = 320 // spotlight glide between steps
+const MOVE_MS = 350 // spotlight glide between steps
 const TOP = 'max(env(safe-area-inset-top), 0.75rem)'
 const BOTTOM = 'calc(env(safe-area-inset-bottom) + 4.75rem)' // above the bottom nav
 
@@ -21,7 +21,18 @@ function isPinned(el: HTMLElement | null) {
   return false
 }
 
-const ease = (k: number) => 1 - (1 - k) ** 3
+/**
+ * Spring easing for the glide (stiffness 600, damping 30, same as --ease-spring in CSS): a little
+ * overshoot, then settles. `k` 0..1 over MOVE_MS (the spring has settled to <0.3% by then).
+ */
+const W0 = Math.sqrt(600)
+const ZETA = 30 / (2 * W0)
+const WD = W0 * Math.sqrt(1 - ZETA * ZETA)
+const ease = (k: number) => {
+  if (k >= 1) return 1
+  const t = k * 0.39
+  return 1 - Math.exp(-ZETA * W0 * t) * (Math.cos(WD * t) + ((ZETA * W0) / WD) * Math.sin(WD * t))
+}
 
 /** Lowest edge of the sticky bars (page header, topic tabs) once they're stuck at the top. */
 function stickyBottom() {
