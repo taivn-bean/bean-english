@@ -1,0 +1,287 @@
+{
+  "topicId": "cp-greetings",
+  "phrases": [
+    {
+      "id": "cp-greetings-001",
+      "en": "Hi, how are you?",
+      "vi": "Chào bạn, bạn khỏe không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Người bản xứ thường đáp ngắn \"Good, thanks. You?\" chứ không kể chi tiết.",
+      "reply": {
+        "en": "Good, thanks. And you?",
+        "vi": "Khỏe, cảm ơn. Còn bạn?"
+      }
+    },
+    {
+      "id": "cp-greetings-002",
+      "en": "Hey, what's up?",
+      "vi": "Ê, sao rồi?",
+      "cefr": "A1",
+      "register": "casual",
+      "noteVi": "Câu hỏi xã giao, đáp \"Not much\" là đủ.",
+      "reply": {
+        "en": "Not much. You?",
+        "vi": "Cũng bình thường. Còn bạn?"
+      }
+    },
+    {
+      "id": "cp-greetings-003",
+      "en": "Good morning, how are you doing?",
+      "vi": "Chào buổi sáng, bạn khỏe không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "Great, thanks!",
+        "vi": "Khỏe lắm, cảm ơn nha!"
+      }
+    },
+    {
+      "id": "cp-greetings-004",
+      "en": "Nice to see you.",
+      "vi": "Gặp bạn vui quá.",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Dùng khi gặp lại người đã quen; lần đầu gặp thì nói \"Nice to meet you\".",
+      "reply": {
+        "en": "You too!",
+        "vi": "Mình cũng vậy!"
+      }
+    },
+    {
+      "id": "cp-greetings-005",
+      "en": "See you ___!",
+      "vi": "Hẹn gặp lại ___ nha!",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "later",
+          "vi": "sau"
+        },
+        {
+          "en": "tomorrow",
+          "vi": "ngày mai"
+        },
+        {
+          "en": "on Monday",
+          "vi": "thứ Hai"
+        },
+        {
+          "en": "next week",
+          "vi": "tuần sau"
+        },
+        {
+          "en": "soon",
+          "vi": "sớm"
+        }
+      ]
+    },
+    {
+      "id": "cp-greetings-006",
+      "en": "Bye! Take care.",
+      "vi": "Tạm biệt! Giữ gìn sức khỏe nha.",
+      "cefr": "A1",
+      "register": "casual",
+      "reply": {
+        "en": "You too!",
+        "vi": "Bạn cũng vậy nha!"
+      }
+    },
+    {
+      "id": "cp-greetings-007",
+      "en": "Have a good ___!",
+      "vi": "Chúc bạn ___ vui vẻ!",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "day",
+          "vi": "một ngày"
+        },
+        {
+          "en": "weekend",
+          "vi": "cuối tuần"
+        },
+        {
+          "en": "trip",
+          "vi": "chuyến đi"
+        },
+        {
+          "en": "evening",
+          "vi": "buổi tối"
+        }
+      ]
+    },
+    {
+      "id": "cp-greetings-008",
+      "en": "Long time no see!",
+      "vi": "Lâu quá không gặp!",
+      "cefr": "A2",
+      "register": "casual",
+      "noteVi": "Thân mật, chỉ dùng với người quen."
+    },
+    {
+      "id": "cp-greetings-009",
+      "en": "How's it going?",
+      "vi": "Dạo này sao rồi?",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "Pretty good, thanks.",
+        "vi": "Cũng ổn, cảm ơn nha."
+      }
+    },
+    {
+      "id": "cp-greetings-010",
+      "en": "How have you been?",
+      "vi": "Dạo này bạn thế nào?",
+      "cefr": "A2",
+      "register": "neutral",
+      "noteVi": "Dùng khi lâu rồi mới gặp lại.",
+      "reply": {
+        "en": "I've been great, thanks!",
+        "vi": "Mình vẫn khỏe, cảm ơn nha!"
+      }
+    },
+    {
+      "id": "cp-greetings-011",
+      "en": "I'd better get going.",
+      "vi": "Chắc mình phải đi đây.",
+      "cefr": "A2",
+      "register": "neutral",
+      "noteVi": "Cách lịch sự để báo mình sắp rời đi."
+    },
+    {
+      "id": "cp-greetings-012",
+      "en": "It was great talking to you.",
+      "vi": "Nói chuyện với bạn vui ghê.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-greetings-013",
+      "en": "Catch you later!",
+      "vi": "Gặp sau nha!",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-greetings-014",
+      "en": "Say hi to ___ for me.",
+      "vi": "Cho mình gửi lời hỏi thăm ___ nha.",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "your family",
+          "vi": "gia đình bạn"
+        },
+        {
+          "en": "your mom",
+          "vi": "mẹ bạn"
+        },
+        {
+          "en": "everyone",
+          "vi": "mọi người"
+        },
+        {
+          "en": "your wife",
+          "vi": "vợ bạn"
+        },
+        {
+          "en": "your husband",
+          "vi": "chồng bạn"
+        }
+      ]
+    },
+    {
+      "id": "cp-greetings-015",
+      "en": "What have you been up to?",
+      "vi": "Dạo này bạn bận gì thế?",
+      "cefr": "B1",
+      "register": "neutral",
+      "reply": {
+        "en": "Oh, just work, mostly.",
+        "vi": "À, chủ yếu là công việc thôi."
+      }
+    },
+    {
+      "id": "cp-greetings-016",
+      "en": "Sorry, I have to run.",
+      "vi": "Xin lỗi, mình phải đi gấp rồi.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-greetings-017",
+      "en": "Let's keep in touch.",
+      "vi": "Mình giữ liên lạc nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-greetings-018",
+      "en": "I don't want to keep you.",
+      "vi": "Mình không giữ bạn lâu nữa đâu.",
+      "cefr": "B2",
+      "register": "neutral",
+      "noteVi": "Cách khéo léo để kết thúc cuộc trò chuyện."
+    },
+    {
+      "id": "cp-greetings-019",
+      "en": "It's a pleasure to see you again.",
+      "vi": "Rất hân hạnh được gặp lại anh/chị.",
+      "cefr": "B2",
+      "register": "formal"
+    },
+    {
+      "id": "cp-greetings-020",
+      "en": "We should catch up properly sometime.",
+      "vi": "Hôm nào mình ngồi nói chuyện cho đã nha.",
+      "cefr": "C1",
+      "register": "neutral",
+      "noteVi": "\"Catch up\" = hàn huyên kể chuyện cho nhau nghe."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-greetings-d01",
+      "titleEn": "Running into a friend",
+      "titleVi": "Tình cờ gặp bạn",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hey! Long time no see!",
+          "vi": "Ê! Lâu quá không gặp!"
+        },
+        {
+          "speaker": "B",
+          "en": "Oh wow, hi! How have you been?",
+          "vi": "Ôi, chào! Dạo này sao rồi?"
+        },
+        {
+          "speaker": "A",
+          "en": "Pretty good. Busy with work. You?",
+          "vi": "Cũng ổn. Bận việc thôi. Còn bạn?"
+        },
+        {
+          "speaker": "B",
+          "en": "Same here. Sorry, I have to run, but let's keep in touch.",
+          "vi": "Mình cũng vậy. Xin lỗi, mình phải đi gấp, mà nhớ giữ liên lạc nha."
+        },
+        {
+          "speaker": "A",
+          "en": "Sure! See you soon.",
+          "vi": "Chắc chắn rồi! Hẹn gặp lại nha."
+        },
+        {
+          "speaker": "B",
+          "en": "Bye! Take care.",
+          "vi": "Bye! Giữ gìn sức khỏe nha."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "topicId": "cp-plans",
+  "phrases": [
+    {
+      "id": "cp-plans-001",
+      "en": "Do you want to ___ sometime?",
+      "vi": "Hôm nào bạn muốn ___ không?",
+      "cefr": "A1",
+      "register": "casual",
+      "slots": [
+        {
+          "en": "get coffee",
+          "vi": "đi cà phê"
+        },
+        {
+          "en": "grab lunch",
+          "vi": "đi ăn trưa"
+        },
+        {
+          "en": "see a movie",
+          "vi": "đi xem phim"
+        },
+        {
+          "en": "go for a walk",
+          "vi": "đi dạo"
+        }
+      ]
+    },
+    {
+      "id": "cp-plans-002",
+      "en": "Are you free tomorrow?",
+      "vi": "Mai bạn rảnh không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "Yes, what's up?",
+        "vi": "Rảnh, có gì không?"
+      }
+    },
+    {
+      "id": "cp-plans-003",
+      "en": "What time?",
+      "vi": "Mấy giờ?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-004",
+      "en": "Sounds good!",
+      "vi": "Nghe được đó!",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-005",
+      "en": "See you there.",
+      "vi": "Gặp nhau ở đó nha.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-006",
+      "en": "How about Saturday?",
+      "vi": "Thứ Bảy thì sao?",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-plans-007",
+      "en": "Where should we meet?",
+      "vi": "Mình gặp nhau ở đâu?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-008",
+      "en": "Let's meet at ___.",
+      "vi": "Mình gặp nhau lúc ___ nha.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "seven",
+          "vi": "bảy giờ"
+        },
+        {
+          "en": "noon",
+          "vi": "trưa"
+        },
+        {
+          "en": "six thirty",
+          "vi": "sáu giờ rưỡi"
+        },
+        {
+          "en": "ten",
+          "vi": "mười giờ"
+        }
+      ]
+    },
+    {
+      "id": "cp-plans-009",
+      "en": "Sorry, I can't make it.",
+      "vi": "Xin lỗi, mình không đi được.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-010",
+      "en": "Maybe next time.",
+      "vi": "Để lần sau nha.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-011",
+      "en": "Would you like to join us?",
+      "vi": "Bạn có muốn đi cùng tụi mình không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-012",
+      "en": "I'd love to, but I'm busy that day.",
+      "vi": "Mình rất muốn, mà hôm đó bận rồi.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-013",
+      "en": "Does Friday work for you?",
+      "vi": "Thứ Sáu bạn được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-014",
+      "en": "Let me check and get back to you.",
+      "vi": "Để mình xem lại rồi báo bạn nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-015",
+      "en": "I'm running a bit late.",
+      "vi": "Mình tới trễ chút nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-016",
+      "en": "Can we push it back an hour?",
+      "vi": "Mình lùi lại một tiếng được không?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-017",
+      "en": "Can I take a rain check?",
+      "vi": "Để dịp khác được không?",
+      "cefr": "B2",
+      "register": "neutral",
+      "noteVi": "Từ chối lời mời nhưng hẹn lần sau."
+    },
+    {
+      "id": "cp-plans-018",
+      "en": "I'm up for anything.",
+      "vi": "Gì mình cũng chơi.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-019",
+      "en": "Let's play it by ear.",
+      "vi": "Tới đâu tính tới đó nha.",
+      "cefr": "C1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-plans-020",
+      "en": "I'm afraid something's come up.",
+      "vi": "E là tôi có việc đột xuất.",
+      "cefr": "C1",
+      "register": "formal"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-plans-d01",
+      "titleEn": "Planning coffee",
+      "titleVi": "Hẹn cà phê",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hey, are you free on Saturday?",
+          "vi": "Ê, thứ Bảy bạn rảnh không?"
+        },
+        {
+          "speaker": "B",
+          "en": "I think so. Why?",
+          "vi": "Chắc rảnh. Sao vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "Do you want to get coffee?",
+          "vi": "Đi cà phê không?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sounds good! What time?",
+          "vi": "Được đó! Mấy giờ?"
+        },
+        {
+          "speaker": "A",
+          "en": "How about ten, at the place near the park?",
+          "vi": "Mười giờ ở quán gần công viên nha?"
+        },
+        {
+          "speaker": "B",
+          "en": "Perfect. See you there.",
+          "vi": "Tuyệt. Gặp ở đó nha."
+        }
+      ]
+    }
+  ]
+}

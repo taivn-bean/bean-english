@@ -1,6 +1,6 @@
 {
  "version": 1,
- "nextPatch": 5,
+ "nextPatch": 6,
  "packs": {
   "base-daily-talk-ed81355d.bin": {
    "bytes": 1707544,
@@ -464,6 +464,70 @@
   },
   "patch-004-v-thinking-fb444e00.bin": {
    "bytes": 1842997,
+   "kind": "patch"
+  },
+  "patch-005-cp-greetings-f9eb412f.bin": {
+   "bytes": 464216,
+   "kind": "patch"
+  },
+  "patch-005-cp-small-talk-be15a96b.bin": {
+   "bytes": 497549,
+   "kind": "patch"
+  },
+  "patch-005-cp-introductions-4eae132d.bin": {
+   "bytes": 545629,
+   "kind": "patch"
+  },
+  "patch-005-cp-thanks-sorry-a6d22e4e.bin": {
+   "bytes": 377311,
+   "kind": "patch"
+  },
+  "patch-005-cp-clarifying-e13fc212.bin": {
+   "bytes": 381147,
+   "kind": "patch"
+  },
+  "patch-005-cp-agree-disagree-1441602a.bin": {
+   "bytes": 329764,
+   "kind": "patch"
+  },
+  "patch-005-cp-opinions-3bdb82b1.bin": {
+   "bytes": 376793,
+   "kind": "patch"
+  },
+  "patch-005-cp-reactions-3e2ece96.bin": {
+   "bytes": 284879,
+   "kind": "patch"
+  },
+  "patch-005-cp-plans-bf91809e.bin": {
+   "bytes": 370742,
+   "kind": "patch"
+  },
+  "patch-005-cp-requests-offers-03d0d47e.bin": {
+   "bytes": 431521,
+   "kind": "patch"
+  },
+  "patch-005-cp-phone-video-c40c5c3a.bin": {
+   "bytes": 358801,
+   "kind": "patch"
+  },
+  "patch-005-cp-cafe-restaurant-a90a6513.bin": {
+   "bytes": 509854,
+   "kind": "patch"
+  },
+  "patch-005-cp-shopping-d862fe2e.bin": {
+   "bytes": 370747,
+   "kind": "patch"
+  },
+  "patch-005-cp-directions-f82138e6.bin": {
+   "bytes": 385945,
+   "kind": "patch"
+  },
+  "patch-005-cp-at-work-5b3ac1c5.bin": {
+   "bytes": 389439,
+   "kind": "patch"
+  },
+  "patch-005-cp-softeners-b15eb0c2.bin": {
+   "bytes": 402838,
    "kind": "patch"
   }
  },
@@ -6562,6 +6626,4622 @@
    "range": [
     882842,
     9220
+   ]
+  },
+  "cp-agree-disagree-001": {
+   "hash": "7121b90b07f7",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    0,
+    10181
+   ]
+  },
+  "cp-agree-disagree-002": {
+   "hash": "7eef12d0cee2",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    10181,
+    9339
+   ]
+  },
+  "cp-agree-disagree-003": {
+   "hash": "68d0a22c7e13",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    19520,
+    9038
+   ]
+  },
+  "cp-agree-disagree-004": {
+   "hash": "85957918ab4d",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    28558,
+    9384
+   ]
+  },
+  "cp-agree-disagree-005": {
+   "hash": "c300e74fe70e",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    37942,
+    9830
+   ]
+  },
+  "cp-agree-disagree-006": {
+   "hash": "12e948ad08e7",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    47772,
+    9788
+   ]
+  },
+  "cp-agree-disagree-007": {
+   "hash": "9a69dc7aafd5",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    57560,
+    9147
+   ]
+  },
+  "cp-agree-disagree-008": {
+   "hash": "99e83674210a",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    66707,
+    10779
+   ]
+  },
+  "cp-agree-disagree-009": {
+   "hash": "ed420df2ffff",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    77486,
+    9274
+   ]
+  },
+  "cp-agree-disagree-010": {
+   "hash": "006b9a4969c7",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    86760,
+    11102
+   ]
+  },
+  "cp-agree-disagree-011": {
+   "hash": "44fadca52830",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    97862,
+    10347
+   ]
+  },
+  "cp-agree-disagree-012": {
+   "hash": "15b305979c20",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    108209,
+    11616
+   ]
+  },
+  "cp-agree-disagree-013": {
+   "hash": "586cbbea6ec4",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    119825,
+    10592
+   ]
+  },
+  "cp-agree-disagree-014-s0": {
+   "hash": "67a23b827e44",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    130417,
+    12144
+   ]
+  },
+  "cp-agree-disagree-014-s1": {
+   "hash": "64202ef66cdf",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    142561,
+    12664
+   ]
+  },
+  "cp-agree-disagree-014-s2": {
+   "hash": "85019e2241ca",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    155225,
+    12768
+   ]
+  },
+  "cp-agree-disagree-014-s3": {
+   "hash": "d188c45ccaa9",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    167993,
+    12210
+   ]
+  },
+  "cp-agree-disagree-015": {
+   "hash": "c7f61ac010dd",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    180203,
+    11284
+   ]
+  },
+  "cp-agree-disagree-016": {
+   "hash": "de37fd531006",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    191487,
+    11885
+   ]
+  },
+  "cp-agree-disagree-017": {
+   "hash": "9238b636b2dc",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    203372,
+    10488
+   ]
+  },
+  "cp-agree-disagree-018": {
+   "hash": "5254daa04561",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    213860,
+    10599
+   ]
+  },
+  "cp-agree-disagree-019": {
+   "hash": "5fd41081da8f",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    224459,
+    16435
+   ]
+  },
+  "cp-agree-disagree-020": {
+   "hash": "7ef46c12c1a5",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    240894,
+    16888
+   ]
+  },
+  "cp-agree-disagree-d01-l1": {
+   "hash": "83a6fc945274",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    257782,
+    13631
+   ]
+  },
+  "cp-agree-disagree-d01-l2": {
+   "hash": "5103769ce9d6",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    271413,
+    16673
+   ]
+  },
+  "cp-agree-disagree-d01-l3": {
+   "hash": "e08859e0f742",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    288086,
+    13604
+   ]
+  },
+  "cp-agree-disagree-d01-l4": {
+   "hash": "55ff54f700c1",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    301690,
+    14603
+   ]
+  },
+  "cp-agree-disagree-d01-l5": {
+   "hash": "c891033df032",
+   "pack": "patch-005-cp-agree-disagree-1441602a.bin",
+   "range": [
+    316293,
+    13471
+   ]
+  },
+  "cp-agree-disagree-d01-l6": {
+   "hash": "f978d4e038e4",
+   "pack": "base-safety-a2024f88.bin",
+   "range": [
+    1625178,
+    8507
+   ]
+  },
+  "cp-at-work-001": {
+   "hash": "6a8f9927ece5",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    0,
+    11563
+   ]
+  },
+  "cp-at-work-002": {
+   "hash": "4bf58ee0bf63",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    11563,
+    10501
+   ]
+  },
+  "cp-at-work-003": {
+   "hash": "33c565e43892",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    22064,
+    10567
+   ]
+  },
+  "cp-at-work-004": {
+   "hash": "7ef5d3e8e850",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    32631,
+    10880
+   ]
+  },
+  "cp-at-work-005": {
+   "hash": "982c17cb8d72",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    43511,
+    10569
+   ]
+  },
+  "cp-at-work-006": {
+   "hash": "de86485b02f4",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    63622,
+    9716
+   ]
+  },
+  "cp-at-work-006-r": {
+   "hash": "a4b37122b54c",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    54080,
+    9542
+   ]
+  },
+  "cp-at-work-007-s0": {
+   "hash": "08327af8e1b9",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    73338,
+    12331
+   ]
+  },
+  "cp-at-work-007-s1": {
+   "hash": "29d015da1035",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    85669,
+    12530
+   ]
+  },
+  "cp-at-work-007-s2": {
+   "hash": "85996cdf34a1",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    98199,
+    12209
+   ]
+  },
+  "cp-at-work-007-s3": {
+   "hash": "eeb2dd3d2196",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    110408,
+    14701
+   ]
+  },
+  "cp-at-work-008": {
+   "hash": "426b3382205d",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    125109,
+    13227
+   ]
+  },
+  "cp-at-work-009": {
+   "hash": "c3ec5a8bf89e",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    138336,
+    10549
+   ]
+  },
+  "cp-at-work-010": {
+   "hash": "a1a1d23be30c",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    148885,
+    11409
+   ]
+  },
+  "cp-at-work-011": {
+   "hash": "3a559da3c15d",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    160294,
+    10732
+   ]
+  },
+  "cp-at-work-012": {
+   "hash": "480f9458c11a",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    171026,
+    10829
+   ]
+  },
+  "cp-at-work-013": {
+   "hash": "27fddaa8f8e6",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    181855,
+    13663
+   ]
+  },
+  "cp-at-work-014-s0": {
+   "hash": "6ec0197f8e2b",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    195518,
+    10806
+   ]
+  },
+  "cp-at-work-014-s1": {
+   "hash": "b35768761c9f",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    206324,
+    11445
+   ]
+  },
+  "cp-at-work-014-s2": {
+   "hash": "8bfec0d02a75",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    217769,
+    10935
+   ]
+  },
+  "cp-at-work-014-s3": {
+   "hash": "1d4feb0911f1",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    228704,
+    11433
+   ]
+  },
+  "cp-at-work-015": {
+   "hash": "7d1657b253c5",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    240137,
+    11502
+   ]
+  },
+  "cp-at-work-016": {
+   "hash": "8d4cf200bcd6",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    251639,
+    12580
+   ]
+  },
+  "cp-at-work-017": {
+   "hash": "9f6713eaedb0",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    264219,
+    12162
+   ]
+  },
+  "cp-at-work-018": {
+   "hash": "98ae52ff7f08",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    276381,
+    12467
+   ]
+  },
+  "cp-at-work-019": {
+   "hash": "e336911c5723",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    288848,
+    12152
+   ]
+  },
+  "cp-at-work-020": {
+   "hash": "60f436a0e4fb",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    301000,
+    14879
+   ]
+  },
+  "cp-at-work-d01-l1": {
+   "hash": "a0fdac8ebf3d",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    315879,
+    11016
+   ]
+  },
+  "cp-at-work-d01-l2": {
+   "hash": "a4b37122b54c",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    326895,
+    9542
+   ]
+  },
+  "cp-at-work-d01-l3": {
+   "hash": "7b6ff1feb775",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    336437,
+    13776
+   ]
+  },
+  "cp-at-work-d01-l4": {
+   "hash": "2129c105b574",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    350213,
+    12361
+   ]
+  },
+  "cp-at-work-d01-l5": {
+   "hash": "f4d2c6f46835",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    362574,
+    13090
+   ]
+  },
+  "cp-at-work-d01-l6": {
+   "hash": "ccef8c99ba22",
+   "pack": "patch-005-cp-at-work-5b3ac1c5.bin",
+   "range": [
+    375664,
+    13775
+   ]
+  },
+  "cp-cafe-restaurant-001-s0": {
+   "hash": "4375dbccd3e2",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    0,
+    12090
+   ]
+  },
+  "cp-cafe-restaurant-001-s1": {
+   "hash": "128020ccb281",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    12090,
+    12124
+   ]
+  },
+  "cp-cafe-restaurant-001-s2": {
+   "hash": "67dd7f5ace38",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    24214,
+    11791
+   ]
+  },
+  "cp-cafe-restaurant-001-s3": {
+   "hash": "6d041e286a08",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    36005,
+    12239
+   ]
+  },
+  "cp-cafe-restaurant-002": {
+   "hash": "be6d2035ae85",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    48244,
+    12172
+   ]
+  },
+  "cp-cafe-restaurant-003-s0": {
+   "hash": "2968594f60f4",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    60416,
+    11462
+   ]
+  },
+  "cp-cafe-restaurant-003-s1": {
+   "hash": "059a092d5f30",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    71878,
+    12587
+   ]
+  },
+  "cp-cafe-restaurant-003-s2": {
+   "hash": "b30eced8e898",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    84465,
+    11903
+   ]
+  },
+  "cp-cafe-restaurant-003-s3": {
+   "hash": "4b824ef368cf",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    96368,
+    11464
+   ]
+  },
+  "cp-cafe-restaurant-003-s4": {
+   "hash": "34c5fef9189c",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    107832,
+    11909
+   ]
+  },
+  "cp-cafe-restaurant-004": {
+   "hash": "95fe71781172",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    119741,
+    11775
+   ]
+  },
+  "cp-cafe-restaurant-005": {
+   "hash": "e4454235f796",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    131516,
+    10136
+   ]
+  },
+  "cp-cafe-restaurant-006": {
+   "hash": "9c0875bf9d31",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    152076,
+    10848
+   ]
+  },
+  "cp-cafe-restaurant-006-r": {
+   "hash": "60d19163f911",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    141652,
+    10424
+   ]
+  },
+  "cp-cafe-restaurant-007": {
+   "hash": "d47892fd8661",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    162924,
+    10325
+   ]
+  },
+  "cp-cafe-restaurant-008": {
+   "hash": "0367aa57bf90",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    173249,
+    9926
+   ]
+  },
+  "cp-cafe-restaurant-009": {
+   "hash": "6b29c70d8399",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    183175,
+    10688
+   ]
+  },
+  "cp-cafe-restaurant-010": {
+   "hash": "581d9e9f79ea",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    193863,
+    11897
+   ]
+  },
+  "cp-cafe-restaurant-011-s0": {
+   "hash": "1aa0c210dce1",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    205760,
+    11974
+   ]
+  },
+  "cp-cafe-restaurant-011-s1": {
+   "hash": "b0482058da2b",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    217734,
+    11384
+   ]
+  },
+  "cp-cafe-restaurant-011-s2": {
+   "hash": "a6a0f60a22d7",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    229118,
+    11398
+   ]
+  },
+  "cp-cafe-restaurant-011-s3": {
+   "hash": "4205fe708c9e",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    240516,
+    11478
+   ]
+  },
+  "cp-cafe-restaurant-012": {
+   "hash": "ee084842443e",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    263963,
+    11092
+   ]
+  },
+  "cp-cafe-restaurant-012-r": {
+   "hash": "95e026ebc964",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    251994,
+    11969
+   ]
+  },
+  "cp-cafe-restaurant-013": {
+   "hash": "74d1858588c3",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    275055,
+    10899
+   ]
+  },
+  "cp-cafe-restaurant-014": {
+   "hash": "ef8dfee24a21",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    285954,
+    13948
+   ]
+  },
+  "cp-cafe-restaurant-015": {
+   "hash": "ae20b5c82c88",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    299902,
+    10417
+   ]
+  },
+  "cp-cafe-restaurant-016": {
+   "hash": "e3f3bb5c63da",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    310319,
+    10162
+   ]
+  },
+  "cp-cafe-restaurant-017": {
+   "hash": "dab1aea50bb5",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    320481,
+    10936
+   ]
+  },
+  "cp-cafe-restaurant-018": {
+   "hash": "c3d899c6113a",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    331417,
+    10915
+   ]
+  },
+  "cp-cafe-restaurant-019": {
+   "hash": "816133ec5b03",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    342332,
+    10870
+   ]
+  },
+  "cp-cafe-restaurant-020": {
+   "hash": "7d249b637e41",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    353202,
+    11942
+   ]
+  },
+  "cp-cafe-restaurant-d01-l1": {
+   "hash": "595e88f59b04",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    365144,
+    11345
+   ]
+  },
+  "cp-cafe-restaurant-d01-l2": {
+   "hash": "d9259795a714",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    376489,
+    15713
+   ]
+  },
+  "cp-cafe-restaurant-d01-l3": {
+   "hash": "725aa07db410",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    392202,
+    11508
+   ]
+  },
+  "cp-cafe-restaurant-d01-l4": {
+   "hash": "60d19163f911",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    403710,
+    10424
+   ]
+  },
+  "cp-cafe-restaurant-d01-l5": {
+   "hash": "8a8097b9e35e",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    414134,
+    11099
+   ]
+  },
+  "cp-cafe-restaurant-d01-l6": {
+   "hash": "e3a8020f52f4",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    425233,
+    11218
+   ]
+  },
+  "cp-cafe-restaurant-d02-l1": {
+   "hash": "ee084842443e",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    436451,
+    11092
+   ]
+  },
+  "cp-cafe-restaurant-d02-l2": {
+   "hash": "ad33ff8ff242",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    447543,
+    12699
+   ]
+  },
+  "cp-cafe-restaurant-d02-l3": {
+   "hash": "e8e538930f58",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    460242,
+    13311
+   ]
+  },
+  "cp-cafe-restaurant-d02-l4": {
+   "hash": "5e157a70c857",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    473553,
+    13391
+   ]
+  },
+  "cp-cafe-restaurant-d02-l5": {
+   "hash": "4afdd3744b88",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    486944,
+    9323
+   ]
+  },
+  "cp-cafe-restaurant-d02-l6": {
+   "hash": "40410e6f70ff",
+   "pack": "patch-005-cp-cafe-restaurant-a90a6513.bin",
+   "range": [
+    496267,
+    13587
+   ]
+  },
+  "cp-clarifying-001": {
+   "hash": "c1fa784061c7",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    0,
+    10959
+   ]
+  },
+  "cp-clarifying-002": {
+   "hash": "2d196fd8a004",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    10959,
+    12441
+   ]
+  },
+  "cp-clarifying-003": {
+   "hash": "4990d9768bfc",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    23400,
+    12931
+   ]
+  },
+  "cp-clarifying-004": {
+   "hash": "9a9cbf34562d",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    36331,
+    10053
+   ]
+  },
+  "cp-clarifying-005": {
+   "hash": "97249a75bb63",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    46384,
+    10474
+   ]
+  },
+  "cp-clarifying-006-s0": {
+   "hash": "9cdea8814d89",
+   "pack": "patch-002-v-school-e2c4869a.bin",
+   "range": [
+    2314341,
+    11255
+   ]
+  },
+  "cp-clarifying-006-s1": {
+   "hash": "573d1882f526",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    56858,
+    11385
+   ]
+  },
+  "cp-clarifying-006-s2": {
+   "hash": "e552d01ea280",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    68243,
+    9907
+   ]
+  },
+  "cp-clarifying-006-s3": {
+   "hash": "727072287b20",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    78150,
+    10899
+   ]
+  },
+  "cp-clarifying-007": {
+   "hash": "f6814b03b766",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    89049,
+    12067
+   ]
+  },
+  "cp-clarifying-008": {
+   "hash": "00b428b1cdb7",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    101116,
+    12142
+   ]
+  },
+  "cp-clarifying-009": {
+   "hash": "1deb7710ab9f",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    113258,
+    11736
+   ]
+  },
+  "cp-clarifying-010-s0": {
+   "hash": "09c9be9f6b54",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    124994,
+    9754
+   ]
+  },
+  "cp-clarifying-010-s1": {
+   "hash": "6571caaf0e06",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    134748,
+    10091
+   ]
+  },
+  "cp-clarifying-010-s2": {
+   "hash": "f499f8a73df8",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    144839,
+    10133
+   ]
+  },
+  "cp-clarifying-010-s3": {
+   "hash": "c0d1a9d38f70",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    154972,
+    11139
+   ]
+  },
+  "cp-clarifying-011": {
+   "hash": "dc1ec478ceaf",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    177244,
+    13732
+   ]
+  },
+  "cp-clarifying-011-r": {
+   "hash": "16f9a61ecd7f",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    166111,
+    11133
+   ]
+  },
+  "cp-clarifying-012": {
+   "hash": "8b795a6da427",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    190976,
+    10461
+   ]
+  },
+  "cp-clarifying-013": {
+   "hash": "de6e7884c686",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    201437,
+    12099
+   ]
+  },
+  "cp-clarifying-014": {
+   "hash": "cc6e3f5bafa8",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    213536,
+    11832
+   ]
+  },
+  "cp-clarifying-015": {
+   "hash": "210dda7509cc",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    225368,
+    10117
+   ]
+  },
+  "cp-clarifying-016": {
+   "hash": "fb642e062509",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    235485,
+    10906
+   ]
+  },
+  "cp-clarifying-017": {
+   "hash": "4f7cb2d67577",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    246391,
+    11559
+   ]
+  },
+  "cp-clarifying-018": {
+   "hash": "4dd176d14465",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    257950,
+    13026
+   ]
+  },
+  "cp-clarifying-019": {
+   "hash": "37fb6b47342c",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    270976,
+    12059
+   ]
+  },
+  "cp-clarifying-020": {
+   "hash": "a8cda691a7ce",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    283035,
+    14233
+   ]
+  },
+  "cp-clarifying-d01-l1": {
+   "hash": "6af607b92c7e",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    297268,
+    15210
+   ]
+  },
+  "cp-clarifying-d01-l2": {
+   "hash": "116e42cb4278",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    312478,
+    16129
+   ]
+  },
+  "cp-clarifying-d01-l3": {
+   "hash": "8483a21e013e",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    328607,
+    13227
+   ]
+  },
+  "cp-clarifying-d01-l4": {
+   "hash": "1555f9f5fcc7",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    341834,
+    12253
+   ]
+  },
+  "cp-clarifying-d01-l5": {
+   "hash": "80cc496eda15",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    354087,
+    15442
+   ]
+  },
+  "cp-clarifying-d01-l6": {
+   "hash": "8ffc624c1d5f",
+   "pack": "patch-005-cp-clarifying-e13fc212.bin",
+   "range": [
+    369529,
+    11618
+   ]
+  },
+  "cp-directions-001-s0": {
+   "hash": "254f59d54a4b",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    0,
+    12444
+   ]
+  },
+  "cp-directions-001-s1": {
+   "hash": "c08592988372",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    12444,
+    13679
+   ]
+  },
+  "cp-directions-001-s2": {
+   "hash": "4979c0290cd2",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    26123,
+    13210
+   ]
+  },
+  "cp-directions-001-s3": {
+   "hash": "a4846dabde30",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    39333,
+    12286
+   ]
+  },
+  "cp-directions-001-s4": {
+   "hash": "068244fda63b",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    51619,
+    14172
+   ]
+  },
+  "cp-directions-002": {
+   "hash": "fe9bcd55ef72",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    78677,
+    9167
+   ]
+  },
+  "cp-directions-002-r": {
+   "hash": "d56f70fac479",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    65791,
+    12886
+   ]
+  },
+  "cp-directions-003": {
+   "hash": "30511ed14df9",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    87844,
+    9989
+   ]
+  },
+  "cp-directions-004-s0": {
+   "hash": "6a0b0f42dd58",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    97833,
+    9506
+   ]
+  },
+  "cp-directions-004-s1": {
+   "hash": "7b9e4dc545dd",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    107339,
+    9414
+   ]
+  },
+  "cp-directions-004-s2": {
+   "hash": "3b8af3a18d7b",
+   "pack": "patch-004-v-position-400cd34b.bin",
+   "range": [
+    786474,
+    11163
+   ]
+  },
+  "cp-directions-004-s3": {
+   "hash": "fdec8a9bd8de",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    116753,
+    11131
+   ]
+  },
+  "cp-directions-005": {
+   "hash": "2f6556387909",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    127884,
+    10617
+   ]
+  },
+  "cp-directions-006": {
+   "hash": "0e9791822fd8",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    138501,
+    12029
+   ]
+  },
+  "cp-directions-007": {
+   "hash": "9163e68d9e2c",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    150530,
+    10167
+   ]
+  },
+  "cp-directions-008": {
+   "hash": "531caf8dd366",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    160697,
+    11852
+   ]
+  },
+  "cp-directions-009": {
+   "hash": "df172fa9b138",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    172549,
+    11961
+   ]
+  },
+  "cp-directions-010": {
+   "hash": "ae5d6773fd44",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    184510,
+    10190
+   ]
+  },
+  "cp-directions-011": {
+   "hash": "d0c510504162",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    194700,
+    10950
+   ]
+  },
+  "cp-directions-012": {
+   "hash": "dda60e47476d",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    205650,
+    10591
+   ]
+  },
+  "cp-directions-013": {
+   "hash": "f12684df27e4",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    216241,
+    12720
+   ]
+  },
+  "cp-directions-014": {
+   "hash": "750ada9c8cff",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    228961,
+    12003
+   ]
+  },
+  "cp-directions-015": {
+   "hash": "41b69c01df46",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    240964,
+    12435
+   ]
+  },
+  "cp-directions-016": {
+   "hash": "1cbaff0145fe",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    253399,
+    11044
+   ]
+  },
+  "cp-directions-017": {
+   "hash": "50a32cb009c7",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    264443,
+    12222
+   ]
+  },
+  "cp-directions-018": {
+   "hash": "49b326883588",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    276665,
+    11201
+   ]
+  },
+  "cp-directions-019": {
+   "hash": "96b2884daa86",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    287866,
+    14045
+   ]
+  },
+  "cp-directions-020": {
+   "hash": "d53e11d1a284",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    301911,
+    12454
+   ]
+  },
+  "cp-directions-d01-l1": {
+   "hash": "c08592988372",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    314365,
+    13679
+   ]
+  },
+  "cp-directions-d01-l2": {
+   "hash": "f61c9368a95f",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    328044,
+    13834
+   ]
+  },
+  "cp-directions-d01-l3": {
+   "hash": "fe9bcd55ef72",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    341878,
+    9167
+   ]
+  },
+  "cp-directions-d01-l4": {
+   "hash": "50a32cb009c7",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    351045,
+    12222
+   ]
+  },
+  "cp-directions-d01-l5": {
+   "hash": "296cb6ad0f8a",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    363267,
+    9770
+   ]
+  },
+  "cp-directions-d01-l6": {
+   "hash": "f7b09c7b3856",
+   "pack": "patch-005-cp-directions-f82138e6.bin",
+   "range": [
+    373037,
+    12908
+   ]
+  },
+  "cp-greetings-001": {
+   "hash": "d01fc39f5ddc",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    11190,
+    10057
+   ]
+  },
+  "cp-greetings-001-r": {
+   "hash": "3d0ee442cf8e",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    0,
+    11190
+   ]
+  },
+  "cp-greetings-002": {
+   "hash": "987989acc99a",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    31612,
+    9737
+   ]
+  },
+  "cp-greetings-002-r": {
+   "hash": "71e9adf8f742",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    21247,
+    10365
+   ]
+  },
+  "cp-greetings-003": {
+   "hash": "4056ce191c04",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    51188,
+    12764
+   ]
+  },
+  "cp-greetings-003-r": {
+   "hash": "a1cbcd57684b",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    41349,
+    9839
+   ]
+  },
+  "cp-greetings-004": {
+   "hash": "3ef7f1c07812",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    73142,
+    10260
+   ]
+  },
+  "cp-greetings-004-r": {
+   "hash": "d1917694652b",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    63952,
+    9190
+   ]
+  },
+  "cp-greetings-005-s0": {
+   "hash": "a8c439590531",
+   "pack": "patch-002-v-time-029e3289.bin",
+   "range": [
+    2394923,
+    9301
+   ]
+  },
+  "cp-greetings-005-s1": {
+   "hash": "f8aed9a1a532",
+   "pack": "patch-002-v-time-029e3289.bin",
+   "range": [
+    114539,
+    9976
+   ]
+  },
+  "cp-greetings-005-s2": {
+   "hash": "2f28c5f8f043",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    83402,
+    10141
+   ]
+  },
+  "cp-greetings-005-s3": {
+   "hash": "79ea3c7bd8bb",
+   "pack": "patch-002-v-time-029e3289.bin",
+   "range": [
+    3014286,
+    9845
+   ]
+  },
+  "cp-greetings-005-s4": {
+   "hash": "075113b44083",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    93543,
+    9613
+   ]
+  },
+  "cp-greetings-006": {
+   "hash": "633fec292c6b",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    112346,
+    9964
+   ]
+  },
+  "cp-greetings-006-r": {
+   "hash": "d1917694652b",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    103156,
+    9190
+   ]
+  },
+  "cp-greetings-007-s0": {
+   "hash": "4f4b783a0431",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    122310,
+    9924
+   ]
+  },
+  "cp-greetings-007-s1": {
+   "hash": "a3f5b0946d95",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    132234,
+    10591
+   ]
+  },
+  "cp-greetings-007-s2": {
+   "hash": "209584ccfa0e",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    142825,
+    10214
+   ]
+  },
+  "cp-greetings-007-s3": {
+   "hash": "27fea47b2c97",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    153039,
+    10088
+   ]
+  },
+  "cp-greetings-008": {
+   "hash": "0e5897813fcd",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    163127,
+    10863
+   ]
+  },
+  "cp-greetings-009": {
+   "hash": "8d82518f9051",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    184523,
+    9753
+   ]
+  },
+  "cp-greetings-009-r": {
+   "hash": "e9906ea640fb",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    173990,
+    10533
+   ]
+  },
+  "cp-greetings-010": {
+   "hash": "7ce962d5c6e7",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    204946,
+    9960
+   ]
+  },
+  "cp-greetings-010-r": {
+   "hash": "361a9a7b99e3",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    194276,
+    10670
+   ]
+  },
+  "cp-greetings-011": {
+   "hash": "a1fa672dcc33",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    214906,
+    10422
+   ]
+  },
+  "cp-greetings-012": {
+   "hash": "22c1f3dcdb49",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    225328,
+    11526
+   ]
+  },
+  "cp-greetings-013": {
+   "hash": "b3e6020d13ee",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    236854,
+    9606
+   ]
+  },
+  "cp-greetings-014-s0": {
+   "hash": "012ec7994ad6",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    246460,
+    12150
+   ]
+  },
+  "cp-greetings-014-s1": {
+   "hash": "bf6e98dac9f3",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    258610,
+    12031
+   ]
+  },
+  "cp-greetings-014-s2": {
+   "hash": "b7818a67865c",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    270641,
+    12058
+   ]
+  },
+  "cp-greetings-014-s3": {
+   "hash": "a4e6cfdb812f",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    282699,
+    11592
+   ]
+  },
+  "cp-greetings-014-s4": {
+   "hash": "65e4cc063ec3",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    294291,
+    12510
+   ]
+  },
+  "cp-greetings-015": {
+   "hash": "738e2a33762c",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    318502,
+    10637
+   ]
+  },
+  "cp-greetings-015-r": {
+   "hash": "5900db4762a1",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    306801,
+    11701
+   ]
+  },
+  "cp-greetings-016": {
+   "hash": "96d5359822c0",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    329139,
+    11112
+   ]
+  },
+  "cp-greetings-017": {
+   "hash": "5fdc50573ca7",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    340251,
+    10927
+   ]
+  },
+  "cp-greetings-018": {
+   "hash": "ea4c9708d459",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    351178,
+    10873
+   ]
+  },
+  "cp-greetings-019": {
+   "hash": "191b782204f6",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    362051,
+    12236
+   ]
+  },
+  "cp-greetings-020": {
+   "hash": "6c0bd77d5d2e",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    374287,
+    13163
+   ]
+  },
+  "cp-greetings-d01-l1": {
+   "hash": "fac4e7fa801c",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    387450,
+    11696
+   ]
+  },
+  "cp-greetings-d01-l2": {
+   "hash": "fa6b218e0451",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    399146,
+    12800
+   ]
+  },
+  "cp-greetings-d01-l3": {
+   "hash": "43268d8480a1",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    411946,
+    13126
+   ]
+  },
+  "cp-greetings-d01-l4": {
+   "hash": "6fd2382f1263",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    425072,
+    18893
+   ]
+  },
+  "cp-greetings-d01-l5": {
+   "hash": "185111906d22",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    443965,
+    10287
+   ]
+  },
+  "cp-greetings-d01-l6": {
+   "hash": "633fec292c6b",
+   "pack": "patch-005-cp-greetings-f9eb412f.bin",
+   "range": [
+    454252,
+    9964
+   ]
+  },
+  "cp-introductions-001-s0": {
+   "hash": "a05edfb7845a",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    0,
+    10202
+   ]
+  },
+  "cp-introductions-001-s1": {
+   "hash": "2b43b748cb52",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    10202,
+    10181
+   ]
+  },
+  "cp-introductions-001-s2": {
+   "hash": "2275598254ce",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    20383,
+    10340
+   ]
+  },
+  "cp-introductions-001-s3": {
+   "hash": "02cc78104a66",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    30723,
+    10120
+   ]
+  },
+  "cp-introductions-002": {
+   "hash": "c972af1916c8",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    51820,
+    10532
+   ]
+  },
+  "cp-introductions-002-r": {
+   "hash": "2dec15fa0510",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    40843,
+    10977
+   ]
+  },
+  "cp-introductions-003": {
+   "hash": "3d9d6e88b081",
+   "pack": "patch-002-v-family-b54de70f.bin",
+   "range": [
+    1868158,
+    9642
+   ]
+  },
+  "cp-introductions-004": {
+   "hash": "f173fac9b9f5",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    62352,
+    10553
+   ]
+  },
+  "cp-introductions-005": {
+   "hash": "54188eb2cf0b",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    72905,
+    9687
+   ]
+  },
+  "cp-introductions-006-s0": {
+   "hash": "4c58cd791ab1",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    82592,
+    10202
+   ]
+  },
+  "cp-introductions-006-s1": {
+   "hash": "05d443f1b592",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    92794,
+    9917
+   ]
+  },
+  "cp-introductions-006-s2": {
+   "hash": "6825ec5d5641",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    102711,
+    9322
+   ]
+  },
+  "cp-introductions-006-s3": {
+   "hash": "6aeea7eb2539",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    112033,
+    11237
+   ]
+  },
+  "cp-introductions-006-s4": {
+   "hash": "0910b1c781a5",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    123270,
+    10119
+   ]
+  },
+  "cp-introductions-007": {
+   "hash": "68181c33e38c",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    144188,
+    9335
+   ]
+  },
+  "cp-introductions-007-r": {
+   "hash": "edb61f46c43e",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    133389,
+    10799
+   ]
+  },
+  "cp-introductions-008-s0": {
+   "hash": "dac6cd727416",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    153523,
+    9962
+   ]
+  },
+  "cp-introductions-008-s1": {
+   "hash": "85ce3cad443d",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    163485,
+    10550
+   ]
+  },
+  "cp-introductions-008-s2": {
+   "hash": "c0a44bcab78d",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    174035,
+    10512
+   ]
+  },
+  "cp-introductions-008-s3": {
+   "hash": "64d2222d4709",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    184547,
+    11521
+   ]
+  },
+  "cp-introductions-009": {
+   "hash": "f75b22c918e8",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    196068,
+    12152
+   ]
+  },
+  "cp-introductions-010-s0": {
+   "hash": "dae3c1750115",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    208220,
+    10148
+   ]
+  },
+  "cp-introductions-010-s1": {
+   "hash": "e6f8224b4058",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    218368,
+    10314
+   ]
+  },
+  "cp-introductions-010-s2": {
+   "hash": "c379b88113df",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    228682,
+    10111
+   ]
+  },
+  "cp-introductions-010-s3": {
+   "hash": "43ad13d70eb9",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    238793,
+    10074
+   ]
+  },
+  "cp-introductions-011-s0": {
+   "hash": "f70a01adc6c9",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    248867,
+    10872
+   ]
+  },
+  "cp-introductions-011-s1": {
+   "hash": "5e13706592fd",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    259739,
+    10951
+   ]
+  },
+  "cp-introductions-011-s2": {
+   "hash": "8d6a23c7d98c",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    270690,
+    11208
+   ]
+  },
+  "cp-introductions-011-s3": {
+   "hash": "111bd1b73dda",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    281898,
+    11059
+   ]
+  },
+  "cp-introductions-011-s4": {
+   "hash": "9eb1a2eed1cc",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    292957,
+    11136
+   ]
+  },
+  "cp-introductions-012": {
+   "hash": "8c8a7b8a4bb2",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    304093,
+    11533
+   ]
+  },
+  "cp-introductions-013": {
+   "hash": "d814e69e0262",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    315626,
+    11826
+   ]
+  },
+  "cp-introductions-014-s0": {
+   "hash": "7016f5d90f3f",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    327452,
+    11237
+   ]
+  },
+  "cp-introductions-014-s1": {
+   "hash": "087cbeaa329e",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    338689,
+    13114
+   ]
+  },
+  "cp-introductions-014-s2": {
+   "hash": "eb77483284b7",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    351803,
+    13671
+   ]
+  },
+  "cp-introductions-014-s3": {
+   "hash": "6359a1edee7f",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    365474,
+    11652
+   ]
+  },
+  "cp-introductions-015": {
+   "hash": "badfe7f5b493",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    377126,
+    12510
+   ]
+  },
+  "cp-introductions-016": {
+   "hash": "b48d3fb3056e",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    400742,
+    10947
+   ]
+  },
+  "cp-introductions-016-r": {
+   "hash": "3f9f043d3b35",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    389636,
+    11106
+   ]
+  },
+  "cp-introductions-017": {
+   "hash": "fffb95643eb1",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    411689,
+    12684
+   ]
+  },
+  "cp-introductions-018": {
+   "hash": "ed76a22f0fc7",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    424373,
+    12477
+   ]
+  },
+  "cp-introductions-019": {
+   "hash": "859e6621bf01",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    436850,
+    13935
+   ]
+  },
+  "cp-introductions-020": {
+   "hash": "33d946fd75e5",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    450785,
+    13675
+   ]
+  },
+  "cp-introductions-d01-l1": {
+   "hash": "952845ec2bc0",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    464460,
+    13825
+   ]
+  },
+  "cp-introductions-d01-l2": {
+   "hash": "86fb62f36505",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    478285,
+    14038
+   ]
+  },
+  "cp-introductions-d01-l3": {
+   "hash": "e0faed3e3180",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    492323,
+    13470
+   ]
+  },
+  "cp-introductions-d01-l4": {
+   "hash": "d71eee3ba538",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    505793,
+    14657
+   ]
+  },
+  "cp-introductions-d01-l5": {
+   "hash": "ce1ce8dad137",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    520450,
+    14440
+   ]
+  },
+  "cp-introductions-d01-l6": {
+   "hash": "a9c34aa92295",
+   "pack": "patch-005-cp-introductions-4eae132d.bin",
+   "range": [
+    534890,
+    10739
+   ]
+  },
+  "cp-opinions-001": {
+   "hash": "6d1833e7a19e",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    0,
+    10693
+   ]
+  },
+  "cp-opinions-002": {
+   "hash": "8b6db0ec10bd",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    10693,
+    10240
+   ]
+  },
+  "cp-opinions-003": {
+   "hash": "e42b7d5e65f9",
+   "pack": "patch-002-v-thinking-6daaa13b.bin",
+   "range": [
+    18865,
+    9530
+   ]
+  },
+  "cp-opinions-004-s0": {
+   "hash": "9e5409f977a7",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    20933,
+    12635
+   ]
+  },
+  "cp-opinions-004-s1": {
+   "hash": "365b4dd52c56",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    33568,
+    12382
+   ]
+  },
+  "cp-opinions-004-s2": {
+   "hash": "0ce6ff49a3e8",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    45950,
+    11492
+   ]
+  },
+  "cp-opinions-004-s3": {
+   "hash": "146747e6e6f2",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    57442,
+    11151
+   ]
+  },
+  "cp-opinions-005": {
+   "hash": "6b601f3ef07b",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    68593,
+    14119
+   ]
+  },
+  "cp-opinions-006": {
+   "hash": "85e5b81850bd",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    82712,
+    10992
+   ]
+  },
+  "cp-opinions-007-s0": {
+   "hash": "62bb29d642c9",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    93704,
+    10574
+   ]
+  },
+  "cp-opinions-007-s1": {
+   "hash": "5de91499a614",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    104278,
+    11044
+   ]
+  },
+  "cp-opinions-007-s2": {
+   "hash": "6399af8ec958",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    115322,
+    11769
+   ]
+  },
+  "cp-opinions-007-s3": {
+   "hash": "9d5ad93a5e19",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    127091,
+    10685
+   ]
+  },
+  "cp-opinions-008": {
+   "hash": "31b405b31cce",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    137776,
+    9705
+   ]
+  },
+  "cp-opinions-009": {
+   "hash": "e287a148d023",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    147481,
+    11866
+   ]
+  },
+  "cp-opinions-010": {
+   "hash": "51fe5cc8db08",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    159347,
+    12415
+   ]
+  },
+  "cp-opinions-011": {
+   "hash": "949a39c45694",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    171762,
+    9622
+   ]
+  },
+  "cp-opinions-012": {
+   "hash": "38c732544b43",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    181384,
+    10791
+   ]
+  },
+  "cp-opinions-013": {
+   "hash": "5fbda06f733f",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    192175,
+    12892
+   ]
+  },
+  "cp-opinions-014": {
+   "hash": "d59ea3455871",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    205067,
+    12003
+   ]
+  },
+  "cp-opinions-015": {
+   "hash": "655dba2d473e",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    217070,
+    13791
+   ]
+  },
+  "cp-opinions-016": {
+   "hash": "b8b6ba49ea80",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    230861,
+    12092
+   ]
+  },
+  "cp-opinions-017": {
+   "hash": "d1c03fe5098f",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    242953,
+    11343
+   ]
+  },
+  "cp-opinions-018": {
+   "hash": "4e7f3b6e444c",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    254296,
+    10403
+   ]
+  },
+  "cp-opinions-019": {
+   "hash": "d2ec53391780",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    264699,
+    14495
+   ]
+  },
+  "cp-opinions-020": {
+   "hash": "144a1b5b7b0b",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    279194,
+    16625
+   ]
+  },
+  "cp-opinions-d01-l1": {
+   "hash": "dc1b1feb0dcd",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    295819,
+    10576
+   ]
+  },
+  "cp-opinions-d01-l2": {
+   "hash": "b4345dbe2a46",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    306395,
+    14078
+   ]
+  },
+  "cp-opinions-d01-l3": {
+   "hash": "579f6b630c0d",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    320473,
+    12518
+   ]
+  },
+  "cp-opinions-d01-l4": {
+   "hash": "c98a828ed548",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    332991,
+    16543
+   ]
+  },
+  "cp-opinions-d01-l5": {
+   "hash": "2c26fcbc5bed",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    349534,
+    13674
+   ]
+  },
+  "cp-opinions-d01-l6": {
+   "hash": "95a72dca6915",
+   "pack": "patch-005-cp-opinions-3bdb82b1.bin",
+   "range": [
+    363208,
+    13585
+   ]
+  },
+  "cp-phone-video-001": {
+   "hash": "e3c7a278b104",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    0,
+    10614
+   ]
+  },
+  "cp-phone-video-002": {
+   "hash": "9437cb93cf99",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    21634,
+    9632
+   ]
+  },
+  "cp-phone-video-002-r": {
+   "hash": "1cbad485a628",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    10614,
+    11020
+   ]
+  },
+  "cp-phone-video-003": {
+   "hash": "4656717f3478",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    31266,
+    9932
+   ]
+  },
+  "cp-phone-video-004": {
+   "hash": "5b927ea54a5e",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    41198,
+    10561
+   ]
+  },
+  "cp-phone-video-005": {
+   "hash": "ea79e18d2c9c",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    51759,
+    10746
+   ]
+  },
+  "cp-phone-video-006-s0": {
+   "hash": "3e85feefad23",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    62505,
+    11783
+   ]
+  },
+  "cp-phone-video-006-s1": {
+   "hash": "06fea14e83a7",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    74288,
+    11576
+   ]
+  },
+  "cp-phone-video-006-s2": {
+   "hash": "82394ac0ccb1",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    85864,
+    10623
+   ]
+  },
+  "cp-phone-video-006-s3": {
+   "hash": "aa25f285d97f",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    96487,
+    12427
+   ]
+  },
+  "cp-phone-video-007": {
+   "hash": "3485eabbfa5e",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    108914,
+    10296
+   ]
+  },
+  "cp-phone-video-008": {
+   "hash": "ce9df28ce521",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    119210,
+    9735
+   ]
+  },
+  "cp-phone-video-009-s0": {
+   "hash": "421eb6f31764",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    128945,
+    10809
+   ]
+  },
+  "cp-phone-video-009-s1": {
+   "hash": "4680b7685d96",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    139754,
+    10810
+   ]
+  },
+  "cp-phone-video-009-s2": {
+   "hash": "4bdaab9edd44",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    150564,
+    10926
+   ]
+  },
+  "cp-phone-video-010": {
+   "hash": "82db84769644",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    161490,
+    10977
+   ]
+  },
+  "cp-phone-video-011": {
+   "hash": "6a2b3901dedd",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    172467,
+    10841
+   ]
+  },
+  "cp-phone-video-012": {
+   "hash": "64076a1db413",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    183308,
+    10121
+   ]
+  },
+  "cp-phone-video-013": {
+   "hash": "0be8c3d346aa",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    193429,
+    10724
+   ]
+  },
+  "cp-phone-video-014": {
+   "hash": "fb25f5eca252",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    204153,
+    12676
+   ]
+  },
+  "cp-phone-video-015": {
+   "hash": "3a6544f98447",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    216829,
+    11574
+   ]
+  },
+  "cp-phone-video-016": {
+   "hash": "1a53a87e9c7a",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    228403,
+    11003
+   ]
+  },
+  "cp-phone-video-017": {
+   "hash": "8d65af2e1b13",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    239406,
+    11342
+   ]
+  },
+  "cp-phone-video-018": {
+   "hash": "e1085d64f779",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    250748,
+    13406
+   ]
+  },
+  "cp-phone-video-019": {
+   "hash": "56f3bf13c871",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    264154,
+    10545
+   ]
+  },
+  "cp-phone-video-020": {
+   "hash": "7e2790e902d1",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    274699,
+    12440
+   ]
+  },
+  "cp-phone-video-d01-l1": {
+   "hash": "d83ec90b60e1",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    287139,
+    10647
+   ]
+  },
+  "cp-phone-video-d01-l2": {
+   "hash": "536d4cc64ab7",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    297786,
+    11291
+   ]
+  },
+  "cp-phone-video-d01-l3": {
+   "hash": "484a8db00407",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    309077,
+    13951
+   ]
+  },
+  "cp-phone-video-d01-l4": {
+   "hash": "de4b4cc0e74e",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    323028,
+    12193
+   ]
+  },
+  "cp-phone-video-d01-l5": {
+   "hash": "3a7b20523a9c",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    335221,
+    10738
+   ]
+  },
+  "cp-phone-video-d01-l6": {
+   "hash": "1bf3a06d8790",
+   "pack": "patch-005-cp-phone-video-c40c5c3a.bin",
+   "range": [
+    345959,
+    12842
+   ]
+  },
+  "cp-plans-001-s0": {
+   "hash": "e2608bc08db0",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    0,
+    12429
+   ]
+  },
+  "cp-plans-001-s1": {
+   "hash": "65b9ae0ab2dc",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    12429,
+    12633
+   ]
+  },
+  "cp-plans-001-s2": {
+   "hash": "ad6ef8dc1442",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    25062,
+    12664
+   ]
+  },
+  "cp-plans-001-s3": {
+   "hash": "6f4d939700db",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    37726,
+    12839
+   ]
+  },
+  "cp-plans-002": {
+   "hash": "446818bbd897",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    60906,
+    10485
+   ]
+  },
+  "cp-plans-002-r": {
+   "hash": "687291156a8d",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    50565,
+    10341
+   ]
+  },
+  "cp-plans-003": {
+   "hash": "d1ff4b793b7a",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    71391,
+    9324
+   ]
+  },
+  "cp-plans-004": {
+   "hash": "e1d88b3e930e",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    80715,
+    9845
+   ]
+  },
+  "cp-plans-005": {
+   "hash": "7d61e0db5f7b",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    90560,
+    9182
+   ]
+  },
+  "cp-plans-006": {
+   "hash": "d1bdae75b3f4",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    99742,
+    10476
+   ]
+  },
+  "cp-plans-007": {
+   "hash": "886abadf78f7",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    110218,
+    10119
+   ]
+  },
+  "cp-plans-008-s0": {
+   "hash": "a15d5ded6e00",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    120337,
+    10479
+   ]
+  },
+  "cp-plans-008-s1": {
+   "hash": "4c91f8f08e9e",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    130816,
+    10323
+   ]
+  },
+  "cp-plans-008-s2": {
+   "hash": "470916a6cf42",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    141139,
+    11234
+   ]
+  },
+  "cp-plans-008-s3": {
+   "hash": "8973dcc952cb",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    152373,
+    10365
+   ]
+  },
+  "cp-plans-009": {
+   "hash": "302b859c793e",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    162738,
+    11279
+   ]
+  },
+  "cp-plans-010": {
+   "hash": "71ad80f2c34e",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    174017,
+    10332
+   ]
+  },
+  "cp-plans-011": {
+   "hash": "b41267d3717a",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    184349,
+    11404
+   ]
+  },
+  "cp-plans-012": {
+   "hash": "ebb3da223e65",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    195753,
+    13484
+   ]
+  },
+  "cp-plans-013": {
+   "hash": "b18439b7e29c",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    209237,
+    11256
+   ]
+  },
+  "cp-plans-014": {
+   "hash": "1ebabe93cbfe",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    220493,
+    12150
+   ]
+  },
+  "cp-plans-015": {
+   "hash": "e62bacc0637f",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    232643,
+    11003
+   ]
+  },
+  "cp-plans-016": {
+   "hash": "bb5d3471786d",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    243646,
+    11371
+   ]
+  },
+  "cp-plans-017": {
+   "hash": "ea2e3af2f4e7",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    255017,
+    11831
+   ]
+  },
+  "cp-plans-018": {
+   "hash": "0c6d673fd36b",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    266848,
+    10286
+   ]
+  },
+  "cp-plans-019": {
+   "hash": "fc0c4e362376",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    277134,
+    11028
+   ]
+  },
+  "cp-plans-020": {
+   "hash": "98360ae39d52",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    288162,
+    11857
+   ]
+  },
+  "cp-plans-d01-l1": {
+   "hash": "d8e91a9fbf16",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    300019,
+    12411
+   ]
+  },
+  "cp-plans-d01-l2": {
+   "hash": "29c66e392b9f",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    312430,
+    10808
+   ]
+  },
+  "cp-plans-d01-l3": {
+   "hash": "6aa146542fd8",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    323238,
+    10883
+   ]
+  },
+  "cp-plans-d01-l4": {
+   "hash": "b9763770655e",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    334121,
+    11338
+   ]
+  },
+  "cp-plans-d01-l5": {
+   "hash": "343e461288cd",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    345459,
+    14318
+   ]
+  },
+  "cp-plans-d01-l6": {
+   "hash": "ce5563cf9191",
+   "pack": "patch-005-cp-plans-bf91809e.bin",
+   "range": [
+    359777,
+    10965
+   ]
+  },
+  "cp-reactions-001": {
+   "hash": "0a5e0782beda",
+   "pack": "patch-002-v-describing-c667ba65.bin",
+   "range": [
+    2956845,
+    10619
+   ]
+  },
+  "cp-reactions-002": {
+   "hash": "a3d88b6f3940",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    0,
+    8799
+   ]
+  },
+  "cp-reactions-003": {
+   "hash": "778a66d3d448",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    8799,
+    9118
+   ]
+  },
+  "cp-reactions-004": {
+   "hash": "85426dc78513",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    17917,
+    10355
+   ]
+  },
+  "cp-reactions-005": {
+   "hash": "b63ed4ec7053",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    28272,
+    10881
+   ]
+  },
+  "cp-reactions-006": {
+   "hash": "064145a53950",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    39153,
+    8562
+   ]
+  },
+  "cp-reactions-007": {
+   "hash": "88cccb2db1c4",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    47715,
+    10148
+   ]
+  },
+  "cp-reactions-008": {
+   "hash": "9498d8636786",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    57863,
+    9667
+   ]
+  },
+  "cp-reactions-009-s0": {
+   "hash": "470fbc524c17",
+   "pack": "patch-002-v-describing-c667ba65.bin",
+   "range": [
+    2057932,
+    9896
+   ]
+  },
+  "cp-reactions-009-s1": {
+   "hash": "7c59d84d70ce",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    67530,
+    9948
+   ]
+  },
+  "cp-reactions-009-s2": {
+   "hash": "07a724e84963",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    77478,
+    9910
+   ]
+  },
+  "cp-reactions-009-s3": {
+   "hash": "31bbbfbeb083",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    87388,
+    10001
+   ]
+  },
+  "cp-reactions-009-s4": {
+   "hash": "4fc6f3870135",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    97389,
+    10395
+   ]
+  },
+  "cp-reactions-010": {
+   "hash": "d591ad2f4baa",
+   "pack": "patch-002-v-thinking-6daaa13b.bin",
+   "range": [
+    2628671,
+    10666
+   ]
+  },
+  "cp-reactions-011": {
+   "hash": "b92865e25845",
+   "pack": "patch-004-v-manners-eb2c9887.bin",
+   "range": [
+    1805718,
+    10813
+   ]
+  },
+  "cp-reactions-011-r": {
+   "hash": "19eea7fadd0d",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    107784,
+    9351
+   ]
+  },
+  "cp-reactions-012": {
+   "hash": "27b3510999aa",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    117135,
+    11634
+   ]
+  },
+  "cp-reactions-013": {
+   "hash": "6490085388c3",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    128769,
+    9690
+   ]
+  },
+  "cp-reactions-014": {
+   "hash": "b093d6fef420",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    138459,
+    9723
+   ]
+  },
+  "cp-reactions-015": {
+   "hash": "fa56afbf424b",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    148182,
+    9953
+   ]
+  },
+  "cp-reactions-016": {
+   "hash": "374a3abcc7f0",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    158135,
+    9801
+   ]
+  },
+  "cp-reactions-017": {
+   "hash": "e5bff03513cd",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    167936,
+    10179
+   ]
+  },
+  "cp-reactions-018": {
+   "hash": "140a00e5aaf8",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    178115,
+    10801
+   ]
+  },
+  "cp-reactions-019": {
+   "hash": "adcc4520541d",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    188916,
+    11227
+   ]
+  },
+  "cp-reactions-020": {
+   "hash": "6dc06ff7a3b6",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    200143,
+    10972
+   ]
+  },
+  "cp-reactions-d01-l1": {
+   "hash": "56bc76de1e01",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    211115,
+    12374
+   ]
+  },
+  "cp-reactions-d01-l2": {
+   "hash": "405014c746b5",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    223489,
+    12879
+   ]
+  },
+  "cp-reactions-d01-l3": {
+   "hash": "ebba44ae0f66",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    236368,
+    11758
+   ]
+  },
+  "cp-reactions-d01-l4": {
+   "hash": "27b3510999aa",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    248126,
+    11634
+   ]
+  },
+  "cp-reactions-d01-l5": {
+   "hash": "3881d661506f",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    259760,
+    11896
+   ]
+  },
+  "cp-reactions-d01-l6": {
+   "hash": "5150817cb761",
+   "pack": "patch-005-cp-reactions-3e2ece96.bin",
+   "range": [
+    271656,
+    13223
+   ]
+  },
+  "cp-requests-offers-001": {
+   "hash": "95cf49bb955b",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    8074,
+    11457
+   ]
+  },
+  "cp-requests-offers-001-r": {
+   "hash": "1f09c3b53189",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    0,
+    8074
+   ]
+  },
+  "cp-requests-offers-002-s0": {
+   "hash": "5996d613f279",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    19531,
+    11912
+   ]
+  },
+  "cp-requests-offers-002-s1": {
+   "hash": "7805f4c9c5ae",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    31443,
+    11284
+   ]
+  },
+  "cp-requests-offers-002-s2": {
+   "hash": "be6d2035ae85",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    42727,
+    12172
+   ]
+  },
+  "cp-requests-offers-002-s3": {
+   "hash": "1584e4ac0717",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    54899,
+    11423
+   ]
+  },
+  "cp-requests-offers-003": {
+   "hash": "fc9a016271f1",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    66322,
+    10609
+   ]
+  },
+  "cp-requests-offers-004": {
+   "hash": "ac87535318d0",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    76931,
+    10691
+   ]
+  },
+  "cp-requests-offers-005": {
+   "hash": "beb65729297f",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    87622,
+    10735
+   ]
+  },
+  "cp-requests-offers-006": {
+   "hash": "99449023386a",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    109568,
+    9604
+   ]
+  },
+  "cp-requests-offers-006-r": {
+   "hash": "de8da52eae1f",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    98357,
+    11211
+   ]
+  },
+  "cp-requests-offers-007-s0": {
+   "hash": "2fb46e354b38",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    119172,
+    10718
+   ]
+  },
+  "cp-requests-offers-007-s1": {
+   "hash": "58ae1afd19c5",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    129890,
+    10903
+   ]
+  },
+  "cp-requests-offers-007-s2": {
+   "hash": "96edbbbd0e24",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    140793,
+    10889
+   ]
+  },
+  "cp-requests-offers-007-s3": {
+   "hash": "2785381d4381",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    151682,
+    10710
+   ]
+  },
+  "cp-requests-offers-008": {
+   "hash": "9290848d5c15",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    162392,
+    11633
+   ]
+  },
+  "cp-requests-offers-009": {
+   "hash": "870eccfede49",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    174025,
+    11450
+   ]
+  },
+  "cp-requests-offers-010": {
+   "hash": "601845f4cc0e",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    195016,
+    12805
+   ]
+  },
+  "cp-requests-offers-010-r": {
+   "hash": "ebe84a7deefa",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    185475,
+    9541
+   ]
+  },
+  "cp-requests-offers-011-s0": {
+   "hash": "ba0d5e4dd4c8",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    207821,
+    11268
+   ]
+  },
+  "cp-requests-offers-011-s1": {
+   "hash": "815dda7f15bc",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    219089,
+    11571
+   ]
+  },
+  "cp-requests-offers-011-s2": {
+   "hash": "c204091ccbcd",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    230660,
+    11174
+   ]
+  },
+  "cp-requests-offers-011-s3": {
+   "hash": "53d5e37c9b26",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    241834,
+    11042
+   ]
+  },
+  "cp-requests-offers-012": {
+   "hash": "dc5fcd1eea4e",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    252876,
+    10313
+   ]
+  },
+  "cp-requests-offers-013": {
+   "hash": "c56c89791baa",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    263189,
+    11343
+   ]
+  },
+  "cp-requests-offers-014": {
+   "hash": "02668fd1d6f1",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    274532,
+    10733
+   ]
+  },
+  "cp-requests-offers-015": {
+   "hash": "ca3ca14cc15e",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    285265,
+    11698
+   ]
+  },
+  "cp-requests-offers-016": {
+   "hash": "f12e0c635060",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    296963,
+    10369
+   ]
+  },
+  "cp-requests-offers-017": {
+   "hash": "b0afc03d8f83",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    307332,
+    11141
+   ]
+  },
+  "cp-requests-offers-018": {
+   "hash": "357c8eac6953",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    318473,
+    11977
+   ]
+  },
+  "cp-requests-offers-019": {
+   "hash": "dbb05bca2e72",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    330450,
+    14148
+   ]
+  },
+  "cp-requests-offers-020": {
+   "hash": "80620154accd",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    344598,
+    14431
+   ]
+  },
+  "cp-requests-offers-d01-l1": {
+   "hash": "e5120d22ce40",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    359029,
+    13897
+   ]
+  },
+  "cp-requests-offers-d01-l2": {
+   "hash": "78e83594ae5a",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    372926,
+    12638
+   ]
+  },
+  "cp-requests-offers-d01-l3": {
+   "hash": "e694b99bb4c0",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    385564,
+    11547
+   ]
+  },
+  "cp-requests-offers-d01-l4": {
+   "hash": "052bc48341e6",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    397111,
+    11403
+   ]
+  },
+  "cp-requests-offers-d01-l5": {
+   "hash": "ac87535318d0",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    408514,
+    10691
+   ]
+  },
+  "cp-requests-offers-d01-l6": {
+   "hash": "6a19b6c240ad",
+   "pack": "patch-005-cp-requests-offers-03d0d47e.bin",
+   "range": [
+    419205,
+    12316
+   ]
+  },
+  "cp-shopping-001": {
+   "hash": "acee7d020df5",
+   "pack": "patch-002-v-shopping-bc5e7f05.bin",
+   "range": [
+    494487,
+    10791
+   ]
+  },
+  "cp-shopping-002": {
+   "hash": "70d6b0a3adaf",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    0,
+    10992
+   ]
+  },
+  "cp-shopping-003-s0": {
+   "hash": "bfb93ba7c703",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    10992,
+    12716
+   ]
+  },
+  "cp-shopping-003-s1": {
+   "hash": "8fa8ada9e93e",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    23708,
+    12651
+   ]
+  },
+  "cp-shopping-003-s2": {
+   "hash": "53764645a94a",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    36359,
+    11485
+   ]
+  },
+  "cp-shopping-003-s3": {
+   "hash": "a349078923de",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    47844,
+    11092
+   ]
+  },
+  "cp-shopping-004": {
+   "hash": "b6d318c1bf3a",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    58936,
+    11273
+   ]
+  },
+  "cp-shopping-004-r": {
+   "hash": "251c7414755f",
+   "pack": "base-greetings-manners-da2c02a5.bin",
+   "range": [
+    1456001,
+    9919
+   ]
+  },
+  "cp-shopping-005": {
+   "hash": "acaf7173b207",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    70209,
+    9785
+   ]
+  },
+  "cp-shopping-006": {
+   "hash": "302e612ae537",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    79994,
+    10245
+   ]
+  },
+  "cp-shopping-007": {
+   "hash": "54fecf3aee1d",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    90239,
+    10691
+   ]
+  },
+  "cp-shopping-008-s0": {
+   "hash": "c1be4efc2b36",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    100930,
+    10594
+   ]
+  },
+  "cp-shopping-008-s1": {
+   "hash": "c611727df008",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    111524,
+    10652
+   ]
+  },
+  "cp-shopping-008-s2": {
+   "hash": "8fb06342edd6",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    122176,
+    10442
+   ]
+  },
+  "cp-shopping-008-s3": {
+   "hash": "43f2ddac28d2",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    132618,
+    11608
+   ]
+  },
+  "cp-shopping-009": {
+   "hash": "f64d010cccbc",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    144226,
+    9948
+   ]
+  },
+  "cp-shopping-010": {
+   "hash": "1eb1fa922649",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    163912,
+    9558
+   ]
+  },
+  "cp-shopping-010-r": {
+   "hash": "a5a64a3295c2",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    154174,
+    9738
+   ]
+  },
+  "cp-shopping-011": {
+   "hash": "c4dc8be3a0c2",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    173470,
+    10595
+   ]
+  },
+  "cp-shopping-012": {
+   "hash": "924a5b9ecd9c",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    184065,
+    10727
+   ]
+  },
+  "cp-shopping-013": {
+   "hash": "1a84e82bb4b3",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    194792,
+    13485
+   ]
+  },
+  "cp-shopping-014": {
+   "hash": "2e983427edc5",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    208277,
+    11049
+   ]
+  },
+  "cp-shopping-015": {
+   "hash": "709b55e59c3f",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    219326,
+    11921
+   ]
+  },
+  "cp-shopping-016": {
+   "hash": "bc83712e8714",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    231247,
+    11894
+   ]
+  },
+  "cp-shopping-017": {
+   "hash": "9199818dd2c7",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    243141,
+    11602
+   ]
+  },
+  "cp-shopping-018": {
+   "hash": "4a26213d2138",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    254743,
+    10029
+   ]
+  },
+  "cp-shopping-019": {
+   "hash": "18f5ce4d40f4",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    264772,
+    14604
+   ]
+  },
+  "cp-shopping-020": {
+   "hash": "08e391f41149",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    279376,
+    11989
+   ]
+  },
+  "cp-shopping-d01-l1": {
+   "hash": "4491e18d1f26",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    291365,
+    10769
+   ]
+  },
+  "cp-shopping-d01-l2": {
+   "hash": "8fa8ada9e93e",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    302134,
+    12651
+   ]
+  },
+  "cp-shopping-d01-l3": {
+   "hash": "2c53dbc80b40",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    314785,
+    15063
+   ]
+  },
+  "cp-shopping-d01-l4": {
+   "hash": "11c8adfc8a55",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    329848,
+    13135
+   ]
+  },
+  "cp-shopping-d01-l5": {
+   "hash": "4b8fad36adf8",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    342983,
+    12623
+   ]
+  },
+  "cp-shopping-d01-l6": {
+   "hash": "aa2c716ea877",
+   "pack": "patch-005-cp-shopping-d862fe2e.bin",
+   "range": [
+    355606,
+    15141
+   ]
+  },
+  "cp-small-talk-001": {
+   "hash": "9870d93df731",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    10759,
+    11219
+   ]
+  },
+  "cp-small-talk-001-r": {
+   "hash": "174a9c609123",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    0,
+    10759
+   ]
+  },
+  "cp-small-talk-002-s0": {
+   "hash": "64efebb5f6d2",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    21978,
+    10836
+   ]
+  },
+  "cp-small-talk-002-s1": {
+   "hash": "aa0ecddd11cb",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    32814,
+    10919
+   ]
+  },
+  "cp-small-talk-002-s2": {
+   "hash": "2cd3980c1ea2",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    43733,
+    10715
+   ]
+  },
+  "cp-small-talk-002-s3": {
+   "hash": "de6e717f6aac",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    54448,
+    11031
+   ]
+  },
+  "cp-small-talk-002-s4": {
+   "hash": "6c1604a56f92",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    65479,
+    10947
+   ]
+  },
+  "cp-small-talk-003": {
+   "hash": "cea464a66e29",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    88172,
+    10572
+   ]
+  },
+  "cp-small-talk-003-r": {
+   "hash": "df83937917e0",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    76426,
+    11746
+   ]
+  },
+  "cp-small-talk-004": {
+   "hash": "669005d5ee17",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    98744,
+    10867
+   ]
+  },
+  "cp-small-talk-005": {
+   "hash": "a3b7af316ab8",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    109611,
+    10969
+   ]
+  },
+  "cp-small-talk-006": {
+   "hash": "a393a2417e51",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    120580,
+    11244
+   ]
+  },
+  "cp-small-talk-007": {
+   "hash": "b7ed052d9aca",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    131824,
+    11517
+   ]
+  },
+  "cp-small-talk-008-s0": {
+   "hash": "84e5cba7828b",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    143341,
+    10913
+   ]
+  },
+  "cp-small-talk-008-s1": {
+   "hash": "c59a7e1e02f4",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    154254,
+    12025
+   ]
+  },
+  "cp-small-talk-008-s2": {
+   "hash": "40720bf2c817",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    166279,
+    10492
+   ]
+  },
+  "cp-small-talk-008-s3": {
+   "hash": "e774afaa4aa5",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    176771,
+    10441
+   ]
+  },
+  "cp-small-talk-009": {
+   "hash": "49646b8744ba",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    187212,
+    12702
+   ]
+  },
+  "cp-small-talk-010": {
+   "hash": "d5d8e1fda4f1",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    212243,
+    11704
+   ]
+  },
+  "cp-small-talk-010-r": {
+   "hash": "534f1e64f56d",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    199914,
+    12329
+   ]
+  },
+  "cp-small-talk-011-s0": {
+   "hash": "2c804a67d60e",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    223947,
+    10474
+   ]
+  },
+  "cp-small-talk-011-s1": {
+   "hash": "c32fb414cc4a",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    234421,
+    10881
+   ]
+  },
+  "cp-small-talk-011-s2": {
+   "hash": "ce1e9718e3cf",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    245302,
+    10507
+   ]
+  },
+  "cp-small-talk-011-s3": {
+   "hash": "33c7e1b9dbea",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    255809,
+    11432
+   ]
+  },
+  "cp-small-talk-012-s0": {
+   "hash": "e24207f42a75",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    267241,
+    12717
+   ]
+  },
+  "cp-small-talk-012-s1": {
+   "hash": "daf72a98f8c6",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    279958,
+    12971
+   ]
+  },
+  "cp-small-talk-012-s2": {
+   "hash": "b05ee72ce3de",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    292929,
+    14622
+   ]
+  },
+  "cp-small-talk-012-s3": {
+   "hash": "f8b04291bb59",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    307551,
+    12136
+   ]
+  },
+  "cp-small-talk-013": {
+   "hash": "ba6ef5c96d70",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    319687,
+    10865
+   ]
+  },
+  "cp-small-talk-014": {
+   "hash": "1111ec54fe91",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    330552,
+    11425
+   ]
+  },
+  "cp-small-talk-015": {
+   "hash": "acdee4d4d273",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    341977,
+    11560
+   ]
+  },
+  "cp-small-talk-016": {
+   "hash": "a499d97219ec",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    353537,
+    13030
+   ]
+  },
+  "cp-small-talk-017": {
+   "hash": "314897e90bb5",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    366567,
+    13435
+   ]
+  },
+  "cp-small-talk-018": {
+   "hash": "e002e371bf76",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    380002,
+    11695
+   ]
+  },
+  "cp-small-talk-019": {
+   "hash": "ee20574a5db2",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    391697,
+    12446
+   ]
+  },
+  "cp-small-talk-020": {
+   "hash": "afe44d1f242a",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    404143,
+    14291
+   ]
+  },
+  "cp-small-talk-d01-l1": {
+   "hash": "45eb5556ee62",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    418434,
+    14189
+   ]
+  },
+  "cp-small-talk-d01-l2": {
+   "hash": "539586ce6c28",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    432623,
+    13536
+   ]
+  },
+  "cp-small-talk-d01-l3": {
+   "hash": "a56fbdf336c3",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    446159,
+    13542
+   ]
+  },
+  "cp-small-talk-d01-l4": {
+   "hash": "a31d6f3cb6ba",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    459701,
+    13275
+   ]
+  },
+  "cp-small-talk-d01-l5": {
+   "hash": "8e00944d39f8",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    472976,
+    13882
+   ]
+  },
+  "cp-small-talk-d01-l6": {
+   "hash": "6abeb059452f",
+   "pack": "patch-005-cp-small-talk-be15a96b.bin",
+   "range": [
+    486858,
+    10691
+   ]
+  },
+  "cp-softeners-001-s0": {
+   "hash": "ed77ef14b15f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    0,
+    11330
+   ]
+  },
+  "cp-softeners-001-s1": {
+   "hash": "8907ff190a38",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    11330,
+    12751
+   ]
+  },
+  "cp-softeners-001-s2": {
+   "hash": "f2bcc08eeb9c",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    24081,
+    13524
+   ]
+  },
+  "cp-softeners-001-s3": {
+   "hash": "a84fee683c41",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    37605,
+    11711
+   ]
+  },
+  "cp-softeners-003": {
+   "hash": "69487a3f67ec",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    49316,
+    9778
+   ]
+  },
+  "cp-softeners-004": {
+   "hash": "c1f62c52829f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    59094,
+    12852
+   ]
+  },
+  "cp-softeners-005": {
+   "hash": "f4a6e12a1969",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    71946,
+    10220
+   ]
+  },
+  "cp-softeners-006": {
+   "hash": "8068e1985d6f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    82166,
+    8522
+   ]
+  },
+  "cp-softeners-007": {
+   "hash": "4af73703a837",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    90688,
+    10277
+   ]
+  },
+  "cp-softeners-008": {
+   "hash": "dddf8d4ad1d7",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    100965,
+    10614
+   ]
+  },
+  "cp-softeners-009": {
+   "hash": "220e7695241f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    111579,
+    13010
+   ]
+  },
+  "cp-softeners-010-s0": {
+   "hash": "eba331566c87",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    124589,
+    11258
+   ]
+  },
+  "cp-softeners-010-s1": {
+   "hash": "a75ead480796",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    135847,
+    11643
+   ]
+  },
+  "cp-softeners-010-s2": {
+   "hash": "aeb3243a67ef",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    147490,
+    12011
+   ]
+  },
+  "cp-softeners-010-s3": {
+   "hash": "fbcb5c1ca24b",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    159501,
+    11925
+   ]
+  },
+  "cp-softeners-012": {
+   "hash": "5f527d623904",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    171426,
+    12224
+   ]
+  },
+  "cp-softeners-013": {
+   "hash": "d9c1a0a32ed5",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    183650,
+    10681
+   ]
+  },
+  "cp-softeners-014": {
+   "hash": "9b6cc6500cd4",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    194331,
+    12733
+   ]
+  },
+  "cp-softeners-015": {
+   "hash": "543520b33aa2",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    207064,
+    14702
+   ]
+  },
+  "cp-softeners-016": {
+   "hash": "de816468a5e3",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    221766,
+    13316
+   ]
+  },
+  "cp-softeners-017": {
+   "hash": "9571436f833a",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    235082,
+    14837
+   ]
+  },
+  "cp-softeners-018": {
+   "hash": "3ffd6dd908d3",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    249919,
+    11850
+   ]
+  },
+  "cp-softeners-019": {
+   "hash": "519491962899",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    261769,
+    14546
+   ]
+  },
+  "cp-softeners-020": {
+   "hash": "6192a0929f8f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    276315,
+    15846
+   ]
+  },
+  "cp-softeners-021": {
+   "hash": "fbcbc0f547f7",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    292161,
+    13068
+   ]
+  },
+  "cp-softeners-022": {
+   "hash": "8cea5b2ff534",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    305229,
+    12669
+   ]
+  },
+  "cp-softeners-d01-l1": {
+   "hash": "9f3bd6a84c7f",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    317898,
+    13454
+   ]
+  },
+  "cp-softeners-d01-l2": {
+   "hash": "0b1b7dc24318",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    331352,
+    11636
+   ]
+  },
+  "cp-softeners-d01-l3": {
+   "hash": "a3a23d547ec9",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    342988,
+    17361
+   ]
+  },
+  "cp-softeners-d01-l4": {
+   "hash": "0756419e2de4",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    360349,
+    12906
+   ]
+  },
+  "cp-softeners-d01-l5": {
+   "hash": "d189486ddc66",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    373255,
+    15821
+   ]
+  },
+  "cp-softeners-d01-l6": {
+   "hash": "dcb8d13af84d",
+   "pack": "patch-005-cp-softeners-b15eb0c2.bin",
+   "range": [
+    389076,
+    13762
+   ]
+  },
+  "cp-thanks-sorry-001": {
+   "hash": "ab0c34409c1a",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    9829,
+    10389
+   ]
+  },
+  "cp-thanks-sorry-001-r": {
+   "hash": "db0d5c2c9305",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    0,
+    9829
+   ]
+  },
+  "cp-thanks-sorry-002": {
+   "hash": "d1992da553e3",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    20218,
+    9849
+   ]
+  },
+  "cp-thanks-sorry-002-r": {
+   "hash": "ef61bd1650fa",
+   "pack": "patch-002-v-thinking-6daaa13b.bin",
+   "range": [
+    2416033,
+    10004
+   ]
+  },
+  "cp-thanks-sorry-003": {
+   "hash": "852d1d66a163",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    30067,
+    10290
+   ]
+  },
+  "cp-thanks-sorry-004": {
+   "hash": "f641a5400ba9",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    50279,
+    10479
+   ]
+  },
+  "cp-thanks-sorry-004-r": {
+   "hash": "d546d007cd3d",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    40357,
+    9922
+   ]
+  },
+  "cp-thanks-sorry-005": {
+   "hash": "d546d007cd3d",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    60758,
+    9922
+   ]
+  },
+  "cp-thanks-sorry-006": {
+   "hash": "d7439400b095",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    70680,
+    9811
+   ]
+  },
+  "cp-thanks-sorry-007-s0": {
+   "hash": "eca2f0f4a482",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    80491,
+    9944
+   ]
+  },
+  "cp-thanks-sorry-007-s1": {
+   "hash": "cca4b8fdc0eb",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    90435,
+    10076
+   ]
+  },
+  "cp-thanks-sorry-007-s2": {
+   "hash": "9717fa60485f",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    100511,
+    10187
+   ]
+  },
+  "cp-thanks-sorry-007-s3": {
+   "hash": "8b089aca748f",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    110698,
+    10547
+   ]
+  },
+  "cp-thanks-sorry-007-s4": {
+   "hash": "6173138d5dde",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    121245,
+    10685
+   ]
+  },
+  "cp-thanks-sorry-008": {
+   "hash": "cb1ae391d248",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    131930,
+    11635
+   ]
+  },
+  "cp-thanks-sorry-009": {
+   "hash": "c087ec95c564",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    143565,
+    10088
+   ]
+  },
+  "cp-thanks-sorry-010": {
+   "hash": "441a052c11e6",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    153653,
+    10739
+   ]
+  },
+  "cp-thanks-sorry-011": {
+   "hash": "5cd02d484a34",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    164392,
+    11668
+   ]
+  },
+  "cp-thanks-sorry-012": {
+   "hash": "403edb6192ad",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    176060,
+    10650
+   ]
+  },
+  "cp-thanks-sorry-013": {
+   "hash": "c26b27859513",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    186710,
+    10072
+   ]
+  },
+  "cp-thanks-sorry-014-s0": {
+   "hash": "bd4be9ec2f1b",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    196782,
+    11731
+   ]
+  },
+  "cp-thanks-sorry-014-s1": {
+   "hash": "0b1deca3f6d4",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    208513,
+    11548
+   ]
+  },
+  "cp-thanks-sorry-014-s2": {
+   "hash": "b21f33bd2438",
+   "pack": "patch-002-v-manners-8fdda765.bin",
+   "range": [
+    1211313,
+    11564
+   ]
+  },
+  "cp-thanks-sorry-014-s3": {
+   "hash": "21e2827487e5",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    220061,
+    12074
+   ]
+  },
+  "cp-thanks-sorry-015": {
+   "hash": "7a2e4a172bec",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    232135,
+    10355
+   ]
+  },
+  "cp-thanks-sorry-016": {
+   "hash": "2eb3a76ac184",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    242490,
+    14088
+   ]
+  },
+  "cp-thanks-sorry-017": {
+   "hash": "03147d43e301",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    256578,
+    9959
+   ]
+  },
+  "cp-thanks-sorry-018": {
+   "hash": "84c2913bee51",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    266537,
+    11334
+   ]
+  },
+  "cp-thanks-sorry-019": {
+   "hash": "ead00984696b",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    277871,
+    15156
+   ]
+  },
+  "cp-thanks-sorry-020": {
+   "hash": "f85e642a524d",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    293027,
+    10683
+   ]
+  },
+  "cp-thanks-sorry-d01-l1": {
+   "hash": "9ee15bf18d5d",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    303710,
+    11492
+   ]
+  },
+  "cp-thanks-sorry-d01-l2": {
+   "hash": "d7439400b095",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    315202,
+    9811
+   ]
+  },
+  "cp-thanks-sorry-d01-l3": {
+   "hash": "579169ec454b",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    325013,
+    13614
+   ]
+  },
+  "cp-thanks-sorry-d01-l4": {
+   "hash": "a7c807d22510",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    338627,
+    11924
+   ]
+  },
+  "cp-thanks-sorry-d01-l5": {
+   "hash": "cf80a04a1b8c",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    350551,
+    16911
+   ]
+  },
+  "cp-thanks-sorry-d01-l6": {
+   "hash": "d1992da553e3",
+   "pack": "patch-005-cp-thanks-sorry-a6d22e4e.bin",
+   "range": [
+    367462,
+    9849
    ]
   },
   "daily-talk-001": {

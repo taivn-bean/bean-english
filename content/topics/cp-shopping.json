@@ -1,0 +1,229 @@
+{
+  "topicId": "cp-shopping",
+  "phrases": [
+    {
+      "id": "cp-shopping-001",
+      "en": "How much is this?",
+      "vi": "Cái này bao nhiêu?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-002",
+      "en": "I'm just looking, thanks.",
+      "vi": "Mình xem thôi, cảm ơn.",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-shopping-003",
+      "en": "Do you have this in ___?",
+      "vi": "Cái này có ___ không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "a bigger size",
+          "vi": "size lớn hơn"
+        },
+        {
+          "en": "a smaller size",
+          "vi": "size nhỏ hơn"
+        },
+        {
+          "en": "black",
+          "vi": "màu đen"
+        },
+        {
+          "en": "blue",
+          "vi": "màu xanh dương"
+        }
+      ]
+    },
+    {
+      "id": "cp-shopping-004",
+      "en": "Can I pay by card?",
+      "vi": "Mình trả bằng thẻ được không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "Sure, go ahead.",
+        "vi": "Được ạ, mời bạn."
+      }
+    },
+    {
+      "id": "cp-shopping-005",
+      "en": "I'll take it.",
+      "vi": "Mình lấy cái này.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-006",
+      "en": "Can I try it on?",
+      "vi": "Mình thử được không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-007",
+      "en": "Where's the fitting room?",
+      "vi": "Phòng thử đồ ở đâu?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-008",
+      "en": "It's a bit too ___.",
+      "vi": "Nó hơi ___ quá.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "big",
+          "vi": "rộng"
+        },
+        {
+          "en": "small",
+          "vi": "chật"
+        },
+        {
+          "en": "long",
+          "vi": "dài"
+        },
+        {
+          "en": "expensive",
+          "vi": "mắc"
+        }
+      ]
+    },
+    {
+      "id": "cp-shopping-009",
+      "en": "Is it on sale?",
+      "vi": "Cái này có giảm giá không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-010",
+      "en": "Do you need a bag?",
+      "vi": "Bạn cần túi không?",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "No, thanks.",
+        "vi": "Không cần đâu, cảm ơn."
+      }
+    },
+    {
+      "id": "cp-shopping-011",
+      "en": "Can I get a receipt?",
+      "vi": "Cho mình xin hóa đơn được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-012",
+      "en": "I'd like to return this.",
+      "vi": "Mình muốn trả lại món này.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-013",
+      "en": "Could I exchange it for a different size?",
+      "vi": "Mình đổi size khác được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-014",
+      "en": "Is there any discount?",
+      "vi": "Có giảm giá gì không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-015",
+      "en": "I think you overcharged me.",
+      "vi": "Hình như bạn tính dư tiền mình rồi.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-016",
+      "en": "It's a bit out of my budget.",
+      "vi": "Nó hơi quá ngân sách của mình.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-017",
+      "en": "What's your return policy?",
+      "vi": "Chính sách đổi trả bên bạn sao vậy?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-018",
+      "en": "That's a steal!",
+      "vi": "Rẻ như cho!",
+      "cefr": "B2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-shopping-019",
+      "en": "Is there any room to negotiate on the price?",
+      "vi": "Giá này có bớt được chút nào không?",
+      "cefr": "C1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-shopping-020",
+      "en": "I'd like a refund, please.",
+      "vi": "Tôi muốn được hoàn tiền.",
+      "cefr": "C1",
+      "register": "formal"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-shopping-d01",
+      "titleEn": "Trying on a jacket",
+      "titleVi": "Thử áo khoác",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi, can I help you?",
+          "vi": "Chào, mình giúp gì được ạ?"
+        },
+        {
+          "speaker": "B",
+          "en": "Do you have this in a smaller size?",
+          "vi": "Cái này có size nhỏ hơn không?"
+        },
+        {
+          "speaker": "A",
+          "en": "Yes, here you go. The fitting room is over there.",
+          "vi": "Có ạ, đây. Phòng thử ở đằng kia."
+        },
+        {
+          "speaker": "B",
+          "en": "Thanks. ... It fits! How much is it?",
+          "vi": "Cảm ơn. ... Vừa rồi! Bao nhiêu vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "It's on sale. Thirty dollars.",
+          "vi": "Đang giảm giá. Ba mươi đô."
+        },
+        {
+          "speaker": "B",
+          "en": "Great, I'll take it. Can I pay by card?",
+          "vi": "Tuyệt, mình lấy. Trả thẻ được không?"
+        }
+      ]
+    }
+  ]
+}

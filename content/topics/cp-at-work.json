@@ -1,0 +1,226 @@
+{
+  "topicId": "cp-at-work",
+  "phrases": [
+    {
+      "id": "cp-at-work-001",
+      "en": "Good morning, everyone.",
+      "vi": "Chào buổi sáng mọi người.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-002",
+      "en": "I have a question.",
+      "vi": "Mình có một câu hỏi.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-003",
+      "en": "I'm working on it.",
+      "vi": "Mình đang làm đây.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-004",
+      "en": "When is the deadline?",
+      "vi": "Hạn chót là khi nào?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-005",
+      "en": "I'll send you an email.",
+      "vi": "Mình sẽ gửi email cho bạn.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-006",
+      "en": "Do you have a minute?",
+      "vi": "Bạn rảnh một phút không?",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "Sure, what's up?",
+        "vi": "Rảnh, có gì vậy?"
+      }
+    },
+    {
+      "id": "cp-at-work-007",
+      "en": "I'll be in a meeting until ___.",
+      "vi": "Mình họp tới ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "ten",
+          "vi": "mười giờ"
+        },
+        {
+          "en": "noon",
+          "vi": "trưa"
+        },
+        {
+          "en": "three",
+          "vi": "ba giờ"
+        },
+        {
+          "en": "the end of the day",
+          "vi": "cuối ngày"
+        }
+      ]
+    },
+    {
+      "id": "cp-at-work-008",
+      "en": "Sorry, I'm a bit busy right now.",
+      "vi": "Xin lỗi, giờ mình hơi bận.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-009",
+      "en": "Let's get started.",
+      "vi": "Mình bắt đầu nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-010",
+      "en": "Can we go over this again?",
+      "vi": "Mình xem lại cái này được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-011",
+      "en": "I'll keep you posted.",
+      "vi": "Có gì mình báo bạn nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-012",
+      "en": "Did you get my email?",
+      "vi": "Bạn nhận email của mình chưa?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-013",
+      "en": "I'm sorry, could I finish my point?",
+      "vi": "Xin lỗi, cho mình nói nốt ý được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-014",
+      "en": "Could you send me ___?",
+      "vi": "Bạn gửi mình ___ được không?",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "the file",
+          "vi": "file đó"
+        },
+        {
+          "en": "the report",
+          "vi": "báo cáo"
+        },
+        {
+          "en": "the link",
+          "vi": "đường link"
+        },
+        {
+          "en": "the slides",
+          "vi": "slide"
+        }
+      ]
+    },
+    {
+      "id": "cp-at-work-015",
+      "en": "Let's take this offline.",
+      "vi": "Mình bàn riêng chuyện này sau nha.",
+      "cefr": "B2",
+      "register": "neutral",
+      "noteVi": "Nghĩa là bàn riêng sau buổi họp, không liên quan đến mạng."
+    },
+    {
+      "id": "cp-at-work-016",
+      "en": "Just to follow up on my email.",
+      "vi": "Mình hỏi lại về email hôm trước.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-017",
+      "en": "I'll circle back to you on that.",
+      "vi": "Vụ đó mình sẽ phản hồi bạn sau.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-018",
+      "en": "Can we move on to the next point?",
+      "vi": "Mình chuyển sang ý tiếp theo được không?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-019",
+      "en": "Let's touch base next week.",
+      "vi": "Tuần sau mình trao đổi lại nha.",
+      "cefr": "C1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-at-work-020",
+      "en": "I'd like to raise a concern about the timeline.",
+      "vi": "Tôi muốn nêu một lo ngại về tiến độ.",
+      "cefr": "C1",
+      "register": "formal"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-at-work-d01",
+      "titleEn": "Quick check-in",
+      "titleVi": "Hỏi nhanh tiến độ",
+      "cefr": "B1",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi, do you have a minute?",
+          "vi": "Chào, bạn rảnh một phút không?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure, what's up?",
+          "vi": "Rảnh, có gì vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "Did you get my email about the report?",
+          "vi": "Bạn nhận email của mình về báo cáo chưa?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, I'm working on it now.",
+          "vi": "Rồi, mình đang làm đây."
+        },
+        {
+          "speaker": "A",
+          "en": "Great. When do you think it'll be ready?",
+          "vi": "Tốt quá. Bạn nghĩ khi nào xong?"
+        },
+        {
+          "speaker": "B",
+          "en": "By Thursday. I'll keep you posted.",
+          "vi": "Trước thứ Năm. Có gì mình báo nha."
+        }
+      ]
+    }
+  ]
+}

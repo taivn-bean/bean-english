@@ -1,0 +1,240 @@
+{
+  "topicId": "cp-thanks-sorry",
+  "phrases": [
+    {
+      "id": "cp-thanks-sorry-001",
+      "en": "Thank you so much.",
+      "vi": "Cảm ơn bạn nhiều lắm.",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "You're welcome.",
+        "vi": "Không có chi."
+      }
+    },
+    {
+      "id": "cp-thanks-sorry-002",
+      "en": "Thanks a lot!",
+      "vi": "Cảm ơn nhiều nha!",
+      "cefr": "A1",
+      "register": "casual",
+      "reply": {
+        "en": "No problem!",
+        "vi": "Không có gì!"
+      }
+    },
+    {
+      "id": "cp-thanks-sorry-003",
+      "en": "Sorry, my bad.",
+      "vi": "Xin lỗi, lỗi của mình.",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Thân mật, dùng cho lỗi nhỏ."
+    },
+    {
+      "id": "cp-thanks-sorry-004",
+      "en": "Sorry I'm late.",
+      "vi": "Xin lỗi mình tới trễ.",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "No worries.",
+        "vi": "Không sao đâu."
+      }
+    },
+    {
+      "id": "cp-thanks-sorry-005",
+      "en": "No worries.",
+      "vi": "Không sao đâu.",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-thanks-sorry-006",
+      "en": "That's okay.",
+      "vi": "Không sao mà.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-007",
+      "en": "Thanks for ___.",
+      "vi": "Cảm ơn bạn đã ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "your help",
+          "vi": "giúp mình"
+        },
+        {
+          "en": "coming",
+          "vi": "tới"
+        },
+        {
+          "en": "waiting",
+          "vi": "chờ"
+        },
+        {
+          "en": "the gift",
+          "vi": "tặng quà"
+        },
+        {
+          "en": "everything",
+          "vi": "lo mọi thứ"
+        }
+      ]
+    },
+    {
+      "id": "cp-thanks-sorry-008",
+      "en": "I really appreciate it.",
+      "vi": "Mình thật sự rất biết ơn.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-009",
+      "en": "Don't mention it.",
+      "vi": "Có gì đâu mà.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-010",
+      "en": "Sorry to bother you.",
+      "vi": "Xin lỗi làm phiền bạn.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-011",
+      "en": "I'm so sorry about that.",
+      "vi": "Mình rất xin lỗi về chuyện đó.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-012",
+      "en": "It won't happen again.",
+      "vi": "Lần sau sẽ không như vậy nữa.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-013",
+      "en": "You're a lifesaver!",
+      "vi": "Bạn đúng là cứu tinh của mình!",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-014",
+      "en": "I didn't mean to ___.",
+      "vi": "Mình không cố ý ___.",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "upset you",
+          "vi": "làm bạn buồn"
+        },
+        {
+          "en": "interrupt",
+          "vi": "ngắt lời"
+        },
+        {
+          "en": "be rude",
+          "vi": "bất lịch sự"
+        },
+        {
+          "en": "keep you waiting",
+          "vi": "để bạn chờ"
+        }
+      ]
+    },
+    {
+      "id": "cp-thanks-sorry-015",
+      "en": "It's not your fault.",
+      "vi": "Không phải lỗi của bạn đâu.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-016",
+      "en": "I apologize for the inconvenience.",
+      "vi": "Tôi xin lỗi vì sự bất tiện này.",
+      "cefr": "B2",
+      "register": "formal",
+      "noteVi": "Rất trang trọng, hay dùng trong dịch vụ/email."
+    },
+    {
+      "id": "cp-thanks-sorry-017",
+      "en": "I owe you one.",
+      "vi": "Mình nợ bạn một lần nha.",
+      "cefr": "B2",
+      "register": "neutral",
+      "noteVi": "Ý là lần sau mình sẽ giúp lại."
+    },
+    {
+      "id": "cp-thanks-sorry-018",
+      "en": "That's really thoughtful of you.",
+      "vi": "Bạn chu đáo quá.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-thanks-sorry-019",
+      "en": "Please accept my sincere apologies.",
+      "vi": "Xin anh/chị nhận lời xin lỗi chân thành của tôi.",
+      "cefr": "C1",
+      "register": "formal"
+    },
+    {
+      "id": "cp-thanks-sorry-020",
+      "en": "I can't thank you enough.",
+      "vi": "Mình không biết cảm ơn bạn sao cho đủ.",
+      "cefr": "C1",
+      "register": "neutral"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-thanks-sorry-d01",
+      "titleEn": "Bumping into someone",
+      "titleVi": "Lỡ va vào người khác",
+      "cefr": "A1",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Oh! Sorry, my bad.",
+          "vi": "Ối! Xin lỗi, lỗi của mình."
+        },
+        {
+          "speaker": "B",
+          "en": "That's okay.",
+          "vi": "Không sao mà."
+        },
+        {
+          "speaker": "A",
+          "en": "Are you okay? Did I spill your coffee?",
+          "vi": "Bạn ổn không? Mình làm đổ cà phê của bạn hả?"
+        },
+        {
+          "speaker": "B",
+          "en": "Just a little. No worries.",
+          "vi": "Chút xíu thôi. Không sao đâu."
+        },
+        {
+          "speaker": "A",
+          "en": "I'm so sorry about that. Let me get you some napkins.",
+          "vi": "Mình rất xin lỗi. Để mình lấy khăn giấy cho bạn."
+        },
+        {
+          "speaker": "B",
+          "en": "Thanks a lot!",
+          "vi": "Cảm ơn nhiều nha!"
+        }
+      ]
+    }
+  ]
+}
