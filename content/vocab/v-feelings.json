@@ -1696,6 +1696,824 @@
           "vi": "Mẹ đừng lo, con không sao!"
         }
       ]
+    },
+    {
+      "id": "v-feelings-053",
+      "en": "smiley",
+      "vi": "tươi cười",
+      "pos": "adjective",
+      "emoji": "😊",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at that smiley face!",
+          "vi": "Nhìn gương mặt tươi cười kìa!"
+        },
+        {
+          "en": "Why are you so smiley today?",
+          "vi": "Sao hôm nay con tươi tỉnh vậy?"
+        },
+        {
+          "en": "Let's draw a smiley sun.",
+          "vi": "Mình vẽ ông mặt trời cười nha."
+        },
+        {
+          "en": "You're such a smiley girl.",
+          "vi": "Con hay cười ghê."
+        },
+        {
+          "en": "I'm smiley because I'm happy!",
+          "vi": "Con cười vì con vui!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-054",
+      "en": "giggly",
+      "vi": "cười khúc khích",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, you're so giggly!",
+          "vi": "Ôi, con cười khúc khích hoài!"
+        },
+        {
+          "en": "Why are you two so giggly?",
+          "vi": "Sao hai đứa cười khúc khích hoài vậy?"
+        },
+        {
+          "en": "Okay, giggly girl, time to sit down.",
+          "vi": "Được rồi cô bé hay cười, ngồi xuống nào."
+        },
+        {
+          "en": "Tickles make you so giggly.",
+          "vi": "Bị cù lét là con cười khúc khích."
+        },
+        {
+          "en": "I'm giggly! Hee hee!",
+          "vi": "Con mắc cười quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-055",
+      "en": "crabby",
+      "vi": "cáu kỉnh",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, someone's crabby.",
+          "vi": "Ui, có người đang cáu kỉnh rồi."
+        },
+        {
+          "en": "Are you feeling crabby?",
+          "vi": "Con đang thấy bực bội hả?"
+        },
+        {
+          "en": "Let's have a snack. You're crabby when you're hungry.",
+          "vi": "Ăn chút gì nha, đói là con hay cáu."
+        },
+        {
+          "en": "You get crabby when you're tired.",
+          "vi": "Mệt là con hay cáu kỉnh."
+        },
+        {
+          "en": "I'm crabby. I need a nap.",
+          "vi": "Con bực quá. Con cần ngủ."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-056",
+      "en": "it's okay",
+      "vi": "không sao đâu",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "It's okay, sweetie.",
+          "vi": "Không sao đâu con."
+        },
+        {
+          "en": "It's okay to cry, okay?",
+          "vi": "Khóc cũng được mà, nha con?"
+        },
+        {
+          "en": "Take a breath. It's okay.",
+          "vi": "Hít thở nào. Không sao đâu."
+        },
+        {
+          "en": "It's okay to make mistakes.",
+          "vi": "Làm sai cũng không sao đâu."
+        },
+        {
+          "en": "It's okay, Mommy, I'm fine!",
+          "vi": "Không sao đâu mẹ, con ổn mà!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-057",
+      "en": "feel safe",
+      "vi": "cảm thấy an toàn",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "You feel safe here, right?",
+          "vi": "Ở đây con thấy an toàn, đúng không?"
+        },
+        {
+          "en": "What helps you feel safe?",
+          "vi": "Điều gì làm con thấy an tâm?"
+        },
+        {
+          "en": "Hold my hand so you feel safe.",
+          "vi": "Nắm tay mình cho con yên tâm nha."
+        },
+        {
+          "en": "Home is where we feel safe.",
+          "vi": "Nhà là nơi mình thấy an toàn."
+        },
+        {
+          "en": "I feel safe with Daddy.",
+          "vi": "Ở với ba con thấy an toàn."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-058",
+      "en": "care",
+      "vi": "quan tâm, lo lắng cho",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "I care about you so much.",
+          "vi": "Mình thương con nhiều lắm."
+        },
+        {
+          "en": "Do you care about your friend?",
+          "vi": "Con có quan tâm bạn mình không?"
+        },
+        {
+          "en": "Let's take care of the sick puppy.",
+          "vi": "Mình chăm sóc cún con bị bệnh nha."
+        },
+        {
+          "en": "Friends care about each other.",
+          "vi": "Bạn bè thì quan tâm nhau."
+        },
+        {
+          "en": "I care about Grandma.",
+          "vi": "Con thương bà lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-059",
+      "en": "worry",
+      "vi": "lo lắng",
+      "pos": "verb",
+      "emoji": "😟",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hey, what are you worrying about?",
+          "vi": "Này, con đang lo chuyện gì vậy?"
+        },
+        {
+          "en": "Do you worry about the dark?",
+          "vi": "Con có lo sợ bóng tối không?"
+        },
+        {
+          "en": "Tell me your worry, and we'll fix it.",
+          "vi": "Kể mình nghe điều con lo, mình cùng giải quyết."
+        },
+        {
+          "en": "It's normal to worry sometimes.",
+          "vi": "Đôi khi lo lắng cũng bình thường mà."
+        },
+        {
+          "en": "I worried that you forgot me.",
+          "vi": "Con lo là mẹ quên con."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-060",
+      "en": "sob",
+      "vi": "khóc nức nở",
+      "pos": "verb",
+      "emoji": "😭",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, honey, you're sobbing.",
+          "vi": "Ôi con ơi, con khóc nức nở vậy."
+        },
+        {
+          "en": "Can you tell me why you're sobbing?",
+          "vi": "Con nói mình nghe sao con khóc vậy?"
+        },
+        {
+          "en": "Come here, you can sob on my shoulder.",
+          "vi": "Lại đây, con cứ khóc trên vai mình nha."
+        },
+        {
+          "en": "She sobbed when her balloon flew away.",
+          "vi": "Bạn ấy khóc nức nở khi bóng bay mất."
+        },
+        {
+          "en": "I sobbed because my tower fell.",
+          "vi": "Con khóc nức nở vì tháp đổ."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-061",
+      "en": "chuckle",
+      "vi": "cười khúc khích nhẹ",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hee, that makes me chuckle.",
+          "vi": "Hì, cái đó làm mình bật cười."
+        },
+        {
+          "en": "Did Grandpa just chuckle?",
+          "vi": "Ông mới cười khẽ hả con?"
+        },
+        {
+          "en": "Tell Daddy the joke and watch him chuckle.",
+          "vi": "Kể ba nghe chuyện cười coi ba cười nha."
+        },
+        {
+          "en": "Grandpa chuckles at every joke.",
+          "vi": "Ông nghe chuyện cười nào cũng cười khà khà."
+        },
+        {
+          "en": "My funny drawing made Daddy chuckle.",
+          "vi": "Tranh vẽ ngộ của con làm ba bật cười."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-062",
+      "en": "lucky",
+      "vi": "may mắn",
+      "pos": "adjective",
+      "emoji": "🍀",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you're so lucky!",
+          "vi": "Chà, con may mắn ghê!"
+        },
+        {
+          "en": "Do you feel lucky today?",
+          "vi": "Hôm nay con thấy mình may mắn không?"
+        },
+        {
+          "en": "Let's try again, maybe we'll be lucky.",
+          "vi": "Mình thử lại nha, biết đâu may mắn."
+        },
+        {
+          "en": "We're lucky to have such nice neighbors.",
+          "vi": "Mình may mắn có hàng xóm tốt."
+        },
+        {
+          "en": "I was lucky and found a coin!",
+          "vi": "Con may quá, nhặt được đồng xu!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-063",
+      "en": "pleased",
+      "vi": "hài lòng",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "I'm so pleased with you!",
+          "vi": "Mình hài lòng về con lắm!"
+        },
+        {
+          "en": "Are you pleased with your drawing?",
+          "vi": "Con có ưng bức tranh của mình không?"
+        },
+        {
+          "en": "Show Grandma, she'll be so pleased.",
+          "vi": "Đưa bà coi đi, bà sẽ vui lắm."
+        },
+        {
+          "en": "You look very pleased with yourself.",
+          "vi": "Nhìn con có vẻ tự hào ghê."
+        },
+        {
+          "en": "I'm pleased because I tied my shoes!",
+          "vi": "Con vui vì tự cột dây giày được!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-064",
+      "en": "terrified",
+      "vi": "sợ hãi tột độ",
+      "pos": "adjective",
+      "emoji": "😱",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, you look terrified!",
+          "vi": "Trời, nhìn con sợ quá!"
+        },
+        {
+          "en": "Were you terrified on that roller coaster?",
+          "vi": "Đi tàu lượn con có sợ lắm không?"
+        },
+        {
+          "en": "If you feel terrified, squeeze my hand.",
+          "vi": "Nếu sợ quá thì nắm chặt tay mình nha."
+        },
+        {
+          "en": "Lots of people are terrified of spiders.",
+          "vi": "Nhiều người sợ nhện lắm."
+        },
+        {
+          "en": "I was terrified at first, but then it was fun.",
+          "vi": "Lúc đầu con sợ lắm, mà sau đó vui."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-065",
+      "en": "happiness",
+      "vi": "niềm hạnh phúc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at all this happiness!",
+          "vi": "Nhìn nè, vui quá trời!"
+        },
+        {
+          "en": "What brings you the most happiness?",
+          "vi": "Điều gì làm con hạnh phúc nhất?"
+        },
+        {
+          "en": "Let's share our happiness with Grandma.",
+          "vi": "Mình chia sẻ niềm vui với bà nha."
+        },
+        {
+          "en": "Happiness is spending time together.",
+          "vi": "Hạnh phúc là được ở bên nhau."
+        },
+        {
+          "en": "I think happiness grows when you share it.",
+          "vi": "Con nghĩ niềm vui sẽ lớn hơn khi mình chia sẻ."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-066",
+      "en": "feel good",
+      "vi": "thấy dễ chịu",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ahh, that feels good!",
+          "vi": "À, dễ chịu quá!"
+        },
+        {
+          "en": "Does a hug make you feel good?",
+          "vi": "Ôm một cái con thấy dễ chịu không?"
+        },
+        {
+          "en": "Let's stretch, it feels good.",
+          "vi": "Mình duỗi người nha, đã lắm."
+        },
+        {
+          "en": "Your soft blanket feels so good.",
+          "vi": "Cái mền mềm của con dễ chịu ghê."
+        },
+        {
+          "en": "I feel good today!",
+          "vi": "Hôm nay con thấy khỏe re!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-067",
+      "en": "feel bad",
+      "vi": "thấy áy náy, thấy buồn",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, you feel bad, huh?",
+          "vi": "Ôi, con thấy buồn hả?"
+        },
+        {
+          "en": "Do you feel bad about the cup?",
+          "vi": "Con thấy áy náy vì làm bể ly hả?"
+        },
+        {
+          "en": "It's okay. Let's say sorry together.",
+          "vi": "Không sao. Mình cùng xin lỗi nha."
+        },
+        {
+          "en": "You feel bad because you care.",
+          "vi": "Con thấy áy náy vì con biết quan tâm."
+        },
+        {
+          "en": "I feel bad about my mess.",
+          "vi": "Con thấy có lỗi vì bày bừa."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-068",
+      "en": "happy face",
+      "vi": "mặt vui",
+      "pos": "noun",
+      "emoji": "😀",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Show me your happy face!",
+          "vi": "Cho mình xem mặt vui của con nào!"
+        },
+        {
+          "en": "Where's your happy face?",
+          "vi": "Mặt vui của con đâu rồi?"
+        },
+        {
+          "en": "Let's draw a happy face.",
+          "vi": "Mình vẽ một khuôn mặt vui nha."
+        },
+        {
+          "en": "What a big happy face!",
+          "vi": "Mặt con vui tươi quá!"
+        },
+        {
+          "en": "Look, my happy face!",
+          "vi": "Nhìn nè, mặt vui của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-069",
+      "en": "sad face",
+      "vi": "mặt buồn",
+      "pos": "noun",
+      "emoji": "😢",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Aw, why the sad face?",
+          "vi": "Ôi, sao mặt buồn vậy con?"
+        },
+        {
+          "en": "Can you make a sad face?",
+          "vi": "Con làm mặt buồn coi được không?"
+        },
+        {
+          "en": "Turn that sad face into a smile.",
+          "vi": "Đổi mặt buồn thành nụ cười nào."
+        },
+        {
+          "en": "Your teddy has a sad face.",
+          "vi": "Gấu bông của con mặt buồn hiu."
+        },
+        {
+          "en": "No more sad face!",
+          "vi": "Hết buồn rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-070",
+      "en": "sniffle",
+      "vi": "sụt sịt",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Aw, you're sniffling.",
+          "vi": "Ôi, con sụt sịt kìa."
+        },
+        {
+          "en": "Why are you sniffling, sweetie?",
+          "vi": "Sao con sụt sịt vậy con?"
+        },
+        {
+          "en": "Here's a tissue. Stop sniffling and blow.",
+          "vi": "Khăn giấy nè. Hỉ mũi đi cho đỡ sụt sịt."
+        },
+        {
+          "en": "She's still sniffling after crying.",
+          "vi": "Bạn ấy khóc xong còn sụt sịt."
+        },
+        {
+          "en": "I was sniffling because I missed you.",
+          "vi": "Con sụt sịt vì nhớ mẹ."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-071",
+      "en": "whimper",
+      "vi": "rên rỉ, thút thít",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, I hear a little whimper.",
+          "vi": "Ôi, mình nghe tiếng thút thít nè."
+        },
+        {
+          "en": "Is the puppy whimpering?",
+          "vi": "Cún con đang rên rỉ hả?"
+        },
+        {
+          "en": "Use your words instead of whimpering, okay?",
+          "vi": "Con nói ra thay vì thút thít nha."
+        },
+        {
+          "en": "The puppy starts to whimper when it feels lonely.",
+          "vi": "Cún con cô đơn là rên ư ử."
+        },
+        {
+          "en": "The puppy was whimpering at the door.",
+          "vi": "Con cún rên ư ử ở cửa."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-072",
+      "en": "frightened",
+      "vi": "hoảng sợ",
+      "pos": "adjective",
+      "emoji": "😨",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, you look frightened.",
+          "vi": "Ôi, nhìn con sợ quá."
+        },
+        {
+          "en": "Were you frightened by the thunder?",
+          "vi": "Sấm làm con sợ hả?"
+        },
+        {
+          "en": "Hold my hand if you feel frightened.",
+          "vi": "Sợ thì nắm tay mình nha."
+        },
+        {
+          "en": "The kitten was frightened and hid.",
+          "vi": "Mèo con sợ quá nên trốn mất."
+        },
+        {
+          "en": "I was frightened, but I was brave.",
+          "vi": "Con sợ lắm mà con vẫn dũng cảm."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-073",
+      "en": "hug it out",
+      "vi": "ôm nhau làm lành",
+      "pos": "phrase",
+      "emoji": "🤗",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Come on, let's hug it out.",
+          "vi": "Thôi nào, ôm nhau làm lành nha."
+        },
+        {
+          "en": "Do you two want to hug it out?",
+          "vi": "Hai đứa ôm nhau làm lành không?"
+        },
+        {
+          "en": "Say sorry, then hug it out.",
+          "vi": "Xin lỗi rồi ôm nhau một cái nha."
+        },
+        {
+          "en": "Hugging it out makes us feel better.",
+          "vi": "Ôm nhau làm lành là thấy đỡ hơn."
+        },
+        {
+          "en": "We hugged it out after the fight.",
+          "vi": "Tụi con ôm nhau làm lành sau khi giận."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-074",
+      "en": "glum",
+      "vi": "rầu rĩ",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Why so glum today?",
+          "vi": "Sao hôm nay rầu rĩ vậy con?"
+        },
+        {
+          "en": "Are you feeling glum about the rain?",
+          "vi": "Con buồn vì trời mưa hả?"
+        },
+        {
+          "en": "Let's do something fun so you don't feel glum.",
+          "vi": "Mình làm gì vui vui cho con hết buồn nha."
+        },
+        {
+          "en": "You've looked glum since you got home.",
+          "vi": "Từ lúc về nhà nhìn con rầu rĩ ghê."
+        },
+        {
+          "en": "I felt glum because the trip was canceled.",
+          "vi": "Con buồn rầu vì chuyến đi bị hủy."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-075",
+      "en": "joyful",
+      "vi": "vui sướng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "What a joyful morning!",
+          "vi": "Buổi sáng vui ghê!"
+        },
+        {
+          "en": "What makes you feel joyful?",
+          "vi": "Điều gì làm con thấy vui sướng?"
+        },
+        {
+          "en": "Let's sing something joyful together.",
+          "vi": "Mình cùng hát bài gì vui vui nha."
+        },
+        {
+          "en": "The festival was loud, colorful and joyful.",
+          "vi": "Lễ hội ồn ào, rực rỡ và vui tươi."
+        },
+        {
+          "en": "I felt joyful when the whole family came to my show.",
+          "vi": "Con vui sướng khi cả nhà tới coi con diễn."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-076",
+      "en": "good mood",
+      "vi": "tâm trạng tốt",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, someone's in a good mood!",
+          "vi": "Chà, có người đang vui ghê!"
+        },
+        {
+          "en": "Why are you in such a good mood?",
+          "vi": "Sao con vui vẻ vậy?"
+        },
+        {
+          "en": "Let's keep this good mood going all day.",
+          "vi": "Mình giữ tâm trạng vui này cả ngày nha."
+        },
+        {
+          "en": "Sunshine always puts me in a good mood.",
+          "vi": "Trời nắng là mình lúc nào cũng vui."
+        },
+        {
+          "en": "I'm in a good mood because tomorrow is Saturday.",
+          "vi": "Con vui vì mai là thứ bảy."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-077",
+      "en": "teased",
+      "vi": "bị trêu chọc",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, did you get teased?",
+          "vi": "Ôi, con bị trêu hả?"
+        },
+        {
+          "en": "How did you feel when you were teased?",
+          "vi": "Bị trêu con thấy sao?"
+        },
+        {
+          "en": "If you're teased, tell a grown-up you trust.",
+          "vi": "Nếu bị trêu thì nói với người lớn con tin nha."
+        },
+        {
+          "en": "Being teased about your glasses isn't okay.",
+          "vi": "Bị trêu vì đeo kính là không được."
+        },
+        {
+          "en": "I got teased today, but my friend stood up for me.",
+          "vi": "Hôm nay con bị trêu, mà bạn con bênh con."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-078",
+      "en": "caring",
+      "vi": "chu đáo, biết quan tâm",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That was so caring of you!",
+          "vi": "Con chu đáo quá!"
+        },
+        {
+          "en": "How can you be caring to your little brother?",
+          "vi": "Con quan tâm em mình bằng cách nào?"
+        },
+        {
+          "en": "Let's make a caring card for Grandma.",
+          "vi": "Mình làm thiệp hỏi thăm bà nha."
+        },
+        {
+          "en": "A caring friend notices when you're sad.",
+          "vi": "Người bạn biết quan tâm sẽ nhận ra khi mình buồn."
+        },
+        {
+          "en": "I want to be caring like Grandma when I grow up.",
+          "vi": "Lớn lên con muốn chu đáo như bà."
+        }
+      ]
     }
   ]
 }

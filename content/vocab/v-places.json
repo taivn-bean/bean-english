@@ -1684,6 +1684,826 @@
           "vi": "Mình sẽ ra bến xe đón xe về nhà bà."
         }
       ]
+    },
+    {
+      "id": "v-places-053",
+      "en": "pharmacy",
+      "vi": "nhà thuốc",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "There's the pharmacy!",
+          "vi": "Nhà thuốc kia kìa!"
+        },
+        {
+          "en": "Can we stop at the pharmacy?",
+          "vi": "Mình ghé nhà thuốc được không?"
+        },
+        {
+          "en": "Let's buy some medicine at the pharmacy.",
+          "vi": "Mình mua thuốc ở nhà thuốc nha."
+        },
+        {
+          "en": "The pharmacy is right next to the market.",
+          "vi": "Nhà thuốc ở ngay cạnh chợ."
+        },
+        {
+          "en": "We got my medicine at the pharmacy.",
+          "vi": "Mình mua thuốc cho con ở nhà thuốc."
+        }
+      ]
+    },
+    {
+      "id": "v-places-054",
+      "en": "food truck",
+      "vi": "xe bán đồ ăn",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a food truck!",
+          "vi": "Nhìn kìa, xe bán đồ ăn!"
+        },
+        {
+          "en": "What does the food truck sell?",
+          "vi": "Xe đó bán gì vậy con?"
+        },
+        {
+          "en": "Let's get a snack from the food truck.",
+          "vi": "Mình mua đồ ăn vặt ở xe bán đồ ăn nha."
+        },
+        {
+          "en": "That food truck smells so yummy.",
+          "vi": "Xe đồ ăn đó thơm quá."
+        },
+        {
+          "en": "I got a taco from the food truck!",
+          "vi": "Con mua bánh taco ở xe bán đồ ăn!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-055",
+      "en": "laundromat",
+      "vi": "tiệm giặt ủi",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here we are at the laundromat!",
+          "vi": "Tới tiệm giặt rồi nè!"
+        },
+        {
+          "en": "Why are we going to the laundromat?",
+          "vi": "Sao mình đi tiệm giặt vậy?"
+        },
+        {
+          "en": "Let's fold the towels at the laundromat.",
+          "vi": "Mình xếp khăn ở tiệm giặt nha."
+        },
+        {
+          "en": "The laundromat has rows of big washing machines.",
+          "vi": "Tiệm giặt có nhiều hàng máy giặt to."
+        },
+        {
+          "en": "We went to the laundromat because our washer broke.",
+          "vi": "Mình đi tiệm giặt vì máy giặt nhà mình hư."
+        }
+      ]
+    },
+    {
+      "id": "v-places-056",
+      "en": "parking garage",
+      "vi": "bãi giữ xe (nhiều tầng)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We're in the parking garage now.",
+          "vi": "Mình đang ở trong bãi giữ xe rồi."
+        },
+        {
+          "en": "Which floor of the parking garage are we on?",
+          "vi": "Mình đang ở tầng mấy của bãi xe?"
+        },
+        {
+          "en": "Stay close to me in the parking garage.",
+          "vi": "Ở sát bên mình trong bãi xe nha."
+        },
+        {
+          "en": "The parking garage is dark and a bit noisy.",
+          "vi": "Bãi xe tối và hơi ồn."
+        },
+        {
+          "en": "I remembered where we parked in the parking garage!",
+          "vi": "Con nhớ mình đậu xe chỗ nào trong bãi!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-057",
+      "en": "department store",
+      "vi": "trung tâm bách hoá",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, this department store is huge!",
+          "vi": "Wow, bách hoá này to quá!"
+        },
+        {
+          "en": "Which floor sells toys in the department store?",
+          "vi": "Tầng nào trong bách hoá bán đồ chơi?"
+        },
+        {
+          "en": "Let's buy Grandma's gift at the department store.",
+          "vi": "Mình mua quà cho bà ở bách hoá nha."
+        },
+        {
+          "en": "A department store sells clothes, shoes and lots more.",
+          "vi": "Bách hoá bán quần áo, giày dép và nhiều thứ khác."
+        },
+        {
+          "en": "We got lost in the department store for a minute!",
+          "vi": "Mình bị lạc trong bách hoá một chút đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-058",
+      "en": "gift shop",
+      "vi": "cửa hàng quà lưu niệm",
+      "pos": "noun",
+      "emoji": "🎁",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a gift shop!",
+          "vi": "Nhìn kìa, tiệm bán quà!"
+        },
+        {
+          "en": "Can we go in the gift shop?",
+          "vi": "Mình vô tiệm quà được không?"
+        },
+        {
+          "en": "Let's pick one thing at the gift shop.",
+          "vi": "Mình chọn một món ở tiệm quà nha."
+        },
+        {
+          "en": "This gift shop has cute little toys.",
+          "vi": "Tiệm quà này có đồ chơi nhỏ dễ thương."
+        },
+        {
+          "en": "I bought a magnet at the gift shop!",
+          "vi": "Con mua cái nam châm ở tiệm quà!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-059",
+      "en": "hardware store",
+      "vi": "tiệm kim khí",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We're going to the hardware store!",
+          "vi": "Mình đi tiệm kim khí nha!"
+        },
+        {
+          "en": "What do we need from the hardware store?",
+          "vi": "Mình cần mua gì ở tiệm kim khí?"
+        },
+        {
+          "en": "Let's buy some nails at the hardware store.",
+          "vi": "Mình mua đinh ở tiệm kim khí nha."
+        },
+        {
+          "en": "The hardware store has every tool you need.",
+          "vi": "Tiệm kim khí có đủ loại dụng cụ."
+        },
+        {
+          "en": "Daddy and I got a new hammer at the hardware store.",
+          "vi": "Con với ba mua cây búa mới ở tiệm kim khí."
+        }
+      ]
+    },
+    {
+      "id": "v-places-060",
+      "en": "daycare",
+      "vi": "nhà trẻ",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here we are at daycare!",
+          "vi": "Tới nhà trẻ rồi nè!"
+        },
+        {
+          "en": "Did you have fun at daycare?",
+          "vi": "Ở nhà trẻ con vui không?"
+        },
+        {
+          "en": "Let's wave bye-bye at daycare.",
+          "vi": "Mình vẫy tay bai bai ở nhà trẻ nha."
+        },
+        {
+          "en": "Your daycare has a big sandbox.",
+          "vi": "Nhà trẻ của con có hố cát to."
+        },
+        {
+          "en": "I napped at daycare!",
+          "vi": "Con ngủ trưa ở nhà trẻ!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-061",
+      "en": "university",
+      "vi": "trường đại học",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, that's a university!",
+          "vi": "Nhìn kìa, đó là trường đại học!"
+        },
+        {
+          "en": "What do people study at university?",
+          "vi": "Người ta học gì ở đại học?"
+        },
+        {
+          "en": "Let's walk around the university campus.",
+          "vi": "Mình đi dạo một vòng trường đại học nha."
+        },
+        {
+          "en": "University is for grown-ups who want to learn more.",
+          "vi": "Đại học là nơi người lớn học thêm."
+        },
+        {
+          "en": "When I'm older, I'll go to university to study science.",
+          "vi": "Khi lớn con sẽ vào đại học học khoa học."
+        }
+      ]
+    },
+    {
+      "id": "v-places-062",
+      "en": "planetarium",
+      "vi": "nhà mô hình vũ trụ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the planetarium ceiling is full of stars!",
+          "vi": "Wow, trần nhà mô hình vũ trụ đầy sao!"
+        },
+        {
+          "en": "Do you want to go to the planetarium?",
+          "vi": "Con muốn đi xem nhà mô hình vũ trụ không?"
+        },
+        {
+          "en": "Lean back and look up in the planetarium.",
+          "vi": "Ngả người ra sau rồi nhìn lên nha."
+        },
+        {
+          "en": "The planetarium shows the planets on a big dome.",
+          "vi": "Nhà mô hình vũ trụ chiếu các hành tinh lên mái vòm."
+        },
+        {
+          "en": "I saw Saturn's rings at the planetarium!",
+          "vi": "Con thấy vành đai sao Thổ ở đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-063",
+      "en": "science center",
+      "vi": "trung tâm khoa học",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We're at the science center!",
+          "vi": "Mình tới trung tâm khoa học rồi!"
+        },
+        {
+          "en": "What do you want to try at the science center?",
+          "vi": "Con muốn thử gì ở trung tâm khoa học?"
+        },
+        {
+          "en": "Let's touch everything at the science center!",
+          "vi": "Ở trung tâm khoa học mình được sờ thử hết!"
+        },
+        {
+          "en": "The science center has hands-on experiments.",
+          "vi": "Trung tâm khoa học có nhiều thí nghiệm tự làm."
+        },
+        {
+          "en": "I made a giant bubble at the science center!",
+          "vi": "Con làm bong bóng khổng lồ ở trung tâm khoa học!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-064",
+      "en": "vet clinic",
+      "vi": "phòng khám thú y",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the vet clinic!",
+          "vi": "Phòng khám thú y đây nè!"
+        },
+        {
+          "en": "Is our dog going to the vet clinic?",
+          "vi": "Cún nhà mình đi khám thú y hả?"
+        },
+        {
+          "en": "Let's hold the puppy gently at the vet clinic.",
+          "vi": "Mình ôm cún nhẹ nhàng ở phòng khám thú y nha."
+        },
+        {
+          "en": "The vet clinic takes care of sick pets.",
+          "vi": "Phòng khám thú y chăm sóc thú cưng bị bệnh."
+        },
+        {
+          "en": "We took my cat to the vet clinic.",
+          "vi": "Mình đưa mèo đi phòng khám thú y."
+        }
+      ]
+    },
+    {
+      "id": "v-places-065",
+      "en": "nail salon",
+      "vi": "tiệm làm móng",
+      "pos": "noun",
+      "emoji": "💅",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, the nail salon!",
+          "vi": "Ồ, tiệm làm móng!"
+        },
+        {
+          "en": "What color do you want at the nail salon?",
+          "vi": "Con muốn sơn màu gì ở tiệm móng?"
+        },
+        {
+          "en": "Let's sit still at the nail salon.",
+          "vi": "Ngồi yên ở tiệm làm móng nha."
+        },
+        {
+          "en": "The nail salon smells a little funny.",
+          "vi": "Tiệm làm móng hơi có mùi."
+        },
+        {
+          "en": "I got pink nails at the nail salon!",
+          "vi": "Con được sơn móng hồng ở tiệm!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-066",
+      "en": "drive-through",
+      "vi": "chỗ mua đồ không xuống xe",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's use the drive-through!",
+          "vi": "Mình mua qua cửa sổ xe nha!"
+        },
+        {
+          "en": "What do you want from the drive-through?",
+          "vi": "Con muốn mua gì ở chỗ lấy đồ qua xe?"
+        },
+        {
+          "en": "Wait in line at the drive-through.",
+          "vi": "Xếp hàng ở chỗ lấy đồ qua xe nha."
+        },
+        {
+          "en": "The drive-through is quick when we're busy.",
+          "vi": "Mua qua xe nhanh khi mình bận."
+        },
+        {
+          "en": "We got ice cream from the drive-through window!",
+          "vi": "Mình mua kem qua cửa sổ xe!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-067",
+      "en": "cafeteria",
+      "vi": "căng tin",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's lunchtime in the cafeteria!",
+          "vi": "Tới giờ ăn trưa ở căng tin rồi!"
+        },
+        {
+          "en": "What did you eat in the cafeteria?",
+          "vi": "Con ăn gì ở căng tin?"
+        },
+        {
+          "en": "Carry your tray carefully in the cafeteria.",
+          "vi": "Bưng khay cẩn thận trong căng tin nha."
+        },
+        {
+          "en": "The cafeteria gets really noisy at lunch.",
+          "vi": "Giờ trưa căng tin ồn lắm."
+        },
+        {
+          "en": "I sat with my friends in the cafeteria.",
+          "vi": "Con ngồi với bạn ở căng tin."
+        }
+      ]
+    },
+    {
+      "id": "v-places-068",
+      "en": "buffet",
+      "vi": "tiệc buffet, ăn tự chọn",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at all the food at the buffet!",
+          "vi": "Wow, nhìn đồ ăn ở buffet nhiều chưa!"
+        },
+        {
+          "en": "What do you want from the buffet?",
+          "vi": "Con muốn lấy gì ở buffet?"
+        },
+        {
+          "en": "Only take what you can eat at the buffet.",
+          "vi": "Ăn buffet chỉ lấy vừa đủ ăn thôi nha."
+        },
+        {
+          "en": "The buffet has so many desserts.",
+          "vi": "Buffet có nhiều món tráng miệng quá."
+        },
+        {
+          "en": "I went back to the buffet three times!",
+          "vi": "Con đi lấy đồ ăn buffet ba lần!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-069",
+      "en": "lost and found",
+      "vi": "chỗ giữ đồ thất lạc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's check the lost and found!",
+          "vi": "Mình ra chỗ giữ đồ thất lạc coi nha!"
+        },
+        {
+          "en": "Is your jacket in the lost and found?",
+          "vi": "Áo khoác con có ở chỗ đồ thất lạc không?"
+        },
+        {
+          "en": "Take the wallet to the lost and found.",
+          "vi": "Mang cái ví tới chỗ đồ thất lạc nha."
+        },
+        {
+          "en": "The lost and found box is full of hats.",
+          "vi": "Thùng đồ thất lạc đầy nón."
+        },
+        {
+          "en": "I found my water bottle in the lost and found!",
+          "vi": "Con tìm được bình nước ở chỗ đồ thất lạc!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-070",
+      "en": "information desk",
+      "vi": "quầy thông tin",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "There's the information desk!",
+          "vi": "Quầy thông tin kia kìa!"
+        },
+        {
+          "en": "Should we ask at the information desk?",
+          "vi": "Mình hỏi ở quầy thông tin nha?"
+        },
+        {
+          "en": "If you get lost, go to the information desk.",
+          "vi": "Nếu bị lạc, con tới quầy thông tin nha."
+        },
+        {
+          "en": "The people at the information desk are helpful.",
+          "vi": "Người ở quầy thông tin giúp mình nhiệt tình lắm."
+        },
+        {
+          "en": "We asked the information desk where the toilets were.",
+          "vi": "Mình hỏi quầy thông tin nhà vệ sinh ở đâu."
+        }
+      ]
+    },
+    {
+      "id": "v-places-071",
+      "en": "ticket booth",
+      "vi": "quầy bán vé",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "There's the ticket booth!",
+          "vi": "Quầy bán vé kìa!"
+        },
+        {
+          "en": "Where do we buy tickets?",
+          "vi": "Mình mua vé ở đâu?"
+        },
+        {
+          "en": "Let's wait in line at the ticket booth.",
+          "vi": "Mình xếp hàng ở quầy vé nha."
+        },
+        {
+          "en": "The ticket booth has a long line today.",
+          "vi": "Hôm nay quầy vé đông người xếp hàng."
+        },
+        {
+          "en": "I paid at the ticket booth all by myself!",
+          "vi": "Con tự trả tiền ở quầy vé!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-072",
+      "en": "lobby",
+      "vi": "sảnh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, this hotel lobby is fancy!",
+          "vi": "Wow, sảnh khách sạn sang quá!"
+        },
+        {
+          "en": "Can you wait in the lobby for a minute?",
+          "vi": "Con chờ ở sảnh một chút nha?"
+        },
+        {
+          "en": "Let's meet Grandpa in the lobby.",
+          "vi": "Mình gặp ông ở sảnh nha."
+        },
+        {
+          "en": "The lobby has big comfy chairs.",
+          "vi": "Sảnh có mấy cái ghế to êm lắm."
+        },
+        {
+          "en": "We waited in the lobby while Daddy checked in.",
+          "vi": "Mình chờ ở sảnh trong lúc ba làm thủ tục."
+        }
+      ]
+    },
+    {
+      "id": "v-places-073",
+      "en": "closed",
+      "vi": "đóng cửa",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, it's closed!",
+          "vi": "Ôi, đóng cửa rồi!"
+        },
+        {
+          "en": "Is the store closed today?",
+          "vi": "Hôm nay tiệm đóng cửa hả?"
+        },
+        {
+          "en": "Let's come back when it's not closed.",
+          "vi": "Mình quay lại lúc tiệm mở cửa nha."
+        },
+        {
+          "en": "The park is closed at night.",
+          "vi": "Ban đêm công viên đóng cửa."
+        },
+        {
+          "en": "The ice cream shop was closed!",
+          "vi": "Tiệm kem đóng cửa mất rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-074",
+      "en": "photo booth",
+      "vi": "buồng chụp ảnh",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a photo booth!",
+          "vi": "Ồ, buồng chụp hình!"
+        },
+        {
+          "en": "Do you want to try the photo booth?",
+          "vi": "Con muốn chụp hình trong buồng không?"
+        },
+        {
+          "en": "Make a funny face in the photo booth!",
+          "vi": "Làm mặt hề trong buồng chụp hình đi!"
+        },
+        {
+          "en": "The photo booth gives you four pictures.",
+          "vi": "Buồng chụp hình cho mình bốn tấm hình."
+        },
+        {
+          "en": "Bin and I took photos in the photo booth!",
+          "vi": "Con với Bin chụp hình trong buồng chụp!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-075",
+      "en": "fish market",
+      "vi": "chợ cá",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the fish at the fish market!",
+          "vi": "Nhìn cá ở chợ cá nhiều chưa kìa!"
+        },
+        {
+          "en": "What fish should we buy at the fish market?",
+          "vi": "Mình mua cá gì ở chợ cá?"
+        },
+        {
+          "en": "Watch your step at the fish market.",
+          "vi": "Đi cẩn thận ở chợ cá nha."
+        },
+        {
+          "en": "The fish market smells really fishy.",
+          "vi": "Chợ cá tanh quá."
+        },
+        {
+          "en": "I saw a giant crab at the fish market!",
+          "vi": "Con thấy con cua khổng lồ ở chợ cá!"
+        }
+      ]
+    },
+    {
+      "id": "v-places-076",
+      "en": "palace",
+      "vi": "cung điện",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that big palace!",
+          "vi": "Wow, nhìn cung điện to kìa!"
+        },
+        {
+          "en": "Who lived in this palace long ago?",
+          "vi": "Ngày xưa ai sống trong cung điện này?"
+        },
+        {
+          "en": "Let's take a picture in front of the palace.",
+          "vi": "Mình chụp hình trước cung điện nha."
+        },
+        {
+          "en": "The palace has golden roofs.",
+          "vi": "Cung điện có mái vàng."
+        },
+        {
+          "en": "We visited an old palace in Hue.",
+          "vi": "Mình đi thăm cung điện xưa ở Huế."
+        }
+      ]
+    },
+    {
+      "id": "v-places-077",
+      "en": "botanical garden",
+      "vi": "vườn bách thảo",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, so many plants at the botanical garden!",
+          "vi": "Wow, vườn bách thảo nhiều cây quá!"
+        },
+        {
+          "en": "Which flowers do you like at the botanical garden?",
+          "vi": "Con thích hoa nào ở vườn bách thảo?"
+        },
+        {
+          "en": "Let's stay on the path in the botanical garden.",
+          "vi": "Mình đi trên lối đi trong vườn bách thảo nha."
+        },
+        {
+          "en": "The botanical garden has plants from all over the world.",
+          "vi": "Vườn bách thảo có cây từ khắp thế giới."
+        },
+        {
+          "en": "We saw a giant water lily at the botanical garden.",
+          "vi": "Mình thấy bông súng khổng lồ ở vườn bách thảo."
+        }
+      ]
+    },
+    {
+      "id": "v-places-078",
+      "en": "rest stop",
+      "vi": "trạm dừng chân",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's a rest stop!",
+          "vi": "Có trạm dừng chân nè!"
+        },
+        {
+          "en": "Do you need the potty at the rest stop?",
+          "vi": "Con có cần đi vệ sinh ở trạm dừng không?"
+        },
+        {
+          "en": "Let's stretch our legs at the rest stop.",
+          "vi": "Mình xuống duỗi chân ở trạm dừng nha."
+        },
+        {
+          "en": "The rest stop has snacks and toilets.",
+          "vi": "Trạm dừng chân có đồ ăn vặt và nhà vệ sinh."
+        },
+        {
+          "en": "We ate noodles at a rest stop on the way.",
+          "vi": "Trên đường mình ăn mì ở trạm dừng chân."
+        }
+      ]
     }
   ]
 }

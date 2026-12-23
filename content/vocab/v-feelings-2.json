@@ -1659,6 +1659,826 @@
           "vi": "Con thấy thư giãn khi nổi trên hồ bơi."
         }
       ]
+    },
+    {
+      "id": "v-feelings-2-053",
+      "en": "proud of you",
+      "vi": "tự hào về con",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "You worked so hard, I'm proud of you!",
+          "vi": "Con cố gắng nhiều quá, mình tự hào về con!"
+        },
+        {
+          "en": "Do you know I'm proud of you?",
+          "vi": "Con biết mình tự hào về con hông?"
+        },
+        {
+          "en": "Come here, I'm proud of you!",
+          "vi": "Lại đây nào, tự hào về con ghê!"
+        },
+        {
+          "en": "You tried hard, I'm proud of you.",
+          "vi": "Con cố gắng lắm, mình tự hào về con."
+        },
+        {
+          "en": "Grandma said she's proud of me!",
+          "vi": "Bà nói bà tự hào về con!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-054",
+      "en": "count to ten",
+      "vi": "đếm tới mười",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Okay, let's count to ten.",
+          "vi": "Rồi, mình đếm tới mười nha."
+        },
+        {
+          "en": "Can you count to ten with me?",
+          "vi": "Con đếm tới mười với mình được hông?"
+        },
+        {
+          "en": "When you feel mad, count to ten.",
+          "vi": "Khi thấy bực thì đếm tới mười nha."
+        },
+        {
+          "en": "Counting to ten helps us calm down.",
+          "vi": "Đếm tới mười giúp mình bình tĩnh lại."
+        },
+        {
+          "en": "I counted to ten and felt better.",
+          "vi": "Con đếm tới mười rồi thấy đỡ hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-055",
+      "en": "grouchy",
+      "vi": "cáu kỉnh",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, someone's grouchy!",
+          "vi": "Ui, có người đang cáu nè!"
+        },
+        {
+          "en": "Are you feeling grouchy?",
+          "vi": "Con đang thấy bực bội hả?"
+        },
+        {
+          "en": "Let's have a snack, grouchy bear.",
+          "vi": "Ăn chút gì nha, chú gấu khó chịu."
+        },
+        {
+          "en": "You get grouchy when you're tired.",
+          "vi": "Con hay cáu khi con mệt đó."
+        },
+        {
+          "en": "I'm grouchy!",
+          "vi": "Con đang bực!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-056",
+      "en": "calm corner",
+      "vi": "góc bình tĩnh",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's our calm corner!",
+          "vi": "Góc bình tĩnh của mình nè!"
+        },
+        {
+          "en": "Do you want to go to the calm corner?",
+          "vi": "Con muốn qua góc bình tĩnh hông?"
+        },
+        {
+          "en": "Sit in the calm corner and hug your teddy.",
+          "vi": "Ngồi ở góc bình tĩnh ôm gấu bông nha."
+        },
+        {
+          "en": "The calm corner is soft and quiet.",
+          "vi": "Góc bình tĩnh êm ái và yên tĩnh."
+        },
+        {
+          "en": "I went to the calm corner when I was upset.",
+          "vi": "Lúc buồn con ra góc bình tĩnh ngồi."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-057",
+      "en": "cool down",
+      "vi": "bình tĩnh lại",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Okay, let's cool down.",
+          "vi": "Rồi, mình bình tĩnh lại nha."
+        },
+        {
+          "en": "Do you need to cool down?",
+          "vi": "Con có cần bình tĩnh lại chút hông?"
+        },
+        {
+          "en": "Take a breath and cool down.",
+          "vi": "Hít thở sâu rồi bình tĩnh lại nha."
+        },
+        {
+          "en": "It's okay to cool down first.",
+          "vi": "Bình tĩnh lại trước cũng được mà."
+        },
+        {
+          "en": "I cooled down, and then we talked.",
+          "vi": "Con bình tĩnh lại rồi mình nói chuyện."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-058",
+      "en": "disgusted",
+      "vi": "ghê tởm",
+      "pos": "adjective",
+      "emoji": "🤢",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yuck! You look disgusted!",
+          "vi": "Ẹ! Nhìn mặt con ghê quá!"
+        },
+        {
+          "en": "Does that smell make you disgusted?",
+          "vi": "Mùi đó làm con thấy ghê hả?"
+        },
+        {
+          "en": "If you feel disgusted, just say no thank you.",
+          "vi": "Nếu thấy ghê thì nói hông, cảm ơn là được."
+        },
+        {
+          "en": "Moldy bread makes me feel disgusted.",
+          "vi": "Bánh mì mốc làm mình thấy ghê ghê."
+        },
+        {
+          "en": "I was disgusted when I stepped in mud.",
+          "vi": "Con giẫm phải bùn nên thấy ghê lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-059",
+      "en": "happy tears",
+      "vi": "nước mắt hạnh phúc",
+      "pos": "noun",
+      "emoji": "🥹",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, happy tears!",
+          "vi": "Ôi, nước mắt hạnh phúc nè!"
+        },
+        {
+          "en": "Are you crying happy tears?",
+          "vi": "Con khóc vì vui hả?"
+        },
+        {
+          "en": "Let me wipe your happy tears.",
+          "vi": "Để mình lau nước mắt vui cho con nha."
+        },
+        {
+          "en": "Sometimes we cry when we're happy.",
+          "vi": "Đôi khi vui quá mình cũng khóc."
+        },
+        {
+          "en": "Grandma had happy tears when she saw me.",
+          "vi": "Bà khóc vì vui khi gặp con."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-060",
+      "en": "worked up",
+      "vi": "bị kích động",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, you're all worked up!",
+          "vi": "Wow, con đang kích động quá!"
+        },
+        {
+          "en": "Why are you so worked up?",
+          "vi": "Sao con bực dữ vậy?"
+        },
+        {
+          "en": "Let's calm down before we get worked up.",
+          "vi": "Mình bình tĩnh trước khi nổi nóng nha."
+        },
+        {
+          "en": "It's hard to think when you're worked up.",
+          "vi": "Khi đang kích động thì khó suy nghĩ lắm."
+        },
+        {
+          "en": "I got worked up because I lost the game.",
+          "vi": "Con bực vì thua trò chơi."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-061",
+      "en": "eager",
+      "vi": "háo hức",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how eager you are!",
+          "vi": "Nhìn con háo hức chưa kìa!"
+        },
+        {
+          "en": "Are you eager to start school?",
+          "vi": "Con có háo hức đi học hông?"
+        },
+        {
+          "en": "Raise your hand if you're eager to help.",
+          "vi": "Ai muốn giúp thì giơ tay nha."
+        },
+        {
+          "en": "The puppy is eager to play.",
+          "vi": "Con cún háo hức muốn chơi."
+        },
+        {
+          "en": "I'm eager to see my cousins this weekend.",
+          "vi": "Con mong gặp mấy anh chị họ cuối tuần này lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-062",
+      "en": "unfair",
+      "vi": "không công bằng",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, that feels unfair.",
+          "vi": "Hừm, vậy thấy hông công bằng ha."
+        },
+        {
+          "en": "Why do you think it's unfair?",
+          "vi": "Sao con nghĩ là hông công bằng?"
+        },
+        {
+          "en": "Let's find a way that isn't unfair.",
+          "vi": "Mình tìm cách nào cho công bằng nha."
+        },
+        {
+          "en": "It's unfair if only one person gets a turn.",
+          "vi": "Chỉ một người được chơi thì hông công bằng."
+        },
+        {
+          "en": "I think it's unfair because he got more.",
+          "vi": "Con thấy hông công bằng vì bạn được nhiều hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-063",
+      "en": "timid",
+      "vi": "rụt rè",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "It's okay to feel timid.",
+          "vi": "Rụt rè cũng hông sao đâu."
+        },
+        {
+          "en": "Are you feeling timid today?",
+          "vi": "Hôm nay con thấy rụt rè hả?"
+        },
+        {
+          "en": "Hold my hand if you feel timid.",
+          "vi": "Thấy rụt rè thì nắm tay mình nha."
+        },
+        {
+          "en": "The kitten is a little timid.",
+          "vi": "Con mèo con hơi rụt rè."
+        },
+        {
+          "en": "I was timid on my first day, but now I'm fine.",
+          "vi": "Ngày đầu con rụt rè, mà giờ ổn rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-064",
+      "en": "overjoyed",
+      "vi": "vui mừng khôn xiết",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, I'm overjoyed!",
+          "vi": "Wow, mình mừng quá trời!"
+        },
+        {
+          "en": "Were you overjoyed when you won?",
+          "vi": "Con có mừng lắm khi thắng hông?"
+        },
+        {
+          "en": "Let's tell Grandma, she'll be overjoyed!",
+          "vi": "Mình kể cho bà nghe, bà sẽ mừng lắm!"
+        },
+        {
+          "en": "The whole family was overjoyed.",
+          "vi": "Cả nhà vui mừng quá chừng."
+        },
+        {
+          "en": "I was overjoyed when the baby was born.",
+          "vi": "Con mừng lắm khi em bé ra đời."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-065",
+      "en": "encouraged",
+      "vi": "được khích lệ",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "I hope you feel encouraged!",
+          "vi": "Mong là con thấy có thêm động lực!"
+        },
+        {
+          "en": "What makes you feel encouraged?",
+          "vi": "Điều gì làm con thấy có động lực?"
+        },
+        {
+          "en": "Let's encourage your friend.",
+          "vi": "Mình cổ vũ bạn con nha."
+        },
+        {
+          "en": "Kind words make us feel encouraged.",
+          "vi": "Lời tử tế làm mình thấy có động lực."
+        },
+        {
+          "en": "I felt encouraged when everyone cheered.",
+          "vi": "Mọi người cổ vũ làm con thấy có thêm động lực."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-066",
+      "en": "excitement",
+      "vi": "sự háo hức",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "So much excitement!",
+          "vi": "Háo hức quá chừng!"
+        },
+        {
+          "en": "Can you feel the excitement?",
+          "vi": "Con có thấy háo hức hông?"
+        },
+        {
+          "en": "Let's calm the excitement before bed.",
+          "vi": "Mình bớt háo hức lại trước khi ngủ nha."
+        },
+        {
+          "en": "Your eyes are full of excitement.",
+          "vi": "Mắt con đầy háo hức kìa."
+        },
+        {
+          "en": "I couldn't sleep from all the excitement!",
+          "vi": "Con háo hức quá ngủ hông được!"
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-067",
+      "en": "patience",
+      "vi": "sự kiên nhẫn",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Thank you for your patience!",
+          "vi": "Cảm ơn con đã kiên nhẫn nha!"
+        },
+        {
+          "en": "Can you have a little patience?",
+          "vi": "Con kiên nhẫn chút được hông?"
+        },
+        {
+          "en": "Let's practice patience while we wait.",
+          "vi": "Mình tập kiên nhẫn trong lúc chờ nha."
+        },
+        {
+          "en": "Patience means waiting calmly.",
+          "vi": "Kiên nhẫn là chờ đợi bình tĩnh."
+        },
+        {
+          "en": "I showed patience in the long line.",
+          "vi": "Con đã kiên nhẫn khi xếp hàng dài."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-068",
+      "en": "tense",
+      "vi": "căng thẳng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your shoulders look tense.",
+          "vi": "Vai con nhìn căng cứng quá."
+        },
+        {
+          "en": "Do you feel tense before the test?",
+          "vi": "Trước giờ kiểm tra con có căng thẳng hông?"
+        },
+        {
+          "en": "Roll your shoulders to relax when you're tense.",
+          "vi": "Khi căng thẳng thì xoay vai cho thả lỏng nha."
+        },
+        {
+          "en": "The last minute of the game was so tense.",
+          "vi": "Phút cuối trận đấu căng thẳng ghê."
+        },
+        {
+          "en": "I felt tense, so I took a deep breath.",
+          "vi": "Con thấy căng thẳng nên hít thở sâu."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-069",
+      "en": "fed up",
+      "vi": "chán ngấy",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Sounds like you're fed up.",
+          "vi": "Nghe như con chán ngấy rồi ha."
+        },
+        {
+          "en": "Are you fed up with this puzzle?",
+          "vi": "Con chán cái trò ghép hình này rồi hả?"
+        },
+        {
+          "en": "If you're fed up, take a short break.",
+          "vi": "Nếu con chán quá thì nghỉ chút đi."
+        },
+        {
+          "en": "Everyone gets fed up sometimes.",
+          "vi": "Ai cũng có lúc thấy chán ngấy."
+        },
+        {
+          "en": "I'm fed up with waiting for the bus.",
+          "vi": "Con chán chờ xe buýt lắm rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-070",
+      "en": "self-control",
+      "vi": "sự tự chủ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Great self-control!",
+          "vi": "Tự chủ giỏi lắm!"
+        },
+        {
+          "en": "How can you show self-control?",
+          "vi": "Con có thể tự chủ bằng cách nào?"
+        },
+        {
+          "en": "Use self-control and wait your turn.",
+          "vi": "Tự kiềm chế và chờ tới lượt nha."
+        },
+        {
+          "en": "Self-control means stopping before you act.",
+          "vi": "Tự chủ là dừng lại trước khi làm."
+        },
+        {
+          "en": "I used self-control and didn't eat the cookie.",
+          "vi": "Con đã kiềm chế và hông ăn cái bánh."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-071",
+      "en": "irritated",
+      "vi": "khó chịu",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "You seem a bit irritated.",
+          "vi": "Hình như con hơi khó chịu."
+        },
+        {
+          "en": "What's making you irritated?",
+          "vi": "Điều gì làm con khó chịu vậy?"
+        },
+        {
+          "en": "If you're irritated, use calm words.",
+          "vi": "Nếu khó chịu thì nói nhẹ nhàng nha."
+        },
+        {
+          "en": "Loud noises can make us irritated.",
+          "vi": "Tiếng ồn có thể làm mình bực."
+        },
+        {
+          "en": "I got irritated when he kept tapping my desk.",
+          "vi": "Bạn cứ gõ bàn con hoài làm con bực."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-072",
+      "en": "offended",
+      "vi": "bị tổn thương",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, did that make you offended?",
+          "vi": "Ồ, câu đó làm con buồn hả?"
+        },
+        {
+          "en": "Were you offended by the joke?",
+          "vi": "Con có thấy bị xúc phạm vì câu đùa hông?"
+        },
+        {
+          "en": "If you're offended, tell them how you feel.",
+          "vi": "Nếu thấy bị xúc phạm thì nói cho bạn biết con cảm thấy sao."
+        },
+        {
+          "en": "Mean jokes can leave people offended.",
+          "vi": "Đùa ác có thể làm người khác tổn thương."
+        },
+        {
+          "en": "I felt offended, so I told her it wasn't nice.",
+          "vi": "Con thấy bị xúc phạm nên nói với bạn là vậy hông hay."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-073",
+      "en": "regret",
+      "vi": "hối hận",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, do you regret it?",
+          "vi": "Hừm, con có hối hận hông?"
+        },
+        {
+          "en": "What do you regret about today?",
+          "vi": "Hôm nay con thấy hối hận chuyện gì?"
+        },
+        {
+          "en": "If you regret it, let's make it right.",
+          "vi": "Nếu hối hận thì mình sửa sai nha."
+        },
+        {
+          "en": "We all regret mistakes sometimes.",
+          "vi": "Ai cũng có lúc hối hận vì lỗi lầm."
+        },
+        {
+          "en": "I regret yelling at my brother.",
+          "vi": "Con hối hận vì đã la em."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-074",
+      "en": "sympathy",
+      "vi": "sự cảm thông",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Thank you for your sympathy.",
+          "vi": "Cảm ơn con đã cảm thông."
+        },
+        {
+          "en": "How can we show sympathy to your friend?",
+          "vi": "Mình thể hiện sự cảm thông với bạn con sao đây?"
+        },
+        {
+          "en": "Let's send Grandpa a card to show sympathy.",
+          "vi": "Mình gửi thiệp cho ông để thăm hỏi nha."
+        },
+        {
+          "en": "Sympathy means caring when someone is sad.",
+          "vi": "Cảm thông là quan tâm khi ai đó buồn."
+        },
+        {
+          "en": "I felt sympathy for the boy who fell.",
+          "vi": "Con thấy thương bạn bị té."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-075",
+      "en": "inspired",
+      "vi": "được truyền cảm hứng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, I feel inspired!",
+          "vi": "Wow, mình thấy có cảm hứng ghê!"
+        },
+        {
+          "en": "What inspired your story?",
+          "vi": "Điều gì cho con ý tưởng viết câu chuyện?"
+        },
+        {
+          "en": "Let's get inspired at the museum.",
+          "vi": "Mình tới bảo tàng tìm cảm hứng nha."
+        },
+        {
+          "en": "Good books make me feel inspired.",
+          "vi": "Sách hay làm mình thấy có cảm hứng."
+        },
+        {
+          "en": "The astronaut video inspired me to study space.",
+          "vi": "Video phi hành gia làm con muốn học về vũ trụ."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-076",
+      "en": "discouraged",
+      "vi": "nản lòng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Don't get discouraged, keep trying!",
+          "vi": "Đừng nản, cố tiếp nha!"
+        },
+        {
+          "en": "Do you feel discouraged?",
+          "vi": "Con có thấy nản hông?"
+        },
+        {
+          "en": "When you're discouraged, take a break and try again.",
+          "vi": "Khi nản thì nghỉ chút rồi thử lại nha."
+        },
+        {
+          "en": "It's normal to feel discouraged at first.",
+          "vi": "Lúc đầu thấy nản là bình thường."
+        },
+        {
+          "en": "I was discouraged, but I didn't give up.",
+          "vi": "Con đã nản, mà con hông bỏ cuộc."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-077",
+      "en": "humble",
+      "vi": "khiêm tốn",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's very humble of you.",
+          "vi": "Con khiêm tốn ghê."
+        },
+        {
+          "en": "How can you be humble when you win?",
+          "vi": "Khi thắng thì làm sao để khiêm tốn?"
+        },
+        {
+          "en": "Stay humble and thank your team.",
+          "vi": "Khiêm tốn và cảm ơn đồng đội nha."
+        },
+        {
+          "en": "Humble people don't brag.",
+          "vi": "Người khiêm tốn thì hông khoe khoang."
+        },
+        {
+          "en": "I tried to be humble after I won the race.",
+          "vi": "Con cố khiêm tốn sau khi thắng cuộc đua."
+        }
+      ]
+    },
+    {
+      "id": "v-feelings-2-078",
+      "en": "emotion",
+      "vi": "cảm xúc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's a strong emotion!",
+          "vi": "Đó là cảm xúc mạnh ghê!"
+        },
+        {
+          "en": "What emotion are you feeling now?",
+          "vi": "Giờ con đang có cảm xúc gì?"
+        },
+        {
+          "en": "Let's name the emotion together.",
+          "vi": "Mình cùng gọi tên cảm xúc đó nha."
+        },
+        {
+          "en": "Every emotion is okay to feel.",
+          "vi": "Cảm xúc nào cũng bình thường hết."
+        },
+        {
+          "en": "My favorite emotion is joy because it feels warm.",
+          "vi": "Cảm xúc con thích nhất là vui vì nó ấm áp."
+        }
+      ]
     }
   ]
 }

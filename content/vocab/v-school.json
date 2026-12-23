@@ -1703,6 +1703,822 @@
           "vi": "Bảng tên của con có ngôi sao!"
         }
       ]
+    },
+    {
+      "id": "v-school-053",
+      "en": "snack time",
+      "vi": "giờ ăn nhẹ",
+      "pos": "noun",
+      "emoji": "🍪",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's snack time!",
+          "vi": "A, tới giờ ăn nhẹ rồi!"
+        },
+        {
+          "en": "What did you eat at snack time?",
+          "vi": "Giờ ăn nhẹ con ăn gì?"
+        },
+        {
+          "en": "Wash your hands for snack time.",
+          "vi": "Rửa tay để ăn nhẹ nha."
+        },
+        {
+          "en": "Snack time is right after circle time.",
+          "vi": "Giờ ăn nhẹ là ngay sau giờ sinh hoạt vòng tròn."
+        },
+        {
+          "en": "Is it snack time yet?",
+          "vi": "Tới giờ ăn nhẹ chưa mẹ?"
+        }
+      ]
+    },
+    {
+      "id": "v-school-054",
+      "en": "nap time",
+      "vi": "giờ ngủ trưa",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Shh, it's nap time at school.",
+          "vi": "Suỵt, tới giờ ngủ trưa ở trường rồi."
+        },
+        {
+          "en": "Did you sleep at nap time?",
+          "vi": "Giờ ngủ trưa con có ngủ không?"
+        },
+        {
+          "en": "Bring your blanket for nap time.",
+          "vi": "Mang mền theo cho giờ ngủ trưa nha."
+        },
+        {
+          "en": "Nap time helps you feel rested.",
+          "vi": "Ngủ trưa giúp con khỏe khoắn."
+        },
+        {
+          "en": "I slept a lot at nap time!",
+          "vi": "Giờ ngủ trưa con ngủ say lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-055",
+      "en": "school gate",
+      "vi": "cổng trường",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here's the school gate!",
+          "vi": "Tới cổng trường rồi nè!"
+        },
+        {
+          "en": "Can you see the school gate?",
+          "vi": "Con thấy cổng trường chưa?"
+        },
+        {
+          "en": "Wait for me at the school gate.",
+          "vi": "Đợi mình ở cổng trường nha."
+        },
+        {
+          "en": "The school gate opens at seven.",
+          "vi": "Cổng trường mở lúc bảy giờ."
+        },
+        {
+          "en": "Bye-bye at the school gate!",
+          "vi": "Tạm biệt ở cổng trường nha!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-056",
+      "en": "gold star",
+      "vi": "ngôi sao vàng (khen thưởng)",
+      "pos": "noun",
+      "emoji": "⭐",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you got a gold star!",
+          "vi": "Chà, con được ngôi sao vàng!"
+        },
+        {
+          "en": "What did you get a gold star for?",
+          "vi": "Con được sao vàng vì sao vậy?"
+        },
+        {
+          "en": "Show Daddy your gold star!",
+          "vi": "Khoe ba ngôi sao vàng đi con!"
+        },
+        {
+          "en": "A gold star means great job.",
+          "vi": "Sao vàng nghĩa là con làm giỏi lắm."
+        },
+        {
+          "en": "My teacher gave me a gold star!",
+          "vi": "Cô cho con ngôi sao vàng!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-057",
+      "en": "class pet",
+      "vi": "thú cưng của lớp",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's your class pet!",
+          "vi": "Nhìn kìa, thú cưng của lớp con!"
+        },
+        {
+          "en": "What's your class pet's name?",
+          "vi": "Thú cưng của lớp con tên gì?"
+        },
+        {
+          "en": "Let's feed the class pet together.",
+          "vi": "Mình cùng cho thú cưng của lớp ăn nha."
+        },
+        {
+          "en": "Your class pet is so fluffy.",
+          "vi": "Thú cưng của lớp con lông xù ghê."
+        },
+        {
+          "en": "Our class pet is a hamster!",
+          "vi": "Thú cưng lớp con là con chuột hamster!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-058",
+      "en": "chalk",
+      "vi": "phấn",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, colorful chalk!",
+          "vi": "Nhìn nè, phấn nhiều màu!"
+        },
+        {
+          "en": "Do you want to draw with chalk?",
+          "vi": "Con muốn vẽ bằng phấn không?"
+        },
+        {
+          "en": "Let's draw a sun with chalk.",
+          "vi": "Mình vẽ ông mặt trời bằng phấn nha."
+        },
+        {
+          "en": "Chalk makes your hands dusty.",
+          "vi": "Phấn làm tay con dính bụi."
+        },
+        {
+          "en": "I drew a cat with chalk!",
+          "vi": "Con vẽ con mèo bằng phấn!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-059",
+      "en": "first day",
+      "vi": "ngày đầu tiên",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "It's your first day of school!",
+          "vi": "Hôm nay là ngày đầu tiên con đi học!"
+        },
+        {
+          "en": "How was your first day?",
+          "vi": "Ngày đầu tiên của con sao rồi?"
+        },
+        {
+          "en": "Let's take a photo on your first day.",
+          "vi": "Mình chụp hình ngày đầu đi học nha."
+        },
+        {
+          "en": "The first day can feel a little scary.",
+          "vi": "Ngày đầu tiên có thể hơi sợ chút."
+        },
+        {
+          "en": "I made a friend on my first day!",
+          "vi": "Ngày đầu con có bạn mới rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-060",
+      "en": "art class",
+      "vi": "giờ mỹ thuật",
+      "pos": "noun",
+      "emoji": "🎨",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's art class today!",
+          "vi": "A, hôm nay có giờ vẽ!"
+        },
+        {
+          "en": "What did you make in art class?",
+          "vi": "Giờ mỹ thuật con làm gì?"
+        },
+        {
+          "en": "Wear your old shirt for art class.",
+          "vi": "Mặc áo cũ đi học vẽ nha."
+        },
+        {
+          "en": "Art class is so messy and fun.",
+          "vi": "Giờ vẽ lấm lem mà vui lắm."
+        },
+        {
+          "en": "I painted a fish in art class!",
+          "vi": "Con vẽ con cá trong giờ mỹ thuật!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-061",
+      "en": "school bell",
+      "vi": "chuông trường",
+      "pos": "noun",
+      "emoji": "🔔",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Listen, there's the school bell!",
+          "vi": "Nghe kìa, chuông trường reo rồi!"
+        },
+        {
+          "en": "What happens when the school bell rings?",
+          "vi": "Chuông trường reo thì sao con?"
+        },
+        {
+          "en": "Hurry, before the school bell rings!",
+          "vi": "Nhanh lên, trước khi chuông reo!"
+        },
+        {
+          "en": "The school bell is so loud.",
+          "vi": "Chuông trường kêu to ghê."
+        },
+        {
+          "en": "The school bell rang! Time to go home!",
+          "vi": "Chuông reo rồi! Về nhà thôi!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-062",
+      "en": "blackboard",
+      "vi": "bảng đen",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at the words on the blackboard!",
+          "vi": "Nhìn chữ trên bảng đen kìa!"
+        },
+        {
+          "en": "What did your teacher write on the blackboard?",
+          "vi": "Cô viết gì trên bảng đen vậy con?"
+        },
+        {
+          "en": "Copy the words from the blackboard, okay?",
+          "vi": "Chép chữ trên bảng đen nha."
+        },
+        {
+          "en": "The blackboard is covered in chalk dust.",
+          "vi": "Bảng đen dính đầy bụi phấn."
+        },
+        {
+          "en": "I got to write on the blackboard today!",
+          "vi": "Hôm nay con được lên bảng viết!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-063",
+      "en": "locker",
+      "vi": "tủ đồ có khóa",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Is this your locker?",
+          "vi": "Đây là tủ đồ của con hả?"
+        },
+        {
+          "en": "Did you leave your jacket in your locker?",
+          "vi": "Con để áo khoác trong tủ đồ hả?"
+        },
+        {
+          "en": "Keep your books in your locker.",
+          "vi": "Để sách trong tủ đồ nha con."
+        },
+        {
+          "en": "Your locker is so messy!",
+          "vi": "Tủ đồ của con bừa quá!"
+        },
+        {
+          "en": "I decorated my locker with stickers!",
+          "vi": "Con dán nhãn trang trí tủ đồ của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-064",
+      "en": "quiz",
+      "vi": "bài kiểm tra nhỏ",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Time for a little quiz!",
+          "vi": "Tới giờ đố vui rồi!"
+        },
+        {
+          "en": "Do you have a spelling quiz tomorrow?",
+          "vi": "Mai con có bài kiểm tra chính tả hả?"
+        },
+        {
+          "en": "Let's practice for your quiz.",
+          "vi": "Mình ôn bài kiểm tra nha."
+        },
+        {
+          "en": "The quiz was only five questions.",
+          "vi": "Bài kiểm tra chỉ có năm câu."
+        },
+        {
+          "en": "I got every answer right on my quiz!",
+          "vi": "Con làm đúng hết bài kiểm tra!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-065",
+      "en": "music class",
+      "vi": "giờ âm nhạc",
+      "pos": "noun",
+      "emoji": "🎵",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "You have music class today!",
+          "vi": "Hôm nay con có giờ âm nhạc!"
+        },
+        {
+          "en": "What songs did you sing in music class?",
+          "vi": "Giờ âm nhạc con hát bài gì?"
+        },
+        {
+          "en": "Show me what you learned in music class.",
+          "vi": "Chỉ mình coi con học gì ở giờ nhạc."
+        },
+        {
+          "en": "Music class is loud and fun.",
+          "vi": "Giờ âm nhạc ồn mà vui."
+        },
+        {
+          "en": "I played the drum in music class!",
+          "vi": "Con chơi trống trong giờ âm nhạc!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-066",
+      "en": "partner",
+      "vi": "bạn cùng nhóm",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Find a partner, please!",
+          "vi": "Tìm một bạn cặp đôi nha!"
+        },
+        {
+          "en": "Who was your partner today?",
+          "vi": "Hôm nay ai làm cặp với con?"
+        },
+        {
+          "en": "Hold your partner's hand when you walk.",
+          "vi": "Nắm tay bạn cặp của con khi đi nha."
+        },
+        {
+          "en": "A good partner listens and helps.",
+          "vi": "Bạn cùng nhóm tốt là biết nghe và giúp đỡ."
+        },
+        {
+          "en": "My partner and I built a tall tower!",
+          "vi": "Con với bạn cặp xây được cái tháp cao!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-067",
+      "en": "stapler",
+      "vi": "cái đồ bấm",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the stapler.",
+          "vi": "Đồ bấm nè."
+        },
+        {
+          "en": "Can you pass me the stapler?",
+          "vi": "Con đưa mình cái đồ bấm được không?"
+        },
+        {
+          "en": "Staple the pages together, carefully.",
+          "vi": "Bấm mấy trang lại với nhau, cẩn thận nha."
+        },
+        {
+          "en": "Be careful, the stapler is sharp.",
+          "vi": "Cẩn thận nha, đồ bấm nhọn đó."
+        },
+        {
+          "en": "I stapled my book all by myself!",
+          "vi": "Con tự bấm cuốn sách của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-068",
+      "en": "pay attention",
+      "vi": "chú ý",
+      "pos": "phrase",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Okay, pay attention, please.",
+          "vi": "Được rồi, chú ý nha con."
+        },
+        {
+          "en": "Were you paying attention in class?",
+          "vi": "Trên lớp con có chú ý không?"
+        },
+        {
+          "en": "Pay attention when your teacher is talking.",
+          "vi": "Cô đang nói thì con chú ý nghe nha."
+        },
+        {
+          "en": "It's hard to pay attention when you're tired.",
+          "vi": "Mệt thì khó tập trung lắm."
+        },
+        {
+          "en": "I paid attention, so I knew the answer!",
+          "vi": "Con chú ý nên con biết câu trả lời!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-069",
+      "en": "summer break",
+      "vi": "nghỉ hè",
+      "pos": "noun",
+      "emoji": "🏖️",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yay, summer break is here!",
+          "vi": "A, nghỉ hè rồi!"
+        },
+        {
+          "en": "What do you want to do this summer break?",
+          "vi": "Hè này con muốn làm gì?"
+        },
+        {
+          "en": "Let's make a summer break plan.",
+          "vi": "Mình lên kế hoạch nghỉ hè nha."
+        },
+        {
+          "en": "Summer break is long and fun.",
+          "vi": "Nghỉ hè dài và vui lắm."
+        },
+        {
+          "en": "We went to the beach during summer break!",
+          "vi": "Nghỉ hè tụi mình đi biển!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-070",
+      "en": "absent",
+      "vi": "vắng mặt",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, your friend is absent today.",
+          "vi": "Ôi, hôm nay bạn con nghỉ học."
+        },
+        {
+          "en": "Who was absent from class today?",
+          "vi": "Hôm nay ai vắng mặt trong lớp?"
+        },
+        {
+          "en": "If you're absent, ask your friend about homework.",
+          "vi": "Nếu con nghỉ thì hỏi bạn bài tập nha."
+        },
+        {
+          "en": "You were absent because you were sick.",
+          "vi": "Con vắng mặt vì con bị bệnh."
+        },
+        {
+          "en": "My best friend was absent, so I missed her.",
+          "vi": "Bạn thân con nghỉ học nên con nhớ bạn."
+        }
+      ]
+    },
+    {
+      "id": "v-school-071",
+      "en": "textbook",
+      "vi": "sách giáo khoa",
+      "pos": "noun",
+      "emoji": "📚",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Open your textbook to page ten.",
+          "vi": "Mở sách giáo khoa trang mười nha."
+        },
+        {
+          "en": "Did you bring your math textbook home?",
+          "vi": "Con có mang sách toán về không?"
+        },
+        {
+          "en": "Let's cover your new textbooks with plastic.",
+          "vi": "Mình bao sách giáo khoa mới bằng giấy bóng nha."
+        },
+        {
+          "en": "This textbook is really heavy.",
+          "vi": "Cuốn sách giáo khoa này nặng ghê."
+        },
+        {
+          "en": "I left my textbook at school, so I can't do my homework.",
+          "vi": "Con để quên sách ở trường nên không làm bài được."
+        }
+      ]
+    },
+    {
+      "id": "v-school-072",
+      "en": "calculator",
+      "vi": "máy tính cầm tay",
+      "pos": "noun",
+      "emoji": "🧮",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's a calculator.",
+          "vi": "Máy tính đây nè."
+        },
+        {
+          "en": "Can you check your answer with a calculator?",
+          "vi": "Con kiểm tra lại bằng máy tính được không?"
+        },
+        {
+          "en": "Try it in your head first, then use the calculator.",
+          "vi": "Thử tính nhẩm trước rồi mới dùng máy tính nha."
+        },
+        {
+          "en": "A calculator is fast, but you still need to understand math.",
+          "vi": "Máy tính nhanh nhưng con vẫn phải hiểu toán."
+        },
+        {
+          "en": "I used a calculator to add up our shopping.",
+          "vi": "Con dùng máy tính cộng tiền đi chợ."
+        }
+      ]
+    },
+    {
+      "id": "v-school-073",
+      "en": "dictionary",
+      "vi": "từ điển",
+      "pos": "noun",
+      "emoji": "📖",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's look it up in the dictionary.",
+          "vi": "Mình tra từ điển nha."
+        },
+        {
+          "en": "Do you know how to use a dictionary?",
+          "vi": "Con biết cách tra từ điển không?"
+        },
+        {
+          "en": "Find the word in the dictionary, then tell me.",
+          "vi": "Tìm từ đó trong từ điển rồi nói mình nghe nha."
+        },
+        {
+          "en": "A dictionary tells you what words mean.",
+          "vi": "Từ điển cho mình biết nghĩa của từ."
+        },
+        {
+          "en": "I found a funny new word in the dictionary today.",
+          "vi": "Hôm nay con tìm được một từ mới vui trong từ điển."
+        }
+      ]
+    },
+    {
+      "id": "v-school-074",
+      "en": "timetable",
+      "vi": "thời khóa biểu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's check your timetable for tomorrow.",
+          "vi": "Mình coi thời khóa biểu ngày mai nha."
+        },
+        {
+          "en": "What's on your timetable for Monday?",
+          "vi": "Thứ hai con học môn gì?"
+        },
+        {
+          "en": "Pack your bag using your timetable.",
+          "vi": "Soạn cặp theo thời khóa biểu nha."
+        },
+        {
+          "en": "Your timetable changes a little every semester.",
+          "vi": "Mỗi học kỳ thời khóa biểu đổi chút."
+        },
+        {
+          "en": "I love Thursdays because my timetable has art and music.",
+          "vi": "Con thích thứ năm vì có mỹ thuật và âm nhạc."
+        }
+      ]
+    },
+    {
+      "id": "v-school-075",
+      "en": "hand in",
+      "vi": "nộp",
+      "pos": "phrase",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Don't forget to hand in your homework.",
+          "vi": "Đừng quên nộp bài tập nha."
+        },
+        {
+          "en": "When do you have to hand in your project?",
+          "vi": "Khi nào con phải nộp dự án?"
+        },
+        {
+          "en": "Check your name before you hand it in.",
+          "vi": "Kiểm tra tên trước khi nộp nha."
+        },
+        {
+          "en": "Your teacher said everyone handed in their work on time.",
+          "vi": "Cô nói cả lớp nộp bài đúng giờ."
+        },
+        {
+          "en": "I handed in my report early, so I had free time.",
+          "vi": "Con nộp bài sớm nên có thời gian rảnh."
+        }
+      ]
+    },
+    {
+      "id": "v-school-076",
+      "en": "school year",
+      "vi": "năm học",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "A new school year starts next week!",
+          "vi": "Tuần sau là năm học mới rồi!"
+        },
+        {
+          "en": "What are you excited about this school year?",
+          "vi": "Năm học này con háo hức điều gì?"
+        },
+        {
+          "en": "Let's set some goals for the new school year.",
+          "vi": "Mình đặt vài mục tiêu cho năm học mới nha."
+        },
+        {
+          "en": "This school year went by so fast.",
+          "vi": "Năm học này trôi qua nhanh quá."
+        },
+        {
+          "en": "Next school year I'll be in third grade!",
+          "vi": "Năm học tới con lên lớp ba rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-school-077",
+      "en": "graduation",
+      "vi": "lễ tốt nghiệp",
+      "pos": "noun",
+      "emoji": "🎓",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Congratulations on your graduation!",
+          "vi": "Chúc mừng con tốt nghiệp!"
+        },
+        {
+          "en": "Who's coming to your graduation?",
+          "vi": "Ai tới dự lễ tốt nghiệp của con?"
+        },
+        {
+          "en": "Let's practice walking for your graduation.",
+          "vi": "Mình tập đi cho lễ tốt nghiệp nha."
+        },
+        {
+          "en": "Graduation is a big day for the whole family.",
+          "vi": "Lễ tốt nghiệp là ngày trọng đại của cả nhà."
+        },
+        {
+          "en": "At my kindergarten graduation, I wore a little cap.",
+          "vi": "Lễ ra trường mẫu giáo con đội cái mũ nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-school-078",
+      "en": "attendance",
+      "vi": "điểm danh, sự có mặt",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your teacher takes attendance every morning.",
+          "vi": "Mỗi sáng cô điểm danh."
+        },
+        {
+          "en": "Did you say here when the teacher took attendance?",
+          "vi": "Lúc cô điểm danh con có dạ không?"
+        },
+        {
+          "en": "Be on time so you don't miss attendance.",
+          "vi": "Đi học đúng giờ để kịp điểm danh nha."
+        },
+        {
+          "en": "Good attendance means you come to school every day.",
+          "vi": "Đi học đầy đủ là ngày nào cũng tới trường."
+        },
+        {
+          "en": "I got an award for perfect attendance this year!",
+          "vi": "Năm nay con được khen vì không nghỉ buổi nào!"
+        }
+      ]
     }
   ]
 }

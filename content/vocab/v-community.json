@@ -1675,6 +1675,816 @@
           "vi": "Hôm nay con tự đi nhà vệ sinh công cộng."
         }
       ]
+    },
+    {
+      "id": "v-community-053",
+      "en": "trash",
+      "vi": "rác",
+      "pos": "noun",
+      "emoji": "🗑️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, trash on the ground!",
+          "vi": "Ui, có rác dưới đất kìa!"
+        },
+        {
+          "en": "Where does the trash go?",
+          "vi": "Rác bỏ ở đâu con?"
+        },
+        {
+          "en": "Put your trash in the bin, please.",
+          "vi": "Bỏ rác vô thùng nha con."
+        },
+        {
+          "en": "A clean street has no trash.",
+          "vi": "Đường sạch là không có rác."
+        },
+        {
+          "en": "I threw away my trash!",
+          "vi": "Con bỏ rác rồi nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-054",
+      "en": "across the street",
+      "vi": "bên kia đường",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, the park is across the street!",
+          "vi": "Nhìn kìa, công viên ở bên kia đường!"
+        },
+        {
+          "en": "Who lives across the street?",
+          "vi": "Ai sống bên kia đường vậy?"
+        },
+        {
+          "en": "Hold my hand to go across the street.",
+          "vi": "Nắm tay mình để qua đường nha."
+        },
+        {
+          "en": "The bakery is right across the street.",
+          "vi": "Tiệm bánh ở ngay bên kia đường."
+        },
+        {
+          "en": "My friend lives across the street!",
+          "vi": "Bạn con ở bên kia đường!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-055",
+      "en": "around the corner",
+      "vi": "ngay góc đường",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "The shop is just around the corner.",
+          "vi": "Tiệm ở ngay góc đường thôi."
+        },
+        {
+          "en": "What's around the corner?",
+          "vi": "Góc đường kia có gì vậy ta?"
+        },
+        {
+          "en": "Let's walk around the corner.",
+          "vi": "Mình đi vòng qua góc đường nha."
+        },
+        {
+          "en": "Grandma lives right around the corner.",
+          "vi": "Bà ở ngay góc đường gần đây."
+        },
+        {
+          "en": "Is it around the corner?",
+          "vi": "Ở góc đường hả mẹ?"
+        }
+      ]
+    },
+    {
+      "id": "v-community-056",
+      "en": "poster",
+      "vi": "tấm áp phích",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at that big poster!",
+          "vi": "Nhìn tấm áp phích to kìa!"
+        },
+        {
+          "en": "What's on the poster?",
+          "vi": "Trên tấm áp phích có gì vậy?"
+        },
+        {
+          "en": "Let's make a poster for your room.",
+          "vi": "Mình làm một tấm áp phích treo phòng con nha."
+        },
+        {
+          "en": "The poster is so colorful.",
+          "vi": "Tấm áp phích nhiều màu ghê."
+        },
+        {
+          "en": "I made a poster at school!",
+          "vi": "Con làm áp phích ở trường!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-057",
+      "en": "look both ways",
+      "vi": "nhìn hai bên",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Stop! Look both ways.",
+          "vi": "Dừng lại! Nhìn hai bên nha."
+        },
+        {
+          "en": "Did you look both ways?",
+          "vi": "Con nhìn hai bên chưa?"
+        },
+        {
+          "en": "Look both ways before you cross.",
+          "vi": "Nhìn hai bên trước khi qua đường nha."
+        },
+        {
+          "en": "Looking both ways keeps us safe.",
+          "vi": "Nhìn hai bên giúp mình an toàn."
+        },
+        {
+          "en": "Left, right! I looked both ways!",
+          "vi": "Trái, phải! Con nhìn hai bên rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-058",
+      "en": "hold hands",
+      "vi": "nắm tay",
+      "pos": "phrase",
+      "emoji": "🤝",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Hold hands, please!",
+          "vi": "Nắm tay nha con!"
+        },
+        {
+          "en": "Can we hold hands in the parking lot?",
+          "vi": "Ở bãi xe mình nắm tay nhau nha?"
+        },
+        {
+          "en": "Let's hold hands and cross together.",
+          "vi": "Mình nắm tay nhau cùng qua đường nha."
+        },
+        {
+          "en": "We hold hands near busy roads.",
+          "vi": "Gần đường đông xe thì mình nắm tay nhau."
+        },
+        {
+          "en": "I want to hold hands with Daddy!",
+          "vi": "Con muốn nắm tay ba!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-059",
+      "en": "speed bump",
+      "vi": "gờ giảm tốc",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Bump! That's a speed bump!",
+          "vi": "Xóc! Gờ giảm tốc đó!"
+        },
+        {
+          "en": "Did you feel the speed bump?",
+          "vi": "Con có thấy xe xóc qua gờ giảm tốc không?"
+        },
+        {
+          "en": "Slow down, there's a speed bump.",
+          "vi": "Chạy chậm lại, có gờ giảm tốc kìa."
+        },
+        {
+          "en": "Speed bumps make cars go slow.",
+          "vi": "Gờ giảm tốc làm xe chạy chậm lại."
+        },
+        {
+          "en": "Whoa! Another speed bump!",
+          "vi": "Ui! Thêm cái gờ giảm tốc nữa!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-060",
+      "en": "noise",
+      "vi": "tiếng ồn",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "What's that noise?",
+          "vi": "Tiếng gì vậy?"
+        },
+        {
+          "en": "Did you hear a loud noise?",
+          "vi": "Con có nghe tiếng động lớn không?"
+        },
+        {
+          "en": "Please don't make noise, the baby's sleeping.",
+          "vi": "Đừng làm ồn nha, em bé đang ngủ."
+        },
+        {
+          "en": "The street makes so much noise.",
+          "vi": "Ngoài đường ồn ào quá."
+        },
+        {
+          "en": "Too much noise! Cover my ears!",
+          "vi": "Ồn quá! Con bịt tai lại!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-061",
+      "en": "busy street",
+      "vi": "con đường đông đúc",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, it's a busy street!",
+          "vi": "Chà, đường đông quá!"
+        },
+        {
+          "en": "Why is this street so busy?",
+          "vi": "Sao đường này đông vậy?"
+        },
+        {
+          "en": "Stay close on the busy street.",
+          "vi": "Ở gần mình nha, đường đông lắm."
+        },
+        {
+          "en": "A busy street has lots of motorbikes.",
+          "vi": "Đường đông có nhiều xe máy lắm."
+        },
+        {
+          "en": "Busy street! Beep beep!",
+          "vi": "Đường đông quá! Bíp bíp!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-062",
+      "en": "volunteer",
+      "vi": "tình nguyện viên, tình nguyện",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the volunteers are cleaning the park!",
+          "vi": "Nhìn kìa, các anh chị tình nguyện đang dọn công viên!"
+        },
+        {
+          "en": "Do you want to volunteer with me this weekend?",
+          "vi": "Cuối tuần này con muốn đi tình nguyện với mình không?"
+        },
+        {
+          "en": "Let's volunteer to help at the book sale.",
+          "vi": "Mình tình nguyện phụ hội sách nha."
+        },
+        {
+          "en": "Volunteers help without getting paid.",
+          "vi": "Tình nguyện viên giúp đỡ mà không nhận tiền."
+        },
+        {
+          "en": "I volunteered to clean the beach with my class!",
+          "vi": "Con tình nguyện dọn bãi biển với lớp!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-063",
+      "en": "visitor",
+      "vi": "khách tham quan",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "We have a visitor!",
+          "vi": "Nhà mình có khách!"
+        },
+        {
+          "en": "How many visitors came to the museum?",
+          "vi": "Có bao nhiêu khách tới bảo tàng?"
+        },
+        {
+          "en": "Say hello to our visitors.",
+          "vi": "Con chào khách đi."
+        },
+        {
+          "en": "Visitors love our little town.",
+          "vi": "Khách du lịch thích thị trấn nhỏ của mình lắm."
+        },
+        {
+          "en": "A visitor asked me for directions!",
+          "vi": "Có người khách hỏi đường con!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-064",
+      "en": "town square",
+      "vi": "quảng trường",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Let's meet at the town square.",
+          "vi": "Mình gặp nhau ở quảng trường nha."
+        },
+        {
+          "en": "What's happening at the town square tonight?",
+          "vi": "Tối nay ở quảng trường có gì vậy?"
+        },
+        {
+          "en": "Let's feed the pigeons in the town square.",
+          "vi": "Mình cho bồ câu ăn ở quảng trường nha."
+        },
+        {
+          "en": "The town square is full of people.",
+          "vi": "Quảng trường đông người ghê."
+        },
+        {
+          "en": "We saw a music show at the town square!",
+          "vi": "Tụi mình coi biểu diễn ca nhạc ở quảng trường!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-065",
+      "en": "community center",
+      "vi": "nhà văn hóa",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "There's a party at the community center!",
+          "vi": "Có tiệc ở nhà văn hóa nè!"
+        },
+        {
+          "en": "What classes are at the community center?",
+          "vi": "Nhà văn hóa có lớp gì vậy?"
+        },
+        {
+          "en": "Let's sign up for swimming at the community center.",
+          "vi": "Mình đăng ký học bơi ở nhà văn hóa nha."
+        },
+        {
+          "en": "The community center is for everyone.",
+          "vi": "Nhà văn hóa là của mọi người."
+        },
+        {
+          "en": "I learned to dance at the community center!",
+          "vi": "Con học nhảy ở nhà văn hóa!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-066",
+      "en": "pothole",
+      "vi": "ổ gà",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Watch out, a pothole!",
+          "vi": "Coi chừng ổ gà!"
+        },
+        {
+          "en": "Who fixes potholes in the road?",
+          "vi": "Ai sửa ổ gà trên đường vậy?"
+        },
+        {
+          "en": "Go around the pothole, okay?",
+          "vi": "Đi vòng qua ổ gà nha."
+        },
+        {
+          "en": "That pothole is full of rainwater.",
+          "vi": "Cái ổ gà đó đầy nước mưa."
+        },
+        {
+          "en": "Our bike bumped into a pothole!",
+          "vi": "Xe đạp tụi con bị sụp ổ gà!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-067",
+      "en": "power line",
+      "vi": "dây điện",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look up, those are power lines.",
+          "vi": "Nhìn lên kìa, đó là dây điện."
+        },
+        {
+          "en": "Why are birds sitting on the power line?",
+          "vi": "Sao chim đậu trên dây điện vậy?"
+        },
+        {
+          "en": "Never fly a kite near power lines.",
+          "vi": "Đừng bao giờ thả diều gần dây điện nha."
+        },
+        {
+          "en": "Power lines bring electricity to our house.",
+          "vi": "Dây điện đưa điện vào nhà mình."
+        },
+        {
+          "en": "I counted five birds on the power line!",
+          "vi": "Con đếm được năm con chim trên dây điện!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-068",
+      "en": "water tower",
+      "vi": "tháp nước",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big water tower!",
+          "vi": "Nhìn kìa, tháp nước to quá!"
+        },
+        {
+          "en": "What's inside the water tower?",
+          "vi": "Trong tháp nước có gì vậy?"
+        },
+        {
+          "en": "Let's find the water tower from the car.",
+          "vi": "Mình tìm tháp nước từ trên xe nha."
+        },
+        {
+          "en": "The water tower stores water for the town.",
+          "vi": "Tháp nước chứa nước cho cả thị trấn."
+        },
+        {
+          "en": "I saw a water tower on the way to Grandma's!",
+          "vi": "Con thấy tháp nước trên đường tới nhà bà!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-069",
+      "en": "billboard",
+      "vi": "bảng quảng cáo",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that huge billboard!",
+          "vi": "Chà, nhìn bảng quảng cáo to kìa!"
+        },
+        {
+          "en": "What's on that billboard?",
+          "vi": "Trên bảng quảng cáo có gì vậy?"
+        },
+        {
+          "en": "Let's count the billboards on the highway.",
+          "vi": "Mình đếm bảng quảng cáo trên xa lộ nha."
+        },
+        {
+          "en": "Billboards are big so drivers can see them.",
+          "vi": "Bảng quảng cáo to để tài xế thấy được."
+        },
+        {
+          "en": "I saw a billboard with a giant ice cream!",
+          "vi": "Con thấy bảng quảng cáo có cây kem khổng lồ!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-070",
+      "en": "bike lane",
+      "vi": "làn đường xe đạp",
+      "pos": "noun",
+      "emoji": "🚲",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a bike lane!",
+          "vi": "Nhìn kìa, làn đường xe đạp!"
+        },
+        {
+          "en": "Can we ride in the bike lane?",
+          "vi": "Mình chạy trong làn xe đạp được không?"
+        },
+        {
+          "en": "Stay in the bike lane, okay?",
+          "vi": "Chạy trong làn xe đạp nha con."
+        },
+        {
+          "en": "Bike lanes make riding safer.",
+          "vi": "Làn xe đạp giúp đạp xe an toàn hơn."
+        },
+        {
+          "en": "I rode my bike in the bike lane!",
+          "vi": "Con đạp xe trong làn đường xe đạp!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-071",
+      "en": "citizen",
+      "vi": "công dân",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Good citizens help their community.",
+          "vi": "Công dân tốt thì giúp đỡ cộng đồng."
+        },
+        {
+          "en": "What does it mean to be a good citizen?",
+          "vi": "Làm một công dân tốt nghĩa là sao?"
+        },
+        {
+          "en": "Let's be good citizens and pick up this litter.",
+          "vi": "Mình làm công dân tốt nhặt rác này nha."
+        },
+        {
+          "en": "Every citizen has rights and responsibilities.",
+          "vi": "Mỗi công dân đều có quyền và trách nhiệm."
+        },
+        {
+          "en": "When I grow up, I want to be a helpful citizen.",
+          "vi": "Lớn lên con muốn làm công dân có ích."
+        }
+      ]
+    },
+    {
+      "id": "v-community-072",
+      "en": "resident",
+      "vi": "cư dân",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Only residents can park here.",
+          "vi": "Chỉ cư dân mới được đậu xe ở đây."
+        },
+        {
+          "en": "How many residents live in our building?",
+          "vi": "Tòa nhà mình có bao nhiêu cư dân?"
+        },
+        {
+          "en": "Let's invite all the residents to the party.",
+          "vi": "Mình mời hết cư dân tới dự tiệc nha."
+        },
+        {
+          "en": "The residents planted flowers along the street.",
+          "vi": "Cư dân trồng hoa dọc con đường."
+        },
+        {
+          "en": "Our building has a meeting for residents every month.",
+          "vi": "Tòa nhà mình họp cư dân mỗi tháng."
+        }
+      ]
+    },
+    {
+      "id": "v-community-073",
+      "en": "mayor",
+      "vi": "thị trưởng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the mayor is giving a speech.",
+          "vi": "Nhìn kìa, ông thị trưởng đang phát biểu."
+        },
+        {
+          "en": "What does a mayor do?",
+          "vi": "Thị trưởng làm gì hả mẹ?"
+        },
+        {
+          "en": "Let's write a letter to the mayor about the park.",
+          "vi": "Mình viết thư cho thị trưởng về công viên nha."
+        },
+        {
+          "en": "The mayor is in charge of the whole city.",
+          "vi": "Thị trưởng phụ trách cả thành phố."
+        },
+        {
+          "en": "If I were mayor, I'd build more playgrounds.",
+          "vi": "Nếu con là thị trưởng, con sẽ xây thêm sân chơi."
+        }
+      ]
+    },
+    {
+      "id": "v-community-074",
+      "en": "vote",
+      "vi": "bỏ phiếu, biểu quyết",
+      "pos": "verb",
+      "emoji": "🗳️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's vote on dinner!",
+          "vi": "Mình biểu quyết món tối nha!"
+        },
+        {
+          "en": "Who did you vote for in class?",
+          "vi": "Con bầu ai trong lớp?"
+        },
+        {
+          "en": "Raise your hand to vote.",
+          "vi": "Giơ tay lên để biểu quyết."
+        },
+        {
+          "en": "Voting is a fair way to decide.",
+          "vi": "Bỏ phiếu là cách quyết định công bằng."
+        },
+        {
+          "en": "We voted, and our class chose a trip to the zoo.",
+          "vi": "Tụi con bỏ phiếu và lớp chọn đi sở thú."
+        }
+      ]
+    },
+    {
+      "id": "v-community-075",
+      "en": "election",
+      "vi": "cuộc bầu cử",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Today is election day.",
+          "vi": "Hôm nay là ngày bầu cử."
+        },
+        {
+          "en": "Who can vote in an election?",
+          "vi": "Ai được bỏ phiếu trong bầu cử?"
+        },
+        {
+          "en": "Let's hold a class election for team leader.",
+          "vi": "Mình tổ chức bầu lớp trưởng nha."
+        },
+        {
+          "en": "In an election, people choose their leaders.",
+          "vi": "Trong bầu cử, mọi người chọn ra người lãnh đạo."
+        },
+        {
+          "en": "I won the class election, so now I'm class monitor!",
+          "vi": "Con thắng bầu cử nên giờ con là lớp trưởng!"
+        }
+      ]
+    },
+    {
+      "id": "v-community-076",
+      "en": "polluted",
+      "vi": "bị ô nhiễm",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, the river looks polluted.",
+          "vi": "Ôi, dòng sông bị ô nhiễm rồi."
+        },
+        {
+          "en": "Why is the air so polluted today?",
+          "vi": "Sao hôm nay không khí ô nhiễm vậy?"
+        },
+        {
+          "en": "Let's wear masks, the air is polluted.",
+          "vi": "Mình đeo khẩu trang nha, không khí ô nhiễm."
+        },
+        {
+          "en": "Polluted water can make fish sick.",
+          "vi": "Nước ô nhiễm có thể làm cá bị bệnh."
+        },
+        {
+          "en": "If we recycle more, the city will be less polluted.",
+          "vi": "Nếu mình tái chế nhiều hơn, thành phố sẽ bớt ô nhiễm."
+        }
+      ]
+    },
+    {
+      "id": "v-community-077",
+      "en": "local",
+      "vi": "địa phương",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's shop at the local market.",
+          "vi": "Mình đi chợ địa phương nha."
+        },
+        {
+          "en": "Do you know any local stories?",
+          "vi": "Con biết chuyện gì của địa phương không?"
+        },
+        {
+          "en": "Try this local fruit, it's delicious.",
+          "vi": "Ăn thử trái cây địa phương này đi, ngon lắm."
+        },
+        {
+          "en": "Local farmers grow the vegetables we eat.",
+          "vi": "Nông dân địa phương trồng rau mình ăn."
+        },
+        {
+          "en": "We visited the local library, and I got a library card.",
+          "vi": "Tụi con đi thư viện địa phương và con được làm thẻ."
+        }
+      ]
+    },
+    {
+      "id": "v-community-078",
+      "en": "graffiti",
+      "vi": "hình vẽ trên tường",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the colorful graffiti!",
+          "vi": "Nhìn tranh vẽ tường nhiều màu kìa!"
+        },
+        {
+          "en": "Is graffiti art or a mess?",
+          "vi": "Tranh vẽ tường là nghệ thuật hay làm bẩn?"
+        },
+        {
+          "en": "Let's only do graffiti where it's allowed.",
+          "vi": "Mình chỉ vẽ lên tường ở chỗ được phép thôi nha."
+        },
+        {
+          "en": "Some graffiti is beautiful, but some isn't allowed.",
+          "vi": "Có tranh tường đẹp, nhưng có chỗ không được vẽ."
+        },
+        {
+          "en": "The town painted a graffiti wall that kids can decorate.",
+          "vi": "Thị trấn sơn một bức tường để trẻ em vẽ lên."
+        }
+      ]
     }
   ]
 }

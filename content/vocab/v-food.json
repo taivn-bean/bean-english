@@ -1704,6 +1704,835 @@
           "vi": "Con ăn xong rồi!"
         }
       ]
+    },
+    {
+      "id": "v-food-053",
+      "en": "treat",
+      "vi": "món quà vặt, đồ ăn thưởng",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a special treat for you!",
+          "vi": "Ồ, có món ngon đặc biệt cho con nè!"
+        },
+        {
+          "en": "Do you want a treat after dinner?",
+          "vi": "Ăn tối xong con muốn ăn chút gì ngọt không?"
+        },
+        {
+          "en": "Let's share this treat with your brother.",
+          "vi": "Mình chia món này cho em nha."
+        },
+        {
+          "en": "Ice cream is a yummy treat.",
+          "vi": "Kem là món ăn vặt ngon ghê."
+        },
+        {
+          "en": "Can I have a treat, please?",
+          "vi": "Con ăn bánh kẹo được không ạ?"
+        }
+      ]
+    },
+    {
+      "id": "v-food-054",
+      "en": "meal",
+      "vi": "bữa ăn",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "What a yummy meal!",
+          "vi": "Bữa ăn ngon quá!"
+        },
+        {
+          "en": "What's your favorite meal of the day?",
+          "vi": "Con thích bữa nào nhất trong ngày?"
+        },
+        {
+          "en": "Let's wash our hands before the meal.",
+          "vi": "Mình rửa tay trước bữa ăn nha."
+        },
+        {
+          "en": "Eating meals together makes me happy.",
+          "vi": "Cả nhà ăn cơm chung làm mình vui lắm."
+        },
+        {
+          "en": "I helped cook the meal tonight!",
+          "vi": "Tối nay con phụ nấu bữa ăn đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-055",
+      "en": "popsicle",
+      "vi": "kem que",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Yay, a popsicle!",
+          "vi": "Yeah, kem que nè!"
+        },
+        {
+          "en": "Do you want a red or orange popsicle?",
+          "vi": "Con muốn kem que màu đỏ hay màu cam?"
+        },
+        {
+          "en": "Eat your popsicle before it melts!",
+          "vi": "Ăn kem que lẹ kẻo chảy nha!"
+        },
+        {
+          "en": "This popsicle is so cold!",
+          "vi": "Kem que lạnh buốt luôn!"
+        },
+        {
+          "en": "My popsicle is dripping!",
+          "vi": "Kem que của con chảy nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-056",
+      "en": "waffle",
+      "vi": "bánh waffle",
+      "pos": "noun",
+      "emoji": "🧇",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Waffles for breakfast! Yay!",
+          "vi": "Sáng nay ăn bánh waffle! Yeah!"
+        },
+        {
+          "en": "Do you want syrup on your waffle?",
+          "vi": "Con muốn rưới si-rô lên bánh waffle không?"
+        },
+        {
+          "en": "Cut your waffle into little squares.",
+          "vi": "Cắt bánh waffle thành ô nhỏ nha."
+        },
+        {
+          "en": "This waffle is warm and crispy.",
+          "vi": "Bánh waffle ấm và giòn."
+        },
+        {
+          "en": "More waffle, please!",
+          "vi": "Cho con thêm waffle nữa!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-057",
+      "en": "muffin",
+      "vi": "bánh muffin",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, blueberry muffins!",
+          "vi": "Nhìn nè, bánh muffin việt quất!"
+        },
+        {
+          "en": "Do you want a muffin for snack?",
+          "vi": "Con ăn bánh muffin làm bữa phụ không?"
+        },
+        {
+          "en": "Peel the paper off your muffin first.",
+          "vi": "Bóc giấy ra khỏi bánh muffin trước nha."
+        },
+        {
+          "en": "These muffins smell so sweet.",
+          "vi": "Bánh muffin thơm ngọt ghê."
+        },
+        {
+          "en": "I made muffins with Grandma!",
+          "vi": "Con làm bánh muffin với bà nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-058",
+      "en": "donut",
+      "vi": "bánh donut",
+      "pos": "noun",
+      "emoji": "🍩",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a donut with sprinkles!",
+          "vi": "Woa, bánh donut rắc cốm màu nè!"
+        },
+        {
+          "en": "Which donut do you want?",
+          "vi": "Con muốn cái donut nào?"
+        },
+        {
+          "en": "Let's cut the donut in half.",
+          "vi": "Mình cắt đôi bánh donut nha."
+        },
+        {
+          "en": "This donut is so squishy and sweet.",
+          "vi": "Bánh donut mềm xốp mà ngọt."
+        },
+        {
+          "en": "I want the pink donut!",
+          "vi": "Con muốn cái donut màu hồng!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-059",
+      "en": "fried egg",
+      "vi": "trứng ốp la",
+      "pos": "noun",
+      "emoji": "🍳",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's your fried egg!",
+          "vi": "Trứng ốp la của con nè!"
+        },
+        {
+          "en": "Do you want a fried egg or a boiled egg?",
+          "vi": "Con muốn trứng ốp la hay trứng luộc?"
+        },
+        {
+          "en": "Dip your bread in the fried egg.",
+          "vi": "Chấm bánh mì vô trứng ốp la nha."
+        },
+        {
+          "en": "A fried egg looks like a little sun.",
+          "vi": "Trứng ốp la nhìn giống ông mặt trời nhỏ."
+        },
+        {
+          "en": "I love fried eggs with rice!",
+          "vi": "Con mê trứng ốp la ăn với cơm!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-060",
+      "en": "peanuts",
+      "vi": "đậu phộng",
+      "pos": "noun",
+      "emoji": "🥜",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Crack, crack! Peanuts!",
+          "vi": "Rắc rắc! Đậu phộng nè!"
+        },
+        {
+          "en": "Can you open the peanut shell?",
+          "vi": "Con bóc vỏ đậu phộng được không?"
+        },
+        {
+          "en": "Chew the peanuts really well.",
+          "vi": "Nhai đậu phộng thật kỹ nha."
+        },
+        {
+          "en": "Some kids can't eat peanuts.",
+          "vi": "Có bạn không ăn đậu phộng được đâu."
+        },
+        {
+          "en": "I like peanuts on my sticky rice!",
+          "vi": "Con thích xôi rắc đậu phộng!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-061",
+      "en": "marshmallow",
+      "vi": "kẹo dẻo marshmallow",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a fluffy marshmallow!",
+          "vi": "Ồ, kẹo dẻo bông xốp nè!"
+        },
+        {
+          "en": "Do you want a marshmallow in your cocoa?",
+          "vi": "Con muốn thả kẹo dẻo vô ca cao không?"
+        },
+        {
+          "en": "Squish the marshmallow. It's so soft!",
+          "vi": "Bóp thử kẹo dẻo coi, mềm ghê!",
+          "ipa": "/skwɪʃ ðə ˈmɑɹʃˌmɛloʊ ɪts soʊ sɑft/"
+        },
+        {
+          "en": "Marshmallows are white and puffy like clouds.",
+          "vi": "Kẹo dẻo trắng phồng như đám mây."
+        },
+        {
+          "en": "I toasted a marshmallow at camp!",
+          "vi": "Con nướng kẹo dẻo ở chỗ cắm trại!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-062",
+      "en": "scrambled eggs",
+      "vi": "trứng bác",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yum, scrambled eggs for breakfast!",
+          "vi": "Ngon, sáng nay ăn trứng bác!"
+        },
+        {
+          "en": "Do you want ketchup on your scrambled eggs?",
+          "vi": "Con muốn chấm tương cà với trứng bác không?"
+        },
+        {
+          "en": "Stir the scrambled eggs with me.",
+          "vi": "Khuấy trứng bác với mình nha."
+        },
+        {
+          "en": "These scrambled eggs are fluffy and soft.",
+          "vi": "Trứng bác này xốp mềm."
+        },
+        {
+          "en": "I made scrambled eggs by myself!",
+          "vi": "Con tự làm trứng bác đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-063",
+      "en": "fried rice",
+      "vi": "cơm chiên",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Fried rice! My favorite!",
+          "vi": "Cơm chiên! Món ruột của con!"
+        },
+        {
+          "en": "Do you want egg in your fried rice?",
+          "vi": "Con muốn bỏ trứng vô cơm chiên không?"
+        },
+        {
+          "en": "Let's make fried rice with the leftover rice.",
+          "vi": "Mình lấy cơm nguội làm cơm chiên nha."
+        },
+        {
+          "en": "Grandma's fried rice has peas and carrots.",
+          "vi": "Cơm chiên của bà có đậu với cà rốt."
+        },
+        {
+          "en": "I ate two bowls of fried rice!",
+          "vi": "Con ăn hai chén cơm chiên luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-064",
+      "en": "dumplings",
+      "vi": "bánh bao, há cảo",
+      "pos": "noun",
+      "emoji": "🥟",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, steamed dumplings!",
+          "vi": "Nhìn nè, há cảo hấp!"
+        },
+        {
+          "en": "How many dumplings can you eat?",
+          "vi": "Con ăn được mấy cái há cảo?"
+        },
+        {
+          "en": "Dip the dumplings in the sauce.",
+          "vi": "Chấm há cảo vô nước chấm nha."
+        },
+        {
+          "en": "Dumplings are soft on the outside and juicy inside.",
+          "vi": "Há cảo ngoài mềm, trong mọng nước."
+        },
+        {
+          "en": "We folded dumplings together last weekend.",
+          "vi": "Cuối tuần rồi cả nhà mình cùng gói há cảo."
+        }
+      ]
+    },
+    {
+      "id": "v-food-065",
+      "en": "meatballs",
+      "vi": "thịt viên",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, spaghetti and meatballs!",
+          "vi": "Ồ, mì Ý với thịt viên!"
+        },
+        {
+          "en": "How many meatballs do you want?",
+          "vi": "Con muốn mấy viên thịt?"
+        },
+        {
+          "en": "Roll the meat into little meatballs.",
+          "vi": "Vo thịt thành từng viên nhỏ nha."
+        },
+        {
+          "en": "These meatballs are round and juicy.",
+          "vi": "Thịt viên tròn tròn, mọng nước."
+        },
+        {
+          "en": "I rolled the meatballs with Daddy!",
+          "vi": "Con với ba vo thịt viên nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-066",
+      "en": "pasta",
+      "vi": "mì Ý, nui",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Pasta night!",
+          "vi": "Tối nay ăn mì Ý!"
+        },
+        {
+          "en": "What shape of pasta do you want?",
+          "vi": "Con muốn nui hình gì?"
+        },
+        {
+          "en": "Stir the pasta so it doesn't stick.",
+          "vi": "Khuấy nui để nó không dính nha."
+        },
+        {
+          "en": "This pasta looks like little bow ties!",
+          "vi": "Nui này nhìn như cái nơ nhỏ!"
+        },
+        {
+          "en": "I'd like pasta with cheese tonight, please.",
+          "vi": "Tối nay con muốn ăn mì Ý với phô mai."
+        }
+      ]
+    },
+    {
+      "id": "v-food-067",
+      "en": "oatmeal",
+      "vi": "cháo yến mạch",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Warm oatmeal for breakfast!",
+          "vi": "Sáng nay ăn yến mạch nóng nè!"
+        },
+        {
+          "en": "Do you want banana in your oatmeal?",
+          "vi": "Con muốn bỏ chuối vô yến mạch không?"
+        },
+        {
+          "en": "Blow on your oatmeal. It's hot!",
+          "vi": "Thổi yến mạch đi con, nóng đó!"
+        },
+        {
+          "en": "Oatmeal keeps your tummy full for a long time.",
+          "vi": "Yến mạch làm con no lâu."
+        },
+        {
+          "en": "I put honey on my oatmeal.",
+          "vi": "Con rưới mật ong lên yến mạch."
+        }
+      ]
+    },
+    {
+      "id": "v-food-068",
+      "en": "hot chocolate",
+      "vi": "ca cao nóng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, hot chocolate on a chilly day!",
+          "vi": "Ừm, ca cao nóng ngày trời lạnh!",
+          "ipa": "/mː hɑt ˈtʃɔklət ɑn ə ˈtʃɪli deɪ/"
+        },
+        {
+          "en": "Is your hot chocolate too hot?",
+          "vi": "Ca cao nóng quá không con?"
+        },
+        {
+          "en": "Sip your hot chocolate slowly.",
+          "vi": "Uống ca cao từ từ nha."
+        },
+        {
+          "en": "This hot chocolate is so creamy.",
+          "vi": "Ca cao này béo ngậy ghê."
+        },
+        {
+          "en": "I got a hot chocolate mustache!",
+          "vi": "Con bị dính ria mép ca cao nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-069",
+      "en": "chicken nuggets",
+      "vi": "gà viên chiên",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Chicken nuggets! Yay!",
+          "vi": "Gà viên chiên! Yeah!"
+        },
+        {
+          "en": "Do you want ketchup with your chicken nuggets?",
+          "vi": "Con chấm gà viên với tương cà không?"
+        },
+        {
+          "en": "Eat your veggies with your chicken nuggets.",
+          "vi": "Ăn rau với gà viên nha con."
+        },
+        {
+          "en": "These chicken nuggets are hot and crispy.",
+          "vi": "Gà viên này nóng giòn."
+        },
+        {
+          "en": "I ate six chicken nuggets!",
+          "vi": "Con ăn sáu miếng gà viên luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-070",
+      "en": "pie",
+      "vi": "bánh nướng có nhân",
+      "pos": "noun",
+      "emoji": "🥧",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, apple pie!",
+          "vi": "Ồ, bánh táo nướng!"
+        },
+        {
+          "en": "Do you want a slice of pie?",
+          "vi": "Con muốn một miếng bánh không?"
+        },
+        {
+          "en": "Let's wait for the pie to cool down.",
+          "vi": "Mình đợi bánh nguội bớt nha."
+        },
+        {
+          "en": "This pie is sweet and warm.",
+          "vi": "Bánh nướng này ngọt và ấm."
+        },
+        {
+          "en": "I helped Grandma make a pie!",
+          "vi": "Con phụ bà làm bánh nướng!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-071",
+      "en": "flan",
+      "vi": "bánh flan",
+      "pos": "noun",
+      "emoji": "🍮",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yum, flan for dessert!",
+          "vi": "Ngon, tráng miệng bánh flan!"
+        },
+        {
+          "en": "Do you want caramel on your flan?",
+          "vi": "Con muốn thêm nước đường lên bánh flan không?"
+        },
+        {
+          "en": "Scoop the flan with a small spoon.",
+          "vi": "Lấy muỗng nhỏ múc bánh flan nha."
+        },
+        {
+          "en": "Flan is soft and wobbly.",
+          "vi": "Bánh flan mềm rung rinh."
+        },
+        {
+          "en": "I ate my flan in three bites!",
+          "vi": "Con ăn bánh flan ba muỗng là hết!"
+        }
+      ]
+    },
+    {
+      "id": "v-food-072",
+      "en": "baguette",
+      "vi": "bánh mì (ổ)",
+      "pos": "noun",
+      "emoji": "🥖",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, fresh baguettes from the bakery!",
+          "vi": "Ừm, bánh mì mới ra lò nè!",
+          "ipa": "/mː fɹɛʃ bæˈɡɛts fɹʌm ðə ˈbeɪkɚi/"
+        },
+        {
+          "en": "Do you want egg or pork in your baguette?",
+          "vi": "Con muốn kẹp trứng hay thịt vô bánh mì?"
+        },
+        {
+          "en": "Break the baguette in half for your brother.",
+          "vi": "Bẻ đôi ổ bánh mì cho em nha."
+        },
+        {
+          "en": "A warm baguette is crunchy on the outside.",
+          "vi": "Bánh mì nóng thì vỏ ngoài giòn rụm."
+        },
+        {
+          "en": "I had a baguette with egg for breakfast.",
+          "vi": "Sáng nay con ăn bánh mì trứng."
+        }
+      ]
+    },
+    {
+      "id": "v-food-073",
+      "en": "bubble tea",
+      "vi": "trà sữa trân châu",
+      "pos": "noun",
+      "emoji": "🧋",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, bubble tea!",
+          "vi": "Ồ, trà sữa trân châu!"
+        },
+        {
+          "en": "What flavor of bubble tea do you want?",
+          "vi": "Con muốn trà sữa vị gì?"
+        },
+        {
+          "en": "Shake your bubble tea before you drink it.",
+          "vi": "Lắc ly trà sữa trước khi uống nha."
+        },
+        {
+          "en": "Bubble tea has chewy black pearls inside.",
+          "vi": "Trà sữa có trân châu đen dai dai."
+        },
+        {
+          "en": "I'm allowed one bubble tea on the weekend.",
+          "vi": "Cuối tuần con được uống một ly trà sữa."
+        }
+      ]
+    },
+    {
+      "id": "v-food-074",
+      "en": "junk food",
+      "vi": "đồ ăn vặt không tốt",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Too much junk food makes your tummy hurt.",
+          "vi": "Ăn nhiều đồ ăn vặt dễ đau bụng lắm."
+        },
+        {
+          "en": "Is candy healthy or junk food?",
+          "vi": "Kẹo là đồ ăn tốt hay không tốt?"
+        },
+        {
+          "en": "Let's pick fruit instead of junk food.",
+          "vi": "Mình chọn trái cây thay vì đồ ăn vặt nha."
+        },
+        {
+          "en": "Junk food is okay once in a while.",
+          "vi": "Thỉnh thoảng ăn đồ ăn vặt thì không sao."
+        },
+        {
+          "en": "I'll save the junk food for the party.",
+          "vi": "Con để dành đồ ăn vặt cho bữa tiệc."
+        }
+      ]
+    },
+    {
+      "id": "v-food-075",
+      "en": "protein",
+      "vi": "chất đạm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Eggs are full of protein!",
+          "vi": "Trứng có nhiều chất đạm lắm!"
+        },
+        {
+          "en": "Which foods have protein?",
+          "vi": "Món nào có chất đạm?"
+        },
+        {
+          "en": "Eat your protein to build strong muscles.",
+          "vi": "Ăn chất đạm để cơ bắp khỏe nha."
+        },
+        {
+          "en": "Fish, meat and tofu all have protein.",
+          "vi": "Cá, thịt với đậu hũ đều có chất đạm."
+        },
+        {
+          "en": "I need more protein because I'm growing.",
+          "vi": "Con cần thêm chất đạm vì con đang lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-food-076",
+      "en": "dairy",
+      "vi": "sữa và chế phẩm từ sữa",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Milk, cheese and yogurt are all dairy.",
+          "vi": "Sữa, phô mai với sữa chua đều là đồ từ sữa."
+        },
+        {
+          "en": "Is butter a dairy food?",
+          "vi": "Bơ có phải là đồ làm từ sữa không?"
+        },
+        {
+          "en": "Have some dairy for strong bones.",
+          "vi": "Ăn uống đồ từ sữa cho xương chắc nha."
+        },
+        {
+          "en": "Some people get a tummy ache from dairy.",
+          "vi": "Có người uống sữa là bị đau bụng."
+        },
+        {
+          "en": "My friend can't have dairy, so she drinks soy milk.",
+          "vi": "Bạn con không uống sữa bò được nên uống sữa đậu nành."
+        }
+      ]
+    },
+    {
+      "id": "v-food-077",
+      "en": "vegetarian",
+      "vi": "ăn chay",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Today we're eating a vegetarian lunch.",
+          "vi": "Hôm nay mình ăn trưa chay."
+        },
+        {
+          "en": "Are these spring rolls vegetarian?",
+          "vi": "Mấy cuốn chả giò này chay hả?"
+        },
+        {
+          "en": "Let's try a vegetarian dish at the temple.",
+          "vi": "Mình thử món chay ở chùa nha."
+        },
+        {
+          "en": "Vegetarian food can be really tasty.",
+          "vi": "Đồ chay cũng ngon lắm đó."
+        },
+        {
+          "en": "My aunt is vegetarian, so she doesn't eat meat.",
+          "vi": "Dì con ăn chay nên không ăn thịt."
+        }
+      ]
+    },
+    {
+      "id": "v-food-078",
+      "en": "takeout",
+      "vi": "đồ ăn mang về",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's get takeout tonight!",
+          "vi": "Tối nay mình mua đồ ăn mang về nha!"
+        },
+        {
+          "en": "What do you want for takeout?",
+          "vi": "Con muốn mua món gì mang về?"
+        },
+        {
+          "en": "Can you grab the takeout bags from the car?",
+          "vi": "Con lấy mấy túi đồ ăn trong xe giùm nha?"
+        },
+        {
+          "en": "Takeout is fun, but home cooking is healthier.",
+          "vi": "Đồ mua sẵn thì vui, nhưng nấu ở nhà tốt hơn."
+        },
+        {
+          "en": "We had takeout because everyone was too tired to cook.",
+          "vi": "Mình mua đồ ăn về vì ai cũng mệt quá không nấu nổi."
+        }
+      ]
     }
   ]
 }

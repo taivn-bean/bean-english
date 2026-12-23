@@ -1685,6 +1685,832 @@
           "vi": "Con nghĩ anh chị em nên thay phiên nhau chọn."
         }
       ]
+    },
+    {
+      "id": "v-family-053",
+      "en": "big sister",
+      "vi": "chị gái",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, there's your big sister!",
+          "vi": "Nhìn kìa, chị hai của con kìa!"
+        },
+        {
+          "en": "Where's your big sister?",
+          "vi": "Chị của con đâu rồi?"
+        },
+        {
+          "en": "Go give your big sister a hug.",
+          "vi": "Con ra ôm chị đi."
+        },
+        {
+          "en": "Your big sister is so kind to you.",
+          "vi": "Chị con thương con lắm đó."
+        },
+        {
+          "en": "My big sister helps me!",
+          "vi": "Chị con giúp con nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-054",
+      "en": "big brother",
+      "vi": "anh trai",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here comes your big brother!",
+          "vi": "Anh con về kìa!"
+        },
+        {
+          "en": "Do you want to play with your big brother?",
+          "vi": "Con muốn chơi với anh không?"
+        },
+        {
+          "en": "Ask your big brother to help you.",
+          "vi": "Con nhờ anh giúp đi."
+        },
+        {
+          "en": "Your big brother is really tall now.",
+          "vi": "Anh con giờ cao lắm rồi."
+        },
+        {
+          "en": "My big brother can ride a bike!",
+          "vi": "Anh con biết chạy xe đạp!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-055",
+      "en": "little sister",
+      "vi": "em gái",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, look at your little sister!",
+          "vi": "Ôi, nhìn em gái con kìa!"
+        },
+        {
+          "en": "Is your little sister sleeping?",
+          "vi": "Em gái con đang ngủ hả?"
+        },
+        {
+          "en": "Let's be gentle with your little sister.",
+          "vi": "Mình nhẹ nhàng với em nha."
+        },
+        {
+          "en": "Your little sister loves you so much.",
+          "vi": "Em gái thương con lắm đó."
+        },
+        {
+          "en": "I'm teaching my little sister to clap!",
+          "vi": "Con đang dạy em gái vỗ tay!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-056",
+      "en": "little brother",
+      "vi": "em trai",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, your little brother is walking!",
+          "vi": "Nhìn kìa, em trai con biết đi rồi!"
+        },
+        {
+          "en": "Where did your little brother go?",
+          "vi": "Em trai con đi đâu rồi?"
+        },
+        {
+          "en": "Can you share with your little brother?",
+          "vi": "Con chia đồ chơi cho em nha?"
+        },
+        {
+          "en": "Your little brother wants to be like you.",
+          "vi": "Em trai muốn giống con lắm."
+        },
+        {
+          "en": "My little brother took my toy!",
+          "vi": "Em trai lấy đồ chơi của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-057",
+      "en": "mother",
+      "vi": "mẹ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a mother duck and her babies!",
+          "vi": "Nhìn kìa, vịt mẹ với mấy con vịt con!"
+        },
+        {
+          "en": "What's your mother's name?",
+          "vi": "Mẹ con tên gì?"
+        },
+        {
+          "en": "Let's make a card for your mother.",
+          "vi": "Mình làm thiệp tặng mẹ con nha."
+        },
+        {
+          "en": "A mother takes care of her children.",
+          "vi": "Người mẹ chăm sóc con cái."
+        },
+        {
+          "en": "My mother is a teacher.",
+          "vi": "Mẹ con là cô giáo."
+        }
+      ]
+    },
+    {
+      "id": "v-family-058",
+      "en": "father",
+      "vi": "ba, cha",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a father penguin with his chick!",
+          "vi": "Nhìn kìa, chim cánh cụt bố với con nó!"
+        },
+        {
+          "en": "What does your father do?",
+          "vi": "Ba con làm nghề gì?"
+        },
+        {
+          "en": "Let's draw a picture of your father.",
+          "vi": "Mình vẽ hình ba con nha."
+        },
+        {
+          "en": "Your father is very proud of you.",
+          "vi": "Ba con tự hào về con lắm."
+        },
+        {
+          "en": "My father taught me how to swim.",
+          "vi": "Ba dạy con bơi đó."
+        }
+      ]
+    },
+    {
+      "id": "v-family-059",
+      "en": "babysitter",
+      "vi": "người giữ trẻ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your babysitter is here!",
+          "vi": "Cô giữ trẻ tới rồi nè!"
+        },
+        {
+          "en": "Did you have fun with the babysitter?",
+          "vi": "Con chơi với cô giữ trẻ vui không?"
+        },
+        {
+          "en": "Please listen to your babysitter tonight.",
+          "vi": "Tối nay con nghe lời cô giữ trẻ nha."
+        },
+        {
+          "en": "The babysitter is really nice and fun.",
+          "vi": "Cô giữ trẻ hiền và vui lắm."
+        },
+        {
+          "en": "My babysitter read me two stories!",
+          "vi": "Cô giữ trẻ đọc cho con hai cuốn truyện!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-060",
+      "en": "family time",
+      "vi": "thời gian cho gia đình",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's family time!",
+          "vi": "Yeah, tới giờ cả nhà chơi chung rồi!"
+        },
+        {
+          "en": "What should we do for family time?",
+          "vi": "Giờ cả nhà mình làm gì ta?"
+        },
+        {
+          "en": "Let's put the phones away for family time.",
+          "vi": "Mình cất điện thoại để chơi với nhau nha."
+        },
+        {
+          "en": "Family time is my favorite time of day.",
+          "vi": "Lúc cả nhà bên nhau là lúc mình thích nhất."
+        },
+        {
+          "en": "We played a game at family time!",
+          "vi": "Cả nhà mình chơi trò chơi chung!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-061",
+      "en": "family dinner",
+      "vi": "bữa cơm gia đình",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Dinner's ready, everybody!",
+          "vi": "Ăn cơm thôi cả nhà ơi!"
+        },
+        {
+          "en": "Who's coming to family dinner tonight?",
+          "vi": "Tối nay ai tới ăn cơm với nhà mình?"
+        },
+        {
+          "en": "Let's set the table for family dinner.",
+          "vi": "Mình dọn bàn ăn cơm nha."
+        },
+        {
+          "en": "I love talking at family dinner.",
+          "vi": "Mình thích nói chuyện trong bữa cơm gia đình lắm."
+        },
+        {
+          "en": "Grandma cooked a big family dinner!",
+          "vi": "Bà nấu một bữa cơm thật to cho cả nhà!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-062",
+      "en": "take care of",
+      "vi": "chăm sóc",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how you take care of your doll!",
+          "vi": "Nhìn con chăm búp bê giỏi chưa kìa!"
+        },
+        {
+          "en": "Who takes care of you when I'm at work?",
+          "vi": "Lúc mình đi làm thì ai chăm con?"
+        },
+        {
+          "en": "Let's take care of Grandma today.",
+          "vi": "Hôm nay mình chăm sóc bà nha."
+        },
+        {
+          "en": "It's important to take care of each other.",
+          "vi": "Mình phải biết chăm sóc lẫn nhau."
+        },
+        {
+          "en": "I took care of my little sister!",
+          "vi": "Con chăm em gái đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-063",
+      "en": "older",
+      "vi": "lớn tuổi hơn",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you're older now!",
+          "vi": "Wow, con lớn hơn rồi đó!"
+        },
+        {
+          "en": "Who's older, you or your cousin?",
+          "vi": "Con với em họ ai lớn hơn?"
+        },
+        {
+          "en": "Ask an older kid to help you.",
+          "vi": "Con nhờ bạn lớn hơn giúp nha."
+        },
+        {
+          "en": "Your sister is two years older than you.",
+          "vi": "Chị con lớn hơn con hai tuổi."
+        },
+        {
+          "en": "When I'm older, I'll ride a big bike.",
+          "vi": "Khi con lớn hơn, con sẽ chạy xe đạp lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-family-064",
+      "en": "younger",
+      "vi": "nhỏ tuổi hơn",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, he's younger than you!",
+          "vi": "Ồ, bạn đó nhỏ hơn con!"
+        },
+        {
+          "en": "Is your cousin younger or older?",
+          "vi": "Em họ con nhỏ hơn hay lớn hơn?"
+        },
+        {
+          "en": "Be gentle with the younger kids.",
+          "vi": "Nhẹ nhàng với mấy em nhỏ hơn nha."
+        },
+        {
+          "en": "Your brother is younger, so he needs help.",
+          "vi": "Em con nhỏ hơn nên cần được giúp."
+        },
+        {
+          "en": "I was younger than everyone in my class.",
+          "vi": "Con nhỏ tuổi nhất lớp đó."
+        }
+      ]
+    },
+    {
+      "id": "v-family-065",
+      "en": "oldest",
+      "vi": "lớn nhất (trong nhà)",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, Great-Grandma is the oldest!",
+          "vi": "Wow, bà cố lớn tuổi nhất!"
+        },
+        {
+          "en": "Who's the oldest in our family?",
+          "vi": "Ai lớn tuổi nhất nhà mình?"
+        },
+        {
+          "en": "Let the oldest go first today.",
+          "vi": "Hôm nay để người lớn nhất đi trước nha."
+        },
+        {
+          "en": "The oldest kid often helps the others.",
+          "vi": "Đứa lớn nhất thường giúp mấy em."
+        },
+        {
+          "en": "I'm the oldest, so I help set the table.",
+          "vi": "Con là lớn nhất nên con phụ dọn bàn."
+        }
+      ]
+    },
+    {
+      "id": "v-family-066",
+      "en": "youngest",
+      "vi": "nhỏ nhất (trong nhà)",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, the baby is the youngest!",
+          "vi": "Ôi, em bé là nhỏ nhất!"
+        },
+        {
+          "en": "Who's the youngest cousin?",
+          "vi": "Em họ nào nhỏ nhất?"
+        },
+        {
+          "en": "Let's help the youngest one first.",
+          "vi": "Mình giúp em nhỏ nhất trước nha."
+        },
+        {
+          "en": "The youngest kid always gets lots of hugs.",
+          "vi": "Đứa nhỏ nhất luôn được ôm nhiều."
+        },
+        {
+          "en": "I used to be the youngest until my brother was born.",
+          "vi": "Con từng là út cho tới khi em trai ra đời."
+        }
+      ]
+    },
+    {
+      "id": "v-family-067",
+      "en": "middle child",
+      "vi": "con giữa",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, you're the middle child!",
+          "vi": "Ồ, con là con giữa!"
+        },
+        {
+          "en": "Who's the middle child in your friend's family?",
+          "vi": "Nhà bạn con ai là con giữa?"
+        },
+        {
+          "en": "Let's ask the middle child what she thinks.",
+          "vi": "Mình hỏi đứa con giữa nghĩ sao nha."
+        },
+        {
+          "en": "Being the middle child can be fun.",
+          "vi": "Làm con giữa cũng vui lắm."
+        },
+        {
+          "en": "I'm the middle child, so I have a big brother and a baby sister.",
+          "vi": "Con là con giữa nên con có anh trai và em gái."
+        }
+      ]
+    },
+    {
+      "id": "v-family-068",
+      "en": "born",
+      "vi": "được sinh ra",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, this is the day you were born!",
+          "vi": "Nhìn nè, đây là ngày con được sinh ra!"
+        },
+        {
+          "en": "Where were you born?",
+          "vi": "Con sinh ra ở đâu?"
+        },
+        {
+          "en": "Let's look at pictures from when you were born.",
+          "vi": "Mình coi hình hồi con mới sinh nha."
+        },
+        {
+          "en": "You were so tiny when you were born.",
+          "vi": "Lúc mới sinh con nhỏ xíu à."
+        },
+        {
+          "en": "My cousin was born last week!",
+          "vi": "Em họ con mới sinh tuần trước!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-069",
+      "en": "adopt",
+      "vi": "nhận nuôi",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, they adopted a puppy!",
+          "vi": "Wow, họ nhận nuôi một con cún!"
+        },
+        {
+          "en": "Do you want to adopt a kitten someday?",
+          "vi": "Sau này con muốn nhận nuôi mèo con không?"
+        },
+        {
+          "en": "Let's visit the shelter and think about adopting.",
+          "vi": "Mình ghé trại thú rồi tính chuyện nhận nuôi nha."
+        },
+        {
+          "en": "When a family adopts a child, they love her forever.",
+          "vi": "Khi gia đình nhận nuôi một bé, họ thương bé mãi mãi."
+        },
+        {
+          "en": "My friend's family adopted a baby girl.",
+          "vi": "Nhà bạn con nhận nuôi một em bé gái."
+        }
+      ]
+    },
+    {
+      "id": "v-family-070",
+      "en": "pregnant",
+      "vi": "có em bé, mang bầu",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, Auntie is pregnant!",
+          "vi": "Nhìn nè, dì đang có em bé đó!"
+        },
+        {
+          "en": "Do you know what pregnant means?",
+          "vi": "Con biết mang bầu nghĩa là gì không?"
+        },
+        {
+          "en": "Let's give your pregnant aunt a seat.",
+          "vi": "Mình nhường chỗ cho dì đang mang bầu nha."
+        },
+        {
+          "en": "When a mom is pregnant, the baby grows in her tummy.",
+          "vi": "Khi mẹ mang bầu, em bé lớn lên trong bụng."
+        },
+        {
+          "en": "My teacher is pregnant with twins!",
+          "vi": "Cô giáo con đang mang bầu em bé song sinh!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-071",
+      "en": "get married",
+      "vi": "kết hôn, lấy vợ lấy chồng",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, Uncle is getting married!",
+          "vi": "Wow, chú sắp cưới vợ rồi!"
+        },
+        {
+          "en": "When did Mommy and Daddy get married?",
+          "vi": "Ba mẹ cưới nhau hồi nào?"
+        },
+        {
+          "en": "Let's look at photos from when we got married.",
+          "vi": "Mình coi hình đám cưới hồi xưa nha."
+        },
+        {
+          "en": "People get married when they love each other.",
+          "vi": "Người ta cưới nhau khi thương nhau."
+        },
+        {
+          "en": "My aunt is going to get married next month.",
+          "vi": "Tháng sau dì con lấy chồng."
+        }
+      ]
+    },
+    {
+      "id": "v-family-072",
+      "en": "grandchildren",
+      "vi": "các cháu (của ông bà)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, Grandma with all her grandchildren!",
+          "vi": "Nhìn kìa, bà với tất cả các cháu!"
+        },
+        {
+          "en": "How many grandchildren does Grandpa have?",
+          "vi": "Ông có bao nhiêu đứa cháu?"
+        },
+        {
+          "en": "Let's take a photo of all the grandchildren.",
+          "vi": "Mình chụp hình tất cả các cháu nha."
+        },
+        {
+          "en": "Grandma loves her grandchildren very much.",
+          "vi": "Bà thương các cháu lắm."
+        },
+        {
+          "en": "All the grandchildren visited Grandpa for Tet.",
+          "vi": "Tết này các cháu đều về thăm ông."
+        }
+      ]
+    },
+    {
+      "id": "v-family-073",
+      "en": "stepmom",
+      "vi": "mẹ kế",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, that's your friend's stepmom!",
+          "vi": "Ồ, đó là mẹ kế của bạn con!"
+        },
+        {
+          "en": "Does your friend live with his stepmom?",
+          "vi": "Bạn con ở với mẹ kế hả?"
+        },
+        {
+          "en": "Let's say hello to your friend's stepmom.",
+          "vi": "Mình chào mẹ kế của bạn con nha."
+        },
+        {
+          "en": "A stepmom can love a child just like a mom.",
+          "vi": "Mẹ kế cũng có thể thương con như mẹ ruột."
+        },
+        {
+          "en": "My friend's stepmom bakes really good cookies.",
+          "vi": "Mẹ kế của bạn con nướng bánh quy ngon lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-family-074",
+      "en": "stepdad",
+      "vi": "ba dượng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, your friend's stepdad is here!",
+          "vi": "Nhìn kìa, ba dượng của bạn con tới rồi!",
+          "ipa": "/lʊk jɔɹ fɹɛndz ˈstɛpdæd ɪz hiɹ/"
+        },
+        {
+          "en": "Does she call her stepdad Daddy?",
+          "vi": "Bạn đó gọi ba dượng là ba hả?",
+          "ipa": "/dʌz ʃi kɔl hɝ ˈstɛpdæd ˈdædi/"
+        },
+        {
+          "en": "Let's thank your friend's stepdad for the ride.",
+          "vi": "Mình cảm ơn ba dượng của bạn đã chở nha.",
+          "ipa": "/lɛts θæŋk jɔɹ fɹɛndz ˈstɛpdæd fɔɹ ðə ɹaɪd/"
+        },
+        {
+          "en": "A stepdad is part of the family too.",
+          "vi": "Ba dượng cũng là người trong nhà.",
+          "ipa": "/ə ˈstɛpdæd ɪz pɑɹt ʌv ðə ˈfæməli tu/"
+        },
+        {
+          "en": "My friend's stepdad taught us to fly a kite.",
+          "vi": "Ba dượng của bạn con dạy tụi con thả diều.",
+          "ipa": "/maɪ fɹɛndz ˈstɛpdæd tɔt ʌs tu flaɪ ə kaɪt/"
+        }
+      ],
+      "ipa": "/ˈstɛpdæd/"
+    },
+    {
+      "id": "v-family-075",
+      "en": "bride",
+      "vi": "cô dâu",
+      "pos": "noun",
+      "emoji": "👰",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the bride looks so beautiful!",
+          "vi": "Wow, cô dâu đẹp quá!"
+        },
+        {
+          "en": "What color is the bride's dress?",
+          "vi": "Váy cô dâu màu gì con?"
+        },
+        {
+          "en": "Let's go say congratulations to the bride.",
+          "vi": "Mình ra chúc mừng cô dâu nha."
+        },
+        {
+          "en": "The bride is wearing a long red dress.",
+          "vi": "Cô dâu mặc áo dài đỏ."
+        },
+        {
+          "en": "I held flowers for the bride!",
+          "vi": "Con cầm hoa cho cô dâu đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-076",
+      "en": "groom",
+      "vi": "chú rể",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, there's the groom!",
+          "vi": "Nhìn kìa, chú rể kìa!"
+        },
+        {
+          "en": "Where is the groom standing?",
+          "vi": "Chú rể đứng ở đâu vậy con?"
+        },
+        {
+          "en": "Let's take a photo with the groom.",
+          "vi": "Mình chụp hình với chú rể nha."
+        },
+        {
+          "en": "The groom looks so happy today.",
+          "vi": "Hôm nay chú rể vui quá."
+        },
+        {
+          "en": "The groom gave a funny speech!",
+          "vi": "Chú rể phát biểu vui lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-family-077",
+      "en": "family reunion",
+      "vi": "buổi họp mặt gia đình",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hooray, it's the family reunion!",
+          "vi": "Hoan hô, tới ngày họp mặt gia đình rồi!"
+        },
+        {
+          "en": "Who's coming to the family reunion?",
+          "vi": "Ai sẽ tới buổi họp mặt gia đình?"
+        },
+        {
+          "en": "Let's bring a dish to the family reunion.",
+          "vi": "Mình mang một món tới buổi họp mặt nha."
+        },
+        {
+          "en": "A family reunion is when relatives get together.",
+          "vi": "Họp mặt gia đình là lúc bà con tụ lại với nhau."
+        },
+        {
+          "en": "I met cousins I'd never seen at the family reunion.",
+          "vi": "Ở buổi họp mặt con gặp mấy đứa em họ chưa gặp bao giờ."
+        }
+      ]
+    },
+    {
+      "id": "v-family-078",
+      "en": "first name",
+      "vi": "tên (gọi)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, what a lovely first name!",
+          "vi": "Ồ, cái tên đẹp quá!"
+        },
+        {
+          "en": "What's your friend's first name?",
+          "vi": "Bạn con tên gì?"
+        },
+        {
+          "en": "Write your first name at the top.",
+          "vi": "Viết tên con ở trên cùng nha."
+        },
+        {
+          "en": "My first name is short and easy.",
+          "vi": "Tên mình ngắn mà dễ."
+        },
+        {
+          "en": "Our teacher learned everyone's first name on day one.",
+          "vi": "Cô giáo nhớ tên cả lớp ngay ngày đầu."
+        }
+      ]
     }
   ]
 }

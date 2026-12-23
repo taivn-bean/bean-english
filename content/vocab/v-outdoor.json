@@ -1721,6 +1721,851 @@
           "vi": "Tối qua ở khu cắm trại con nghe tiếng cú kêu!"
         }
       ]
+    },
+    {
+      "id": "v-outdoor-053",
+      "en": "beach ball",
+      "vi": "trái banh bãi biển",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Catch the beach ball!",
+          "vi": "Bắt trái banh nè!"
+        },
+        {
+          "en": "Can you blow up the beach ball?",
+          "vi": "Con thổi trái banh bãi biển được không?"
+        },
+        {
+          "en": "Let's toss the beach ball back and forth.",
+          "vi": "Mình chuyền banh qua lại nha."
+        },
+        {
+          "en": "The beach ball is big but so light!",
+          "vi": "Trái banh to mà nhẹ ghê!"
+        },
+        {
+          "en": "My beach ball floated away!",
+          "vi": "Trái banh của con trôi mất rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-054",
+      "en": "water slide",
+      "vi": "cầu trượt nước",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whee! A water slide!",
+          "vi": "Ê! Cầu trượt nước!",
+          "ipa": "/wi ə ˈwɔtɚ slaɪd/"
+        },
+        {
+          "en": "Do you want to go down the water slide?",
+          "vi": "Con muốn trượt cầu trượt nước không?"
+        },
+        {
+          "en": "Feet first on the water slide, okay?",
+          "vi": "Trượt chân xuống trước nha."
+        },
+        {
+          "en": "That water slide is so long and twisty!",
+          "vi": "Cầu trượt nước dài và xoắn ghê!"
+        },
+        {
+          "en": "I went down the big water slide by myself!",
+          "vi": "Con tự trượt cầu trượt nước lớn luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-055",
+      "en": "rope swing",
+      "vi": "xích đu dây thừng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a rope swing!",
+          "vi": "Nhìn kìa, xích đu dây!"
+        },
+        {
+          "en": "Do you want a turn on the rope swing?",
+          "vi": "Con muốn chơi xích đu dây không?"
+        },
+        {
+          "en": "Hold on tight to the rope swing.",
+          "vi": "Nắm chặt dây đu nha."
+        },
+        {
+          "en": "The rope swing goes so high!",
+          "vi": "Xích đu dây đu cao ghê!"
+        },
+        {
+          "en": "Grandpa made a rope swing on the big tree.",
+          "vi": "Ông làm xích đu dây trên cây lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-056",
+      "en": "wagon",
+      "vi": "xe kéo",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hop in the wagon!",
+          "vi": "Leo lên xe kéo nè!"
+        },
+        {
+          "en": "Can you pull the wagon?",
+          "vi": "Con kéo xe được không?"
+        },
+        {
+          "en": "Put the toys in the wagon.",
+          "vi": "Bỏ đồ chơi vô xe kéo nha."
+        },
+        {
+          "en": "The red wagon is full of leaves!",
+          "vi": "Xe kéo đỏ đầy lá kìa!"
+        },
+        {
+          "en": "Pull me in the wagon, Daddy!",
+          "vi": "Ba kéo xe chở con đi!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-057",
+      "en": "lawn",
+      "vi": "bãi cỏ",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the green lawn!",
+          "vi": "Nhìn bãi cỏ xanh kìa!"
+        },
+        {
+          "en": "Can we play on the lawn?",
+          "vi": "Mình chơi trên bãi cỏ được không?"
+        },
+        {
+          "en": "Please stay off the wet lawn.",
+          "vi": "Đừng giẫm lên bãi cỏ ướt nha."
+        },
+        {
+          "en": "The lawn smells fresh after it's cut.",
+          "vi": "Bãi cỏ mới cắt thơm ghê."
+        },
+        {
+          "en": "I helped Grandpa water the lawn.",
+          "vi": "Con phụ ông tưới bãi cỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-058",
+      "en": "tide pool",
+      "vi": "vũng nước biển (khi triều rút)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a tide pool!",
+          "vi": "Nhìn kìa, vũng nước biển!"
+        },
+        {
+          "en": "What can you find in the tide pool?",
+          "vi": "Con tìm thấy gì trong vũng nước biển?"
+        },
+        {
+          "en": "Step carefully around the tide pool.",
+          "vi": "Bước cẩn thận quanh vũng nước nha."
+        },
+        {
+          "en": "The tide pool is full of tiny crabs.",
+          "vi": "Vũng nước biển đầy cua nhỏ."
+        },
+        {
+          "en": "I found a starfish in a tide pool!",
+          "vi": "Con tìm thấy sao biển trong vũng nước!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-059",
+      "en": "canteen",
+      "vi": "bình nước (đi dã ngoại)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here, have a sip from your canteen.",
+          "vi": "Nè, uống một ngụm nước trong bình đi."
+        },
+        {
+          "en": "Did you fill your canteen?",
+          "vi": "Con đổ đầy bình nước chưa?"
+        },
+        {
+          "en": "Clip your canteen to your backpack.",
+          "vi": "Móc bình nước vô ba lô nha."
+        },
+        {
+          "en": "My canteen keeps the water cold.",
+          "vi": "Bình nước của con giữ nước mát."
+        },
+        {
+          "en": "I drank all the water in my canteen on the hike.",
+          "vi": "Con uống hết nước trong bình khi đi bộ đường dài."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-060",
+      "en": "leaf pile",
+      "vi": "đống lá",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Jump in the leaf pile!",
+          "vi": "Nhảy vô đống lá đi!"
+        },
+        {
+          "en": "Can you rake a big leaf pile?",
+          "vi": "Con cào được một đống lá to không?"
+        },
+        {
+          "en": "Let's hide in the leaf pile!",
+          "vi": "Mình trốn trong đống lá nha!"
+        },
+        {
+          "en": "The leaf pile is so crunchy!",
+          "vi": "Đống lá kêu rộp rộp ghê!"
+        },
+        {
+          "en": "I jumped right in the leaf pile!",
+          "vi": "Con nhảy ùm vô đống lá!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-061",
+      "en": "bike path",
+      "vi": "đường dành cho xe đạp",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a bike path!",
+          "vi": "Nhìn kìa, đường xe đạp!"
+        },
+        {
+          "en": "Can we ride on the bike path?",
+          "vi": "Mình chạy xe trên đường xe đạp được không?"
+        },
+        {
+          "en": "Stay on the right side of the bike path.",
+          "vi": "Chạy bên phải đường xe đạp nha."
+        },
+        {
+          "en": "This bike path goes all around the lake.",
+          "vi": "Đường xe đạp này chạy vòng quanh hồ."
+        },
+        {
+          "en": "We rode the bike path all the way to the park.",
+          "vi": "Tụi con chạy xe theo đường xe đạp tới tận công viên."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-062",
+      "en": "s'mores",
+      "vi": "bánh kẹp kẹo dẻo nướng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yay, s'mores!",
+          "vi": "Hoan hô, bánh s'mores!",
+          "ipa": "/jeɪ smɔɹz/"
+        },
+        {
+          "en": "Who wants to make s'mores?",
+          "vi": "Ai muốn làm bánh s'mores nè?",
+          "ipa": "/hu wɑnts tu meɪk smɔɹz/"
+        },
+        {
+          "en": "Let's stack our s'mores: cracker, chocolate, marshmallow!",
+          "vi": "Mình xếp bánh s'mores nha: bánh quy, sô-cô-la, kẹo dẻo!",
+          "ipa": "/lɛts stæk aʊɚ smɔɹz ˈkɹækɚ ˈtʃɔklət ˈmɑɹʃˌmɛloʊ/"
+        },
+        {
+          "en": "S'mores are so sticky and yummy!",
+          "vi": "S'mores dính mà ngon ghê!",
+          "ipa": "/smɔɹz ɑɹ soʊ ˈstɪki ənd ˈjʌmi/"
+        },
+        {
+          "en": "We made s'mores at the campfire last night.",
+          "vi": "Tối qua tụi con làm s'mores bên lửa trại.",
+          "ipa": "/wi meɪd smɔɹz æt ðə ˈkæmpˌfaɪɚ læst naɪt/"
+        }
+      ],
+      "ipa": "/smɔɹz/"
+    },
+    {
+      "id": "v-outdoor-063",
+      "en": "compass",
+      "vi": "la bàn",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a compass!",
+          "vi": "Nhìn nè, cái la bàn!"
+        },
+        {
+          "en": "Which way is north on the compass?",
+          "vi": "Hướng bắc trên la bàn ở đâu?"
+        },
+        {
+          "en": "Use the compass to find our way back.",
+          "vi": "Dùng la bàn tìm đường về nha."
+        },
+        {
+          "en": "The compass needle always points north.",
+          "vi": "Kim la bàn luôn chỉ hướng bắc."
+        },
+        {
+          "en": "I'll bring my compass on our hike.",
+          "vi": "Con sẽ mang la bàn khi đi bộ đường dài."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-064",
+      "en": "cooler",
+      "vi": "thùng giữ lạnh",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Grab a drink from the cooler!",
+          "vi": "Lấy nước trong thùng đá nè!"
+        },
+        {
+          "en": "Is the cooler full of ice?",
+          "vi": "Thùng giữ lạnh có đầy đá không?"
+        },
+        {
+          "en": "Put the juice back in the cooler.",
+          "vi": "Bỏ nước trái cây lại vô thùng nha."
+        },
+        {
+          "en": "The cooler keeps our food cold.",
+          "vi": "Thùng giữ lạnh giúp đồ ăn mát."
+        },
+        {
+          "en": "We packed sandwiches in the cooler for the beach.",
+          "vi": "Tụi con bỏ bánh mì vô thùng giữ lạnh đi biển."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-065",
+      "en": "camp chair",
+      "vi": "ghế xếp cắm trại",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Sit in your camp chair!",
+          "vi": "Ngồi vô ghế cắm trại đi con!"
+        },
+        {
+          "en": "Can you open the camp chair?",
+          "vi": "Con mở ghế xếp được không?"
+        },
+        {
+          "en": "Fold the camp chair when we're done.",
+          "vi": "Xong rồi gấp ghế lại nha."
+        },
+        {
+          "en": "My little camp chair is just my size.",
+          "vi": "Cái ghế cắm trại nhỏ vừa với con."
+        },
+        {
+          "en": "I sat in my camp chair by the fire.",
+          "vi": "Con ngồi ghế cắm trại cạnh đống lửa."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-066",
+      "en": "fire pit",
+      "vi": "bếp lửa ngoài trời",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the fire pit is glowing!",
+          "vi": "Nhìn kìa, bếp lửa đang cháy đỏ!"
+        },
+        {
+          "en": "How close can we sit to the fire pit?",
+          "vi": "Mình ngồi gần bếp lửa cỡ nào được?"
+        },
+        {
+          "en": "Stay behind the line around the fire pit.",
+          "vi": "Đứng sau vạch quanh bếp lửa nha."
+        },
+        {
+          "en": "The fire pit keeps us warm at night.",
+          "vi": "Bếp lửa giữ ấm cho mình ban đêm."
+        },
+        {
+          "en": "We'll sit around the fire pit and tell stories.",
+          "vi": "Tụi mình sẽ ngồi quanh bếp lửa kể chuyện."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-067",
+      "en": "barbecue",
+      "vi": "tiệc nướng, đồ nướng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yay, a barbecue!",
+          "vi": "Hoan hô, tiệc nướng!"
+        },
+        {
+          "en": "What should we grill at the barbecue?",
+          "vi": "Mình nướng gì ở tiệc nướng đây?"
+        },
+        {
+          "en": "Stay away from the hot barbecue.",
+          "vi": "Tránh xa lò nướng nóng nha."
+        },
+        {
+          "en": "The barbecue smells so good!",
+          "vi": "Đồ nướng thơm quá!"
+        },
+        {
+          "en": "We had a barbecue at Grandpa's house.",
+          "vi": "Tụi con ăn tiệc nướng ở nhà ông."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-068",
+      "en": "water fight",
+      "vi": "trò té nước",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Water fight! Get ready!",
+          "vi": "Té nước nè! Chuẩn bị!"
+        },
+        {
+          "en": "Who wants a water fight?",
+          "vi": "Ai muốn chơi té nước nè?"
+        },
+        {
+          "en": "Let's have a water fight in the yard.",
+          "vi": "Mình chơi té nước ngoài sân nha."
+        },
+        {
+          "en": "A water fight is the best on a hot day!",
+          "vi": "Ngày nóng chơi té nước là nhất!"
+        },
+        {
+          "en": "We had a water fight and I got soaked!",
+          "vi": "Tụi con chơi té nước và con ướt nhẹp!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-069",
+      "en": "canoe",
+      "vi": "thuyền ca-nô (chèo)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "emoji": "🛶",
+      "examples": [
+        {
+          "en": "Look, a canoe on the lake!",
+          "vi": "Nhìn kìa, chiếc thuyền trên hồ!"
+        },
+        {
+          "en": "Can we ride in the canoe?",
+          "vi": "Mình đi thuyền được không?"
+        },
+        {
+          "en": "Paddle slowly so the canoe doesn't tip.",
+          "vi": "Chèo từ từ để thuyền không lật nha."
+        },
+        {
+          "en": "The canoe glides so quietly.",
+          "vi": "Thuyền lướt nhẹ êm ghê."
+        },
+        {
+          "en": "I paddled the canoe with Daddy!",
+          "vi": "Con chèo thuyền với ba!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-070",
+      "en": "life jacket",
+      "vi": "áo phao",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Life jacket on!",
+          "vi": "Mặc áo phao vô!"
+        },
+        {
+          "en": "Is your life jacket buckled?",
+          "vi": "Áo phao con cài chưa?"
+        },
+        {
+          "en": "Always wear a life jacket on the boat.",
+          "vi": "Đi thuyền luôn mặc áo phao nha."
+        },
+        {
+          "en": "A life jacket helps you float.",
+          "vi": "Áo phao giúp con nổi."
+        },
+        {
+          "en": "I wore my life jacket in the pool.",
+          "vi": "Con mặc áo phao trong hồ bơi."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-071",
+      "en": "picnic table",
+      "vi": "bàn dã ngoại",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's eat at the picnic table!",
+          "vi": "Mình ăn ở bàn dã ngoại nha!"
+        },
+        {
+          "en": "Is that picnic table free?",
+          "vi": "Bàn dã ngoại đó trống không?"
+        },
+        {
+          "en": "Wipe the picnic table first.",
+          "vi": "Lau bàn dã ngoại trước nha."
+        },
+        {
+          "en": "The picnic table is under a big tree.",
+          "vi": "Bàn dã ngoại nằm dưới gốc cây lớn."
+        },
+        {
+          "en": "We played cards at the picnic table.",
+          "vi": "Tụi con chơi bài ở bàn dã ngoại."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-072",
+      "en": "bubble wand",
+      "vi": "que thổi bong bóng",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wave the bubble wand!",
+          "vi": "Vẫy que thổi bong bóng nè!"
+        },
+        {
+          "en": "Where's your bubble wand?",
+          "vi": "Que thổi bong bóng của con đâu?"
+        },
+        {
+          "en": "Dip the bubble wand and blow softly.",
+          "vi": "Nhúng que rồi thổi nhẹ nha."
+        },
+        {
+          "en": "This big bubble wand makes huge bubbles!",
+          "vi": "Que to này thổi bong bóng to ghê!"
+        },
+        {
+          "en": "My bubble wand fell in the grass!",
+          "vi": "Que thổi bong bóng của con rớt xuống cỏ!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-073",
+      "en": "bug net",
+      "vi": "vợt bắt côn trùng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Swish! Got it with the bug net!",
+          "vi": "Vụt! Bắt được rồi!"
+        },
+        {
+          "en": "Can you catch a butterfly with your bug net?",
+          "vi": "Con bắt bướm bằng vợt được không?"
+        },
+        {
+          "en": "Swing the bug net gently.",
+          "vi": "Vợt nhẹ nhàng thôi nha."
+        },
+        {
+          "en": "Let the bug go after we look, okay?",
+          "vi": "Coi xong mình thả bọ ra nha."
+        },
+        {
+          "en": "I caught a grasshopper with my bug net!",
+          "vi": "Con bắt được con châu chấu bằng vợt!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-074",
+      "en": "bug jar",
+      "vi": "lọ đựng côn trùng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look in the bug jar!",
+          "vi": "Nhìn vô lọ côn trùng nè!"
+        },
+        {
+          "en": "What's in your bug jar?",
+          "vi": "Trong lọ của con có gì?"
+        },
+        {
+          "en": "Put a leaf in the bug jar.",
+          "vi": "Bỏ một chiếc lá vô lọ nha."
+        },
+        {
+          "en": "The bug jar has little air holes.",
+          "vi": "Lọ côn trùng có lỗ nhỏ để thở."
+        },
+        {
+          "en": "I put a ladybug in my bug jar.",
+          "vi": "Con bỏ con bọ rùa vô lọ."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-075",
+      "en": "bird bath",
+      "vi": "chậu nước cho chim",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, birds in the bird bath!",
+          "vi": "Nhìn kìa, chim tắm trong chậu nước!"
+        },
+        {
+          "en": "Is the bird bath empty?",
+          "vi": "Chậu nước cho chim hết nước chưa?"
+        },
+        {
+          "en": "Let's fill the bird bath with water.",
+          "vi": "Mình đổ nước vô chậu cho chim nha."
+        },
+        {
+          "en": "The birds love splashing in the bird bath.",
+          "vi": "Chim thích vẫy nước trong chậu lắm."
+        },
+        {
+          "en": "I watched a robin in the bird bath this morning.",
+          "vi": "Sáng nay con coi con chim tắm trong chậu nước."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-076",
+      "en": "climb a tree",
+      "vi": "leo cây",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, your friend can climb a tree!",
+          "vi": "Nhìn kìa, bạn leo cây được!"
+        },
+        {
+          "en": "Do you want to climb a tree?",
+          "vi": "Con muốn leo cây không?"
+        },
+        {
+          "en": "Climb a tree only with a grown-up nearby.",
+          "vi": "Chỉ leo cây khi có người lớn bên cạnh nha."
+        },
+        {
+          "en": "Climbing a tree is fun but tricky.",
+          "vi": "Leo cây vui mà khó lắm."
+        },
+        {
+          "en": "I climbed a tree all the way to the first branch!",
+          "vi": "Con leo cây tới tận cành đầu tiên!"
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-077",
+      "en": "cabin",
+      "vi": "nhà gỗ",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a little cabin!",
+          "vi": "Nhìn kìa, căn nhà gỗ nhỏ!"
+        },
+        {
+          "en": "Are we staying in a cabin?",
+          "vi": "Mình ở nhà gỗ hả?"
+        },
+        {
+          "en": "Let's unpack in the cabin.",
+          "vi": "Mình dọn đồ vô nhà gỗ nha."
+        },
+        {
+          "en": "The cabin is cozy and warm.",
+          "vi": "Căn nhà gỗ ấm cúng ghê."
+        },
+        {
+          "en": "We stayed in a cabin by the lake.",
+          "vi": "Tụi con ở nhà gỗ cạnh hồ."
+        }
+      ]
+    },
+    {
+      "id": "v-outdoor-078",
+      "en": "fishing rod",
+      "vi": "cần câu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "emoji": "🎣",
+      "examples": [
+        {
+          "en": "Look, a fishing rod!",
+          "vi": "Nhìn nè, cần câu!"
+        },
+        {
+          "en": "Can you hold the fishing rod?",
+          "vi": "Con cầm cần câu được không?"
+        },
+        {
+          "en": "Reel in the fishing rod slowly.",
+          "vi": "Quay cần câu từ từ nha."
+        },
+        {
+          "en": "Grandpa's fishing rod is really long.",
+          "vi": "Cần câu của ông dài ghê."
+        },
+        {
+          "en": "I caught a fish with my fishing rod!",
+          "vi": "Con câu được cá bằng cần câu!"
+        }
+      ]
     }
   ]
 }

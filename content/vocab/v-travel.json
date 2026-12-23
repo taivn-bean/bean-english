@@ -1685,6 +1685,827 @@
           "vi": "Con sẽ tự đưa thẻ lên máy bay cho cô tiếp viên."
         }
       ]
+    },
+    {
+      "id": "v-travel-053",
+      "en": "luggage",
+      "vi": "hành lý",
+      "pos": "noun",
+      "emoji": "🧳",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at all our luggage!",
+          "vi": "Nhìn hành lý nhà mình nhiều chưa!"
+        },
+        {
+          "en": "Where's our luggage?",
+          "vi": "Hành lý của mình đâu rồi?"
+        },
+        {
+          "en": "Can you help me roll the luggage?",
+          "vi": "Con phụ mình kéo hành lý nha?"
+        },
+        {
+          "en": "Our luggage is so heavy!",
+          "vi": "Hành lý nặng quá!"
+        },
+        {
+          "en": "I carried my own luggage!",
+          "vi": "Con tự xách hành lý của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-054",
+      "en": "carry-on",
+      "vi": "hành lý xách tay",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This little bag is your carry-on!",
+          "vi": "Túi nhỏ này là hành lý xách tay của con!"
+        },
+        {
+          "en": "What do you want to put in your carry-on?",
+          "vi": "Con muốn bỏ gì vô hành lý xách tay?"
+        },
+        {
+          "en": "Keep your carry-on under the seat.",
+          "vi": "Để hành lý xách tay dưới ghế nha."
+        },
+        {
+          "en": "A carry-on has to be small enough to fit.",
+          "vi": "Hành lý xách tay phải đủ nhỏ để vừa chỗ."
+        },
+        {
+          "en": "I packed snacks and a book in my carry-on.",
+          "vi": "Con bỏ đồ ăn vặt với cuốn sách vô hành lý xách tay."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-055",
+      "en": "check in",
+      "vi": "làm thủ tục, nhận phòng",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Time to check in at the hotel!",
+          "vi": "Tới giờ nhận phòng khách sạn rồi!"
+        },
+        {
+          "en": "Where do we check in for our flight?",
+          "vi": "Mình làm thủ tục chuyến bay ở đâu?"
+        },
+        {
+          "en": "Let's check in early so we're not in a rush.",
+          "vi": "Mình làm thủ tục sớm cho khỏi vội nha."
+        },
+        {
+          "en": "Checking in at the airport can take a while.",
+          "vi": "Làm thủ tục ở sân bay có khi lâu lắm."
+        },
+        {
+          "en": "We checked in and got the keys to our room!",
+          "vi": "Mình nhận phòng và lấy chìa khoá rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-056",
+      "en": "Women's Day",
+      "vi": "ngày Phụ nữ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Happy Women's Day, Mommy!",
+          "vi": "Chúc mừng ngày Phụ nữ, mẹ ơi!"
+        },
+        {
+          "en": "What should we give Grandma for Women's Day?",
+          "vi": "Ngày Phụ nữ mình tặng bà gì?"
+        },
+        {
+          "en": "Let's make flowers for Women's Day.",
+          "vi": "Mình làm hoa tặng ngày Phụ nữ nha."
+        },
+        {
+          "en": "Women's Day is a day to thank the women we love.",
+          "vi": "Ngày Phụ nữ là ngày cảm ơn những người phụ nữ mình thương."
+        },
+        {
+          "en": "I gave my teacher a card on Women's Day.",
+          "vi": "Ngày Phụ nữ con tặng cô giáo tấm thiệp."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-057",
+      "en": "security check",
+      "vi": "khu kiểm tra an ninh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's the security check!",
+          "vi": "Tới khu kiểm tra an ninh rồi!"
+        },
+        {
+          "en": "Why do we have a security check?",
+          "vi": "Sao phải kiểm tra an ninh vậy?"
+        },
+        {
+          "en": "Put your bag in the tray for the security check.",
+          "vi": "Bỏ túi vô khay để kiểm tra an ninh nha."
+        },
+        {
+          "en": "The security check keeps everyone safe.",
+          "vi": "Kiểm tra an ninh giúp mọi người an toàn."
+        },
+        {
+          "en": "I walked through the security check by myself.",
+          "vi": "Con tự đi qua cửa kiểm tra an ninh."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-058",
+      "en": "car sick",
+      "vi": "say xe",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, are you car sick?",
+          "vi": "Ui, con bị say xe hả?"
+        },
+        {
+          "en": "Do you feel car sick?",
+          "vi": "Con thấy say xe không?"
+        },
+        {
+          "en": "Look out the window if you feel car sick.",
+          "vi": "Thấy say xe thì nhìn ra cửa sổ nha."
+        },
+        {
+          "en": "Reading in the car makes me car sick.",
+          "vi": "Đọc sách trong xe làm mình say xe."
+        },
+        {
+          "en": "I got car sick on the way to Grandma's.",
+          "vi": "Đi về nhà bà con bị say xe."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-059",
+      "en": "backseat",
+      "vi": "ghế sau (xe hơi)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hop in the backseat!",
+          "vi": "Lên ghế sau ngồi đi con!"
+        },
+        {
+          "en": "Who's sitting in the backseat?",
+          "vi": "Ai ngồi ghế sau vậy?"
+        },
+        {
+          "en": "Buckle up in the backseat.",
+          "vi": "Ngồi ghế sau nhớ cài dây an toàn nha."
+        },
+        {
+          "en": "Kids sit in the backseat to stay safe.",
+          "vi": "Trẻ em ngồi ghế sau cho an toàn."
+        },
+        {
+          "en": "I fell asleep in the backseat!",
+          "vi": "Con ngủ quên ở ghế sau!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-060",
+      "en": "tour guide",
+      "vi": "hướng dẫn viên du lịch",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's follow the tour guide!",
+          "vi": "Mình đi theo hướng dẫn viên nha!"
+        },
+        {
+          "en": "What did the tour guide just say?",
+          "vi": "Hướng dẫn viên mới nói gì vậy?"
+        },
+        {
+          "en": "Stay close to the tour guide's flag.",
+          "vi": "Đi sát lá cờ của hướng dẫn viên nha."
+        },
+        {
+          "en": "Our tour guide told us really cool stories.",
+          "vi": "Hướng dẫn viên kể chuyện hay lắm."
+        },
+        {
+          "en": "I asked the tour guide a question about the temple.",
+          "vi": "Con hỏi hướng dẫn viên một câu về ngôi chùa."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-061",
+      "en": "guidebook",
+      "vi": "sách hướng dẫn du lịch",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's in the guidebook!",
+          "vi": "Nhìn nè, chỗ này có trong sách hướng dẫn!"
+        },
+        {
+          "en": "What does the guidebook say about this place?",
+          "vi": "Sách hướng dẫn nói gì về chỗ này?"
+        },
+        {
+          "en": "Let's find a good restaurant in the guidebook.",
+          "vi": "Mình tìm nhà hàng ngon trong sách hướng dẫn nha."
+        },
+        {
+          "en": "The guidebook has maps and lots of photos.",
+          "vi": "Sách hướng dẫn có bản đồ và nhiều hình."
+        },
+        {
+          "en": "I picked our next stop from the guidebook!",
+          "vi": "Con chọn chỗ tiếp theo từ sách hướng dẫn!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-062",
+      "en": "abroad",
+      "vi": "ở nước ngoài",
+      "pos": "adverb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, we're going abroad!",
+          "vi": "Wow, mình đi nước ngoài!"
+        },
+        {
+          "en": "Have you ever traveled abroad?",
+          "vi": "Con đi nước ngoài bao giờ chưa?"
+        },
+        {
+          "en": "Let's learn some words before we go abroad.",
+          "vi": "Mình học vài từ trước khi đi nước ngoài nha."
+        },
+        {
+          "en": "Food abroad can taste really different.",
+          "vi": "Đồ ăn ở nước ngoài có vị khác lắm."
+        },
+        {
+          "en": "My cousin is studying abroad in Japan.",
+          "vi": "Anh họ con đang du học ở Nhật."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-063",
+      "en": "time zone",
+      "vi": "múi giờ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, we're in a new time zone!",
+          "vi": "Ồ, mình qua múi giờ khác rồi!"
+        },
+        {
+          "en": "What time is it in Grandma's time zone?",
+          "vi": "Bên múi giờ của bà giờ mấy giờ?"
+        },
+        {
+          "en": "Let's set the clock to the new time zone.",
+          "vi": "Mình chỉnh đồng hồ theo múi giờ mới nha."
+        },
+        {
+          "en": "A different time zone means a different time on the clock.",
+          "vi": "Khác múi giờ nghĩa là giờ trên đồng hồ khác."
+        },
+        {
+          "en": "It was night here but morning in Uncle's time zone.",
+          "vi": "Ở đây là tối mà bên chú là buổi sáng."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-064",
+      "en": "adventure",
+      "vi": "chuyến phiêu lưu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's go on an adventure!",
+          "vi": "Mình đi phiêu lưu nào!"
+        },
+        {
+          "en": "Where should our next adventure be?",
+          "vi": "Chuyến phiêu lưu tới đi đâu ta?"
+        },
+        {
+          "en": "Pack your backpack for our adventure.",
+          "vi": "Chuẩn bị ba lô cho chuyến phiêu lưu nha."
+        },
+        {
+          "en": "That trip was a real adventure.",
+          "vi": "Chuyến đi đó đúng là một cuộc phiêu lưu."
+        },
+        {
+          "en": "We had an adventure in the jungle yesterday!",
+          "vi": "Hôm qua mình phiêu lưu trong rừng!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-065",
+      "en": "landmark",
+      "vi": "địa danh nổi tiếng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a famous landmark!",
+          "vi": "Nhìn kìa, một địa danh nổi tiếng!"
+        },
+        {
+          "en": "What's the most famous landmark in Hanoi?",
+          "vi": "Địa danh nổi tiếng nhất Hà Nội là gì?"
+        },
+        {
+          "en": "Let's take a picture in front of the landmark.",
+          "vi": "Mình chụp hình trước địa danh này nha."
+        },
+        {
+          "en": "A landmark helps you know where you are.",
+          "vi": "Địa danh giúp mình biết mình đang ở đâu."
+        },
+        {
+          "en": "My favorite landmark is the One Pillar Pagoda.",
+          "vi": "Địa danh con thích nhất là Chùa Một Cột."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-066",
+      "en": "destination",
+      "vi": "điểm đến",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hooray, we reached our destination!",
+          "vi": "Hoan hô, mình tới nơi rồi!"
+        },
+        {
+          "en": "What's our destination today?",
+          "vi": "Hôm nay mình đi tới đâu?"
+        },
+        {
+          "en": "Let's find our destination on the map.",
+          "vi": "Mình tìm điểm đến trên bản đồ nha."
+        },
+        {
+          "en": "Our destination is a beach in the south.",
+          "vi": "Điểm đến của mình là một bãi biển ở miền Nam."
+        },
+        {
+          "en": "I'll tell you when we get close to our destination.",
+          "vi": "Con sẽ báo khi mình gần tới nơi."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-067",
+      "en": "cruise",
+      "vi": "chuyến du thuyền",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that cruise ship!",
+          "vi": "Wow, nhìn chiếc du thuyền kìa!"
+        },
+        {
+          "en": "Would you like to go on a cruise?",
+          "vi": "Con có muốn đi du thuyền không?"
+        },
+        {
+          "en": "Let's wave to the cruise ship!",
+          "vi": "Mình vẫy tay chào du thuyền nha!"
+        },
+        {
+          "en": "A cruise ship is like a floating hotel.",
+          "vi": "Du thuyền giống như khách sạn nổi."
+        },
+        {
+          "en": "We took a short cruise around Ha Long Bay.",
+          "vi": "Mình đi du thuyền một vòng vịnh Hạ Long."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-068",
+      "en": "jet lag",
+      "vi": "mệt do lệch múi giờ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yawn! I've got jet lag.",
+          "vi": "Ngáp! Mình bị lệch múi giờ rồi."
+        },
+        {
+          "en": "Do you have jet lag?",
+          "vi": "Con có bị lệch múi giờ không?"
+        },
+        {
+          "en": "Let's go outside in the sun to beat jet lag.",
+          "vi": "Mình ra nắng cho đỡ lệch múi giờ nha."
+        },
+        {
+          "en": "Jet lag makes you sleepy in the daytime.",
+          "vi": "Lệch múi giờ làm mình buồn ngủ ban ngày."
+        },
+        {
+          "en": "I had jet lag, so I woke up at three in the morning.",
+          "vi": "Con bị lệch múi giờ nên ba giờ sáng đã thức."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-069",
+      "en": "travel pillow",
+      "vi": "gối kê cổ",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's your travel pillow!",
+          "vi": "Gối kê cổ của con nè!"
+        },
+        {
+          "en": "Do you want your travel pillow?",
+          "vi": "Con muốn gối kê cổ không?"
+        },
+        {
+          "en": "Put the travel pillow around your neck.",
+          "vi": "Đeo gối quanh cổ nha."
+        },
+        {
+          "en": "This travel pillow is so soft.",
+          "vi": "Gối kê cổ này mềm quá."
+        },
+        {
+          "en": "I slept with my travel pillow on the plane!",
+          "vi": "Con ngủ với gối kê cổ trên máy bay!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-070",
+      "en": "party hat",
+      "vi": "cái nón sinh nhật",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a party hat!",
+          "vi": "Nhìn nè, nón sinh nhật!"
+        },
+        {
+          "en": "Do you want a party hat?",
+          "vi": "Con muốn đội nón sinh nhật không?"
+        },
+        {
+          "en": "Put on your party hat!",
+          "vi": "Đội nón sinh nhật vô đi!"
+        },
+        {
+          "en": "Your party hat is so sparkly.",
+          "vi": "Nón sinh nhật của con lấp lánh quá."
+        },
+        {
+          "en": "I want the blue party hat!",
+          "vi": "Con muốn nón sinh nhật màu xanh!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-071",
+      "en": "goodie bag",
+      "vi": "túi quà (cho khách)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a goodie bag!",
+          "vi": "Ồ, túi quà nè!"
+        },
+        {
+          "en": "What's in your goodie bag?",
+          "vi": "Trong túi quà có gì vậy con?"
+        },
+        {
+          "en": "Say thank you for the goodie bag.",
+          "vi": "Cảm ơn bạn vì túi quà đi con."
+        },
+        {
+          "en": "This goodie bag is full of stickers.",
+          "vi": "Túi quà này đầy hình dán."
+        },
+        {
+          "en": "I got a goodie bag at the party!",
+          "vi": "Con được túi quà ở bữa tiệc!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-072",
+      "en": "birthday cake",
+      "vi": "bánh sinh nhật",
+      "pos": "noun",
+      "emoji": "🎂",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at your birthday cake!",
+          "vi": "Nhìn bánh sinh nhật của con kìa!"
+        },
+        {
+          "en": "What flavor birthday cake do you want?",
+          "vi": "Con muốn bánh sinh nhật vị gì?"
+        },
+        {
+          "en": "Let's blow out the candles on your birthday cake.",
+          "vi": "Mình thổi nến trên bánh sinh nhật nha."
+        },
+        {
+          "en": "The birthday cake looks so yummy.",
+          "vi": "Bánh sinh nhật nhìn ngon quá."
+        },
+        {
+          "en": "I had a strawberry birthday cake!",
+          "vi": "Con có bánh sinh nhật vị dâu!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-073",
+      "en": "Father's Day",
+      "vi": "Ngày của Cha",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Happy Father's Day, Daddy!",
+          "vi": "Chúc mừng Ngày của Cha, ba ơi!"
+        },
+        {
+          "en": "What should we make for Father's Day?",
+          "vi": "Ngày của Cha mình làm gì tặng ba?"
+        },
+        {
+          "en": "Let's make Daddy breakfast for Father's Day.",
+          "vi": "Ngày của Cha mình làm bữa sáng cho ba nha."
+        },
+        {
+          "en": "Father's Day is a day to thank dads.",
+          "vi": "Ngày của Cha là ngày cảm ơn các ông bố."
+        },
+        {
+          "en": "I drew a picture of Daddy for Father's Day.",
+          "vi": "Con vẽ hình ba tặng Ngày của Cha."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-074",
+      "en": "Valentine's Day",
+      "vi": "ngày Lễ Tình nhân",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Happy Valentine's Day!",
+          "vi": "Chúc mừng ngày Valentine!"
+        },
+        {
+          "en": "Who will you make a card for on Valentine's Day?",
+          "vi": "Ngày Valentine con làm thiệp tặng ai?"
+        },
+        {
+          "en": "Let's make paper hearts for Valentine's Day.",
+          "vi": "Mình làm trái tim giấy cho ngày Valentine nha."
+        },
+        {
+          "en": "Valentine's Day is all about love and kindness.",
+          "vi": "Ngày Valentine là ngày của yêu thương."
+        },
+        {
+          "en": "I gave my friends heart stickers on Valentine's Day.",
+          "vi": "Ngày Valentine con tặng bạn hình dán trái tim."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-075",
+      "en": "Easter egg",
+      "vi": "trứng Phục Sinh",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, I found an Easter egg!",
+          "vi": "Nhìn nè, mình tìm được trứng Phục Sinh!"
+        },
+        {
+          "en": "How many Easter eggs did you find?",
+          "vi": "Con tìm được mấy quả trứng Phục Sinh?"
+        },
+        {
+          "en": "Let's paint some Easter eggs.",
+          "vi": "Mình tô màu trứng Phục Sinh nha."
+        },
+        {
+          "en": "This Easter egg has pretty stripes.",
+          "vi": "Quả trứng Phục Sinh này có sọc đẹp quá."
+        },
+        {
+          "en": "I hid an Easter egg under the bush!",
+          "vi": "Con giấu trứng Phục Sinh dưới bụi cây!"
+        }
+      ]
+    },
+    {
+      "id": "v-travel-076",
+      "en": "peach blossom",
+      "vi": "hoa đào",
+      "pos": "noun",
+      "emoji": "🌸",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, peach blossoms for Tet!",
+          "vi": "Nhìn nè, hoa đào ngày Tết!"
+        },
+        {
+          "en": "What color are peach blossoms?",
+          "vi": "Hoa đào màu gì con?"
+        },
+        {
+          "en": "Let's buy a peach blossom branch for Tet.",
+          "vi": "Mình mua cành đào chưng Tết nha."
+        },
+        {
+          "en": "Peach blossoms are pink and so pretty.",
+          "vi": "Hoa đào màu hồng đẹp lắm."
+        },
+        {
+          "en": "In Hanoi, every home has peach blossoms at Tet.",
+          "vi": "Ở Hà Nội, Tết nhà nào cũng có hoa đào."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-077",
+      "en": "kumquat tree",
+      "vi": "cây quất (cây tắc)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at our kumquat tree!",
+          "vi": "Wow, nhìn cây quất nhà mình kìa!"
+        },
+        {
+          "en": "Why do people buy a kumquat tree for Tet?",
+          "vi": "Sao Tết người ta mua cây quất vậy?"
+        },
+        {
+          "en": "Let's hang red envelopes on the kumquat tree.",
+          "vi": "Mình treo bao lì xì lên cây quất nha."
+        },
+        {
+          "en": "The kumquat tree is full of little orange fruits.",
+          "vi": "Cây quất đầy trái nhỏ màu cam."
+        },
+        {
+          "en": "Grandpa says a kumquat tree brings good luck.",
+          "vi": "Ông nói cây quất mang lại may mắn."
+        }
+      ]
+    },
+    {
+      "id": "v-travel-078",
+      "en": "anniversary",
+      "vi": "ngày kỷ niệm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Happy anniversary, Mommy and Daddy!",
+          "vi": "Chúc mừng ngày kỷ niệm của ba mẹ!"
+        },
+        {
+          "en": "When is your wedding anniversary?",
+          "vi": "Ngày kỷ niệm cưới của ba mẹ là khi nào?"
+        },
+        {
+          "en": "Let's make a surprise for their anniversary.",
+          "vi": "Mình làm bất ngờ cho ngày kỷ niệm của ba mẹ nha."
+        },
+        {
+          "en": "An anniversary is a day to remember something special.",
+          "vi": "Ngày kỷ niệm là ngày nhớ về điều đặc biệt."
+        },
+        {
+          "en": "We celebrated our school's tenth anniversary today.",
+          "vi": "Hôm nay mình mừng kỷ niệm mười năm thành lập trường."
+        }
+      ]
     }
   ]
 }

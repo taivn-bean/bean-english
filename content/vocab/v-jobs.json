@@ -1707,6 +1707,823 @@
           "vi": "Chú thợ mộc sửa cửa nhà mình rồi!"
         }
       ]
+    },
+    {
+      "id": "v-jobs-053",
+      "en": "bus driver",
+      "vi": "tài xế xe buýt",
+      "pos": "noun",
+      "emoji": "🚌",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, there's the bus driver!",
+          "vi": "Nhìn kìa, chú tài xế xe buýt!"
+        },
+        {
+          "en": "Can you wave to the bus driver?",
+          "vi": "Con vẫy tay chào chú tài xế nha?"
+        },
+        {
+          "en": "Say thank you to the bus driver.",
+          "vi": "Cảm ơn chú tài xế đi con."
+        },
+        {
+          "en": "The bus driver is so friendly.",
+          "vi": "Chú tài xế xe buýt thân thiện ghê."
+        },
+        {
+          "en": "The bus driver waved at me!",
+          "vi": "Chú tài xế vẫy tay chào con!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-054",
+      "en": "truck driver",
+      "vi": "tài xế xe tải",
+      "pos": "noun",
+      "emoji": "🚚",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a big truck driver!",
+          "vi": "Chà, chú lái xe tải to quá!"
+        },
+        {
+          "en": "Where is the truck driver going?",
+          "vi": "Chú tài xế xe tải đi đâu vậy ta?"
+        },
+        {
+          "en": "Let's honk hello to the truck driver.",
+          "vi": "Mình bóp còi chào chú tài xế xe tải nha."
+        },
+        {
+          "en": "Truck drivers drive really far.",
+          "vi": "Tài xế xe tải chạy xa lắm."
+        },
+        {
+          "en": "Beep beep! I'm a truck driver!",
+          "vi": "Bíp bíp! Con là tài xế xe tải!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-055",
+      "en": "taxi driver",
+      "vi": "tài xế taxi",
+      "pos": "noun",
+      "emoji": "🚕",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here comes the taxi driver!",
+          "vi": "Chú tài xế taxi tới rồi!"
+        },
+        {
+          "en": "Can you tell the taxi driver our address?",
+          "vi": "Con nói địa chỉ nhà mình cho chú taxi nha?"
+        },
+        {
+          "en": "Buckle up for the taxi driver.",
+          "vi": "Thắt dây an toàn nha con."
+        },
+        {
+          "en": "The taxi driver knows every street.",
+          "vi": "Chú tài xế taxi rành đường lắm."
+        },
+        {
+          "en": "Thank you, Mr. Taxi Driver!",
+          "vi": "Con cảm ơn chú tài xế!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-056",
+      "en": "sailor",
+      "vi": "thủy thủ",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ahoy, little sailor!",
+          "vi": "Chào thủy thủ nhỏ!"
+        },
+        {
+          "en": "Do you want to be a sailor?",
+          "vi": "Con có muốn làm thủy thủ không?"
+        },
+        {
+          "en": "Let's play sailors on the sofa boat.",
+          "vi": "Mình chơi làm thủy thủ trên chiếc thuyền sofa nha."
+        },
+        {
+          "en": "Sailors work on big ships.",
+          "vi": "Thủy thủ làm việc trên tàu lớn."
+        },
+        {
+          "en": "I'm a sailor! Row, row, row!",
+          "vi": "Con là thủy thủ! Chèo, chèo, chèo!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-057",
+      "en": "captain",
+      "vi": "thuyền trưởng",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Aye aye, captain!",
+          "vi": "Rõ, thưa thuyền trưởng!"
+        },
+        {
+          "en": "Who's the captain of this ship?",
+          "vi": "Ai là thuyền trưởng con tàu này?"
+        },
+        {
+          "en": "Captain, steer the ship this way!",
+          "vi": "Thuyền trưởng ơi, lái tàu qua đây nè!"
+        },
+        {
+          "en": "The captain is in charge of the ship.",
+          "vi": "Thuyền trưởng chỉ huy con tàu."
+        },
+        {
+          "en": "I'm the captain today!",
+          "vi": "Hôm nay con làm thuyền trưởng!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-058",
+      "en": "magician",
+      "vi": "ảo thuật gia",
+      "pos": "noun",
+      "emoji": "🎩",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the magician did a trick!",
+          "vi": "Chà, chú ảo thuật làm trò kìa!"
+        },
+        {
+          "en": "Where did the magician hide the coin?",
+          "vi": "Chú ảo thuật giấu đồng xu ở đâu ta?"
+        },
+        {
+          "en": "Let's clap for the magician!",
+          "vi": "Mình vỗ tay cho chú ảo thuật nha!"
+        },
+        {
+          "en": "The magician pulled out a bunny.",
+          "vi": "Chú ảo thuật lôi ra một con thỏ."
+        },
+        {
+          "en": "Ta-da! I'm a magician!",
+          "vi": "Ta-đa! Con là nhà ảo thuật!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-059",
+      "en": "clown",
+      "vi": "chú hề",
+      "pos": "noun",
+      "emoji": "🤡",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a funny clown!",
+          "vi": "Nhìn kìa, chú hề vui nhộn!"
+        },
+        {
+          "en": "What does the clown have on his nose?",
+          "vi": "Chú hề đeo gì trên mũi vậy con?"
+        },
+        {
+          "en": "Let's make a silly face like a clown.",
+          "vi": "Mình làm mặt hề như chú hề nha."
+        },
+        {
+          "en": "The clown has big shoes.",
+          "vi": "Chú hề mang đôi giày to bự."
+        },
+        {
+          "en": "The clown made me laugh!",
+          "vi": "Chú hề làm con cười quá trời!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-060",
+      "en": "painter",
+      "vi": "thợ sơn, họa sĩ",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a painter on a ladder!",
+          "vi": "Nhìn kìa, chú thợ sơn trên thang!"
+        },
+        {
+          "en": "What color is the painter using?",
+          "vi": "Chú thợ sơn đang dùng màu gì vậy?"
+        },
+        {
+          "en": "Let's be painters and paint this box.",
+          "vi": "Mình làm thợ sơn, sơn cái hộp này nha."
+        },
+        {
+          "en": "The painter made the wall so pretty.",
+          "vi": "Chú thợ sơn sơn bức tường đẹp quá."
+        },
+        {
+          "en": "I'm a painter! Swish, swish!",
+          "vi": "Con là thợ sơn! Quét, quét!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-061",
+      "en": "musician",
+      "vi": "nhạc sĩ",
+      "pos": "noun",
+      "emoji": "🎵",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Listen, the musician is playing!",
+          "vi": "Nghe nè, nhạc công đang chơi nhạc!"
+        },
+        {
+          "en": "What instrument does the musician play?",
+          "vi": "Nhạc công chơi nhạc cụ gì vậy con?"
+        },
+        {
+          "en": "Let's dance to the musician's song.",
+          "vi": "Mình nhảy theo nhạc của chú nhạc công nha."
+        },
+        {
+          "en": "That musician plays so beautifully.",
+          "vi": "Nhạc công đó chơi hay quá."
+        },
+        {
+          "en": "I want to be a musician!",
+          "vi": "Con muốn làm nhạc sĩ!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-062",
+      "en": "hard hat",
+      "vi": "mũ bảo hộ",
+      "pos": "noun",
+      "emoji": "⛑️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at his yellow hard hat!",
+          "vi": "Nhìn cái mũ bảo hộ màu vàng của chú kìa!"
+        },
+        {
+          "en": "Why do builders wear hard hats?",
+          "vi": "Sao thợ xây đội mũ bảo hộ vậy mẹ?"
+        },
+        {
+          "en": "Put on your hard hat, builder!",
+          "vi": "Đội mũ bảo hộ vô đi chú thợ xây!"
+        },
+        {
+          "en": "A hard hat keeps your head safe.",
+          "vi": "Mũ bảo hộ giữ an toàn cho đầu."
+        },
+        {
+          "en": "My hard hat is too big!",
+          "vi": "Mũ bảo hộ của con to quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-063",
+      "en": "florist",
+      "vi": "người bán hoa",
+      "pos": "noun",
+      "emoji": "💐",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the flowers at the florist!",
+          "vi": "Nhìn hoa ở tiệm hoa kìa!"
+        },
+        {
+          "en": "What flowers should we ask the florist for?",
+          "vi": "Mình hỏi cô bán hoa mua hoa gì ta?"
+        },
+        {
+          "en": "Let's ask the florist for pink roses for Grandma.",
+          "vi": "Mình hỏi cô bán hoa mua hoa hồng hồng tặng bà nha."
+        },
+        {
+          "en": "The florist makes such pretty bouquets.",
+          "vi": "Cô bán hoa bó hoa đẹp lắm."
+        },
+        {
+          "en": "The florist gave me a free flower!",
+          "vi": "Cô bán hoa cho con một bông hoa!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-064",
+      "en": "park ranger",
+      "vi": "kiểm lâm",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, there's a park ranger!",
+          "vi": "Nhìn kìa, chú kiểm lâm!"
+        },
+        {
+          "en": "What does a park ranger do?",
+          "vi": "Chú kiểm lâm làm gì vậy mẹ?"
+        },
+        {
+          "en": "Let's ask the park ranger about the trail.",
+          "vi": "Mình hỏi chú kiểm lâm đường đi nha."
+        },
+        {
+          "en": "Park rangers protect the forest and animals.",
+          "vi": "Kiểm lâm bảo vệ rừng và động vật."
+        },
+        {
+          "en": "The park ranger showed us a bird's nest.",
+          "vi": "Chú kiểm lâm chỉ tụi con cái tổ chim."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-065",
+      "en": "construction worker",
+      "vi": "công nhân xây dựng",
+      "pos": "noun",
+      "emoji": "👷",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at the construction workers!",
+          "vi": "Chà, nhìn mấy chú công nhân xây dựng kìa!"
+        },
+        {
+          "en": "What are the construction workers building?",
+          "vi": "Mấy chú công nhân đang xây gì vậy ta?"
+        },
+        {
+          "en": "Let's watch the construction workers from here.",
+          "vi": "Mình đứng đây coi các chú công nhân nha."
+        },
+        {
+          "en": "Construction workers work hard in the hot sun.",
+          "vi": "Công nhân xây dựng làm việc vất vả dưới nắng."
+        },
+        {
+          "en": "A construction worker drove a huge digger!",
+          "vi": "Chú công nhân lái cái máy xúc to đùng!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-066",
+      "en": "flight attendant",
+      "vi": "tiếp viên hàng không",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the flight attendant is coming!",
+          "vi": "Nhìn kìa, cô tiếp viên tới rồi!"
+        },
+        {
+          "en": "Can you ask the flight attendant for water?",
+          "vi": "Con xin cô tiếp viên ly nước nha?"
+        },
+        {
+          "en": "Listen to the flight attendant, she's explaining the rules.",
+          "vi": "Nghe cô tiếp viên nói nha, cô đang hướng dẫn đó."
+        },
+        {
+          "en": "Flight attendants help keep us safe on planes.",
+          "vi": "Tiếp viên giúp mình an toàn trên máy bay."
+        },
+        {
+          "en": "The flight attendant gave me a snack!",
+          "vi": "Cô tiếp viên cho con bánh!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-067",
+      "en": "detective",
+      "vi": "thám tử",
+      "pos": "noun",
+      "emoji": "🕵️",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, let's be detectives!",
+          "vi": "Ừm, mình làm thám tử nha!"
+        },
+        {
+          "en": "Can you be a detective and find my keys?",
+          "vi": "Con làm thám tử tìm chìa khóa giúp mình nha?"
+        },
+        {
+          "en": "Grab your magnifying glass, detective!",
+          "vi": "Lấy kính lúp đi, thám tử ơi!"
+        },
+        {
+          "en": "Detectives look for clues.",
+          "vi": "Thám tử đi tìm manh mối."
+        },
+        {
+          "en": "I was a detective and found the cookie thief!",
+          "vi": "Con làm thám tử và tìm ra kẻ ăn vụng bánh!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-068",
+      "en": "inventor",
+      "vi": "nhà phát minh",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you're a little inventor!",
+          "vi": "Chà, con là nhà phát minh nhí!"
+        },
+        {
+          "en": "What would you invent if you were an inventor?",
+          "vi": "Nếu là nhà phát minh con sẽ chế tạo gì?"
+        },
+        {
+          "en": "Let's be inventors and build a robot.",
+          "vi": "Mình làm nhà phát minh chế con robot nha."
+        },
+        {
+          "en": "Inventors make new things that help people.",
+          "vi": "Nhà phát minh làm ra đồ mới giúp mọi người."
+        },
+        {
+          "en": "I want to be an inventor when I grow up!",
+          "vi": "Lớn lên con muốn làm nhà phát minh!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-069",
+      "en": "go to work",
+      "vi": "đi làm",
+      "pos": "phrase",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Daddy has to go to work now.",
+          "vi": "Ba phải đi làm rồi."
+        },
+        {
+          "en": "What time do you go to work, Mommy?",
+          "vi": "Mấy giờ mẹ đi làm?"
+        },
+        {
+          "en": "Give Mommy a kiss before she goes to work.",
+          "vi": "Hôn mẹ một cái trước khi mẹ đi làm nha."
+        },
+        {
+          "en": "Lots of people go to work by motorbike.",
+          "vi": "Nhiều người đi làm bằng xe máy."
+        },
+        {
+          "en": "Daddy went to work early today.",
+          "vi": "Hôm nay ba đi làm sớm."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-070",
+      "en": "day off",
+      "vi": "ngày nghỉ",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yay, Mommy has a day off!",
+          "vi": "A, mẹ được nghỉ làm!"
+        },
+        {
+          "en": "What should we do on your day off?",
+          "vi": "Ngày nghỉ của mẹ mình làm gì ta?"
+        },
+        {
+          "en": "Let's go to the zoo on Daddy's day off.",
+          "vi": "Ngày ba nghỉ mình đi sở thú nha."
+        },
+        {
+          "en": "A day off is a day with no work.",
+          "vi": "Ngày nghỉ là ngày không phải đi làm."
+        },
+        {
+          "en": "Daddy took a day off for my birthday!",
+          "vi": "Ba nghỉ làm vào sinh nhật con!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-071",
+      "en": "architect",
+      "vi": "kiến trúc sư",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "An architect designed this building.",
+          "vi": "Một kiến trúc sư đã thiết kế tòa nhà này."
+        },
+        {
+          "en": "Would you like to be an architect someday?",
+          "vi": "Sau này con có muốn làm kiến trúc sư không?"
+        },
+        {
+          "en": "Let's draw a house plan like an architect.",
+          "vi": "Mình vẽ bản thiết kế nhà như kiến trúc sư nha."
+        },
+        {
+          "en": "Architects need to be good at math and drawing.",
+          "vi": "Kiến trúc sư cần giỏi toán và vẽ."
+        },
+        {
+          "en": "If I become an architect, I'll design a school in the trees.",
+          "vi": "Nếu làm kiến trúc sư, con sẽ thiết kế trường trên cây."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-072",
+      "en": "designer",
+      "vi": "nhà thiết kế",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you're a real designer!",
+          "vi": "Chà, con là nhà thiết kế thật luôn!"
+        },
+        {
+          "en": "What kind of designer would you like to be?",
+          "vi": "Con muốn làm nhà thiết kế loại gì?"
+        },
+        {
+          "en": "Let's be designers and make a new dress for your doll.",
+          "vi": "Mình làm nhà thiết kế may váy mới cho búp bê nha."
+        },
+        {
+          "en": "A designer decides how things look.",
+          "vi": "Nhà thiết kế quyết định đồ vật trông ra sao."
+        },
+        {
+          "en": "I designed my own T-shirt at art camp.",
+          "vi": "Con tự thiết kế áo thun ở trại vẽ."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-073",
+      "en": "judge",
+      "vi": "thẩm phán, giám khảo",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "The judges are ready!",
+          "vi": "Giám khảo sẵn sàng rồi!"
+        },
+        {
+          "en": "What does a judge do?",
+          "vi": "Thẩm phán làm gì hả mẹ?"
+        },
+        {
+          "en": "Let's ask the judges how we can do better.",
+          "vi": "Mình hỏi giám khảo cách làm tốt hơn nha."
+        },
+        {
+          "en": "A judge has to be fair to everyone.",
+          "vi": "Thẩm phán phải công bằng với mọi người."
+        },
+        {
+          "en": "The judges said my drawing was really creative!",
+          "vi": "Giám khảo nói tranh của con sáng tạo lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-074",
+      "en": "surgeon",
+      "vi": "bác sĩ phẫu thuật",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "A surgeon fixed Grandpa's knee.",
+          "vi": "Bác sĩ phẫu thuật đã chữa đầu gối cho ông."
+        },
+        {
+          "en": "Why do surgeons wear masks?",
+          "vi": "Sao bác sĩ phẫu thuật đeo khẩu trang?"
+        },
+        {
+          "en": "Let's thank the surgeon for helping Grandpa.",
+          "vi": "Mình cảm ơn bác sĩ đã giúp ông nha."
+        },
+        {
+          "en": "Surgeons have very steady hands.",
+          "vi": "Bác sĩ phẫu thuật có đôi tay rất vững."
+        },
+        {
+          "en": "I think surgeons are brave because their job is hard.",
+          "vi": "Con nghĩ bác sĩ phẫu thuật dũng cảm vì công việc khó."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-075",
+      "en": "paramedic",
+      "vi": "nhân viên cấp cứu",
+      "pos": "noun",
+      "emoji": "🚑",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the paramedics are here to help.",
+          "vi": "Nhìn kìa, nhân viên cấp cứu tới giúp rồi."
+        },
+        {
+          "en": "Do you know what paramedics do?",
+          "vi": "Con biết nhân viên cấp cứu làm gì không?"
+        },
+        {
+          "en": "Let's move aside so the paramedics can pass.",
+          "vi": "Mình tránh qua cho nhân viên cấp cứu đi nha."
+        },
+        {
+          "en": "Paramedics help people before they get to the hospital.",
+          "vi": "Nhân viên cấp cứu giúp người bệnh trước khi tới bệnh viện."
+        },
+        {
+          "en": "When I fell off my bike, a paramedic checked my arm.",
+          "vi": "Lúc con té xe, một nhân viên cấp cứu đã khám tay con."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-076",
+      "en": "salary",
+      "vi": "tiền lương",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Payday! Daddy got his salary.",
+          "vi": "Có lương rồi! Ba nhận lương."
+        },
+        {
+          "en": "What do people do with their salary?",
+          "vi": "Người ta làm gì với tiền lương?"
+        },
+        {
+          "en": "Let's save part of our salary every month.",
+          "vi": "Mỗi tháng mình để dành một phần tiền lương nha."
+        },
+        {
+          "en": "A salary is the money you earn from your job.",
+          "vi": "Tiền lương là tiền mình kiếm được từ công việc."
+        },
+        {
+          "en": "When I get my first salary, I'll buy Grandma a gift.",
+          "vi": "Khi có lương đầu tiên, con sẽ mua quà cho bà."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-077",
+      "en": "career",
+      "vi": "sự nghiệp, nghề nghiệp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Being a teacher is a great career.",
+          "vi": "Làm giáo viên là một nghề tuyệt vời."
+        },
+        {
+          "en": "What career sounds fun to you?",
+          "vi": "Con thấy nghề nào nghe hay?"
+        },
+        {
+          "en": "Let's read about different careers tonight.",
+          "vi": "Tối nay mình đọc về các nghề khác nhau nha."
+        },
+        {
+          "en": "Some people change their career when they grow older.",
+          "vi": "Có người đổi nghề khi lớn tuổi hơn."
+        },
+        {
+          "en": "I'm thinking about a career in science because I love experiments.",
+          "vi": "Con nghĩ tới nghề khoa học vì con thích làm thí nghiệm."
+        }
+      ]
+    },
+    {
+      "id": "v-jobs-078",
+      "en": "coworker",
+      "vi": "đồng nghiệp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This is my coworker, say hi!",
+          "vi": "Đây là đồng nghiệp của mình, chào cô đi con!"
+        },
+        {
+          "en": "Do you remember Daddy's coworker?",
+          "vi": "Con nhớ đồng nghiệp của ba không?"
+        },
+        {
+          "en": "Let's make cookies for Mommy's coworkers.",
+          "vi": "Mình làm bánh quy cho đồng nghiệp của mẹ nha."
+        },
+        {
+          "en": "Good coworkers help each other out.",
+          "vi": "Đồng nghiệp tốt thì giúp đỡ nhau."
+        },
+        {
+          "en": "Mommy's coworker brought me a little present.",
+          "vi": "Cô đồng nghiệp của mẹ mang quà cho con."
+        }
+      ]
     }
   ]
 }

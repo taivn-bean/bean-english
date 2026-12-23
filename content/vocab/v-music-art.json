@@ -1702,6 +1702,838 @@
           "ipa": "/aɪ ˈdudəld ə kæt ɑn maɪ ˈnoʊtˌbʊk/"
         }
       ]
+    },
+    {
+      "id": "v-music-art-053",
+      "en": "cymbals",
+      "vi": "cái chũm chọe",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Crash! Listen to the cymbals!",
+          "vi": "Xoảng! Nghe tiếng chũm chọe kìa!"
+        },
+        {
+          "en": "Can you bang the cymbals?",
+          "vi": "Con đánh chũm chọe được không?"
+        },
+        {
+          "en": "Let's hit the cymbals together!",
+          "vi": "Mình đánh chũm chọe cùng nhau nha!"
+        },
+        {
+          "en": "The cymbals are so loud!",
+          "vi": "Chũm chọe to quá!"
+        },
+        {
+          "en": "I played the cymbals at school!",
+          "vi": "Con đánh chũm chọe ở trường!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-054",
+      "en": "harmonica",
+      "vi": "cái kèn harmonica",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Listen, a harmonica!",
+          "vi": "Nghe nè, kèn harmonica!"
+        },
+        {
+          "en": "Do you want to try the harmonica?",
+          "vi": "Con muốn thử thổi kèn harmonica không?"
+        },
+        {
+          "en": "Blow softly into the harmonica.",
+          "vi": "Thổi nhẹ vô kèn harmonica nha."
+        },
+        {
+          "en": "The harmonica makes a happy sound.",
+          "vi": "Kèn harmonica kêu vui tai lắm."
+        },
+        {
+          "en": "Grandpa plays the harmonica!",
+          "vi": "Ông biết thổi kèn harmonica!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-055",
+      "en": "drumsticks",
+      "vi": "dùi trống",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here are your drumsticks!",
+          "vi": "Dùi trống của con nè!",
+          "ipa": "/hiɹ ɑɹ jɔɹ ˈdrʌmstɪks/"
+        },
+        {
+          "en": "Where did the drumsticks go?",
+          "vi": "Dùi trống đâu mất rồi?",
+          "ipa": "/wɛɹ dɪd ðə ˈdrʌmstɪks ɡoʊ/"
+        },
+        {
+          "en": "Hold the drumsticks like this.",
+          "vi": "Cầm dùi trống như vầy nè.",
+          "ipa": "/hoʊld ðə ˈdrʌmstɪks laɪk ðɪs/"
+        },
+        {
+          "en": "These drumsticks are light and smooth.",
+          "vi": "Dùi trống này nhẹ và trơn.",
+          "ipa": "/ðiz ˈdrʌmstɪks ɑɹ laɪt ənd smuð/"
+        },
+        {
+          "en": "I lost one drumstick!",
+          "vi": "Con làm mất một cây dùi trống!"
+        }
+      ],
+      "ipa": "/ˈdrʌmstɪks/"
+    },
+    {
+      "id": "v-music-art-056",
+      "en": "harp",
+      "vi": "cây đàn hạc",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that big harp!",
+          "vi": "Wow, nhìn cây đàn hạc to kìa!"
+        },
+        {
+          "en": "How many strings does a harp have?",
+          "vi": "Đàn hạc có bao nhiêu dây?"
+        },
+        {
+          "en": "Let's listen to the harp quietly.",
+          "vi": "Mình nghe đàn hạc im lặng nha."
+        },
+        {
+          "en": "The harp sounds soft and dreamy.",
+          "vi": "Tiếng đàn hạc nhẹ nhàng như mơ."
+        },
+        {
+          "en": "I'd like to learn the harp someday.",
+          "vi": "Sau này con muốn học đàn hạc."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-057",
+      "en": "saxophone",
+      "vi": "cây kèn saxophone",
+      "pos": "noun",
+      "emoji": "🎷",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Listen to that saxophone!",
+          "vi": "Nghe kèn saxophone kìa!"
+        },
+        {
+          "en": "Is the saxophone made of gold?",
+          "vi": "Kèn saxophone làm bằng vàng hả?"
+        },
+        {
+          "en": "Let's dance to the saxophone music.",
+          "vi": "Mình nhảy theo nhạc kèn saxophone nha."
+        },
+        {
+          "en": "The saxophone has lots of buttons.",
+          "vi": "Kèn saxophone có nhiều nút lắm."
+        },
+        {
+          "en": "My uncle plays the saxophone in a band.",
+          "vi": "Chú con thổi saxophone trong ban nhạc."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-058",
+      "en": "cello",
+      "vi": "cây đàn cello",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how big the cello is!",
+          "vi": "Nhìn cây đàn cello to chưa kìa!"
+        },
+        {
+          "en": "How do you play a cello?",
+          "vi": "Chơi đàn cello sao vậy?"
+        },
+        {
+          "en": "Sit up tall when you play the cello.",
+          "vi": "Ngồi thẳng lưng khi chơi cello nha."
+        },
+        {
+          "en": "The cello has a deep, warm sound.",
+          "vi": "Đàn cello có tiếng trầm và ấm."
+        },
+        {
+          "en": "I think the cello sounds better than the violin.",
+          "vi": "Con thấy cello nghe hay hơn violin."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-059",
+      "en": "choir",
+      "vi": "dàn hợp xướng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Listen, the choir is singing!",
+          "vi": "Nghe nè, dàn hợp xướng đang hát!"
+        },
+        {
+          "en": "Do you want to join the school choir?",
+          "vi": "Con muốn vô ca đoàn của trường không?"
+        },
+        {
+          "en": "Let's go watch the choir tonight.",
+          "vi": "Tối nay mình đi coi hợp xướng nha."
+        },
+        {
+          "en": "The choir sounds beautiful together.",
+          "vi": "Cả ca đoàn hát chung nghe hay quá."
+        },
+        {
+          "en": "I'm going to sing in the choir at the concert.",
+          "vi": "Con sẽ hát trong ca đoàn ở buổi hòa nhạc."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-060",
+      "en": "orchestra",
+      "vi": "dàn nhạc giao hưởng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a whole orchestra!",
+          "vi": "Wow, cả một dàn nhạc!"
+        },
+        {
+          "en": "How many instruments are in an orchestra?",
+          "vi": "Dàn nhạc có bao nhiêu nhạc cụ?"
+        },
+        {
+          "en": "Let's sit quietly and listen to the orchestra.",
+          "vi": "Mình ngồi im nghe dàn nhạc nha."
+        },
+        {
+          "en": "An orchestra has violins, drums and flutes.",
+          "vi": "Dàn nhạc có violin, trống và sáo."
+        },
+        {
+          "en": "The orchestra played music from my favorite movie!",
+          "vi": "Dàn nhạc chơi nhạc phim con thích nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-061",
+      "en": "tune",
+      "vi": "giai điệu, bản nhạc",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, I know this tune!",
+          "vi": "Ồ, mình biết bài này!"
+        },
+        {
+          "en": "Can you guess this tune?",
+          "vi": "Con đoán được bài này không?"
+        },
+        {
+          "en": "Let's hum a happy tune.",
+          "vi": "Mình ngân nga một bài vui nha."
+        },
+        {
+          "en": "That's such a catchy tune.",
+          "vi": "Giai điệu này dễ nhớ quá."
+        },
+        {
+          "en": "I can't get that tune out of my head!",
+          "vi": "Con cứ nhớ hoài giai điệu đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-062",
+      "en": "rhythm",
+      "vi": "nhịp điệu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Clap, clap! Feel the rhythm!",
+          "vi": "Vỗ tay nào! Cảm nhận nhịp điệu nha!"
+        },
+        {
+          "en": "Can you clap the rhythm with me?",
+          "vi": "Con vỗ tay theo nhịp với mình được không?"
+        },
+        {
+          "en": "Let's tap the rhythm on the table.",
+          "vi": "Mình gõ nhịp lên bàn nha."
+        },
+        {
+          "en": "This song has a fun rhythm.",
+          "vi": "Bài này có nhịp vui lắm."
+        },
+        {
+          "en": "I kept the rhythm with my drum!",
+          "vi": "Con giữ nhịp bằng cái trống!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-063",
+      "en": "melody",
+      "vi": "giai điệu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "What a beautiful melody!",
+          "vi": "Giai điệu hay quá!"
+        },
+        {
+          "en": "Can you play the melody on the piano?",
+          "vi": "Con đàn giai điệu này trên piano được không?"
+        },
+        {
+          "en": "Let's sing the melody slowly first.",
+          "vi": "Mình hát chậm giai điệu trước nha."
+        },
+        {
+          "en": "The melody goes up and then down.",
+          "vi": "Giai điệu đi lên rồi đi xuống."
+        },
+        {
+          "en": "I made up my own melody on the xylophone.",
+          "vi": "Con tự sáng tác giai điệu trên đàn gõ."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-064",
+      "en": "lyrics",
+      "vi": "lời bài hát",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, I love these lyrics!",
+          "vi": "Ồ, mình thích lời bài này!"
+        },
+        {
+          "en": "Do you know all the lyrics?",
+          "vi": "Con thuộc hết lời bài hát không?"
+        },
+        {
+          "en": "Let's learn the lyrics together.",
+          "vi": "Mình cùng học lời bài hát nha."
+        },
+        {
+          "en": "The lyrics in this song are funny.",
+          "vi": "Lời bài hát này vui lắm."
+        },
+        {
+          "en": "I forgot the lyrics, so I made some up.",
+          "vi": "Con quên lời nên con tự chế lời luôn."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-065",
+      "en": "perform",
+      "vi": "biểu diễn",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you performed so well!",
+          "vi": "Wow, con biểu diễn giỏi quá!"
+        },
+        {
+          "en": "Are you nervous to perform?",
+          "vi": "Con có hồi hộp khi biểu diễn không?"
+        },
+        {
+          "en": "Let's practice before you perform.",
+          "vi": "Mình tập trước khi con biểu diễn nha."
+        },
+        {
+          "en": "Performing on stage takes courage.",
+          "vi": "Biểu diễn trên sân khấu cần dũng cảm."
+        },
+        {
+          "en": "I'm going to perform a dance at the school show.",
+          "vi": "Con sẽ biểu diễn múa ở buổi văn nghệ trường."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-066",
+      "en": "rehearsal",
+      "vi": "buổi tập dượt",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Time for rehearsal!",
+          "vi": "Tới giờ tập dượt rồi!"
+        },
+        {
+          "en": "How did your rehearsal go?",
+          "vi": "Buổi tập dượt sao rồi con?"
+        },
+        {
+          "en": "Let's not be late for rehearsal.",
+          "vi": "Mình đừng trễ buổi tập nha."
+        },
+        {
+          "en": "The last rehearsal is the day before the show.",
+          "vi": "Buổi tập cuối là một ngày trước buổi diễn."
+        },
+        {
+          "en": "We had rehearsal twice this week.",
+          "vi": "Tuần này tụi con tập dượt hai lần."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-067",
+      "en": "draw",
+      "vi": "vẽ",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, you drew a sun!",
+          "vi": "Nhìn nè, con vẽ ông mặt trời!"
+        },
+        {
+          "en": "What do you want to draw?",
+          "vi": "Con muốn vẽ gì?"
+        },
+        {
+          "en": "Let's draw a big cat!",
+          "vi": "Mình vẽ con mèo to nha!"
+        },
+        {
+          "en": "You draw so nicely.",
+          "vi": "Con vẽ đẹp lắm."
+        },
+        {
+          "en": "I drew Mommy!",
+          "vi": "Con vẽ mẹ nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-068",
+      "en": "glue stick",
+      "vi": "cây keo khô",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the glue stick!",
+          "vi": "Cây keo khô nè!"
+        },
+        {
+          "en": "Can you open the glue stick?",
+          "vi": "Con mở nắp keo khô được không?"
+        },
+        {
+          "en": "Rub the glue stick on the back.",
+          "vi": "Chà keo khô lên mặt sau nha."
+        },
+        {
+          "en": "The glue stick is purple but dries clear.",
+          "vi": "Keo khô màu tím mà khô lại thì trong."
+        },
+        {
+          "en": "I used the whole glue stick!",
+          "vi": "Con xài hết cây keo khô luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-069",
+      "en": "sketchbook",
+      "vi": "cuốn sổ vẽ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at your sketchbook, it's full!",
+          "vi": "Nhìn sổ vẽ của con nè, đầy hết rồi!"
+        },
+        {
+          "en": "Can I see your sketchbook?",
+          "vi": "Cho mình coi sổ vẽ được không?"
+        },
+        {
+          "en": "Bring your sketchbook to the park.",
+          "vi": "Mang sổ vẽ ra công viên nha."
+        },
+        {
+          "en": "Your sketchbook has so many cool drawings.",
+          "vi": "Sổ vẽ con có nhiều hình đẹp quá."
+        },
+        {
+          "en": "I'm going to fill my new sketchbook with animals.",
+          "vi": "Con sẽ vẽ đầy thú vào sổ vẽ mới."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-070",
+      "en": "canvas",
+      "vi": "tấm vải vẽ (toan)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a big blank canvas!",
+          "vi": "Ồ, một tấm toan trống to!"
+        },
+        {
+          "en": "What will you paint on the canvas?",
+          "vi": "Con sẽ vẽ gì lên tấm toan?"
+        },
+        {
+          "en": "Put the canvas on the easel.",
+          "vi": "Đặt tấm toan lên giá vẽ nha."
+        },
+        {
+          "en": "Painting on canvas feels different from paper.",
+          "vi": "Vẽ trên toan khác với vẽ trên giấy."
+        },
+        {
+          "en": "I painted a sunset on my first canvas.",
+          "vi": "Con vẽ cảnh hoàng hôn trên tấm toan đầu tiên."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-071",
+      "en": "palette",
+      "vi": "cái bảng pha màu",
+      "pos": "noun",
+      "emoji": "🎨",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the colors on the palette!",
+          "vi": "Nhìn mấy màu trên bảng pha màu nè!"
+        },
+        {
+          "en": "Can you mix blue and yellow on the palette?",
+          "vi": "Con pha xanh dương với vàng trên bảng được không?"
+        },
+        {
+          "en": "Squeeze a little paint onto the palette.",
+          "vi": "Bóp chút màu ra bảng pha màu nha."
+        },
+        {
+          "en": "My palette is so messy now.",
+          "vi": "Bảng pha màu của con giờ bừa quá."
+        },
+        {
+          "en": "I washed my palette after painting.",
+          "vi": "Vẽ xong con rửa bảng pha màu rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-072",
+      "en": "tape",
+      "vi": "băng keo",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the tape!",
+          "vi": "Băng keo nè!"
+        },
+        {
+          "en": "Can you pull off a piece of tape?",
+          "vi": "Con xé một miếng băng keo được không?"
+        },
+        {
+          "en": "Let's tape your picture on the wall.",
+          "vi": "Mình dán hình con lên tường nha."
+        },
+        {
+          "en": "This tape is super sticky.",
+          "vi": "Băng keo này dính lắm."
+        },
+        {
+          "en": "I need more tape, please!",
+          "vi": "Cho con thêm băng keo nha!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-073",
+      "en": "pipe cleaners",
+      "vi": "kẽm nhung",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, fuzzy pipe cleaners!",
+          "vi": "Ồ, kẽm nhung xù lông!"
+        },
+        {
+          "en": "What can we make with pipe cleaners?",
+          "vi": "Mình làm gì với kẽm nhung ta?"
+        },
+        {
+          "en": "Twist the pipe cleaners like this.",
+          "vi": "Xoắn kẽm nhung như vầy nè."
+        },
+        {
+          "en": "Pipe cleaners bend really easily.",
+          "vi": "Kẽm nhung uốn dễ lắm."
+        },
+        {
+          "en": "I made a spider with pipe cleaners!",
+          "vi": "Con làm con nhện bằng kẽm nhung!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-074",
+      "en": "googly eyes",
+      "vi": "mắt nhựa (đồ thủ công)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ha! Look at the googly eyes!",
+          "vi": "Ha! Nhìn mấy con mắt nhựa kìa!",
+          "ipa": "/hɑ lʊk æt ðə ˈɡuːɡli aɪz/"
+        },
+        {
+          "en": "How many googly eyes do you need?",
+          "vi": "Con cần mấy con mắt nhựa?",
+          "ipa": "/haʊ ˈmɛni ˈɡuːɡli aɪz du ju nid/"
+        },
+        {
+          "en": "Stick the googly eyes on the rock.",
+          "vi": "Dán mắt nhựa lên cục đá nha.",
+          "ipa": "/stɪk ðə ˈɡuːɡli aɪz ɑn ðə ɹɑk/"
+        },
+        {
+          "en": "Googly eyes make everything look silly.",
+          "vi": "Mắt nhựa làm gì cũng nhìn buồn cười.",
+          "ipa": "/ˈɡuːɡli aɪz meɪk ˈɛvɹiˌθɪŋ lʊk ˈsɪli/"
+        },
+        {
+          "en": "I put googly eyes on my sock puppet!",
+          "vi": "Con dán mắt nhựa lên con rối vớ!",
+          "ipa": "/aɪ pʊt ˈɡuːɡli aɪz ɑn maɪ sɑk ˈpʌpət/"
+        }
+      ],
+      "ipa": "/ˈɡuːɡli aɪz/"
+    },
+    {
+      "id": "v-music-art-075",
+      "en": "stencil",
+      "vi": "khuôn vẽ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a star stencil!",
+          "vi": "Nhìn nè, khuôn vẽ hình ngôi sao!"
+        },
+        {
+          "en": "Do you want to use a stencil?",
+          "vi": "Con muốn dùng khuôn vẽ không?"
+        },
+        {
+          "en": "Hold the stencil still and color inside.",
+          "vi": "Giữ khuôn yên rồi tô bên trong nha."
+        },
+        {
+          "en": "A stencil helps you make neat shapes.",
+          "vi": "Khuôn vẽ giúp mình vẽ hình gọn gàng."
+        },
+        {
+          "en": "I made a whole page of hearts with a stencil.",
+          "vi": "Con vẽ cả trang hình trái tim bằng khuôn."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-076",
+      "en": "cut out",
+      "vi": "cắt ra",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you cut out a heart!",
+          "vi": "Wow, con cắt được trái tim!"
+        },
+        {
+          "en": "Can you cut out the circle?",
+          "vi": "Con cắt hình tròn ra được không?"
+        },
+        {
+          "en": "Let's cut out the pictures carefully.",
+          "vi": "Mình cắt mấy hình ra cẩn thận nha."
+        },
+        {
+          "en": "Cutting out shapes takes practice.",
+          "vi": "Cắt hình cần tập nhiều."
+        },
+        {
+          "en": "I cut out a star by myself!",
+          "vi": "Con tự cắt được ngôi sao!"
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-077",
+      "en": "portrait",
+      "vi": "bức chân dung",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a portrait of Grandma!",
+          "vi": "Nhìn nè, bức chân dung của bà!"
+        },
+        {
+          "en": "Whose portrait are you drawing?",
+          "vi": "Con đang vẽ chân dung ai?"
+        },
+        {
+          "en": "Let's draw a portrait of each other.",
+          "vi": "Mình vẽ chân dung cho nhau nha."
+        },
+        {
+          "en": "Your portrait looks just like Daddy.",
+          "vi": "Bức chân dung con vẽ giống ba y chang."
+        },
+        {
+          "en": "I drew a self-portrait in art class.",
+          "vi": "Con tự vẽ chân dung mình ở giờ mỹ thuật."
+        }
+      ]
+    },
+    {
+      "id": "v-music-art-078",
+      "en": "gallery",
+      "vi": "phòng trưng bày tranh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at all the paintings in this gallery!",
+          "vi": "Wow, phòng tranh này nhiều tranh quá!"
+        },
+        {
+          "en": "Which painting in the gallery do you like best?",
+          "vi": "Con thích bức nào nhất trong phòng tranh?"
+        },
+        {
+          "en": "Let's walk slowly through the gallery.",
+          "vi": "Mình đi chậm chậm trong phòng tranh nha."
+        },
+        {
+          "en": "A gallery is a quiet place to look at art.",
+          "vi": "Phòng tranh là nơi yên tĩnh để ngắm tranh."
+        },
+        {
+          "en": "My drawing is going to be in the school gallery!",
+          "vi": "Tranh con sẽ được treo ở phòng tranh của trường!"
+        }
+      ]
     }
   ]
 }

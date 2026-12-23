@@ -917,39 +917,6 @@
       ]
     },
     {
-      "id": "v-manners-029",
-      "en": "play date",
-      "vi": "buổi hẹn chơi",
-      "pos": "noun",
-      "ages": [
-        "3-5",
-        "5-7",
-        "7-9"
-      ],
-      "examples": [
-        {
-          "en": "Yay, play date today!",
-          "vi": "Hay quá, hôm nay có hẹn đi chơi với bạn!"
-        },
-        {
-          "en": "Want a play date this weekend?",
-          "vi": "Cuối tuần con muốn hẹn bạn chơi không?"
-        },
-        {
-          "en": "Let's clean up before the play date.",
-          "vi": "Mình dọn dẹp trước khi bạn tới chơi nha."
-        },
-        {
-          "en": "That was such a fun play date.",
-          "vi": "Buổi chơi với bạn vui quá ha."
-        },
-        {
-          "en": "Can we have a play date soon?",
-          "vi": "Mình hẹn bạn qua chơi sớm nha?"
-        }
-      ]
-    },
-    {
       "id": "v-manners-030",
       "en": "sleepover",
       "vi": "ngủ lại nhà bạn",
@@ -1688,6 +1655,837 @@
         {
           "en": "You can trust me, I promise!",
           "vi": "Ba mẹ tin con đi, con hứa mà!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-053",
+      "en": "good morning",
+      "vi": "chào buổi sáng",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Good morning, sunshine!",
+          "vi": "Chào buổi sáng, cục cưng!"
+        },
+        {
+          "en": "Did you say good morning to Grandma?",
+          "vi": "Con chào bà buổi sáng chưa?"
+        },
+        {
+          "en": "Let's say good morning to your teacher.",
+          "vi": "Mình chào cô buổi sáng nha."
+        },
+        {
+          "en": "What a lovely good morning hug!",
+          "vi": "Cái ôm chào buổi sáng dễ thương quá!"
+        },
+        {
+          "en": "Good morning, Daddy!",
+          "vi": "Con chào ba buổi sáng!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-054",
+      "en": "see you later",
+      "vi": "hẹn gặp lại",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "See you later, alligator!",
+          "vi": "Hẹn gặp lại nha!"
+        },
+        {
+          "en": "Can you wave and say see you later?",
+          "vi": "Con vẫy tay nói hẹn gặp lại được không?"
+        },
+        {
+          "en": "Say see you later to your friend.",
+          "vi": "Chào bạn hẹn gặp lại đi con."
+        },
+        {
+          "en": "It's not goodbye forever, just see you later.",
+          "vi": "Không phải tạm biệt luôn đâu, chỉ là hẹn gặp lại thôi."
+        },
+        {
+          "en": "See you later, Grandpa!",
+          "vi": "Hẹn gặp lại ông nha!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-055",
+      "en": "welcome",
+      "vi": "chào mừng",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Welcome home!",
+          "vi": "Mừng con về nhà!"
+        },
+        {
+          "en": "Can you say welcome to our guests?",
+          "vi": "Con chào mừng khách được không?"
+        },
+        {
+          "en": "Let's make a welcome sign for Grandma.",
+          "vi": "Mình làm tấm bảng chào mừng bà nha."
+        },
+        {
+          "en": "Our new neighbors felt so welcome.",
+          "vi": "Hàng xóm mới thấy được chào đón lắm."
+        },
+        {
+          "en": "I said welcome to the new kid in class.",
+          "vi": "Con chào mừng bạn mới trong lớp."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-056",
+      "en": "pardon",
+      "vi": "xin lỗi, nói lại được không",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Pardon? I didn't hear you.",
+          "vi": "Hả? Mình chưa nghe rõ."
+        },
+        {
+          "en": "Can you say pardon instead of what?",
+          "vi": "Con nói \"pardon\" thay vì \"what\" được không?"
+        },
+        {
+          "en": "If you don't hear, just say pardon me.",
+          "vi": "Nếu không nghe rõ, con nói \"pardon me\" nha."
+        },
+        {
+          "en": "Pardon me is a polite way to say sorry.",
+          "vi": "\"Pardon me\" là cách nói xin lỗi lịch sự."
+        },
+        {
+          "en": "I said pardon me when I bumped into someone.",
+          "vi": "Con nói xin lỗi khi lỡ đụng người ta."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-057",
+      "en": "wait your turn",
+      "vi": "chờ tới lượt",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wait your turn, sweetie.",
+          "vi": "Chờ tới lượt nha cục cưng."
+        },
+        {
+          "en": "Can you wait your turn for the slide?",
+          "vi": "Con chờ tới lượt chơi cầu trượt được không?"
+        },
+        {
+          "en": "Let's line up and wait our turn.",
+          "vi": "Mình xếp hàng chờ tới lượt nha."
+        },
+        {
+          "en": "Waiting your turn is hard, but you did it!",
+          "vi": "Chờ tới lượt khó lắm, mà con làm được rồi!"
+        },
+        {
+          "en": "I waited my turn on the swing!",
+          "vi": "Con chờ tới lượt chơi xích đu!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-058",
+      "en": "gentle hands",
+      "vi": "tay nhẹ nhàng",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Gentle hands, please!",
+          "vi": "Tay nhẹ nhàng nha con!"
+        },
+        {
+          "en": "Can you use gentle hands with Baby?",
+          "vi": "Con nhẹ tay với em bé được không?"
+        },
+        {
+          "en": "Gentle hands when you pet the kitty.",
+          "vi": "Vuốt mèo nhẹ tay thôi nha."
+        },
+        {
+          "en": "Wow, you have such gentle hands!",
+          "vi": "Oa, tay con nhẹ nhàng quá!"
+        },
+        {
+          "en": "Gentle hands! Like this?",
+          "vi": "Nhẹ tay! Như vầy hả?"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-059",
+      "en": "say sorry",
+      "vi": "nói xin lỗi",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Can you say sorry to your brother?",
+          "vi": "Con nói xin lỗi anh được không?"
+        },
+        {
+          "en": "Did you say sorry?",
+          "vi": "Con nói xin lỗi chưa?"
+        },
+        {
+          "en": "Let's go say sorry together.",
+          "vi": "Mình cùng đi nói xin lỗi nha."
+        },
+        {
+          "en": "It's brave to say sorry.",
+          "vi": "Biết nói xin lỗi là dũng cảm lắm."
+        },
+        {
+          "en": "I said sorry and we're friends again.",
+          "vi": "Con nói xin lỗi rồi tụi con lại làm bạn."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-060",
+      "en": "help out",
+      "vi": "phụ giúp",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Thanks for helping out!",
+          "vi": "Cảm ơn con đã phụ nha!"
+        },
+        {
+          "en": "Can you help out in the kitchen?",
+          "vi": "Con phụ trong bếp được không?"
+        },
+        {
+          "en": "Let's help Grandma out with the bags.",
+          "vi": "Mình phụ bà xách túi nha."
+        },
+        {
+          "en": "Helping out makes our home a happy place.",
+          "vi": "Phụ giúp nhau làm nhà mình vui hơn."
+        },
+        {
+          "en": "I helped out at school by passing out the books.",
+          "vi": "Con phụ cô phát sách ở trường."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-061",
+      "en": "are you okay",
+      "vi": "con có sao không",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no! Are you okay?",
+          "vi": "Ôi! Con có sao không?"
+        },
+        {
+          "en": "You fell down. Are you okay?",
+          "vi": "Con té rồi. Có sao không con?"
+        },
+        {
+          "en": "Go ask your friend, \"Are you okay?\"",
+          "vi": "Đi hỏi bạn \"Bạn có sao không?\" đi con."
+        },
+        {
+          "en": "Asking \"are you okay\" shows you care.",
+          "vi": "Hỏi \"có sao không\" là con biết quan tâm đó."
+        },
+        {
+          "en": "Are you okay, Grandma?",
+          "vi": "Bà có sao không?"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-062",
+      "en": "good job",
+      "vi": "giỏi lắm",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Good job, sweetie!",
+          "vi": "Giỏi lắm cục cưng!"
+        },
+        {
+          "en": "Who did a good job today?",
+          "vi": "Hôm nay ai làm giỏi nè?"
+        },
+        {
+          "en": "Tell your friend good job!",
+          "vi": "Khen bạn giỏi lắm đi con!"
+        },
+        {
+          "en": "You did such a good job cleaning up.",
+          "vi": "Con dọn dẹp giỏi quá trời."
+        },
+        {
+          "en": "Good job, Daddy!",
+          "vi": "Ba giỏi quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-063",
+      "en": "well done",
+      "vi": "làm tốt lắm",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Well done!",
+          "vi": "Làm tốt lắm!"
+        },
+        {
+          "en": "Can you say well done to your brother?",
+          "vi": "Con khen anh làm tốt lắm được không?"
+        },
+        {
+          "en": "Let's tell her well done.",
+          "vi": "Mình khen bạn làm tốt lắm nha."
+        },
+        {
+          "en": "Well done for trying so hard.",
+          "vi": "Con cố gắng nhiều vậy là tốt lắm rồi."
+        },
+        {
+          "en": "My coach said well done after the game.",
+          "vi": "Thầy khen con làm tốt sau trận đấu."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-064",
+      "en": "after you",
+      "vi": "mời bạn trước",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "After you!",
+          "vi": "Mời bạn đi trước!"
+        },
+        {
+          "en": "Can you say after you and let Grandma go first?",
+          "vi": "Con nói mời bà đi trước được không?"
+        },
+        {
+          "en": "Hold the door and say after you.",
+          "vi": "Giữ cửa rồi nói mời bạn trước nha."
+        },
+        {
+          "en": "Saying after you is really kind.",
+          "vi": "Nói mời bạn trước là tử tế lắm."
+        },
+        {
+          "en": "I said after you and let my friend go first.",
+          "vi": "Con nói mời bạn trước và nhường bạn đi trước."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-065",
+      "en": "no problem",
+      "vi": "không có chi, không sao",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Thanks for helping! No problem!",
+          "vi": "Cảm ơn đã giúp nha! Không có chi!"
+        },
+        {
+          "en": "Did you say no problem when she thanked you?",
+          "vi": "Bạn cảm ơn, con có nói không có chi không?"
+        },
+        {
+          "en": "Say no problem when someone thanks you.",
+          "vi": "Ai cảm ơn thì con nói không có chi nha."
+        },
+        {
+          "en": "\"No problem\" means you're happy to help.",
+          "vi": "\"No problem\" nghĩa là con vui khi được giúp."
+        },
+        {
+          "en": "I said no problem when my friend said thanks.",
+          "vi": "Bạn cảm ơn, con nói không có chi."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-066",
+      "en": "generous",
+      "vi": "rộng rãi, hào phóng",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, how generous!",
+          "vi": "Oa, con rộng rãi quá!"
+        },
+        {
+          "en": "Who was generous today?",
+          "vi": "Hôm nay ai rộng rãi nè?"
+        },
+        {
+          "en": "Let's be generous and share our cookies.",
+          "vi": "Mình rộng rãi chia bánh cho mọi người nha."
+        },
+        {
+          "en": "Grandpa is so generous with his time.",
+          "vi": "Ông luôn dành thời gian cho mọi người."
+        },
+        {
+          "en": "I was generous and gave my friend the bigger half.",
+          "vi": "Con rộng rãi cho bạn nửa to hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-067",
+      "en": "greet",
+      "vi": "chào hỏi",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Go greet Grandpa at the door!",
+          "vi": "Ra cửa chào ông đi con!"
+        },
+        {
+          "en": "How do you greet your teacher?",
+          "vi": "Con chào cô thế nào?"
+        },
+        {
+          "en": "Look at people when you greet them.",
+          "vi": "Nhìn người ta khi chào hỏi nha."
+        },
+        {
+          "en": "A warm smile is the best way to greet someone.",
+          "vi": "Nụ cười tươi là cách chào hỏi tốt nhất."
+        },
+        {
+          "en": "I greeted my teacher with a big smile.",
+          "vi": "Con chào cô với nụ cười thật tươi."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-068",
+      "en": "thoughtful",
+      "vi": "chu đáo",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's so thoughtful!",
+          "vi": "Con chu đáo quá!"
+        },
+        {
+          "en": "Wasn't that a thoughtful gift?",
+          "vi": "Món quà đó chu đáo ghê ha?"
+        },
+        {
+          "en": "Let's do something thoughtful for Daddy.",
+          "vi": "Mình làm gì đó chu đáo cho ba nha."
+        },
+        {
+          "en": "It was thoughtful to save a seat for him.",
+          "vi": "Con giữ chỗ cho bạn là chu đáo lắm."
+        },
+        {
+          "en": "I'm going to make a thoughtful card for my teacher.",
+          "vi": "Con sẽ làm một tấm thiệp chu đáo tặng cô."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-069",
+      "en": "considerate",
+      "vi": "biết nghĩ cho người khác",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Thank you for being considerate.",
+          "vi": "Cảm ơn con đã biết nghĩ cho người khác."
+        },
+        {
+          "en": "How can you be considerate on the bus?",
+          "vi": "Trên xe buýt con biết nghĩ cho người khác thế nào?"
+        },
+        {
+          "en": "Be considerate and turn the music down.",
+          "vi": "Biết nghĩ cho người khác thì vặn nhỏ nhạc lại nha."
+        },
+        {
+          "en": "Being quiet while Baby sleeps is considerate.",
+          "vi": "Giữ im lặng khi em ngủ là biết nghĩ cho em đó."
+        },
+        {
+          "en": "I was considerate and let the old man sit down.",
+          "vi": "Con biết nghĩ cho người khác nên nhường ghế cho ông cụ."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-070",
+      "en": "kindness",
+      "vi": "lòng tốt, sự tử tế",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "What kindness!",
+          "vi": "Tử tế quá!"
+        },
+        {
+          "en": "How can we show kindness today?",
+          "vi": "Hôm nay mình tử tế với người khác thế nào?"
+        },
+        {
+          "en": "Let's do one act of kindness every day.",
+          "vi": "Mỗi ngày mình làm một việc tốt nha."
+        },
+        {
+          "en": "Kindness makes everyone feel good.",
+          "vi": "Sự tử tế làm ai cũng thấy vui."
+        },
+        {
+          "en": "Thank you for your kindness, Grandma.",
+          "vi": "Cảm ơn bà đã tốt với con."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-071",
+      "en": "cooperate",
+      "vi": "hợp tác",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's cooperate!",
+          "vi": "Mình hợp tác nha!"
+        },
+        {
+          "en": "Can you two cooperate to build it?",
+          "vi": "Hai đứa hợp tác xây được không?"
+        },
+        {
+          "en": "Cooperate, and you'll finish faster.",
+          "vi": "Hợp tác với nhau thì làm xong nhanh hơn."
+        },
+        {
+          "en": "It's easier when we cooperate.",
+          "vi": "Mình hợp tác thì dễ hơn."
+        },
+        {
+          "en": "We cooperated and finished the puzzle together.",
+          "vi": "Tụi con hợp tác và ráp xong bộ xếp hình."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-072",
+      "en": "teamwork",
+      "vi": "làm việc nhóm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yay, teamwork!",
+          "vi": "Hoan hô, làm việc nhóm giỏi quá!"
+        },
+        {
+          "en": "What does teamwork mean?",
+          "vi": "Làm việc nhóm nghĩa là gì?"
+        },
+        {
+          "en": "Let's use teamwork to clean up fast!",
+          "vi": "Mình cùng nhau dọn nhanh nha!"
+        },
+        {
+          "en": "Great teamwork, everybody!",
+          "vi": "Cả nhà phối hợp hay quá!"
+        },
+        {
+          "en": "We won because of teamwork.",
+          "vi": "Tụi con thắng nhờ làm việc nhóm."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-073",
+      "en": "encourage",
+      "vi": "động viên",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's encourage your sister!",
+          "vi": "Mình động viên em nha!"
+        },
+        {
+          "en": "How can you encourage a friend?",
+          "vi": "Con động viên bạn thế nào?"
+        },
+        {
+          "en": "Cheer to encourage the team.",
+          "vi": "Cổ vũ để động viên cả đội nè."
+        },
+        {
+          "en": "Your words really encourage me.",
+          "vi": "Lời con nói làm mình thấy được động viên lắm."
+        },
+        {
+          "en": "I encouraged my friend when she was scared to jump.",
+          "vi": "Con động viên bạn khi bạn sợ nhảy."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-074",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let me introduce my friend!",
+          "vi": "Để con giới thiệu bạn con!"
+        },
+        {
+          "en": "Can you introduce yourself?",
+          "vi": "Con tự giới thiệu được không?"
+        },
+        {
+          "en": "Introduce your friend to Grandma.",
+          "vi": "Giới thiệu bạn con với bà đi."
+        },
+        {
+          "en": "Introducing yourself makes new friends easier.",
+          "vi": "Tự giới thiệu giúp kết bạn dễ hơn."
+        },
+        {
+          "en": "I introduced myself to the new girl at school.",
+          "vi": "Con tự giới thiệu với bạn gái mới ở trường."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-075",
+      "en": "brag",
+      "vi": "khoe khoang",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hey, no bragging, okay?",
+          "vi": "Nè, không khoe khoang nha?"
+        },
+        {
+          "en": "Do you think he was bragging?",
+          "vi": "Con có nghĩ bạn ấy đang khoe không?"
+        },
+        {
+          "en": "Be proud, but don't brag.",
+          "vi": "Tự hào thì được, nhưng đừng khoe khoang nha."
+        },
+        {
+          "en": "Bragging can make friends feel bad.",
+          "vi": "Khoe khoang có thể làm bạn buồn."
+        },
+        {
+          "en": "I didn't brag, I just said I tried my best.",
+          "vi": "Con không khoe, con chỉ nói con đã cố hết sức."
+        }
+      ]
+    },
+    {
+      "id": "v-manners-076",
+      "en": "cheat",
+      "vi": "gian lận, ăn gian",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "No cheating!",
+          "vi": "Không được ăn gian!"
+        },
+        {
+          "en": "Did you peek? That's cheating!",
+          "vi": "Con nhìn lén hả? Vậy là ăn gian đó!"
+        },
+        {
+          "en": "Play fair and don't cheat.",
+          "vi": "Chơi công bằng, đừng ăn gian nha."
+        },
+        {
+          "en": "Cheating isn't fun for anyone.",
+          "vi": "Ăn gian thì không ai vui hết."
+        },
+        {
+          "en": "I didn't cheat, I counted to ten with my eyes closed!",
+          "vi": "Con không ăn gian, con nhắm mắt đếm tới mười mà!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-077",
+      "en": "pinky promise",
+      "vi": "ngoéo tay hứa",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Pinky promise? Okay!",
+          "vi": "Ngoéo tay hứa hả? Được!"
+        },
+        {
+          "en": "Do you pinky promise?",
+          "vi": "Con ngoéo tay hứa không?"
+        },
+        {
+          "en": "Hold out your pinky. Pinky promise?",
+          "vi": "Đưa ngón út ra nè. Ngoéo tay hứa nha?"
+        },
+        {
+          "en": "A pinky promise is a really big promise.",
+          "vi": "Ngoéo tay là lời hứa rất quan trọng đó."
+        },
+        {
+          "en": "I pinky promised to clean my room!",
+          "vi": "Con ngoéo tay hứa dọn phòng rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-manners-078",
+      "en": "congratulations",
+      "vi": "chúc mừng",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Congratulations!",
+          "vi": "Chúc mừng con!"
+        },
+        {
+          "en": "Did you say congratulations to the winner?",
+          "vi": "Con chúc mừng người thắng chưa?"
+        },
+        {
+          "en": "Let's make a congratulations card.",
+          "vi": "Mình làm thiệp chúc mừng nha."
+        },
+        {
+          "en": "Congratulations on your first swim!",
+          "vi": "Chúc mừng con lần đầu biết bơi!"
+        },
+        {
+          "en": "I said congratulations even though I lost.",
+          "vi": "Con nói chúc mừng dù con thua."
         }
       ]
     }

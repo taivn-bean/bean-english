@@ -1678,6 +1678,822 @@
           "vi": "Ngay cả ngày u ám mình vẫn chơi vui trong nhà được."
         }
       ]
+    },
+    {
+      "id": "v-weather-053",
+      "en": "snow day",
+      "vi": "ngày tuyết rơi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's a snow day!",
+          "vi": "A, hôm nay tuyết rơi nè!"
+        },
+        {
+          "en": "What do you do on a snow day?",
+          "vi": "Ngày tuyết rơi con làm gì?"
+        },
+        {
+          "en": "Let's build a snowman on our snow day.",
+          "vi": "Ngày tuyết rơi mình đắp người tuyết nha."
+        },
+        {
+          "en": "A snow day is so much fun.",
+          "vi": "Ngày tuyết rơi vui quá trời."
+        },
+        {
+          "en": "I want a snow day!",
+          "vi": "Con muốn có tuyết rơi!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-054",
+      "en": "muddy",
+      "vi": "lấm bùn",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, your shoes are muddy!",
+          "vi": "Ui, giày con dính bùn hết rồi!"
+        },
+        {
+          "en": "Why are your hands so muddy?",
+          "vi": "Sao tay con lấm bùn dữ vậy?"
+        },
+        {
+          "en": "Take off your muddy boots, please.",
+          "vi": "Con cởi đôi ủng lấm bùn ra nha."
+        },
+        {
+          "en": "The path is really muddy today.",
+          "vi": "Hôm nay đường lầy bùn quá."
+        },
+        {
+          "en": "I got all muddy!",
+          "vi": "Con lấm bùn hết rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-055",
+      "en": "rainy day",
+      "vi": "ngày mưa",
+      "pos": "noun",
+      "emoji": "🌧️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, it's a rainy day today.",
+          "vi": "Ôi, hôm nay trời mưa rồi."
+        },
+        {
+          "en": "What should we do on a rainy day?",
+          "vi": "Ngày mưa mình làm gì đây ta?"
+        },
+        {
+          "en": "Let's play a board game on this rainy day.",
+          "vi": "Ngày mưa mình chơi cờ nha."
+        },
+        {
+          "en": "Rainy days are cozy inside.",
+          "vi": "Ngày mưa ở trong nhà ấm cúng ghê."
+        },
+        {
+          "en": "I like rainy days!",
+          "vi": "Con thích ngày mưa!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-056",
+      "en": "sunny day",
+      "vi": "ngày nắng",
+      "pos": "noun",
+      "emoji": "☀️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "What a sunny day!",
+          "vi": "Hôm nay nắng đẹp quá!"
+        },
+        {
+          "en": "Want to play outside? It's sunny!",
+          "vi": "Con muốn ra ngoài chơi không? Trời nắng nè!"
+        },
+        {
+          "en": "Let's go to the park on this sunny day.",
+          "vi": "Nắng đẹp vầy mình đi công viên nha."
+        },
+        {
+          "en": "It's a nice sunny day.",
+          "vi": "Hôm nay trời nắng đẹp."
+        },
+        {
+          "en": "Sunny day, yay!",
+          "vi": "Trời nắng, yeah!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-057",
+      "en": "hot day",
+      "vi": "ngày nóng",
+      "pos": "noun",
+      "emoji": "🥵",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Phew, it's a hot day!",
+          "vi": "Phù, hôm nay nóng quá!"
+        },
+        {
+          "en": "Do you want water on this hot day?",
+          "vi": "Trời nóng vầy con uống nước không?"
+        },
+        {
+          "en": "Let's wear a hat on a hot day.",
+          "vi": "Ngày nóng mình đội nón nha."
+        },
+        {
+          "en": "Hot days make me so sweaty.",
+          "vi": "Ngày nóng làm mình ra mồ hôi nhiều ghê."
+        },
+        {
+          "en": "Hot day! Ice cream, please!",
+          "vi": "Nóng quá! Cho con ăn kem!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-058",
+      "en": "rainstorm",
+      "vi": "cơn mưa giông",
+      "pos": "noun",
+      "emoji": "⛈️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, what a big rainstorm!",
+          "vi": "Chà, mưa giông lớn quá!"
+        },
+        {
+          "en": "Are you scared of the rainstorm?",
+          "vi": "Con có sợ mưa giông không?"
+        },
+        {
+          "en": "Let's stay inside during the rainstorm.",
+          "vi": "Mưa giông thì mình ở trong nhà nha."
+        },
+        {
+          "en": "The rainstorm is so loud.",
+          "vi": "Mưa giông ồn ào ghê."
+        },
+        {
+          "en": "Big rainstorm! Close the window!",
+          "vi": "Mưa to quá! Đóng cửa sổ lại!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-059",
+      "en": "rain cloud",
+      "vi": "đám mây mưa",
+      "pos": "noun",
+      "emoji": "🌧️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at that big rain cloud!",
+          "vi": "Nhìn đám mây mưa to kìa!"
+        },
+        {
+          "en": "Is that a rain cloud up there?",
+          "vi": "Trên kia có phải mây mưa không con?"
+        },
+        {
+          "en": "Let's go inside before the rain cloud comes.",
+          "vi": "Mình vô nhà trước khi mây mưa tới nha."
+        },
+        {
+          "en": "The rain cloud is dark and heavy.",
+          "vi": "Đám mây mưa đen và nặng trĩu."
+        },
+        {
+          "en": "Bye-bye, rain cloud!",
+          "vi": "Tạm biệt mây mưa nha!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-060",
+      "en": "dark clouds",
+      "vi": "mây đen",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, look at those dark clouds!",
+          "vi": "Ui, nhìn mây đen kìa!"
+        },
+        {
+          "en": "Do dark clouds mean rain?",
+          "vi": "Mây đen là sắp mưa hả mẹ?"
+        },
+        {
+          "en": "Let's bring the laundry in, dark clouds are coming.",
+          "vi": "Mây đen kéo tới rồi, mình đem đồ vô nha."
+        },
+        {
+          "en": "The sky is full of dark clouds.",
+          "vi": "Trời đầy mây đen."
+        },
+        {
+          "en": "Dark clouds! Rain is coming!",
+          "vi": "Mây đen! Sắp mưa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-061",
+      "en": "breezy",
+      "vi": "có gió nhẹ",
+      "pos": "adjective",
+      "emoji": "🍃",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, it's nice and breezy today.",
+          "vi": "Ôi, hôm nay có gió nhẹ dễ chịu ghê."
+        },
+        {
+          "en": "Is it breezy enough to fly a kite?",
+          "vi": "Gió vầy đủ thả diều chưa ta?"
+        },
+        {
+          "en": "Let's sit outside, it's so breezy.",
+          "vi": "Mình ra ngoài ngồi đi, gió mát lắm."
+        },
+        {
+          "en": "A breezy day feels cool and fresh.",
+          "vi": "Ngày có gió nhẹ thấy mát và dễ chịu."
+        },
+        {
+          "en": "It was breezy at the beach yesterday.",
+          "vi": "Hôm qua ở biển gió mát lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-062",
+      "en": "misty",
+      "vi": "có sương mù nhẹ",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, it's so misty this morning!",
+          "vi": "Chà, sáng nay sương mù quá!"
+        },
+        {
+          "en": "Can you see the trees when it's misty?",
+          "vi": "Trời sương mù con có thấy cây không?"
+        },
+        {
+          "en": "Walk slowly, it's misty outside.",
+          "vi": "Đi chậm thôi, ngoài trời có sương."
+        },
+        {
+          "en": "The mountains look so pretty when they're misty.",
+          "vi": "Núi có sương nhìn đẹp lắm."
+        },
+        {
+          "en": "It was misty when we woke up.",
+          "vi": "Lúc mình thức dậy trời có sương mù."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-063",
+      "en": "damp",
+      "vi": "ẩm ướt",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, your shirt is still damp.",
+          "vi": "Ừm, áo con còn ẩm."
+        },
+        {
+          "en": "Is the towel damp or dry?",
+          "vi": "Cái khăn còn ẩm hay khô rồi?"
+        },
+        {
+          "en": "Wipe the table with a damp cloth.",
+          "vi": "Lau bàn bằng khăn ẩm nha con."
+        },
+        {
+          "en": "The grass is damp after the rain.",
+          "vi": "Cỏ còn ẩm sau cơn mưa."
+        },
+        {
+          "en": "My socks are damp, I need new ones.",
+          "vi": "Vớ con bị ẩm rồi, con cần đôi khác."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-064",
+      "en": "sunburn",
+      "vi": "cháy nắng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, you've got a sunburn!",
+          "vi": "Ôi, con bị cháy nắng rồi!"
+        },
+        {
+          "en": "Does your sunburn hurt?",
+          "vi": "Chỗ cháy nắng có rát không con?"
+        },
+        {
+          "en": "Put on sunscreen so you don't get a sunburn.",
+          "vi": "Bôi kem chống nắng để khỏi cháy nắng nha."
+        },
+        {
+          "en": "A sunburn makes your skin red and sore.",
+          "vi": "Cháy nắng làm da đỏ và rát."
+        },
+        {
+          "en": "I got a sunburn at the pool.",
+          "vi": "Con bị cháy nắng ở hồ bơi."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-065",
+      "en": "frosty",
+      "vi": "giá lạnh",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, it's frosty outside!",
+          "vi": "Ôi, ngoài trời lạnh buốt!"
+        },
+        {
+          "en": "Do you see the frosty windows?",
+          "vi": "Con thấy cửa kính đóng sương giá không?"
+        },
+        {
+          "en": "Put your gloves on, it's frosty.",
+          "vi": "Đeo găng tay vô, trời giá lạnh lắm."
+        },
+        {
+          "en": "The grass looks white and frosty.",
+          "vi": "Cỏ trắng xóa vì sương giá."
+        },
+        {
+          "en": "My breath made a frosty cloud!",
+          "vi": "Hơi thở con thành khói lạnh luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-066",
+      "en": "flood",
+      "vi": "lũ lụt",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the street is a flood!",
+          "vi": "Trời ơi, đường ngập hết rồi!"
+        },
+        {
+          "en": "Why is there a flood?",
+          "vi": "Sao lại bị ngập vậy mẹ?"
+        },
+        {
+          "en": "Let's stay home until the flood goes down.",
+          "vi": "Mình ở nhà tới khi nước rút nha."
+        },
+        {
+          "en": "A flood happens when it rains a lot.",
+          "vi": "Mưa nhiều quá thì bị lũ lụt."
+        },
+        {
+          "en": "The flood came up to my knees!",
+          "vi": "Nước ngập tới đầu gối con luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-067",
+      "en": "heat wave",
+      "vi": "đợt nắng nóng",
+      "pos": "noun",
+      "emoji": "🥵",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Phew, what a heat wave!",
+          "vi": "Phù, nóng gì mà nóng dữ!"
+        },
+        {
+          "en": "How long will this heat wave last?",
+          "vi": "Đợt nắng nóng này kéo dài bao lâu ta?"
+        },
+        {
+          "en": "Drink lots of water during the heat wave.",
+          "vi": "Đợt nắng nóng nhớ uống nhiều nước nha."
+        },
+        {
+          "en": "A heat wave is many super hot days.",
+          "vi": "Đợt nắng nóng là nhiều ngày nóng liên tục."
+        },
+        {
+          "en": "It's a heat wave, I want ice cream!",
+          "vi": "Nóng quá, con muốn ăn kem!"
+        }
+      ]
+    },
+    {
+      "id": "v-weather-068",
+      "en": "clear sky",
+      "vi": "trời quang",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a clear sky, no clouds!",
+          "vi": "Nhìn nè, trời quang không một gợn mây!"
+        },
+        {
+          "en": "Can we see stars with a clear sky?",
+          "vi": "Trời quang thì mình thấy sao không?"
+        },
+        {
+          "en": "Let's go out, there's a clear sky.",
+          "vi": "Trời quang rồi, mình ra ngoài nha."
+        },
+        {
+          "en": "A clear sky is bright and blue.",
+          "vi": "Trời quang thì xanh và sáng."
+        },
+        {
+          "en": "The sky was clear after the storm.",
+          "vi": "Sau cơn bão trời quang đãng."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-069",
+      "en": "typhoon",
+      "vi": "bão lớn",
+      "pos": "noun",
+      "emoji": "🌀",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, a typhoon is coming!",
+          "vi": "Ôi, sắp có bão lớn!"
+        },
+        {
+          "en": "What happens in a typhoon?",
+          "vi": "Khi có bão thì sao hả mẹ?"
+        },
+        {
+          "en": "Let's stay inside during the typhoon.",
+          "vi": "Có bão thì mình ở trong nhà nha."
+        },
+        {
+          "en": "A typhoon has very strong wind and rain.",
+          "vi": "Bão có gió và mưa rất mạnh."
+        },
+        {
+          "en": "The typhoon knocked down a tree yesterday.",
+          "vi": "Hôm qua bão làm đổ một cái cây."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-070",
+      "en": "overcast",
+      "vi": "nhiều mây, âm u",
+      "pos": "adjective",
+      "emoji": "☁️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, it's pretty overcast today.",
+          "vi": "Ừm, hôm nay trời âm u ghê."
+        },
+        {
+          "en": "Do you think it'll rain since it's overcast?",
+          "vi": "Trời âm u vầy con nghĩ có mưa không?"
+        },
+        {
+          "en": "Bring a jacket, it's overcast and cool.",
+          "vi": "Mang áo khoác nha, trời âm u và mát."
+        },
+        {
+          "en": "When it's overcast, the whole sky looks gray.",
+          "vi": "Khi trời âm u, cả bầu trời xám xịt."
+        },
+        {
+          "en": "It was overcast all day, but it never rained.",
+          "vi": "Trời âm u cả ngày mà không mưa."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-071",
+      "en": "sleet",
+      "vi": "mưa tuyết",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ugh, it's sleet, not snow.",
+          "vi": "Ui, mưa tuyết chứ không phải tuyết."
+        },
+        {
+          "en": "What's the difference between sleet and snow?",
+          "vi": "Mưa tuyết với tuyết khác nhau sao?"
+        },
+        {
+          "en": "Walk carefully, the sleet makes it slippery.",
+          "vi": "Đi cẩn thận nha, mưa tuyết làm đường trơn."
+        },
+        {
+          "en": "Sleet is like tiny icy raindrops.",
+          "vi": "Mưa tuyết giống như hạt mưa đá nhỏ xíu."
+        },
+        {
+          "en": "The sleet stung my cheeks when we walked home.",
+          "vi": "Lúc đi về mưa tuyết quất rát má con."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-072",
+      "en": "blizzard",
+      "vi": "bão tuyết",
+      "pos": "noun",
+      "emoji": "🌨️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, it's a blizzard out there!",
+          "vi": "Trời, ngoài kia bão tuyết kìa!"
+        },
+        {
+          "en": "Have you ever seen a real blizzard?",
+          "vi": "Con thấy bão tuyết thật bao giờ chưa?"
+        },
+        {
+          "en": "Let's stay warm inside until the blizzard stops.",
+          "vi": "Mình ở trong cho ấm tới khi bão tuyết tan nha."
+        },
+        {
+          "en": "In a blizzard, you can barely see anything.",
+          "vi": "Trong bão tuyết gần như không thấy gì hết."
+        },
+        {
+          "en": "If there's a blizzard, school will probably close.",
+          "vi": "Nếu có bão tuyết chắc trường sẽ nghỉ."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-073",
+      "en": "drought",
+      "vi": "hạn hán",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how dry the field is from the drought.",
+          "vi": "Nhìn cánh đồng khô vì hạn hán kìa."
+        },
+        {
+          "en": "Why does a drought happen?",
+          "vi": "Sao lại có hạn hán vậy mẹ?"
+        },
+        {
+          "en": "Let's save water during the drought.",
+          "vi": "Mùa hạn hán mình tiết kiệm nước nha."
+        },
+        {
+          "en": "A drought is when it doesn't rain for a long time.",
+          "vi": "Hạn hán là khi lâu ngày không mưa."
+        },
+        {
+          "en": "The farmers were worried because the drought lasted months.",
+          "vi": "Nông dân lo lắm vì hạn hán kéo dài mấy tháng."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-074",
+      "en": "climate",
+      "vi": "khí hậu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Vietnam has a warm climate.",
+          "vi": "Việt Nam có khí hậu ấm áp."
+        },
+        {
+          "en": "What's the climate like where Grandma lives?",
+          "vi": "Chỗ bà sống khí hậu sao con?"
+        },
+        {
+          "en": "Let's look up the climate in Japan.",
+          "vi": "Mình tra xem khí hậu Nhật Bản sao nha."
+        },
+        {
+          "en": "Climate is the usual weather in a place.",
+          "vi": "Khí hậu là thời tiết thường thấy ở một nơi."
+        },
+        {
+          "en": "I'd like to live somewhere with a cooler climate.",
+          "vi": "Con muốn sống ở chỗ khí hậu mát hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-075",
+      "en": "scorching",
+      "vi": "nóng như thiêu",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, it's scorching hot today!",
+          "vi": "Trời ơi, hôm nay nóng như thiêu!"
+        },
+        {
+          "en": "Is the sand too scorching to walk on?",
+          "vi": "Cát nóng quá đi không nổi hả con?"
+        },
+        {
+          "en": "Stay in the shade, the sun is scorching.",
+          "vi": "Đứng trong bóng râm đi, nắng gắt lắm."
+        },
+        {
+          "en": "The car seat was scorching after sitting in the sun.",
+          "vi": "Ghế xe để ngoài nắng nóng bỏng."
+        },
+        {
+          "en": "It was so scorching that my ice cream melted fast.",
+          "vi": "Nóng quá nên kem con chảy nhanh lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-076",
+      "en": "gust",
+      "vi": "cơn gió mạnh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, what a big gust of wind!",
+          "vi": "Úi, cơn gió mạnh quá!"
+        },
+        {
+          "en": "Did that gust take your hat?",
+          "vi": "Cơn gió đó thổi bay nón con hả?"
+        },
+        {
+          "en": "Hold the paper tight, a gust might come.",
+          "vi": "Giữ chặt tờ giấy nha, gió có thể thổi bay đó."
+        },
+        {
+          "en": "One strong gust blew all the leaves away.",
+          "vi": "Một cơn gió mạnh thổi bay hết lá."
+        },
+        {
+          "en": "A gust flipped my umbrella inside out on the way home.",
+          "vi": "Trên đường về một cơn gió lật ngược cây dù của con."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-077",
+      "en": "mild",
+      "vi": "ôn hòa, dễ chịu",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's nice and mild today.",
+          "vi": "Hôm nay trời dễ chịu ghê."
+        },
+        {
+          "en": "Is it mild enough to skip the jacket?",
+          "vi": "Trời dịu vầy khỏi mặc áo khoác được không?"
+        },
+        {
+          "en": "Let's have a picnic while the weather's mild.",
+          "vi": "Trời dễ chịu vầy mình đi picnic nha."
+        },
+        {
+          "en": "Mild weather is not too hot and not too cold.",
+          "vi": "Thời tiết ôn hòa là không nóng quá cũng không lạnh quá."
+        },
+        {
+          "en": "I hope tomorrow will be mild for our trip.",
+          "vi": "Con mong mai trời dễ chịu để mình đi chơi."
+        }
+      ]
+    },
+    {
+      "id": "v-weather-078",
+      "en": "weather report",
+      "vi": "bản tin thời tiết",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's watch the weather report.",
+          "vi": "Mình xem bản tin thời tiết nha."
+        },
+        {
+          "en": "What did the weather report say for tomorrow?",
+          "vi": "Bản tin thời tiết nói mai sao con?"
+        },
+        {
+          "en": "Check the weather report before we pack.",
+          "vi": "Coi bản tin thời tiết trước khi soạn đồ nha."
+        },
+        {
+          "en": "The weather report isn't always right.",
+          "vi": "Bản tin thời tiết không phải lúc nào cũng đúng."
+        },
+        {
+          "en": "The weather report said rain, so I'm bringing my umbrella.",
+          "vi": "Bản tin nói có mưa nên con mang dù theo."
+        }
+      ]
     }
   ]
 }

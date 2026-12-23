@@ -1679,6 +1679,843 @@
      "vi": "Giờ con xoay được tay nắm cửa rồi!"
     }
    ]
+  },
+  {
+   "id": "v-home-053",
+   "en": "gate",
+   "vi": "cái cổng",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Look, the gate is open!",
+     "vi": "Nhìn nè, cổng mở rồi!"
+    },
+    {
+     "en": "Can you close the gate?",
+     "vi": "Con đóng cổng giùm được hông?"
+    },
+    {
+     "en": "Wait for me at the gate.",
+     "vi": "Đứng chờ mình ở cổng nha."
+    },
+    {
+     "en": "Our gate is green.",
+     "vi": "Cổng nhà mình màu xanh lá."
+    },
+    {
+     "en": "I opened the gate!",
+     "vi": "Con mở cổng rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-054",
+   "en": "fence",
+   "vi": "hàng rào",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Look at the white fence!",
+     "vi": "Nhìn hàng rào trắng kìa!"
+    },
+    {
+     "en": "Can you see over the fence?",
+     "vi": "Con nhìn qua hàng rào được hông?"
+    },
+    {
+     "en": "Don't climb the fence, okay?",
+     "vi": "Đừng leo hàng rào nha."
+    },
+    {
+     "en": "The fence keeps our dog in the yard.",
+     "vi": "Hàng rào giữ cho con chó nhà mình ở trong sân."
+    },
+    {
+     "en": "I saw a cat on the fence!",
+     "vi": "Con thấy con mèo trên hàng rào!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-055",
+   "en": "armchair",
+   "vi": "ghế bành",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Ooh, a big comfy armchair!",
+     "vi": "Ồ, cái ghế bành to êm ghê!"
+    },
+    {
+     "en": "Do you want to sit in the armchair?",
+     "vi": "Con muốn ngồi ghế bành hông?"
+    },
+    {
+     "en": "Let's read in the armchair.",
+     "vi": "Mình ngồi ghế bành đọc sách nha."
+    },
+    {
+     "en": "Grandpa's armchair is so soft.",
+     "vi": "Ghế bành của ông êm quá chừng."
+    },
+    {
+     "en": "I fell asleep in the armchair.",
+     "vi": "Con ngủ quên trên ghế bành."
+    }
+   ]
+  },
+  {
+   "id": "v-home-056",
+   "en": "mess",
+   "vi": "bừa bộn",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Uh-oh, what a mess!",
+     "vi": "Ui, bừa bộn quá!"
+    },
+    {
+     "en": "Who made this mess?",
+     "vi": "Ai bày bừa vầy nè?"
+    },
+    {
+     "en": "Let's clean up this mess together.",
+     "vi": "Mình cùng dọn chỗ bừa này nha."
+    },
+    {
+     "en": "Your room is a big mess.",
+     "vi": "Phòng con bừa quá trời."
+    },
+    {
+     "en": "Oops, I made a mess!",
+     "vi": "Ui, con làm bừa rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-057",
+   "en": "tidy up",
+   "vi": "dọn dẹp",
+   "pos": "phrase",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Time to tidy up!",
+     "vi": "Tới giờ dọn dẹp rồi!"
+    },
+    {
+     "en": "Can you help me tidy up?",
+     "vi": "Con phụ mình dọn dẹp được hông?"
+    },
+    {
+     "en": "Let's tidy up before bedtime.",
+     "vi": "Mình dọn dẹp trước khi đi ngủ nha."
+    },
+    {
+     "en": "It's faster when we tidy up together.",
+     "vi": "Cùng dọn thì nhanh hơn."
+    },
+    {
+     "en": "I cleaned up my toys!",
+     "vi": "Con dọn đồ chơi rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-058",
+   "en": "elevator",
+   "vi": "thang máy",
+   "pos": "noun",
+   "emoji": "🛗",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Here comes the elevator!",
+     "vi": "Thang máy tới rồi!"
+    },
+    {
+     "en": "Do you want to push the elevator button?",
+     "vi": "Con muốn bấm nút thang máy hông?"
+    },
+    {
+     "en": "Hold my hand in the elevator.",
+     "vi": "Nắm tay mình trong thang máy nha."
+    },
+    {
+     "en": "The elevator goes up and down.",
+     "vi": "Thang máy chạy lên rồi xuống."
+    },
+    {
+     "en": "I pushed the elevator button!",
+     "vi": "Con bấm nút thang máy rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-059",
+   "en": "ceiling fan",
+   "vi": "quạt trần",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Look up, the ceiling fan!",
+     "vi": "Nhìn lên nè, cái quạt trần!"
+    },
+    {
+     "en": "Should we turn on the ceiling fan?",
+     "vi": "Mình bật quạt trần nha?"
+    },
+    {
+     "en": "Don't throw toys at the ceiling fan.",
+     "vi": "Đừng ném đồ chơi lên quạt trần nha."
+    },
+    {
+     "en": "The ceiling fan spins round and round.",
+     "vi": "Quạt trần quay vòng vòng."
+    },
+    {
+     "en": "The ceiling fan keeps me cool.",
+     "vi": "Quạt trần làm con mát."
+    }
+   ]
+  },
+  {
+   "id": "v-home-060",
+   "en": "vase",
+   "vi": "bình hoa",
+   "pos": "noun",
+   "emoji": "🏺",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Ooh, a pretty vase!",
+     "vi": "Ồ, bình hoa đẹp ghê!"
+    },
+    {
+     "en": "Can you put the flowers in the vase?",
+     "vi": "Con cắm hoa vô bình được hông?"
+    },
+    {
+     "en": "Be gentle, the vase can break.",
+     "vi": "Nhẹ tay nha, bình hoa dễ vỡ lắm."
+    },
+    {
+     "en": "This vase is full of sunflowers.",
+     "vi": "Bình này đầy hoa hướng dương."
+    },
+    {
+     "en": "I picked flowers for the vase!",
+     "vi": "Con hái hoa để cắm bình nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-061",
+   "en": "porch",
+   "vi": "hiên nhà",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Let's sit on the porch!",
+     "vi": "Mình ra hiên ngồi nha!"
+    },
+    {
+     "en": "Is the package on the porch?",
+     "vi": "Gói hàng để ở hiên nhà hả?"
+    },
+    {
+     "en": "Leave your muddy shoes on the porch.",
+     "vi": "Để giày dính bùn ngoài hiên nha."
+    },
+    {
+     "en": "The porch is nice and shady.",
+     "vi": "Hiên nhà mát ghê."
+    },
+    {
+     "en": "I ate my ice cream on the porch.",
+     "vi": "Con ăn kem ngoài hiên nhà."
+    }
+   ]
+  },
+  {
+   "id": "v-home-062",
+   "en": "wardrobe",
+   "vi": "tủ quần áo",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Your clothes are in the wardrobe.",
+     "vi": "Quần áo của con ở trong tủ."
+    },
+    {
+     "en": "What's in the wardrobe?",
+     "vi": "Trong tủ quần áo có gì ta?"
+    },
+    {
+     "en": "Hang your dress in the wardrobe.",
+     "vi": "Treo đầm vô tủ quần áo nha."
+    },
+    {
+     "en": "This wardrobe is very tall.",
+     "vi": "Cái tủ quần áo này cao ghê."
+    },
+    {
+     "en": "I hid inside the wardrobe!",
+     "vi": "Con trốn trong tủ quần áo!"
+    }
+   ]
+  },
+  {
+   "id": "v-home-063",
+   "en": "picture frame",
+   "vi": "khung hình",
+   "pos": "noun",
+   "emoji": "🖼️",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Look, a picture frame!",
+     "vi": "Nhìn nè, cái khung hình!"
+    },
+    {
+     "en": "Who's in this picture frame?",
+     "vi": "Ai ở trong khung hình này vậy?"
+    },
+    {
+     "en": "Let's put your drawing in a picture frame.",
+     "vi": "Mình bỏ tranh con vẽ vô khung nha."
+    },
+    {
+     "en": "This picture frame has little stars on it.",
+     "vi": "Khung hình này có mấy ngôi sao nhỏ."
+    },
+    {
+     "en": "I gave Grandma a picture frame.",
+     "vi": "Con tặng bà một cái khung hình."
+    }
+   ]
+  },
+  {
+   "id": "v-home-064",
+   "en": "plant pot",
+   "vi": "chậu cây",
+   "pos": "noun",
+   "emoji": "🪴",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Look at the little plant pot!",
+     "vi": "Nhìn cái chậu cây nhỏ nè!"
+    },
+    {
+     "en": "Can you water the plant pot?",
+     "vi": "Con tưới chậu cây được hông?"
+    },
+    {
+     "en": "Put some soil in the plant pot.",
+     "vi": "Cho đất vô chậu cây nha."
+    },
+    {
+     "en": "The plant pot is too small now.",
+     "vi": "Chậu cây giờ nhỏ quá rồi."
+    },
+    {
+     "en": "I painted my plant pot blue.",
+     "vi": "Con sơn chậu cây màu xanh dương."
+    }
+   ]
+  },
+  {
+   "id": "v-home-065",
+   "en": "dustpan",
+   "vi": "đồ hốt rác",
+   "pos": "noun",
+   "ipa": "ˈdʌstˌpæn",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Here's the dustpan!",
+     "vi": "Đồ hốt rác nè!",
+     "ipa": "/hɪɹz ðə ˈdʌstˌpæn/"
+    },
+    {
+     "en": "Can you hold the dustpan?",
+     "vi": "Con cầm đồ hốt rác giùm được hông?",
+     "ipa": "/kæn ju hoʊld ðə ˈdʌstˌpæn/"
+    },
+    {
+     "en": "Sweep it into the dustpan.",
+     "vi": "Quét vô đồ hốt rác nha.",
+     "ipa": "/swip ɪt ˈɪntu ðə ˈdʌstˌpæn/"
+    },
+    {
+     "en": "The dustpan is full of crumbs.",
+     "vi": "Đồ hốt rác đầy vụn bánh.",
+     "ipa": "/ðə ˈdʌstˌpæn ɪz fʊl ʌv kɹʌmz/"
+    },
+    {
+     "en": "I held the dustpan for Daddy!",
+     "vi": "Con cầm đồ hốt rác cho ba!",
+     "ipa": "/aɪ hɛld ðə ˈdʌstˌpæn fɔɹ ˈdædi/"
+    }
+   ]
+  },
+  {
+   "id": "v-home-066",
+   "en": "shoe rack",
+   "vi": "kệ giày",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Shoes go on the shoe rack!",
+     "vi": "Giày để lên kệ giày nha!"
+    },
+    {
+     "en": "Where's the shoe rack?",
+     "vi": "Kệ giày ở đâu ta?"
+    },
+    {
+     "en": "Put your sandals on the shoe rack.",
+     "vi": "Để dép lên kệ giày nha con."
+    },
+    {
+     "en": "The shoe rack is next to the door.",
+     "vi": "Kệ giày ở kế bên cửa."
+    },
+    {
+     "en": "I put my shoes on the shoe rack.",
+     "vi": "Con để giày lên kệ rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-home-067",
+   "en": "coat hook",
+   "vi": "móc treo áo",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Here's your coat hook!",
+     "vi": "Móc treo áo của con nè!"
+    },
+    {
+     "en": "Can you reach your coat hook?",
+     "vi": "Con với tới móc treo áo hông?"
+    },
+    {
+     "en": "Hang your jacket on the coat hook.",
+     "vi": "Treo áo khoác lên móc nha."
+    },
+    {
+     "en": "Your coat hook is the low one.",
+     "vi": "Móc của con là cái thấp đó."
+    },
+    {
+     "en": "I hung my backpack on the coat hook.",
+     "vi": "Con treo ba lô lên móc rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-home-068",
+   "en": "blinds",
+   "vi": "rèm lá sách",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Let's open the blinds!",
+     "vi": "Mình mở rèm ra nha!"
+    },
+    {
+     "en": "Can you close the blinds?",
+     "vi": "Con kéo rèm lại giùm được hông?"
+    },
+    {
+     "en": "Pull the string to open the blinds.",
+     "vi": "Kéo sợi dây để mở rèm nha."
+    },
+    {
+     "en": "The blinds keep out the hot sun.",
+     "vi": "Rèm che bớt nắng nóng."
+    },
+    {
+     "en": "I peeked through the blinds.",
+     "vi": "Con nhìn lén qua khe rèm."
+    }
+   ]
+  },
+  {
+   "id": "v-home-069",
+   "en": "windowsill",
+   "vi": "bậu cửa sổ",
+   "pos": "noun",
+   "ipa": "ˈwɪndoʊˌsɪl",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Look, a bird on the windowsill!",
+     "vi": "Nhìn kìa, con chim đậu trên bậu cửa sổ!",
+     "ipa": "/lʊk ə bɝd ɑn ðə ˈwɪndoʊˌsɪl/"
+    },
+    {
+     "en": "What's on the windowsill?",
+     "vi": "Trên bậu cửa sổ có gì vậy?",
+     "ipa": "/wʌts ɑn ðə ˈwɪndoʊˌsɪl/"
+    },
+    {
+     "en": "Put the plant on the windowsill.",
+     "vi": "Để chậu cây lên bậu cửa sổ nha.",
+     "ipa": "/pʊt ðə plænt ɑn ðə ˈwɪndoʊˌsɪl/"
+    },
+    {
+     "en": "The windowsill gets lots of sun.",
+     "vi": "Bậu cửa sổ có nhiều nắng.",
+     "ipa": "/ðə ˈwɪndoʊˌsɪl ɡɛts lɑts ʌv sʌn/"
+    },
+    {
+     "en": "My cat sleeps on the windowsill.",
+     "vi": "Con mèo của con ngủ trên bậu cửa sổ.",
+     "ipa": "/maɪ kæt slips ɑn ðə ˈwɪndoʊˌsɪl/"
+    }
+   ]
+  },
+  {
+   "id": "v-home-070",
+   "en": "mosquito net",
+   "vi": "cái mùng",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Into the mosquito net!",
+     "vi": "Chui vô mùng nào!"
+    },
+    {
+     "en": "Did you close the mosquito net?",
+     "vi": "Con đóng mùng lại chưa?"
+    },
+    {
+     "en": "Tuck in the mosquito net, please.",
+     "vi": "Dém mùng lại nha con."
+    },
+    {
+     "en": "The mosquito net keeps the bugs out.",
+     "vi": "Cái mùng ngăn muỗi bay vô."
+    },
+    {
+     "en": "I sleep under a mosquito net at Grandma's.",
+     "vi": "Ở nhà bà con ngủ trong mùng."
+    }
+   ]
+  },
+  {
+   "id": "v-home-071",
+   "en": "heater",
+   "vi": "máy sưởi",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Ahh, the heater is warm!",
+     "vi": "A, máy sưởi ấm ghê!"
+    },
+    {
+     "en": "Should we turn on the heater?",
+     "vi": "Mình bật máy sưởi nha?"
+    },
+    {
+     "en": "Don't touch the heater, it's hot.",
+     "vi": "Đừng đụng máy sưởi, nóng lắm."
+    },
+    {
+     "en": "The heater makes the room cozy.",
+     "vi": "Máy sưởi làm phòng ấm áp."
+    },
+    {
+     "en": "We used the heater on the cold night.",
+     "vi": "Đêm lạnh nhà mình bật máy sưởi."
+    }
+   ]
+  },
+  {
+   "id": "v-home-072",
+   "en": "basement",
+   "vi": "tầng hầm",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "The bikes are in the basement.",
+     "vi": "Xe đạp để dưới tầng hầm."
+    },
+    {
+     "en": "Is it dark in the basement?",
+     "vi": "Dưới tầng hầm có tối hông?"
+    },
+    {
+     "en": "Let's get the boxes from the basement.",
+     "vi": "Mình xuống tầng hầm lấy mấy cái thùng nha."
+    },
+    {
+     "en": "The basement is cool and quiet.",
+     "vi": "Tầng hầm mát và yên tĩnh."
+    },
+    {
+     "en": "We parked the car in the basement.",
+     "vi": "Nhà mình đậu xe dưới tầng hầm."
+    }
+   ]
+  },
+  {
+   "id": "v-home-073",
+   "en": "attic",
+   "vi": "gác mái",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "The old toys are in the attic.",
+     "vi": "Đồ chơi cũ để trên gác mái."
+    },
+    {
+     "en": "What do you think is in the attic?",
+     "vi": "Con nghĩ trên gác mái có gì?"
+    },
+    {
+     "en": "Let's climb up to the attic with Daddy.",
+     "vi": "Mình leo lên gác mái với ba nha."
+    },
+    {
+     "en": "The attic has a slanted ceiling.",
+     "vi": "Gác mái có trần nghiêng."
+    },
+    {
+     "en": "We found Mommy's baby photos in the attic.",
+     "vi": "Tụi con tìm thấy hình hồi nhỏ của mẹ trên gác mái."
+    }
+   ]
+  },
+  {
+   "id": "v-home-074",
+   "en": "apartment",
+   "vi": "căn hộ",
+   "pos": "noun",
+   "emoji": "🏢",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "That's our apartment building!",
+     "vi": "Đó là chung cư nhà mình!"
+    },
+    {
+     "en": "Which floor is our apartment on?",
+     "vi": "Căn hộ nhà mình ở tầng mấy?"
+    },
+    {
+     "en": "Let's keep quiet for our apartment neighbors.",
+     "vi": "Mình nói nhỏ để hàng xóm nghỉ ngơi nha."
+    },
+    {
+     "en": "Our apartment is small but cozy.",
+     "vi": "Căn hộ nhà mình nhỏ mà ấm cúng."
+    },
+    {
+     "en": "My friend lives in an apartment on the tenth floor.",
+     "vi": "Bạn con ở căn hộ tầng mười."
+    }
+   ]
+  },
+  {
+   "id": "v-home-075",
+   "en": "ironing board",
+   "vi": "bàn ủi đồ",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "That's the ironing board.",
+     "vi": "Đó là cái bàn để ủi đồ."
+    },
+    {
+     "en": "Can you help fold the ironing board?",
+     "vi": "Con phụ xếp bàn ủi đồ lại được hông?"
+    },
+    {
+     "en": "Stay away from the ironing board, the iron is hot.",
+     "vi": "Tránh xa bàn ủi đồ nha, bàn ủi nóng lắm."
+    },
+    {
+     "en": "The ironing board is long and narrow.",
+     "vi": "Bàn ủi đồ dài và hẹp."
+    },
+    {
+     "en": "Daddy ironed my shirt on the ironing board.",
+     "vi": "Ba ủi áo cho con trên bàn ủi đồ."
+    }
+   ]
+  },
+  {
+   "id": "v-home-076",
+   "en": "smoke alarm",
+   "vi": "chuông báo khói",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Beep! That's the smoke alarm.",
+     "vi": "Bíp! Đó là chuông báo khói."
+    },
+    {
+     "en": "What should we do if the smoke alarm beeps?",
+     "vi": "Nếu chuông báo khói kêu thì mình làm gì?"
+    },
+    {
+     "en": "If the smoke alarm goes off, go outside fast.",
+     "vi": "Nếu chuông báo khói kêu thì ra ngoài liền nha."
+    },
+    {
+     "en": "A smoke alarm keeps our family safe.",
+     "vi": "Chuông báo khói giúp cả nhà an toàn."
+    },
+    {
+     "en": "We tested the smoke alarm today.",
+     "vi": "Hôm nay nhà mình thử chuông báo khói."
+    }
+   ]
+  },
+  {
+   "id": "v-home-077",
+   "en": "cabinet",
+   "vi": "cái tủ",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "The cups are in the cabinet.",
+     "vi": "Ly để trong tủ đó."
+    },
+    {
+     "en": "Which cabinet are the plates in?",
+     "vi": "Dĩa để trong tủ nào?"
+    },
+    {
+     "en": "Please close the cabinet door.",
+     "vi": "Đóng cửa tủ lại giùm nha."
+    },
+    {
+     "en": "That cabinet is locked for safety.",
+     "vi": "Tủ đó khóa lại cho an toàn."
+    },
+    {
+     "en": "I put the snacks back in the cabinet.",
+     "vi": "Con cất bánh vô tủ lại rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-home-078",
+   "en": "clothesline",
+   "vi": "dây phơi đồ",
+   "pos": "noun",
+   "ipa": "ˈkloʊzˌlaɪn",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Look, socks on the clothesline!",
+     "vi": "Nhìn nè, vớ phơi trên dây kìa!",
+     "ipa": "/lʊk sɑks ɑn ðə ˈkloʊzˌlaɪn/"
+    },
+    {
+     "en": "Can you hand me the clothes pins for the clothesline?",
+     "vi": "Con đưa mình kẹp phơi đồ được hông?",
+     "ipa": "/kæn ju hænd mi ðə kloʊðz pɪnz fɔɹ ðə ˈkloʊzˌlaɪn/"
+    },
+    {
+     "en": "Let's hang the towels on the clothesline.",
+     "vi": "Mình phơi khăn lên dây nha.",
+     "ipa": "/lɛts hæŋ ðə ˈtaʊəlz ɑn ðə ˈkloʊzˌlaɪn/"
+    },
+    {
+     "en": "Clothes dry fast on the clothesline in the sun.",
+     "vi": "Phơi đồ trên dây ngoài nắng mau khô lắm.",
+     "ipa": "/kloʊðz dɹaɪ fæst ɑn ðə ˈkloʊzˌlaɪn ɪn ðə sʌn/"
+    },
+    {
+     "en": "I helped hang the laundry on the clothesline.",
+     "vi": "Con phụ phơi đồ lên dây.",
+     "ipa": "/aɪ hɛlpt hæŋ ðə ˈlɔndɹi ɑn ðə ˈkloʊzˌlaɪn/"
+    }
+   ]
   }
  ]
 }

@@ -1653,8 +1653,8 @@
     },
     {
       "id": "v-toys-051",
-      "en": "Lego",
-      "vi": "đồ chơi Lego",
+      "en": "building bricks",
+      "vi": "gạch lắp ráp",
       "pos": "noun",
       "ages": [
         "3-5",
@@ -1663,27 +1663,24 @@
       ],
       "examples": [
         {
-          "en": "Ouch! I stepped on a Lego!",
-          "vi": "Ui da! Giẫm phải miếng Lego rồi!"
+          "en": "Ouch! I stepped on a brick!",
+          "vi": "Ui da! Giẫm phải miếng gạch lắp ráp rồi!"
         },
         {
-          "en": "What are you building with your Legos?",
-          "vi": "Con đang ráp gì bằng Lego vậy?",
-          "ipa": "/wʌt ɑɹ ju ˈbɪldɪŋ wɪð jɔɹ ˈlɛɡoʊz/"
+          "en": "What are you building with your bricks?",
+          "vi": "Con đang ráp gì bằng gạch lắp ráp vậy?"
         },
         {
-          "en": "Pick up the Legos, please.",
-          "vi": "Lượm Lego lên giùm nha con.",
-          "ipa": "/pɪk ʌp ðə ˈlɛɡoʊz pliz/"
+          "en": "Pick up the bricks, please.",
+          "vi": "Lượm mấy miếng gạch lắp ráp lên giùm nha con."
         },
         {
-          "en": "Your Lego house looks awesome.",
-          "vi": "Ngôi nhà Lego của con đẹp quá."
+          "en": "Your brick house looks awesome.",
+          "vi": "Ngôi nhà lắp ráp của con đẹp quá."
         },
         {
-          "en": "I made a spaceship with Legos!",
-          "vi": "Con ráp tàu vũ trụ bằng Lego!",
-          "ipa": "/aɪ meɪd ə ˈspeɪˌsʃɪp wɪð ˈlɛɡoʊz/"
+          "en": "I made a spaceship with my bricks!",
+          "vi": "Con ráp tàu vũ trụ bằng gạch lắp ráp!"
         }
       ]
     },
@@ -1716,6 +1713,838 @@
         {
           "en": "My spinning top beat yours!",
           "vi": "Con quay của con thắng con quay của ba rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-053",
+      "en": "toy truck",
+      "vi": "xe tải đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Vroom! A big toy truck!",
+          "vi": "Brừm! Xe tải đồ chơi to ghê!"
+        },
+        {
+          "en": "Where's your toy truck?",
+          "vi": "Xe tải đồ chơi của con đâu?"
+        },
+        {
+          "en": "Load the blocks in the toy truck.",
+          "vi": "Chất khối gỗ lên xe tải nha."
+        },
+        {
+          "en": "Your toy truck has big wheels!",
+          "vi": "Xe tải đồ chơi của con bánh to ghê!"
+        },
+        {
+          "en": "My toy truck goes fast!",
+          "vi": "Xe tải của con chạy nhanh lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-054",
+      "en": "toy train",
+      "vi": "tàu hỏa đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Choo-choo! Here comes the toy train!",
+          "vi": "Tu tu! Tàu hỏa đồ chơi tới rồi!"
+        },
+        {
+          "en": "Can you push the toy train?",
+          "vi": "Con đẩy tàu hỏa đồ chơi được không?"
+        },
+        {
+          "en": "Let's hook the cars on the toy train.",
+          "vi": "Mình móc mấy toa vô tàu nha."
+        },
+        {
+          "en": "The toy train has three cars.",
+          "vi": "Tàu hỏa đồ chơi có ba toa."
+        },
+        {
+          "en": "I built a track for my toy train!",
+          "vi": "Con làm đường ray cho tàu hỏa của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-055",
+      "en": "stacking cups",
+      "vi": "bộ cốc xếp chồng",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, stacking cups!",
+          "vi": "Nhìn nè, bộ cốc xếp chồng!"
+        },
+        {
+          "en": "Can you stack the cups up high?",
+          "vi": "Con xếp cốc lên cao được không?"
+        },
+        {
+          "en": "Put the big stacking cup on the bottom.",
+          "vi": "Đặt cái cốc to nhất ở dưới cùng nha."
+        },
+        {
+          "en": "The stacking cups are so colorful!",
+          "vi": "Bộ cốc xếp chồng nhiều màu ghê!"
+        },
+        {
+          "en": "Uh-oh! My stacking cups fell down!",
+          "vi": "Ối! Bộ cốc của con đổ rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-056",
+      "en": "shape sorter",
+      "vi": "đồ chơi thả hình khối",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Pop! It went in the shape sorter!",
+          "vi": "Lọt! Vô hộp thả hình rồi!"
+        },
+        {
+          "en": "Where does the star go in the shape sorter?",
+          "vi": "Ngôi sao thả vô lỗ nào ta?"
+        },
+        {
+          "en": "Try the circle in the shape sorter.",
+          "vi": "Thử thả hình tròn vô hộp nha."
+        },
+        {
+          "en": "That shape sorter is tricky!",
+          "vi": "Hộp thả hình đó khó ghê!"
+        },
+        {
+          "en": "I did the whole shape sorter!",
+          "vi": "Con thả hết hình vô hộp rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-057",
+      "en": "rattle",
+      "vi": "cái lục lạc",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Shake, shake! A rattle!",
+          "vi": "Lắc, lắc! Cái lục lạc!"
+        },
+        {
+          "en": "Do you hear the rattle?",
+          "vi": "Con có nghe tiếng lục lạc không?"
+        },
+        {
+          "en": "Give Baby the rattle, please.",
+          "vi": "Đưa lục lạc cho em bé nha."
+        },
+        {
+          "en": "Baby loves her rattle so much.",
+          "vi": "Em bé mê cái lục lạc lắm."
+        },
+        {
+          "en": "I shook the rattle and Baby smiled!",
+          "vi": "Con lắc lục lạc và em bé cười!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-058",
+      "en": "toy drum",
+      "vi": "trống đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Boom, boom! A toy drum!",
+          "vi": "Bùm, bùm! Trống đồ chơi!"
+        },
+        {
+          "en": "Can you play the toy drum softly?",
+          "vi": "Con đánh trống nhẹ nhẹ được không?"
+        },
+        {
+          "en": "Tap the toy drum with your sticks.",
+          "vi": "Gõ trống bằng dùi nha."
+        },
+        {
+          "en": "Your toy drum is so loud!",
+          "vi": "Trống của con kêu to ghê!"
+        },
+        {
+          "en": "I played my toy drum for Grandpa!",
+          "vi": "Con đánh trống cho ông nghe!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-059",
+      "en": "card game",
+      "vi": "trò chơi bài",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's play a card game!",
+          "vi": "Mình chơi bài nha!"
+        },
+        {
+          "en": "What card game do you want to play?",
+          "vi": "Con muốn chơi trò bài nào?"
+        },
+        {
+          "en": "Shuffle the cards for our card game.",
+          "vi": "Xào bài cho trò chơi nha."
+        },
+        {
+          "en": "This card game is easy to learn.",
+          "vi": "Trò chơi bài này dễ học lắm."
+        },
+        {
+          "en": "I won the card game against Daddy!",
+          "vi": "Con thắng ba ván bài rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-060",
+      "en": "checkers",
+      "vi": "cờ đam",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your move in checkers!",
+          "vi": "Tới lượt con đi cờ!"
+        },
+        {
+          "en": "Do you want to play checkers?",
+          "vi": "Con muốn chơi cờ đam không?"
+        },
+        {
+          "en": "Jump over my checker like this.",
+          "vi": "Nhảy qua quân cờ của mình như vầy nè."
+        },
+        {
+          "en": "Checkers is a game of red and black.",
+          "vi": "Cờ đam là trò quân đỏ quân đen."
+        },
+        {
+          "en": "I beat Grandpa at checkers two times!",
+          "vi": "Con thắng ông cờ đam hai lần!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-061",
+      "en": "dominoes",
+      "vi": "cờ đô-mi-nô",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Watch the dominoes fall!",
+          "vi": "Coi mấy quân đô-mi-nô đổ nè!"
+        },
+        {
+          "en": "How many dominoes can you line up?",
+          "vi": "Con xếp được bao nhiêu quân đô-mi-nô?"
+        },
+        {
+          "en": "Line up the dominoes carefully.",
+          "vi": "Xếp đô-mi-nô cẩn thận nha."
+        },
+        {
+          "en": "Dominoes have little dots on them.",
+          "vi": "Quân đô-mi-nô có mấy chấm nhỏ."
+        },
+        {
+          "en": "I lined up fifty dominoes and knocked them over!",
+          "vi": "Con xếp năm chục quân rồi đẩy đổ hết!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-062",
+      "en": "kaleidoscope",
+      "vi": "kính vạn hoa",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look in the kaleidoscope!",
+          "vi": "Oa, nhìn vô kính vạn hoa nè!"
+        },
+        {
+          "en": "What do you see in the kaleidoscope?",
+          "vi": "Con thấy gì trong kính vạn hoa?"
+        },
+        {
+          "en": "Turn the kaleidoscope slowly.",
+          "vi": "Xoay kính vạn hoa từ từ nha."
+        },
+        {
+          "en": "The kaleidoscope makes beautiful patterns.",
+          "vi": "Kính vạn hoa tạo ra hoa văn đẹp ghê."
+        },
+        {
+          "en": "Every time I turn it, the kaleidoscope changes!",
+          "vi": "Mỗi lần con xoay, kính vạn hoa đổi hình!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-063",
+      "en": "snow globe",
+      "vi": "quả cầu tuyết",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Shake the snow globe!",
+          "vi": "Lắc quả cầu tuyết đi!"
+        },
+        {
+          "en": "What's inside the snow globe?",
+          "vi": "Trong quả cầu tuyết có gì vậy?"
+        },
+        {
+          "en": "Hold the snow globe with two hands.",
+          "vi": "Cầm quả cầu tuyết bằng hai tay nha."
+        },
+        {
+          "en": "The snow globe is so pretty!",
+          "vi": "Quả cầu tuyết đẹp ghê!"
+        },
+        {
+          "en": "I made it snow in my snow globe!",
+          "vi": "Con làm tuyết rơi trong quả cầu rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-064",
+      "en": "jack-in-the-box",
+      "vi": "hộp hề lò xo",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Pop! A jack-in-the-box!",
+          "vi": "Bụp! Hộp hề nhảy ra!"
+        },
+        {
+          "en": "Can you turn the jack-in-the-box handle?",
+          "vi": "Con quay tay cầm hộp hề được không?"
+        },
+        {
+          "en": "Wind it up and wait for the jack-in-the-box!",
+          "vi": "Quay quay rồi chờ hề nhảy ra nha!"
+        },
+        {
+          "en": "The jack-in-the-box made you jump!",
+          "vi": "Hộp hề làm con giật mình kìa!"
+        },
+        {
+          "en": "My jack-in-the-box surprises me every time!",
+          "vi": "Lần nào hộp hề cũng làm con bất ngờ!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-065",
+      "en": "ball pit",
+      "vi": "hồ banh",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Jump in the ball pit!",
+          "vi": "Nhảy vô hồ banh đi!"
+        },
+        {
+          "en": "Do you want to play in the ball pit?",
+          "vi": "Con muốn chơi hồ banh không?"
+        },
+        {
+          "en": "Throw the balls gently in the ball pit.",
+          "vi": "Ném banh nhẹ thôi trong hồ banh nha."
+        },
+        {
+          "en": "The ball pit is so colorful!",
+          "vi": "Hồ banh nhiều màu ghê!"
+        },
+        {
+          "en": "I hid in the ball pit!",
+          "vi": "Con trốn trong hồ banh!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-066",
+      "en": "sand toys",
+      "vi": "đồ chơi cát",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Bring your sand toys!",
+          "vi": "Mang đồ chơi cát theo nha!"
+        },
+        {
+          "en": "Where are your sand toys?",
+          "vi": "Đồ chơi cát của con đâu?"
+        },
+        {
+          "en": "Share your sand toys with your friend.",
+          "vi": "Cho bạn chơi chung đồ chơi cát nha."
+        },
+        {
+          "en": "Rinse off the sandy sand toys.",
+          "vi": "Rửa sạch cát trên đồ chơi nha."
+        },
+        {
+          "en": "I packed my sand toys for the beach!",
+          "vi": "Con xếp đồ chơi cát đi biển rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-067",
+      "en": "remote control car",
+      "vi": "xe điều khiển từ xa",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a remote control car!",
+          "vi": "Oa, xe điều khiển từ xa!"
+        },
+        {
+          "en": "Can you drive the remote control car?",
+          "vi": "Con lái xe điều khiển được không?"
+        },
+        {
+          "en": "Push the stick forward to make the remote control car go.",
+          "vi": "Đẩy cần lên trước để xe điều khiển chạy nha."
+        },
+        {
+          "en": "This remote control car is super fast!",
+          "vi": "Xe điều khiển này chạy siêu nhanh!"
+        },
+        {
+          "en": "I drove my remote control car around the whole yard.",
+          "vi": "Con lái xe điều khiển chạy khắp sân."
+        }
+      ]
+    },
+    {
+      "id": "v-toys-068",
+      "en": "toy animals",
+      "vi": "thú đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the toy animals!",
+          "vi": "Nhìn nhiều thú đồ chơi quá!"
+        },
+        {
+          "en": "Which toy animal is your favorite?",
+          "vi": "Con thích con thú đồ chơi nào nhất?"
+        },
+        {
+          "en": "Line up your toy animals.",
+          "vi": "Xếp hàng mấy con thú đồ chơi nha."
+        },
+        {
+          "en": "Your toy animals live on the farm.",
+          "vi": "Thú đồ chơi của con sống ở nông trại."
+        },
+        {
+          "en": "My toy animals are going to the zoo!",
+          "vi": "Thú đồ chơi của con đi sở thú!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-069",
+      "en": "play mat",
+      "vi": "thảm chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Sit on the play mat!",
+          "vi": "Ngồi lên thảm chơi nè!"
+        },
+        {
+          "en": "Is the play mat soft?",
+          "vi": "Thảm chơi có mềm không?"
+        },
+        {
+          "en": "Put the toys back on the play mat.",
+          "vi": "Để đồ chơi lại trên thảm nha."
+        },
+        {
+          "en": "Baby loves her play mat.",
+          "vi": "Em bé thích thảm chơi lắm."
+        },
+        {
+          "en": "I'm rolling on the play mat!",
+          "vi": "Con lăn trên thảm chơi nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-070",
+      "en": "teepee",
+      "vi": "lều trại đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Come into my teepee!",
+          "vi": "Vô lều của con đi!",
+          "ipa": "/kʌm ˈɪntu maɪ ˈtipi/"
+        },
+        {
+          "en": "Who's hiding in the teepee?",
+          "vi": "Ai đang trốn trong lều vậy?",
+          "ipa": "/huz ˈhaɪdɪŋ ɪn ðə ˈtipi/"
+        },
+        {
+          "en": "Let's read a book in the teepee.",
+          "vi": "Mình đọc sách trong lều nha.",
+          "ipa": "/lɛts ɹɛd ə bʊk ɪn ðə ˈtipi/"
+        },
+        {
+          "en": "The teepee is so cozy with pillows.",
+          "vi": "Trong lều có gối êm ấm ghê.",
+          "ipa": "/ðə ˈtipi ɪz soʊ ˈkoʊzi wɪð ˈpɪloʊz/"
+        },
+        {
+          "en": "I made a secret club in my teepee!",
+          "vi": "Con lập câu lạc bộ bí mật trong lều!",
+          "ipa": "/aɪ meɪd ə ˈsikɹət klʌb ɪn maɪ ˈtipi/"
+        }
+      ],
+      "ipa": "/ˈtipi/"
+    },
+    {
+      "id": "v-toys-071",
+      "en": "puppet show",
+      "vi": "múa rối",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Welcome to the puppet show!",
+          "vi": "Chào mừng tới buổi múa rối!"
+        },
+        {
+          "en": "Do you want to put on a puppet show?",
+          "vi": "Con muốn diễn múa rối không?"
+        },
+        {
+          "en": "Let's make a puppet show for Grandma.",
+          "vi": "Mình diễn múa rối cho bà coi nha."
+        },
+        {
+          "en": "The puppet show was so funny!",
+          "vi": "Buổi múa rối vui ghê!"
+        },
+        {
+          "en": "We'll do a puppet show with socks tonight!",
+          "vi": "Tối nay tụi mình diễn múa rối bằng vớ!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-072",
+      "en": "tiara",
+      "vi": "vương miện nhỏ",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a sparkly tiara!",
+          "vi": "Ồ, vương miện lấp lánh!"
+        },
+        {
+          "en": "Do you want to wear the tiara?",
+          "vi": "Con muốn đội vương miện không?"
+        },
+        {
+          "en": "Put the tiara on gently.",
+          "vi": "Đội vương miện nhẹ nhàng nha."
+        },
+        {
+          "en": "You look like a princess in that tiara!",
+          "vi": "Đội vương miện con giống công chúa quá!"
+        },
+        {
+          "en": "I wore my tiara to the party!",
+          "vi": "Con đội vương miện đi dự tiệc!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-073",
+      "en": "baby doll",
+      "vi": "búp bê em bé",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Aw, your baby doll!",
+          "vi": "Ôi, búp bê em bé của con!"
+        },
+        {
+          "en": "Is your baby doll hungry?",
+          "vi": "Búp bê em bé của con đói hả?"
+        },
+        {
+          "en": "Rock your baby doll to sleep.",
+          "vi": "Ru búp bê ngủ đi con."
+        },
+        {
+          "en": "You take good care of your baby doll.",
+          "vi": "Con chăm búp bê giỏi ghê."
+        },
+        {
+          "en": "My baby doll needs a nap!",
+          "vi": "Búp bê của con cần ngủ trưa!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-074",
+      "en": "magnet tiles",
+      "vi": "đồ chơi xếp hình nam châm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Click! Magnet tiles!",
+          "vi": "Tách! Xếp hình nam châm!"
+        },
+        {
+          "en": "What can you build with magnet tiles?",
+          "vi": "Con xây được gì bằng xếp hình nam châm?"
+        },
+        {
+          "en": "Let's make a tall tower with magnet tiles.",
+          "vi": "Mình xây tháp cao bằng nam châm nha."
+        },
+        {
+          "en": "Magnet tiles snap together so easily.",
+          "vi": "Mấy miếng nam châm dính vô nhau dễ ghê."
+        },
+        {
+          "en": "I built a castle out of magnet tiles!",
+          "vi": "Con xây lâu đài bằng xếp hình nam châm!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-075",
+      "en": "wind-up toy",
+      "vi": "đồ chơi lên dây cót",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a wind-up toy!",
+          "vi": "Nhìn nè, đồ chơi lên dây cót!"
+        },
+        {
+          "en": "Can you turn the key on the wind-up toy?",
+          "vi": "Con vặn chìa đồ chơi dây cót được không?"
+        },
+        {
+          "en": "Wind it up and let it go!",
+          "vi": "Lên dây cót rồi thả ra nè!"
+        },
+        {
+          "en": "The wind-up toy walks all by itself!",
+          "vi": "Đồ chơi dây cót tự đi luôn!"
+        },
+        {
+          "en": "My wind-up toy hopped off the table!",
+          "vi": "Đồ chơi dây cót của con nhảy khỏi bàn!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-076",
+      "en": "glow stick",
+      "vi": "que phát sáng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a glow stick!",
+          "vi": "Oa, que phát sáng!"
+        },
+        {
+          "en": "What color is your glow stick?",
+          "vi": "Que phát sáng của con màu gì?"
+        },
+        {
+          "en": "Bend it to make the glow stick shine!",
+          "vi": "Bẻ cong cho que phát sáng nha!"
+        },
+        {
+          "en": "Glow sticks look so cool in the dark.",
+          "vi": "Que phát sáng nhìn ngầu ghê trong bóng tối."
+        },
+        {
+          "en": "We waved glow sticks at the party last night.",
+          "vi": "Tối qua tụi con vẫy que phát sáng ở bữa tiệc."
+        }
+      ]
+    },
+    {
+      "id": "v-toys-077",
+      "en": "sticker book",
+      "vi": "sổ dán hình",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at my sticker book!",
+          "vi": "Coi sổ dán hình của con nè!"
+        },
+        {
+          "en": "Which page in your sticker book is your favorite?",
+          "vi": "Trang nào trong sổ dán hình con thích nhất?"
+        },
+        {
+          "en": "Peel the sticker and put it in your sticker book.",
+          "vi": "Bóc hình dán rồi dán vô sổ nha."
+        },
+        {
+          "en": "Your sticker book is almost full!",
+          "vi": "Sổ dán hình của con sắp đầy rồi!"
+        },
+        {
+          "en": "I got a new sticker book for my birthday!",
+          "vi": "Sinh nhật con được tặng sổ dán hình mới!"
+        }
+      ]
+    },
+    {
+      "id": "v-toys-078",
+      "en": "toy dinosaur",
+      "vi": "khủng long đồ chơi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Roar! A toy dinosaur!",
+          "vi": "Grào! Khủng long đồ chơi!"
+        },
+        {
+          "en": "Is your toy dinosaur big or small?",
+          "vi": "Khủng long đồ chơi của con to hay nhỏ?"
+        },
+        {
+          "en": "Make your toy dinosaur stomp!",
+          "vi": "Cho khủng long của con dậm chân đi!"
+        },
+        {
+          "en": "This toy dinosaur has a long tail.",
+          "vi": "Khủng long đồ chơi này đuôi dài ghê."
+        },
+        {
+          "en": "My toy dinosaur is a T. rex!",
+          "vi": "Khủng long của con là khủng long bạo chúa!"
         }
       ]
     }

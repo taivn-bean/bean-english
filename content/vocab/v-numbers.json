@@ -1676,6 +1676,818 @@
           "vi": "Con biết mười cộng mười bằng hai mươi!"
         }
       ]
+    },
+    {
+      "id": "v-numbers-053",
+      "en": "many",
+      "vi": "nhiều",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, so many balloons!",
+          "vi": "Chà, nhiều bong bóng quá!"
+        },
+        {
+          "en": "How many cookies do you want?",
+          "vi": "Con muốn mấy cái bánh?"
+        },
+        {
+          "en": "Let's see how many ducks there are.",
+          "vi": "Mình coi có bao nhiêu con vịt nha."
+        },
+        {
+          "en": "There are many stars tonight.",
+          "vi": "Tối nay có nhiều sao ghê."
+        },
+        {
+          "en": "I have many toys!",
+          "vi": "Con có nhiều đồ chơi lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-054",
+      "en": "one more",
+      "vi": "thêm một",
+      "pos": "phrase",
+      "emoji": "☝️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Okay, one more story.",
+          "vi": "Được rồi, thêm một truyện nữa thôi."
+        },
+        {
+          "en": "Do you want one more bite?",
+          "vi": "Con ăn thêm một miếng nữa không?"
+        },
+        {
+          "en": "Try one more time!",
+          "vi": "Thử thêm một lần nữa nào!"
+        },
+        {
+          "en": "Just one more, then bed.",
+          "vi": "Thêm một cái nữa thôi rồi đi ngủ."
+        },
+        {
+          "en": "One more, please!",
+          "vi": "Thêm một cái nữa đi mà!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-055",
+      "en": "another",
+      "vi": "cái khác, thêm một cái nữa",
+      "pos": "pronoun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here's another one!",
+          "vi": "Thêm một cái nữa nè!"
+        },
+        {
+          "en": "Do you want another banana?",
+          "vi": "Con muốn thêm trái chuối nữa không?"
+        },
+        {
+          "en": "Let's read another book.",
+          "vi": "Mình đọc thêm cuốn khác nha."
+        },
+        {
+          "en": "This one is broken. Let's get another.",
+          "vi": "Cái này hư rồi. Mình lấy cái khác nha."
+        },
+        {
+          "en": "Can I have another sticker?",
+          "vi": "Cho con thêm một nhãn dán nữa được không?"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-056",
+      "en": "one by one",
+      "vi": "từng cái một",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "One by one, nice and slow.",
+          "vi": "Từng cái một, từ từ thôi."
+        },
+        {
+          "en": "Can you put the blocks away one by one?",
+          "vi": "Con cất từng khối một được không?"
+        },
+        {
+          "en": "Let's count the grapes one by one.",
+          "vi": "Mình đếm từng trái nho một nha."
+        },
+        {
+          "en": "The ducks walk one by one.",
+          "vi": "Mấy con vịt đi từng con một."
+        },
+        {
+          "en": "I picked them up one by one!",
+          "vi": "Con nhặt từng cái một nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-057",
+      "en": "only one",
+      "vi": "chỉ một",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, only one cookie left!",
+          "vi": "Nhìn nè, chỉ còn một cái bánh!"
+        },
+        {
+          "en": "Do you want only one?",
+          "vi": "Con chỉ muốn một cái thôi hả?"
+        },
+        {
+          "en": "Take only one, please.",
+          "vi": "Lấy một cái thôi nha con."
+        },
+        {
+          "en": "There's only one red crayon.",
+          "vi": "Chỉ có một cây bút sáp đỏ thôi."
+        },
+        {
+          "en": "Only one? Okay!",
+          "vi": "Chỉ một cái hả? Dạ!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-058",
+      "en": "extra",
+      "vi": "thêm, dư",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Here's an extra napkin.",
+          "vi": "Thêm một tờ khăn giấy nè."
+        },
+        {
+          "en": "Do we have an extra spoon?",
+          "vi": "Mình còn cái muỗng nào dư không?"
+        },
+        {
+          "en": "Bring an extra shirt, just in case.",
+          "vi": "Mang thêm một cái áo phòng hờ nha."
+        },
+        {
+          "en": "You get extra hugs today!",
+          "vi": "Hôm nay con được ôm thêm nè!"
+        },
+        {
+          "en": "Can I have extra cheese?",
+          "vi": "Cho con thêm phô mai được không?"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-059",
+      "en": "add",
+      "vi": "cộng, thêm vào",
+      "pos": "verb",
+      "emoji": "➕",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, let's add one more block!",
+          "vi": "Nhìn nè, mình thêm một khối nữa!"
+        },
+        {
+          "en": "What do we get if we add two and one?",
+          "vi": "Hai cộng một bằng mấy con?"
+        },
+        {
+          "en": "Add the apples to the basket.",
+          "vi": "Bỏ thêm táo vô giỏ nha."
+        },
+        {
+          "en": "Adding more makes the tower taller.",
+          "vi": "Thêm nữa thì tháp cao hơn."
+        },
+        {
+          "en": "I added one more! Now it's three!",
+          "vi": "Con thêm một cái! Giờ là ba rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-060",
+      "en": "take away",
+      "vi": "bớt đi, trừ đi",
+      "pos": "phrase",
+      "emoji": "➖",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, I took away one cookie!",
+          "vi": "Ui, mình lấy bớt một cái bánh rồi!"
+        },
+        {
+          "en": "If we take away one, how many are left?",
+          "vi": "Bớt đi một thì còn mấy cái?"
+        },
+        {
+          "en": "Take away two crayons, please.",
+          "vi": "Con lấy bớt hai cây bút sáp nha."
+        },
+        {
+          "en": "Five take away one is four.",
+          "vi": "Năm bớt một còn bốn."
+        },
+        {
+          "en": "I took away the red one!",
+          "vi": "Con lấy bớt cái màu đỏ rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-061",
+      "en": "how old",
+      "vi": "mấy tuổi",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "So, how old are you now?",
+          "vi": "Vậy giờ con mấy tuổi rồi?"
+        },
+        {
+          "en": "How old is your friend?",
+          "vi": "Bạn con mấy tuổi?"
+        },
+        {
+          "en": "Show me with your fingers how old you are.",
+          "vi": "Lấy ngón tay chỉ cho mình con mấy tuổi nè."
+        },
+        {
+          "en": "Guess how old Grandma is!",
+          "vi": "Đoán coi bà mấy tuổi!"
+        },
+        {
+          "en": "I'm three! That's how old I am!",
+          "vi": "Con ba tuổi! Con ba tuổi đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-062",
+      "en": "fourth",
+      "vi": "thứ tư",
+      "pos": "number",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "You're fourth in line.",
+          "vi": "Con đứng thứ tư trong hàng."
+        },
+        {
+          "en": "Who came fourth in the race?",
+          "vi": "Ai về thứ tư trong cuộc đua?"
+        },
+        {
+          "en": "Pick the fourth card from the left.",
+          "vi": "Con lấy lá bài thứ tư bên trái nha."
+        },
+        {
+          "en": "This is my fourth try.",
+          "vi": "Đây là lần thử thứ tư của mình."
+        },
+        {
+          "en": "I finished fourth in the race!",
+          "vi": "Con về thứ tư trong cuộc đua!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-063",
+      "en": "fifth",
+      "vi": "thứ năm",
+      "pos": "number",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the fifth page.",
+          "vi": "Đây là trang thứ năm."
+        },
+        {
+          "en": "Is today your fifth day of school?",
+          "vi": "Hôm nay là ngày thứ năm con đi học hả?"
+        },
+        {
+          "en": "Put the fifth bead on the string.",
+          "vi": "Xỏ hạt thứ năm vô dây nha."
+        },
+        {
+          "en": "The fifth floor is really high.",
+          "vi": "Tầng năm cao lắm."
+        },
+        {
+          "en": "I'm turning five, it's my fifth birthday!",
+          "vi": "Con sắp năm tuổi, sinh nhật thứ năm của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-064",
+      "en": "tenth",
+      "vi": "thứ mười",
+      "pos": "number",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yay, that's the tenth one!",
+          "vi": "A, cái thứ mười rồi!"
+        },
+        {
+          "en": "Which one is the tenth bead?",
+          "vi": "Hạt nào là hạt thứ mười?"
+        },
+        {
+          "en": "Stop at the tenth step, okay?",
+          "vi": "Dừng ở bậc thứ mười nha."
+        },
+        {
+          "en": "This is the tenth time I've asked.",
+          "vi": "Đây là lần thứ mười mình nhắc rồi đó."
+        },
+        {
+          "en": "We live on the tenth floor.",
+          "vi": "Nhà mình ở tầng mười."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-065",
+      "en": "twice",
+      "vi": "hai lần",
+      "pos": "adverb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you jumped twice!",
+          "vi": "Chà, con nhảy hai lần luôn!"
+        },
+        {
+          "en": "Did you brush your teeth twice today?",
+          "vi": "Hôm nay con đánh răng hai lần chưa?"
+        },
+        {
+          "en": "Knock twice on the door.",
+          "vi": "Gõ cửa hai cái nha."
+        },
+        {
+          "en": "We brush our teeth twice a day.",
+          "vi": "Mình đánh răng ngày hai lần."
+        },
+        {
+          "en": "I went down the slide twice!",
+          "vi": "Con chơi cầu tuột hai lần!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-066",
+      "en": "double",
+      "vi": "gấp đôi",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a double scoop!",
+          "vi": "Ồ, kem hai viên luôn!"
+        },
+        {
+          "en": "What's double two?",
+          "vi": "Gấp đôi hai là mấy?"
+        },
+        {
+          "en": "Let's double the recipe for the party.",
+          "vi": "Mình làm gấp đôi công thức cho bữa tiệc nha."
+        },
+        {
+          "en": "Your tower is double the size of mine!",
+          "vi": "Tháp của con cao gấp đôi tháp mình!"
+        },
+        {
+          "en": "I got a double scoop of ice cream!",
+          "vi": "Con được ăn cây kem hai viên!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-067",
+      "en": "most",
+      "vi": "nhiều nhất",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you have the most stickers!",
+          "vi": "Chà, con có nhiều nhãn dán nhất!"
+        },
+        {
+          "en": "Who has the most cookies?",
+          "vi": "Ai có nhiều bánh nhất?"
+        },
+        {
+          "en": "Let's see who can collect the most shells.",
+          "vi": "Mình coi ai nhặt được nhiều vỏ sò nhất nha."
+        },
+        {
+          "en": "This jar has the most marbles.",
+          "vi": "Cái hũ này có nhiều bi nhất."
+        },
+        {
+          "en": "I picked the most flowers!",
+          "vi": "Con hái được nhiều hoa nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-068",
+      "en": "fewer",
+      "vi": "ít hơn",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, this plate has fewer grapes.",
+          "vi": "Nhìn nè, dĩa này có ít nho hơn."
+        },
+        {
+          "en": "Which box has fewer blocks?",
+          "vi": "Hộp nào có ít khối hơn?"
+        },
+        {
+          "en": "Let's use fewer napkins today.",
+          "vi": "Hôm nay mình xài ít khăn giấy hơn nha."
+        },
+        {
+          "en": "There are fewer kids at the park today.",
+          "vi": "Hôm nay công viên ít trẻ con hơn."
+        },
+        {
+          "en": "I have fewer cards than you!",
+          "vi": "Con có ít thẻ hơn mẹ!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-069",
+      "en": "even number",
+      "vi": "số chẵn",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Two is an even number!",
+          "vi": "Hai là số chẵn!"
+        },
+        {
+          "en": "Is six an even number?",
+          "vi": "Sáu có phải số chẵn không?"
+        },
+        {
+          "en": "Let's find all the even numbers.",
+          "vi": "Mình tìm hết các số chẵn nha."
+        },
+        {
+          "en": "Even numbers can be split into pairs.",
+          "vi": "Số chẵn thì chia thành từng cặp được."
+        },
+        {
+          "en": "Ten is my favorite even number!",
+          "vi": "Mười là số chẵn con thích nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-070",
+      "en": "odd number",
+      "vi": "số lẻ",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Three is an odd number!",
+          "vi": "Ba là số lẻ!"
+        },
+        {
+          "en": "Is seven an odd number?",
+          "vi": "Bảy có phải số lẻ không?"
+        },
+        {
+          "en": "Let's hop on the odd numbers.",
+          "vi": "Mình nhảy lên các số lẻ nha."
+        },
+        {
+          "en": "With an odd number, one is left over.",
+          "vi": "Với số lẻ thì luôn dư một cái."
+        },
+        {
+          "en": "My house number is an odd number!",
+          "vi": "Số nhà con là số lẻ!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-071",
+      "en": "least",
+      "vi": "ít nhất",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This bag has the least candy.",
+          "vi": "Túi này có ít kẹo nhất."
+        },
+        {
+          "en": "Which team scored the least points?",
+          "vi": "Đội nào ghi ít điểm nhất?"
+        },
+        {
+          "en": "Pick the box with the least sugar.",
+          "vi": "Chọn hộp có ít đường nhất nha."
+        },
+        {
+          "en": "At least we tried our best.",
+          "vi": "Ít nhất mình cũng đã cố hết sức."
+        },
+        {
+          "en": "I spent the least money because I saved up.",
+          "vi": "Con tiêu ít tiền nhất vì con để dành."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-072",
+      "en": "dozen",
+      "vi": "một tá (12)",
+      "pos": "noun",
+      "emoji": "🥚",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's a dozen eggs.",
+          "vi": "Đây là một tá trứng."
+        },
+        {
+          "en": "How many eggs are in a dozen?",
+          "vi": "Một tá trứng là bao nhiêu quả?"
+        },
+        {
+          "en": "Let's buy a dozen donuts for the party.",
+          "vi": "Mình mua một tá bánh vòng cho bữa tiệc nha."
+        },
+        {
+          "en": "A dozen means twelve.",
+          "vi": "Một tá là mười hai."
+        },
+        {
+          "en": "We baked a dozen cupcakes for my class yesterday.",
+          "vi": "Hôm qua tụi con nướng một tá bánh cupcake cho lớp."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-073",
+      "en": "million",
+      "vi": "một triệu",
+      "pos": "number",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a million stars!",
+          "vi": "Chà, cả triệu ngôi sao!"
+        },
+        {
+          "en": "How many zeros are in a million?",
+          "vi": "Một triệu có mấy số không?"
+        },
+        {
+          "en": "Try to guess, is it a million or a thousand?",
+          "vi": "Thử đoán coi, một triệu hay một nghìn?"
+        },
+        {
+          "en": "A million is a really, really big number.",
+          "vi": "Một triệu là con số rất rất lớn."
+        },
+        {
+          "en": "I'd buy a huge house if I had a million dollars.",
+          "vi": "Nếu có một triệu đô con sẽ mua nhà thật to."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-074",
+      "en": "times",
+      "vi": "nhân (phép nhân), lần",
+      "pos": "noun",
+      "emoji": "✖️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Two times three is six!",
+          "vi": "Hai nhân ba bằng sáu!"
+        },
+        {
+          "en": "What's four times two?",
+          "vi": "Bốn nhân hai bằng mấy?"
+        },
+        {
+          "en": "Let's practice your times tables.",
+          "vi": "Mình ôn bảng cửu chương nha."
+        },
+        {
+          "en": "Times means adding the same number again and again.",
+          "vi": "Nhân là cộng một số nhiều lần."
+        },
+        {
+          "en": "I learned my two times table at school today.",
+          "vi": "Hôm nay con học bảng nhân hai ở trường."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-075",
+      "en": "divide",
+      "vi": "chia",
+      "pos": "verb",
+      "emoji": "➗",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's divide the cake!",
+          "vi": "Mình chia bánh nha!"
+        },
+        {
+          "en": "How can we divide these cookies fairly?",
+          "vi": "Mình chia mấy cái bánh này sao cho công bằng?"
+        },
+        {
+          "en": "Divide the grapes into three bowls.",
+          "vi": "Chia nho ra ba chén nha."
+        },
+        {
+          "en": "Dividing is sharing things into equal groups.",
+          "vi": "Phép chia là chia đồ thành các phần bằng nhau."
+        },
+        {
+          "en": "We divided the pizza so everyone got two slices.",
+          "vi": "Tụi con chia pizza để ai cũng có hai miếng."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-076",
+      "en": "total",
+      "vi": "tổng cộng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's ten in total!",
+          "vi": "Tổng cộng là mười cái!"
+        },
+        {
+          "en": "What's the total if we add them all?",
+          "vi": "Cộng hết lại thì tổng là bao nhiêu?"
+        },
+        {
+          "en": "Add up the prices and tell me the total.",
+          "vi": "Cộng giá lại rồi nói mình tổng cộng nha."
+        },
+        {
+          "en": "The total was more than we expected.",
+          "vi": "Tổng cộng nhiều hơn mình nghĩ."
+        },
+        {
+          "en": "I counted the votes, and the total was twenty-five.",
+          "vi": "Con đếm phiếu, tổng cộng là hai mươi lăm."
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-077",
+      "en": "quarter",
+      "vi": "một phần tư",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's a quarter of the sandwich.",
+          "vi": "Đây là một phần tư cái bánh mì."
+        },
+        {
+          "en": "Can you cut the apple into quarters?",
+          "vi": "Con cắt trái táo làm tư được không?"
+        },
+        {
+          "en": "Fill the glass a quarter of the way.",
+          "vi": "Rót một phần tư ly thôi nha."
+        },
+        {
+          "en": "Four quarters make one whole.",
+          "vi": "Bốn phần tư là một nguyên."
+        },
+        {
+          "en": "I ate a quarter of the pizza by myself!",
+          "vi": "Con ăn một phần tư cái pizza một mình!"
+        }
+      ]
+    },
+    {
+      "id": "v-numbers-078",
+      "en": "digit",
+      "vi": "chữ số",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, this number has two digits.",
+          "vi": "Nhìn nè, số này có hai chữ số."
+        },
+        {
+          "en": "How many digits are in a hundred?",
+          "vi": "Một trăm có mấy chữ số?"
+        },
+        {
+          "en": "Write the first digit here.",
+          "vi": "Viết chữ số đầu tiên ở đây nha."
+        },
+        {
+          "en": "There are only ten digits, from zero to nine.",
+          "vi": "Chỉ có mười chữ số, từ không tới chín."
+        },
+        {
+          "en": "I remember all the digits in Daddy's phone number.",
+          "vi": "Con nhớ hết các số trong số điện thoại của ba."
+        }
+      ]
     }
   ]
 }

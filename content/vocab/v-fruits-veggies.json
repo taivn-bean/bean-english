@@ -1726,6 +1726,845 @@
           "vi": "Con muốn ăn kem khoai môn!"
         }
       ]
+    },
+    {
+      "id": "v-fruits-veggies-053",
+      "en": "plum",
+      "vi": "trái mận (tây)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yum, a juicy plum!",
+          "vi": "Ngon quá, trái mận mọng nước!"
+        },
+        {
+          "en": "Do you want a plum?",
+          "vi": "Con muốn ăn trái mận không?"
+        },
+        {
+          "en": "Wash the plum first, okay?",
+          "vi": "Rửa trái mận trước nha."
+        },
+        {
+          "en": "This plum is sweet and a little sour.",
+          "vi": "Trái mận này ngọt mà hơi chua."
+        },
+        {
+          "en": "Watch out for the pit in the plum.",
+          "vi": "Coi chừng cái hột trong trái mận nha."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-054",
+      "en": "raspberry",
+      "vi": "trái mâm xôi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a red raspberry!",
+          "vi": "Nhìn nè, trái mâm xôi đỏ!"
+        },
+        {
+          "en": "Can you put a raspberry on your finger?",
+          "vi": "Con đeo trái mâm xôi lên ngón tay được không?"
+        },
+        {
+          "en": "Let's add raspberries to your yogurt.",
+          "vi": "Mình bỏ mâm xôi vô sữa chua nha."
+        },
+        {
+          "en": "Raspberries are soft and bumpy.",
+          "vi": "Mâm xôi mềm và sần sần."
+        },
+        {
+          "en": "I ate five raspberries!",
+          "vi": "Con ăn năm trái mâm xôi!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-055",
+      "en": "blackberry",
+      "vi": "trái mâm xôi đen",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a blackberry!",
+          "vi": "Ồ, trái mâm xôi đen!"
+        },
+        {
+          "en": "Are blackberries sweet or sour?",
+          "vi": "Mâm xôi đen ngọt hay chua?"
+        },
+        {
+          "en": "Pick only the dark blackberries.",
+          "vi": "Chỉ hái trái mâm xôi đen chín thôi nha."
+        },
+        {
+          "en": "Blackberries make your tongue purple!",
+          "vi": "Ăn mâm xôi đen lưỡi tím luôn!"
+        },
+        {
+          "en": "We picked blackberries at the farm last summer.",
+          "vi": "Hè rồi tụi con hái mâm xôi đen ở nông trại."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-056",
+      "en": "fig",
+      "vi": "trái sung (tây), quả vả",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look inside the fig!",
+          "vi": "Nhìn bên trong trái sung nè!"
+        },
+        {
+          "en": "Have you ever tried a fig?",
+          "vi": "Con ăn trái sung tây bao giờ chưa?"
+        },
+        {
+          "en": "Cut the fig in half, please.",
+          "vi": "Cắt đôi trái sung ra nha."
+        },
+        {
+          "en": "Figs are sweet and full of tiny seeds.",
+          "vi": "Trái sung tây ngọt và có nhiều hột nhỏ."
+        },
+        {
+          "en": "I didn't like figs before, but now I do.",
+          "vi": "Hồi trước con không thích sung tây, giờ thích rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-057",
+      "en": "grapefruit",
+      "vi": "trái bưởi chùm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a big grapefruit!",
+          "vi": "Oa, trái bưởi chùm to ghê!"
+        },
+        {
+          "en": "Is grapefruit sour?",
+          "vi": "Bưởi chùm có chua không?"
+        },
+        {
+          "en": "Let's squeeze the grapefruit for juice.",
+          "vi": "Mình vắt bưởi chùm lấy nước nha."
+        },
+        {
+          "en": "Grapefruit is a little bitter.",
+          "vi": "Bưởi chùm hơi đắng."
+        },
+        {
+          "en": "Daddy eats grapefruit for breakfast every day.",
+          "vi": "Ba ăn bưởi chùm vào bữa sáng mỗi ngày."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-058",
+      "en": "passion fruit",
+      "vi": "trái chanh dây",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, passion fruit!",
+          "vi": "Ồ, chanh dây!"
+        },
+        {
+          "en": "Do you want passion fruit juice?",
+          "vi": "Con muốn uống nước chanh dây không?"
+        },
+        {
+          "en": "Scoop out the passion fruit with a spoon.",
+          "vi": "Lấy muỗng múc ruột chanh dây ra nha."
+        },
+        {
+          "en": "Passion fruit is sour and crunchy inside.",
+          "vi": "Chanh dây chua và có hột giòn giòn."
+        },
+        {
+          "en": "I like passion fruit juice with lots of ice.",
+          "vi": "Con thích nước chanh dây nhiều đá."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-059",
+      "en": "persimmon",
+      "vi": "trái hồng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, an orange persimmon!",
+          "vi": "Nhìn nè, trái hồng màu cam!",
+          "ipa": "/lʊk æn ˈɔɹəndʒ pɚˈsɪmən/"
+        },
+        {
+          "en": "Is the persimmon soft yet?",
+          "vi": "Trái hồng mềm chưa con?",
+          "ipa": "/ɪz ðə pɚˈsɪmən sɑft jɛt/"
+        },
+        {
+          "en": "Let's wait until the persimmon is ripe.",
+          "vi": "Mình chờ trái hồng chín nha.",
+          "ipa": "/lɛts weɪt ənˈtɪl ðə pɚˈsɪmən ɪz ɹaɪp/"
+        },
+        {
+          "en": "This persimmon is so sweet!",
+          "vi": "Trái hồng này ngọt ghê!",
+          "ipa": "/ðɪs pɚˈsɪmən ɪz soʊ swit/"
+        },
+        {
+          "en": "Grandma dries persimmons every fall.",
+          "vi": "Mùa thu nào bà cũng phơi hồng khô.",
+          "ipa": "/ˈɡɹændmɑ dɹaɪz pɚˈsɪmənz ˈɛvɚi fɔl/"
+        }
+      ],
+      "ipa": "/pɚˈsɪmən/"
+    },
+    {
+      "id": "v-fruits-veggies-060",
+      "en": "pomegranate",
+      "vi": "trái lựu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a big pomegranate!",
+          "vi": "Oa, trái lựu to ghê!"
+        },
+        {
+          "en": "Can you help me open the pomegranate?",
+          "vi": "Con phụ mình tách trái lựu được không?"
+        },
+        {
+          "en": "Pick out the pomegranate seeds one by one.",
+          "vi": "Lấy từng hạt lựu ra nha."
+        },
+        {
+          "en": "Pomegranate seeds look like little red jewels.",
+          "vi": "Hạt lựu giống mấy viên ngọc đỏ nhỏ."
+        },
+        {
+          "en": "Pomegranate juice stained my shirt!",
+          "vi": "Nước lựu làm dơ áo con rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-061",
+      "en": "cantaloupe",
+      "vi": "dưa lưới",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yum, sweet cantaloupe!",
+          "vi": "Ngon quá, dưa lưới ngọt ghê!"
+        },
+        {
+          "en": "Is the cantaloupe orange inside?",
+          "vi": "Bên trong dưa lưới màu cam hả?"
+        },
+        {
+          "en": "Let's cut the cantaloupe into cubes.",
+          "vi": "Mình cắt dưa lưới thành miếng vuông nha."
+        },
+        {
+          "en": "Cantaloupe smells so good when it's ripe.",
+          "vi": "Dưa lưới chín thơm lắm."
+        },
+        {
+          "en": "I'll bring cantaloupe to the picnic tomorrow.",
+          "vi": "Mai con sẽ mang dưa lưới đi dã ngoại."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-062",
+      "en": "melon",
+      "vi": "trái dưa",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "emoji": "🍈",
+      "examples": [
+        {
+          "en": "Yum, melon!",
+          "vi": "Ngon quá, dưa nè!"
+        },
+        {
+          "en": "Do you want more melon?",
+          "vi": "Con ăn thêm dưa không?"
+        },
+        {
+          "en": "Let's share the melon with Grandpa.",
+          "vi": "Mình chia dưa cho ông nha."
+        },
+        {
+          "en": "This melon is cold and juicy.",
+          "vi": "Trái dưa này mát và mọng nước."
+        },
+        {
+          "en": "More melon, please!",
+          "vi": "Cho con thêm dưa!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-063",
+      "en": "raisins",
+      "vi": "nho khô",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Raisins! Yummy!",
+          "vi": "Nho khô! Ngon ghê!"
+        },
+        {
+          "en": "Do you want raisins in your oatmeal?",
+          "vi": "Con muốn bỏ nho khô vô cháo yến mạch không?"
+        },
+        {
+          "en": "Take a small handful of raisins.",
+          "vi": "Lấy một nắm nho khô nhỏ thôi nha."
+        },
+        {
+          "en": "Raisins are just dried grapes!",
+          "vi": "Nho khô chỉ là nho phơi khô thôi!"
+        },
+        {
+          "en": "I want raisins for my snack!",
+          "vi": "Con muốn ăn nho khô!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-064",
+      "en": "celery",
+      "vi": "cần tây",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Crunch! Celery!",
+          "vi": "Rộp rộp! Cần tây!"
+        },
+        {
+          "en": "Do you want celery with peanut butter?",
+          "vi": "Con ăn cần tây chấm bơ đậu phộng không?"
+        },
+        {
+          "en": "Dip the celery in the sauce.",
+          "vi": "Chấm cần tây vô nước sốt nha."
+        },
+        {
+          "en": "Celery is so crunchy!",
+          "vi": "Cần tây giòn ghê!"
+        },
+        {
+          "en": "I like celery sticks!",
+          "vi": "Con thích cần tây!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-065",
+      "en": "zucchini",
+      "vi": "bí ngòi",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a long zucchini!",
+          "vi": "Nhìn nè, trái bí ngòi dài!"
+        },
+        {
+          "en": "Have you tried zucchini?",
+          "vi": "Con ăn bí ngòi chưa?"
+        },
+        {
+          "en": "Let's grate the zucchini for pancakes.",
+          "vi": "Mình bào bí ngòi làm bánh nha."
+        },
+        {
+          "en": "Zucchini looks like a big cucumber.",
+          "vi": "Bí ngòi giống trái dưa leo to."
+        },
+        {
+          "en": "Zucchini is better when it's roasted.",
+          "vi": "Bí ngòi nướng lên ngon hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-066",
+      "en": "radish",
+      "vi": "củ cải đỏ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a little red radish!",
+          "vi": "Nhìn nè, củ cải đỏ nhỏ!"
+        },
+        {
+          "en": "Is the radish spicy?",
+          "vi": "Củ cải đỏ có cay không?"
+        },
+        {
+          "en": "Pull the radish out of the dirt.",
+          "vi": "Nhổ củ cải lên khỏi đất nè."
+        },
+        {
+          "en": "Radishes are red outside and white inside.",
+          "vi": "Củ cải đỏ ngoài đỏ trong trắng."
+        },
+        {
+          "en": "We grew radishes in our class garden.",
+          "vi": "Lớp con trồng củ cải đỏ trong vườn trường."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-067",
+      "en": "beet",
+      "vi": "củ dền",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, the beet is so purple!",
+          "vi": "Ối, củ dền tím ghê!"
+        },
+        {
+          "en": "Why are your fingers pink? Beets!",
+          "vi": "Sao ngón tay con hồng vậy? Củ dền đó!"
+        },
+        {
+          "en": "Let's put beets in the soup.",
+          "vi": "Mình bỏ củ dền vô canh nha."
+        },
+        {
+          "en": "Beets taste sweet and earthy.",
+          "vi": "Củ dền có vị ngọt và mùi đất."
+        },
+        {
+          "en": "Beet juice turned my yogurt pink.",
+          "vi": "Nước củ dền làm sữa chua của con màu hồng."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-068",
+      "en": "kale",
+      "vi": "cải xoăn",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This is kale!",
+          "vi": "Đây là cải xoăn nè!"
+        },
+        {
+          "en": "Do you want kale chips?",
+          "vi": "Con muốn ăn snack cải xoăn không?"
+        },
+        {
+          "en": "Tear the kale into small pieces.",
+          "vi": "Xé cải xoăn thành miếng nhỏ nha."
+        },
+        {
+          "en": "Kale leaves are curly and dark green.",
+          "vi": "Lá cải xoăn quăn và xanh đậm."
+        },
+        {
+          "en": "Kale is healthy, but I like spinach better.",
+          "vi": "Cải xoăn bổ, nhưng con thích rau bina hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-069",
+      "en": "asparagus",
+      "vi": "măng tây",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, asparagus!",
+          "vi": "Ồ, măng tây!"
+        },
+        {
+          "en": "How many asparagus spears do you want?",
+          "vi": "Con muốn mấy cọng măng tây?"
+        },
+        {
+          "en": "Snap the ends off the asparagus.",
+          "vi": "Bẻ phần gốc măng tây đi nha."
+        },
+        {
+          "en": "Asparagus looks like little green trees.",
+          "vi": "Măng tây trông như mấy cái cây xanh nhỏ."
+        },
+        {
+          "en": "I tried asparagus, and it wasn't bad!",
+          "vi": "Con thử măng tây rồi, cũng được lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-070",
+      "en": "chili",
+      "vi": "ớt",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "emoji": "🌶️",
+      "examples": [
+        {
+          "en": "Hot, hot! A chili!",
+          "vi": "Cay, cay! Trái ớt!"
+        },
+        {
+          "en": "Is there chili in this?",
+          "vi": "Cái này có ớt không?"
+        },
+        {
+          "en": "Don't touch your eyes after the chili!",
+          "vi": "Đụng ớt xong đừng dụi mắt nha!"
+        },
+        {
+          "en": "This chili is way too spicy for me.",
+          "vi": "Trái ớt này cay quá với con."
+        },
+        {
+          "en": "Daddy put so much chili in his noodles!",
+          "vi": "Ba bỏ nhiều ớt vô tô bún ghê!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-071",
+      "en": "ginger",
+      "vi": "gừng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Smell this ginger!",
+          "vi": "Ngửi gừng nè!"
+        },
+        {
+          "en": "Does ginger taste spicy?",
+          "vi": "Gừng có cay không?"
+        },
+        {
+          "en": "Peel the ginger with a spoon.",
+          "vi": "Lấy muỗng cạo vỏ gừng nha."
+        },
+        {
+          "en": "Ginger tea is warm and spicy.",
+          "vi": "Trà gừng ấm và cay cay."
+        },
+        {
+          "en": "Grandma makes ginger tea when I have a cold.",
+          "vi": "Khi con bị cảm, bà pha trà gừng."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-072",
+      "en": "green onion",
+      "vi": "hành lá",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, green onions!",
+          "vi": "Nhìn nè, hành lá!"
+        },
+        {
+          "en": "Do you want green onions in your soup?",
+          "vi": "Con muốn bỏ hành lá vô canh không?"
+        },
+        {
+          "en": "Can you help me chop the green onions?",
+          "vi": "Con phụ mình cắt hành lá được không?"
+        },
+        {
+          "en": "Green onions make soup smell so good.",
+          "vi": "Hành lá làm canh thơm lắm."
+        },
+        {
+          "en": "I don't want green onions on my rice!",
+          "vi": "Con không muốn hành lá trên cơm!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-073",
+      "en": "bok choy",
+      "vi": "cải thìa",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yum, bok choy!",
+          "vi": "Ngon quá, cải thìa!"
+        },
+        {
+          "en": "Do you want bok choy or carrots?",
+          "vi": "Con muốn ăn cải thìa hay cà rốt?"
+        },
+        {
+          "en": "Wash the bok choy leaf by leaf.",
+          "vi": "Rửa cải thìa từng lá nha."
+        },
+        {
+          "en": "Bok choy is crunchy and juicy.",
+          "vi": "Cải thìa giòn và mọng nước."
+        },
+        {
+          "en": "Mommy cooked bok choy with garlic.",
+          "vi": "Mẹ xào cải thìa với tỏi."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-074",
+      "en": "okra",
+      "vi": "đậu bắp",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This is okra!",
+          "vi": "Đây là đậu bắp nè!"
+        },
+        {
+          "en": "Is okra slimy inside?",
+          "vi": "Bên trong đậu bắp có nhớt không?"
+        },
+        {
+          "en": "Cut the okra into little stars!",
+          "vi": "Cắt đậu bắp thành ngôi sao nhỏ nè!"
+        },
+        {
+          "en": "Okra slices look like stars.",
+          "vi": "Lát đậu bắp trông như ngôi sao."
+        },
+        {
+          "en": "I like okra in sour soup.",
+          "vi": "Con thích đậu bắp trong canh chua."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-075",
+      "en": "lotus root",
+      "vi": "củ sen",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the holes in the lotus root!",
+          "vi": "Nhìn lỗ trong củ sen nè!"
+        },
+        {
+          "en": "Why does lotus root have holes?",
+          "vi": "Sao củ sen có lỗ vậy?"
+        },
+        {
+          "en": "Slice the lotus root thin, please.",
+          "vi": "Cắt củ sen mỏng nha con."
+        },
+        {
+          "en": "Lotus root is crunchy in soup.",
+          "vi": "Củ sen nấu canh giòn giòn."
+        },
+        {
+          "en": "Grandma made lotus root soup with pork ribs.",
+          "vi": "Bà nấu canh củ sen với sườn heo."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-076",
+      "en": "bitter melon",
+      "vi": "khổ qua, mướp đắng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, bitter melon!",
+          "vi": "Ồ, khổ qua!"
+        },
+        {
+          "en": "Is bitter melon really bitter?",
+          "vi": "Khổ qua có đắng thiệt không?"
+        },
+        {
+          "en": "Try one tiny bite of bitter melon.",
+          "vi": "Thử một miếng khổ qua nhỏ xíu nha."
+        },
+        {
+          "en": "Bitter melon is bumpy and green.",
+          "vi": "Khổ qua sần sùi và màu xanh."
+        },
+        {
+          "en": "Grandpa says bitter melon soup keeps you cool.",
+          "vi": "Ông nói canh khổ qua giúp mát người."
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-077",
+      "en": "water spinach",
+      "vi": "rau muống",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Yum, water spinach!",
+          "vi": "Ngon quá, rau muống!"
+        },
+        {
+          "en": "Do you want more water spinach?",
+          "vi": "Con ăn thêm rau muống không?"
+        },
+        {
+          "en": "Help me pick the water spinach leaves.",
+          "vi": "Phụ mình nhặt rau muống nha."
+        },
+        {
+          "en": "Water spinach with garlic is so yummy!",
+          "vi": "Rau muống xào tỏi ngon ghê!"
+        },
+        {
+          "en": "I ate all my water spinach!",
+          "vi": "Con ăn hết rau muống rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-fruits-veggies-078",
+      "en": "sugarcane",
+      "vi": "cây mía",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, sugarcane!",
+          "vi": "Nhìn nè, cây mía!"
+        },
+        {
+          "en": "Do you want sugarcane juice?",
+          "vi": "Con muốn uống nước mía không?"
+        },
+        {
+          "en": "Chew the sugarcane, then spit it out.",
+          "vi": "Nhai mía rồi nhả bã ra nha."
+        },
+        {
+          "en": "Sugarcane is so sweet and juicy!",
+          "vi": "Mía ngọt và nhiều nước ghê!"
+        },
+        {
+          "en": "I love sugarcane juice with ice!",
+          "vi": "Con mê nước mía có đá!"
+        }
+      ]
     }
   ]
 }

@@ -1667,6 +1667,836 @@
           "vi": "Mai con ăn phần còn lại nha!"
         }
       ]
+    },
+    {
+      "id": "v-cooking-053",
+      "en": "smell",
+      "vi": "mùi; ngửi",
+      "pos": "verb",
+      "emoji": "👃",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, smell that! Cookies!",
+          "vi": "Ừm, con ngửi thử coi! Bánh quy nè!",
+          "ipa": "/mː smɛl ðæt ˈkʊkiz/"
+        },
+        {
+          "en": "What does the soup smell like?",
+          "vi": "Canh có mùi gì vậy con?"
+        },
+        {
+          "en": "Smell the lemon. It's so fresh!",
+          "vi": "Con ngửi trái chanh đi. Thơm mát ghê!"
+        },
+        {
+          "en": "Grandma's soup smells so good.",
+          "vi": "Canh bà nấu thơm quá trời."
+        },
+        {
+          "en": "I smelled the popcorn from my room!",
+          "vi": "Con ở trong phòng mà ngửi thấy mùi bắp rang luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-054",
+      "en": "crumbs",
+      "vi": "vụn bánh",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, crumbs everywhere!",
+          "vi": "Ui, vụn bánh khắp nơi!"
+        },
+        {
+          "en": "Who left all these crumbs?",
+          "vi": "Ai làm rơi vụn bánh nhiều vậy?"
+        },
+        {
+          "en": "Let's brush the crumbs off the table.",
+          "vi": "Mình phủi vụn bánh khỏi bàn nha."
+        },
+        {
+          "en": "The birds love bread crumbs.",
+          "vi": "Mấy con chim thích vụn bánh mì lắm."
+        },
+        {
+          "en": "I have crumbs on my shirt!",
+          "vi": "Áo con dính vụn bánh nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-055",
+      "en": "frosting",
+      "vi": "kem phủ bánh",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, pink frosting on the cupcakes!",
+          "vi": "Ồ, bánh có kem phủ màu hồng nè!"
+        },
+        {
+          "en": "Do you want to lick the frosting?",
+          "vi": "Con muốn liếm kem phủ bánh không?"
+        },
+        {
+          "en": "Spread the frosting with the spoon.",
+          "vi": "Con lấy muỗng phết kem lên bánh nha."
+        },
+        {
+          "en": "This frosting is way too sweet!",
+          "vi": "Kem phủ này ngọt quá trời!"
+        },
+        {
+          "en": "I put frosting on my nose!",
+          "vi": "Con dính kem lên mũi nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-056",
+      "en": "tasty",
+      "vi": "ngon",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, this is so tasty!",
+          "vi": "Ừm, cái này ngon ghê!",
+          "ipa": "/mː ðɪs ɪz soʊ ˈteɪsti/"
+        },
+        {
+          "en": "Is your noodle soup tasty?",
+          "vi": "Phở của con ngon không?"
+        },
+        {
+          "en": "Try it. It's really tasty!",
+          "vi": "Con ăn thử đi. Ngon lắm đó!"
+        },
+        {
+          "en": "Grandma's cooking is always tasty.",
+          "vi": "Bà nấu món gì cũng ngon."
+        },
+        {
+          "en": "That was a tasty lunch!",
+          "vi": "Bữa trưa ngon quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-057",
+      "en": "dough",
+      "vi": "bột nhào",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the dough is getting so big!",
+          "vi": "Nhìn nè, bột nở to ra rồi!"
+        },
+        {
+          "en": "Can you squish the dough?",
+          "vi": "Con nhồi bột được không?",
+          "ipa": "/kæn ju skwɪʃ ðə doʊ/"
+        },
+        {
+          "en": "Roll the dough into a ball.",
+          "vi": "Con vo bột thành viên tròn nha."
+        },
+        {
+          "en": "The dough feels soft and sticky.",
+          "vi": "Bột mềm mềm, dính dính."
+        },
+        {
+          "en": "I made a snake out of dough!",
+          "vi": "Con nặn con rắn bằng bột nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-058",
+      "en": "flour",
+      "vi": "bột mì",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, there's flour on your nose!",
+          "vi": "Ui, mũi con dính bột mì kìa!"
+        },
+        {
+          "en": "How much flour do we need?",
+          "vi": "Mình cần bao nhiêu bột mì?"
+        },
+        {
+          "en": "Pour the flour into the bowl, slowly.",
+          "vi": "Đổ bột mì vô tô từ từ nha."
+        },
+        {
+          "en": "Flour is soft and powdery.",
+          "vi": "Bột mì mịn mịn như phấn."
+        },
+        {
+          "en": "I spilled the flour. Sorry!",
+          "vi": "Con làm đổ bột mì rồi. Con xin lỗi!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-059",
+      "en": "oil",
+      "vi": "dầu ăn",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Careful, the oil is hot!",
+          "vi": "Cẩn thận, dầu nóng đó!"
+        },
+        {
+          "en": "Do we need more oil in the pan?",
+          "vi": "Chảo có cần thêm dầu không?"
+        },
+        {
+          "en": "Stand back while the oil sizzles.",
+          "vi": "Con đứng lùi ra khi dầu đang kêu xèo xèo nha.",
+          "ipa": "/stænd bæk waɪl ðə ɔɪl ˈsɪzəlz/"
+        },
+        {
+          "en": "The oil makes the eggs slippery.",
+          "vi": "Dầu làm trứng trơn trượt."
+        },
+        {
+          "en": "I can hear the oil sizzling!",
+          "vi": "Con nghe dầu kêu xèo xèo nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-060",
+      "en": "sauce",
+      "vi": "nước sốt",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, extra sauce on the pasta!",
+          "vi": "Ồ, thêm nhiều sốt lên mì Ý nè!"
+        },
+        {
+          "en": "Do you want sauce on your chicken?",
+          "vi": "Con muốn chấm sốt với gà không?"
+        },
+        {
+          "en": "Dip your fries in the sauce.",
+          "vi": "Con chấm khoai tây vô sốt nha."
+        },
+        {
+          "en": "This sauce is a little spicy.",
+          "vi": "Sốt này hơi cay đó."
+        },
+        {
+          "en": "I got sauce all over my face!",
+          "vi": "Mặt con dính đầy sốt luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-061",
+      "en": "pepper",
+      "vi": "tiêu",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Achoo! Too much pepper!",
+          "vi": "Hắt xì! Nhiều tiêu quá!"
+        },
+        {
+          "en": "Do you want pepper on your egg?",
+          "vi": "Con muốn rắc tiêu lên trứng không?"
+        },
+        {
+          "en": "Just a little pepper, please.",
+          "vi": "Rắc chút xíu tiêu thôi nha."
+        },
+        {
+          "en": "Black pepper makes the soup smell good.",
+          "vi": "Tiêu đen làm canh thơm hơn."
+        },
+        {
+          "en": "The pepper made me sneeze!",
+          "vi": "Tiêu làm con hắt xì luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-062",
+      "en": "egg yolk",
+      "vi": "lòng đỏ trứng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the egg yolk is so yellow!",
+          "vi": "Nhìn nè, lòng đỏ trứng vàng ghê!"
+        },
+        {
+          "en": "Do you like the egg yolk or the white?",
+          "vi": "Con thích lòng đỏ hay lòng trắng?"
+        },
+        {
+          "en": "Don't break the egg yolk, okay?",
+          "vi": "Đừng làm vỡ lòng đỏ nha?"
+        },
+        {
+          "en": "A runny egg yolk is yummy with bread.",
+          "vi": "Lòng đỏ lòng đào chấm bánh mì ngon ghê."
+        },
+        {
+          "en": "I dipped my toast in the egg yolk!",
+          "vi": "Con chấm bánh mì vô lòng đỏ trứng nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-063",
+      "en": "cooked",
+      "vi": "chín",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Is the chicken cooked yet?",
+          "vi": "Gà chín chưa?"
+        },
+        {
+          "en": "How do we know the rice is cooked?",
+          "vi": "Sao biết cơm chín rồi?"
+        },
+        {
+          "en": "Wait until it's fully cooked.",
+          "vi": "Đợi chín hẳn rồi mới ăn nha."
+        },
+        {
+          "en": "Cooked carrots are soft and sweet.",
+          "vi": "Cà rốt nấu chín mềm và ngọt."
+        },
+        {
+          "en": "The noodles are cooked. Let's eat!",
+          "vi": "Mì chín rồi. Ăn thôi!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-064",
+      "en": "frozen",
+      "vi": "đông đá",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Brr, the peas are frozen!",
+          "vi": "Brr, đậu Hà Lan đông đá hết rồi!",
+          "ipa": "/bɹ̩ ðə piz ɑɹ ˈfɹoʊzən/"
+        },
+        {
+          "en": "Is the ice cream still frozen?",
+          "vi": "Kem còn đông không con?"
+        },
+        {
+          "en": "Take the frozen fish out to thaw.",
+          "vi": "Lấy cá đông lạnh ra rã đông nha."
+        },
+        {
+          "en": "Frozen grapes are a fun snack.",
+          "vi": "Nho đông lạnh là món ăn vặt vui ghê."
+        },
+        {
+          "en": "My fingers are frozen from the ice!",
+          "vi": "Tay con lạnh cóng vì cục đá!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-065",
+      "en": "heat up",
+      "vi": "hâm nóng",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Let's heat up the soup.",
+          "vi": "Mình hâm nóng canh nha."
+        },
+        {
+          "en": "Can you heat up the milk a little?",
+          "vi": "Hâm sữa ấm lên chút được không?"
+        },
+        {
+          "en": "Wait while I heat up your lunch.",
+          "vi": "Con đợi chút để mình hâm cơm trưa nha."
+        },
+        {
+          "en": "The leftovers taste better heated up.",
+          "vi": "Đồ ăn thừa hâm nóng lên ăn ngon hơn."
+        },
+        {
+          "en": "I heated up my rice in the microwave.",
+          "vi": "Con hâm cơm trong lò vi sóng rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-066",
+      "en": "spoonful",
+      "vi": "một muỗng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "One more spoonful, please!",
+          "vi": "Thêm một muỗng nữa nha!"
+        },
+        {
+          "en": "Can you eat one spoonful of rice?",
+          "vi": "Con ăn một muỗng cơm được không?"
+        },
+        {
+          "en": "Add a spoonful of sugar.",
+          "vi": "Thêm một muỗng đường nha."
+        },
+        {
+          "en": "Wow, that's a huge spoonful!",
+          "vi": "Woa, muỗng to quá trời!"
+        },
+        {
+          "en": "I ate a big spoonful!",
+          "vi": "Con ăn một muỗng to nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-067",
+      "en": "fish sauce",
+      "vi": "nước mắm",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, smell the fish sauce!",
+          "vi": "Ừm, ngửi mùi nước mắm nè!",
+          "ipa": "/mː smɛl ðə fɪʃ sɔs/"
+        },
+        {
+          "en": "Do you want fish sauce with your egg?",
+          "vi": "Con ăn trứng chấm nước mắm không?"
+        },
+        {
+          "en": "Dip the spring roll in the fish sauce.",
+          "vi": "Chấm chả giò vô nước mắm nha."
+        },
+        {
+          "en": "Grandma's fish sauce is sweet and sour.",
+          "vi": "Nước mắm bà pha chua chua ngọt ngọt."
+        },
+        {
+          "en": "I like a little fish sauce on my rice.",
+          "vi": "Con thích chan chút nước mắm vô cơm."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-068",
+      "en": "spices",
+      "vi": "gia vị",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, so many spices!",
+          "vi": "Woa, nhiều gia vị quá!"
+        },
+        {
+          "en": "Which spices smell the strongest?",
+          "vi": "Gia vị nào mùi mạnh nhất?"
+        },
+        {
+          "en": "Let's add some spices to the soup.",
+          "vi": "Mình nêm thêm gia vị vô canh nha."
+        },
+        {
+          "en": "Spices give food lots of flavor.",
+          "vi": "Gia vị làm món ăn đậm đà hơn."
+        },
+        {
+          "en": "I smelled cinnamon, my favorite spice!",
+          "vi": "Con ngửi thấy quế, gia vị con thích nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-069",
+      "en": "batter",
+      "vi": "bột lỏng (làm bánh)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the pancake batter is ready!",
+          "vi": "Nhìn nè, bột làm bánh kếp xong rồi!"
+        },
+        {
+          "en": "Is the batter too thick or too thin?",
+          "vi": "Bột đặc quá hay loãng quá?"
+        },
+        {
+          "en": "Stir the batter until there are no lumps.",
+          "vi": "Khuấy bột tới khi hết vón cục nha."
+        },
+        {
+          "en": "Raw cake batter isn't safe to eat.",
+          "vi": "Bột bánh sống ăn không an toàn đâu."
+        },
+        {
+          "en": "I poured the batter into the waffle maker.",
+          "vi": "Con đổ bột vô máy làm bánh waffle rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-070",
+      "en": "bland",
+      "vi": "nhạt nhẽo",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, this soup is a little bland.",
+          "vi": "Hừm, canh này hơi nhạt."
+        },
+        {
+          "en": "What can we add so it's not so bland?",
+          "vi": "Mình thêm gì cho bớt nhạt đây?"
+        },
+        {
+          "en": "Taste it and tell me if it's bland.",
+          "vi": "Con nếm thử rồi nói mình nghe có nhạt không."
+        },
+        {
+          "en": "Plain rice tastes bland without anything else.",
+          "vi": "Cơm trắng không thì ăn nhạt lắm."
+        },
+        {
+          "en": "The food at the hospital was really bland.",
+          "vi": "Đồ ăn ở bệnh viện nhạt nhẽo lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-071",
+      "en": "savory",
+      "vi": "mặn, đậm đà",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Do you want something sweet or savory?",
+          "vi": "Con muốn ăn món ngọt hay món mặn?"
+        },
+        {
+          "en": "What's your favorite savory snack?",
+          "vi": "Món ăn vặt mặn con thích nhất là gì?"
+        },
+        {
+          "en": "Let's make a savory pancake for lunch.",
+          "vi": "Trưa nay mình làm bánh xèo nha."
+        },
+        {
+          "en": "Savory food is salty, not sweet.",
+          "vi": "Món mặn là có vị mặn, không ngọt."
+        },
+        {
+          "en": "I'd rather have something savory than cake.",
+          "vi": "Con thích ăn món mặn hơn ăn bánh ngọt."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-072",
+      "en": "tangy",
+      "vi": "chua chua, the the",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, this yogurt is tangy!",
+          "vi": "Ồ, sữa chua này chua chua ghê!",
+          "ipa": "/u ðɪs ˈjoʊɡɚt ɪz ˈtæŋi/"
+        },
+        {
+          "en": "Do you like tangy fruit?",
+          "vi": "Con thích trái cây chua chua không?",
+          "ipa": "/du ju laɪk ˈtæŋi fɹut/"
+        },
+        {
+          "en": "Add a squeeze of lime to make it tangy.",
+          "vi": "Vắt chút chanh cho chua chua nha.",
+          "ipa": "/æd ə skwiz ʌv laɪm tu meɪk ɪt ˈtæŋi/"
+        },
+        {
+          "en": "Tamarind tastes sweet and tangy at the same time.",
+          "vi": "Me vừa ngọt vừa chua.",
+          "ipa": "/ˈtæməɹɪnd teɪsts swit ənd ˈtæŋi æt ðə seɪm taɪm/"
+        },
+        {
+          "en": "The tangy candy made my mouth pucker.",
+          "vi": "Kẹo chua làm con nhăn cả mặt.",
+          "ipa": "/ðə ˈtæŋi ˈkændi meɪd maɪ maʊθ ˈpʌkɚ/"
+        }
+      ],
+      "ipa": "/ˈtæŋi/"
+    },
+    {
+      "id": "v-cooking-073",
+      "en": "simmer",
+      "vi": "ninh, đun lửa nhỏ",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "The soup needs to simmer for an hour.",
+          "vi": "Canh cần ninh lửa nhỏ một tiếng."
+        },
+        {
+          "en": "Should we let the broth simmer longer?",
+          "vi": "Mình có nên ninh nước dùng lâu thêm không?"
+        },
+        {
+          "en": "Turn it down and let it simmer.",
+          "vi": "Vặn lửa nhỏ lại cho nó sôi lăn tăn nha."
+        },
+        {
+          "en": "Simmering makes the meat really tender.",
+          "vi": "Ninh lâu thì thịt mềm lắm."
+        },
+        {
+          "en": "Grandma simmered the pho broth all night.",
+          "vi": "Bà ninh nước phở cả đêm luôn."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-074",
+      "en": "marinate",
+      "vi": "ướp",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's marinate the chicken tonight.",
+          "vi": "Tối nay mình ướp gà nha."
+        },
+        {
+          "en": "How long should we marinate the meat?",
+          "vi": "Mình nên ướp thịt bao lâu?"
+        },
+        {
+          "en": "Mix the sauce and marinate the pork.",
+          "vi": "Trộn nước sốt rồi ướp thịt heo nha."
+        },
+        {
+          "en": "Marinating makes the meat full of flavor.",
+          "vi": "Ướp thì thịt thấm gia vị."
+        },
+        {
+          "en": "I helped Mom marinate the shrimp.",
+          "vi": "Con phụ mẹ ướp tôm."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-075",
+      "en": "herbs",
+      "vi": "rau thơm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the fresh herbs!",
+          "vi": "Nhìn nè, nhiều rau thơm tươi ghê!"
+        },
+        {
+          "en": "Which herbs go with pho?",
+          "vi": "Ăn phở thì ăn với rau thơm gì?"
+        },
+        {
+          "en": "Can you pick some herbs from the garden?",
+          "vi": "Con hái ít rau thơm ngoài vườn được không?"
+        },
+        {
+          "en": "Herbs make the noodles smell amazing.",
+          "vi": "Rau thơm làm tô bún thơm phức."
+        },
+        {
+          "en": "I don't like cilantro, but I love basil.",
+          "vi": "Con không thích ngò nhưng mê húng quế."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-076",
+      "en": "vinegar",
+      "vi": "giấm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Phew, that vinegar smells strong!",
+          "vi": "Úi, giấm nồng quá!"
+        },
+        {
+          "en": "Why does vinegar taste so sour?",
+          "vi": "Sao giấm chua dữ vậy?"
+        },
+        {
+          "en": "Add a little vinegar to the salad.",
+          "vi": "Thêm chút giấm vô gỏi nha."
+        },
+        {
+          "en": "Vinegar and baking soda make bubbles!",
+          "vi": "Giấm với bột nở tạo ra bọt đó!"
+        },
+        {
+          "en": "I made a volcano with vinegar at school.",
+          "vi": "Con làm núi lửa bằng giấm ở trường."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-077",
+      "en": "overcooked",
+      "vi": "nấu quá chín",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oops, the noodles are overcooked.",
+          "vi": "Ui, mì nấu nhừ quá rồi."
+        },
+        {
+          "en": "Is the steak overcooked?",
+          "vi": "Miếng bò có bị chín quá không?"
+        },
+        {
+          "en": "Watch the timer so it isn't overcooked.",
+          "vi": "Con canh đồng hồ để đừng bị chín quá nha."
+        },
+        {
+          "en": "Overcooked vegetables get mushy and lose their color.",
+          "vi": "Rau luộc quá thì nhũn và mất màu."
+        },
+        {
+          "en": "I forgot the egg and it got overcooked.",
+          "vi": "Con quên quả trứng nên nó chín quá."
+        }
+      ]
+    },
+    {
+      "id": "v-cooking-078",
+      "en": "smoky",
+      "vi": "mùi khói",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Mmm, the grilled corn tastes smoky!",
+          "vi": "Ừm, bắp nướng có mùi khói thơm ghê!",
+          "ipa": "/mː ðə ɡɹɪld kɔɹn teɪsts ˈsmoʊki/"
+        },
+        {
+          "en": "Why does the barbecue taste so smoky?",
+          "vi": "Sao đồ nướng có mùi khói vậy?"
+        },
+        {
+          "en": "Open the window. It's smoky in here!",
+          "vi": "Mở cửa sổ ra con, trong này nhiều khói quá!"
+        },
+        {
+          "en": "Smoky flavors come from cooking over a fire.",
+          "vi": "Mùi khói là do nướng trên lửa."
+        },
+        {
+          "en": "The campfire made my clothes smell smoky.",
+          "vi": "Lửa trại làm đồ con ám mùi khói."
+        }
+      ]
     }
   ]
 }

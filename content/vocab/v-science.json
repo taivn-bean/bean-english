@@ -1689,6 +1689,824 @@
           "vi": "Con học được là cây cho mình khí ô-xy."
         }
       ]
+    },
+    {
+      "id": "v-science-053",
+      "en": "alien",
+      "vi": "người ngoài hành tinh",
+      "pos": "noun",
+      "emoji": "👽",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a friendly alien!",
+          "vi": "Nhìn nè, một chú người ngoài hành tinh dễ thương!"
+        },
+        {
+          "en": "Do aliens live on other planets?",
+          "vi": "Người ngoài hành tinh có sống ở hành tinh khác không?"
+        },
+        {
+          "en": "Let's draw a green alien with three eyes!",
+          "vi": "Mình vẽ chú người ngoài hành tinh màu xanh có ba mắt nha!"
+        },
+        {
+          "en": "This alien has a funny wiggly antenna.",
+          "vi": "Chú này có cái râu ngoe nguẩy buồn cười ghê."
+        },
+        {
+          "en": "I want to meet an alien!",
+          "vi": "Con muốn gặp người ngoài hành tinh!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-054",
+      "en": "space suit",
+      "vi": "bộ đồ phi hành gia",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a real space suit!",
+          "vi": "Woa, bộ đồ phi hành gia thật nè!"
+        },
+        {
+          "en": "Why do astronauts wear space suits?",
+          "vi": "Sao phi hành gia phải mặc đồ vũ trụ?"
+        },
+        {
+          "en": "Zip up your space suit. Blast off!",
+          "vi": "Kéo khóa bộ đồ vũ trụ lên nào. Phóng!"
+        },
+        {
+          "en": "The space suit looks so puffy and white.",
+          "vi": "Bộ đồ vũ trụ phồng phồng màu trắng."
+        },
+        {
+          "en": "I wore a space suit costume to school!",
+          "vi": "Con mặc bộ đồ phi hành gia hóa trang tới trường!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-055",
+      "en": "blast off",
+      "vi": "phóng lên",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Three, two, one... blast off!",
+          "vi": "Ba, hai, một... phóng!"
+        },
+        {
+          "en": "When will the rocket blast off?",
+          "vi": "Khi nào tên lửa phóng lên?"
+        },
+        {
+          "en": "Crouch down, then blast off like a rocket!",
+          "vi": "Ngồi thụp xuống rồi bật lên như tên lửa nào!"
+        },
+        {
+          "en": "Whoosh! The rocket blasted off so fast!",
+          "vi": "Vèo! Tên lửa phóng lên nhanh quá!"
+        },
+        {
+          "en": "I'm blasting off to the moon!",
+          "vi": "Con phóng lên mặt trăng nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-056",
+      "en": "full moon",
+      "vi": "trăng tròn",
+      "pos": "noun",
+      "emoji": "🌕",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big full moon tonight!",
+          "vi": "Nhìn kìa, tối nay trăng tròn to ghê!"
+        },
+        {
+          "en": "Is it a full moon or a half moon?",
+          "vi": "Trăng tròn hay trăng khuyết vậy con?"
+        },
+        {
+          "en": "Let's go outside and see the full moon.",
+          "vi": "Mình ra ngoài ngắm trăng tròn nha."
+        },
+        {
+          "en": "The full moon is so bright and round.",
+          "vi": "Trăng tròn sáng và tròn vành vạnh."
+        },
+        {
+          "en": "We saw the full moon at Mid-Autumn!",
+          "vi": "Mình ngắm trăng tròn hồi Trung thu!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-057",
+      "en": "light bulb",
+      "vi": "bóng đèn",
+      "pos": "noun",
+      "emoji": "💡",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, the light bulb went out.",
+          "vi": "Ui, bóng đèn tắt rồi."
+        },
+        {
+          "en": "Can you see the light bulb glowing?",
+          "vi": "Con thấy bóng đèn đang sáng không?"
+        },
+        {
+          "en": "Don't touch the light bulb. It's hot!",
+          "vi": "Đừng đụng bóng đèn, nóng lắm!"
+        },
+        {
+          "en": "This light bulb is really bright.",
+          "vi": "Bóng đèn này sáng ghê."
+        },
+        {
+          "en": "Daddy changed the light bulb!",
+          "vi": "Ba thay bóng đèn rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-058",
+      "en": "Venus",
+      "vi": "sao Kim",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, that bright dot is Venus!",
+          "vi": "Nhìn kìa, chấm sáng đó là sao Kim!"
+        },
+        {
+          "en": "Is Venus hotter than Earth?",
+          "vi": "Sao Kim có nóng hơn Trái Đất không?"
+        },
+        {
+          "en": "Let's find Venus after sunset.",
+          "vi": "Mình tìm sao Kim sau khi mặt trời lặn nha."
+        },
+        {
+          "en": "Venus is the hottest planet.",
+          "vi": "Sao Kim là hành tinh nóng nhất."
+        },
+        {
+          "en": "I spotted Venus in the evening sky!",
+          "vi": "Con thấy sao Kim trên trời buổi tối nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-059",
+      "en": "Neptune",
+      "vi": "sao Hải Vương",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Neptune is a big blue planet!",
+          "vi": "Sao Hải Vương là hành tinh màu xanh to lắm!"
+        },
+        {
+          "en": "Is Neptune really far away?",
+          "vi": "Sao Hải Vương xa lắm hả?"
+        },
+        {
+          "en": "Let's paint Neptune bright blue.",
+          "vi": "Mình tô sao Hải Vương màu xanh dương nha."
+        },
+        {
+          "en": "Neptune is super cold and windy.",
+          "vi": "Sao Hải Vương lạnh và nhiều gió lắm."
+        },
+        {
+          "en": "Neptune is my favorite planet!",
+          "vi": "Sao Hải Vương là hành tinh con thích nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-060",
+      "en": "Pluto",
+      "vi": "sao Diêm Vương",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, tiny little Pluto!",
+          "vi": "Nhìn nè, sao Diêm Vương bé xíu!"
+        },
+        {
+          "en": "Is Pluto a planet?",
+          "vi": "Sao Diêm Vương có phải hành tinh không?"
+        },
+        {
+          "en": "Let's find Pluto on the space poster.",
+          "vi": "Mình tìm sao Diêm Vương trên tấm áp phích vũ trụ nha."
+        },
+        {
+          "en": "Pluto is smaller than our moon.",
+          "vi": "Sao Diêm Vương còn nhỏ hơn mặt trăng."
+        },
+        {
+          "en": "Pluto has a heart shape on it!",
+          "vi": "Trên sao Diêm Vương có hình trái tim!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-061",
+      "en": "asteroid",
+      "vi": "tiểu hành tinh",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a giant asteroid!",
+          "vi": "Woa, tiểu hành tinh khổng lồ!"
+        },
+        {
+          "en": "What are asteroids made of?",
+          "vi": "Tiểu hành tinh làm bằng gì?"
+        },
+        {
+          "en": "Let's make an asteroid out of clay.",
+          "vi": "Mình nặn tiểu hành tinh bằng đất sét nha."
+        },
+        {
+          "en": "Asteroids are lumpy space rocks.",
+          "vi": "Tiểu hành tinh là mấy cục đá vũ trụ lồi lõm."
+        },
+        {
+          "en": "I learned that asteroids orbit the sun too.",
+          "vi": "Con mới biết tiểu hành tinh cũng quay quanh mặt trời."
+        }
+      ]
+    },
+    {
+      "id": "v-science-062",
+      "en": "meteor",
+      "vi": "sao băng, thiên thạch",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a meteor! Make a wish!",
+          "vi": "Nhìn kìa, sao băng! Ước đi con!"
+        },
+        {
+          "en": "Did you see the meteor shower?",
+          "vi": "Con có thấy mưa sao băng không?"
+        },
+        {
+          "en": "Let's stay up and watch for meteors.",
+          "vi": "Mình thức khuya canh sao băng nha."
+        },
+        {
+          "en": "Meteors glow because they're super hot.",
+          "vi": "Sao băng phát sáng vì nóng lắm."
+        },
+        {
+          "en": "I saw three meteors last night!",
+          "vi": "Tối qua con thấy ba ngôi sao băng!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-063",
+      "en": "launch",
+      "vi": "phóng (tên lửa)",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ready to launch the paper rocket?",
+          "vi": "Sẵn sàng phóng tên lửa giấy chưa?"
+        },
+        {
+          "en": "When will they launch the rocket?",
+          "vi": "Khi nào người ta phóng tên lửa?"
+        },
+        {
+          "en": "Press the button to launch it!",
+          "vi": "Bấm nút để phóng nha!"
+        },
+        {
+          "en": "The launch was loud and smoky.",
+          "vi": "Lúc phóng ồn ào và nhiều khói lắm."
+        },
+        {
+          "en": "I launched my rocket really high!",
+          "vi": "Con phóng tên lửa lên cao lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-064",
+      "en": "dropper",
+      "vi": "ống nhỏ giọt",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's a dropper for our experiment.",
+          "vi": "Đây là ống nhỏ giọt cho thí nghiệm nè."
+        },
+        {
+          "en": "Can you squeeze the dropper gently?",
+          "vi": "Con bóp ống nhỏ giọt nhẹ nhẹ được không?"
+        },
+        {
+          "en": "Add one drop with the dropper.",
+          "vi": "Nhỏ một giọt bằng ống nha."
+        },
+        {
+          "en": "The dropper makes tiny colorful drops.",
+          "vi": "Ống nhỏ giọt nhỏ ra mấy giọt màu xíu xiu."
+        },
+        {
+          "en": "I mixed colors with a dropper!",
+          "vi": "Con dùng ống nhỏ giọt để pha màu!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-065",
+      "en": "erupt",
+      "vi": "phun trào",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look out, the volcano's going to erupt!",
+          "vi": "Coi chừng, núi lửa sắp phun trào kìa!"
+        },
+        {
+          "en": "Why do volcanoes erupt?",
+          "vi": "Sao núi lửa phun trào vậy?"
+        },
+        {
+          "en": "Pour the vinegar and watch it erupt!",
+          "vi": "Đổ giấm vô rồi coi nó phun trào nha!"
+        },
+        {
+          "en": "Wow, the foam erupted everywhere!",
+          "vi": "Woa, bọt phun ra tứ tung!"
+        },
+        {
+          "en": "My science volcano erupted with pink foam!",
+          "vi": "Núi lửa của con phun bọt màu hồng!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-066",
+      "en": "galaxy",
+      "vi": "thiên hà",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at this picture of a galaxy!",
+          "vi": "Coi hình thiên hà này nè!"
+        },
+        {
+          "en": "How many stars are in a galaxy?",
+          "vi": "Một thiên hà có bao nhiêu ngôi sao?"
+        },
+        {
+          "en": "Let's paint a swirly galaxy with glitter.",
+          "vi": "Mình vẽ thiên hà xoắn có kim tuyến nha.",
+          "ipa": "/lɛts peɪnt ə ˈswɝli ˈɡæləksi wɪð ˈɡlɪtɚ/"
+        },
+        {
+          "en": "A galaxy has billions of stars.",
+          "vi": "Một thiên hà có hàng tỉ ngôi sao."
+        },
+        {
+          "en": "I think there might be life in another galaxy.",
+          "vi": "Con nghĩ có thể có sự sống ở thiên hà khác."
+        }
+      ]
+    },
+    {
+      "id": "v-science-067",
+      "en": "Milky Way",
+      "vi": "dải Ngân Hà",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We live in the Milky Way!",
+          "vi": "Mình sống trong dải Ngân Hà đó!"
+        },
+        {
+          "en": "Can we see the Milky Way from the city?",
+          "vi": "Ở thành phố có thấy dải Ngân Hà không?"
+        },
+        {
+          "en": "Let's look for the Milky Way when we go camping.",
+          "vi": "Đi cắm trại mình tìm dải Ngân Hà nha."
+        },
+        {
+          "en": "The Milky Way looks like a cloudy band of stars.",
+          "vi": "Dải Ngân Hà nhìn như một dải sao mờ mờ."
+        },
+        {
+          "en": "I saw the Milky Way in the countryside last summer.",
+          "vi": "Hè rồi con thấy dải Ngân Hà ở quê."
+        }
+      ]
+    },
+    {
+      "id": "v-science-068",
+      "en": "black hole",
+      "vi": "hố đen",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a black hole pulls in everything!",
+          "vi": "Woa, hố đen hút hết mọi thứ!"
+        },
+        {
+          "en": "Can light escape a black hole?",
+          "vi": "Ánh sáng có thoát khỏi hố đen được không?"
+        },
+        {
+          "en": "Let's watch a video about black holes.",
+          "vi": "Mình coi video về hố đen nha."
+        },
+        {
+          "en": "Black holes are invisible but super strong.",
+          "vi": "Hố đen không nhìn thấy nhưng cực kỳ mạnh."
+        },
+        {
+          "en": "I read that a black hole is where a giant star collapsed.",
+          "vi": "Con đọc thấy hố đen là chỗ một ngôi sao khổng lồ sụp xuống."
+        }
+      ]
+    },
+    {
+      "id": "v-science-069",
+      "en": "satellite",
+      "vi": "vệ tinh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, that moving light is a satellite!",
+          "vi": "Nhìn kìa, đốm sáng di chuyển đó là vệ tinh!"
+        },
+        {
+          "en": "What do satellites do up there?",
+          "vi": "Vệ tinh trên đó làm gì?"
+        },
+        {
+          "en": "Let's build a satellite out of a box and foil.",
+          "vi": "Mình làm vệ tinh bằng hộp giấy và giấy bạc nha."
+        },
+        {
+          "en": "Satellites help us check the weather.",
+          "vi": "Vệ tinh giúp mình biết thời tiết."
+        },
+        {
+          "en": "I learned that the moon is Earth's natural satellite.",
+          "vi": "Con mới biết mặt trăng là vệ tinh tự nhiên của Trái Đất."
+        }
+      ]
+    },
+    {
+      "id": "v-science-070",
+      "en": "constellation",
+      "vi": "chòm sao",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, that constellation looks like a bear!",
+          "vi": "Nhìn kìa, chòm sao đó giống con gấu!"
+        },
+        {
+          "en": "Which constellation can you find tonight?",
+          "vi": "Tối nay con tìm được chòm sao nào?"
+        },
+        {
+          "en": "Connect the dots to make a constellation.",
+          "vi": "Nối các chấm lại thành chòm sao nha."
+        },
+        {
+          "en": "Sailors used constellations to find their way.",
+          "vi": "Thủy thủ ngày xưa nhìn chòm sao để tìm đường."
+        },
+        {
+          "en": "I made up my own constellation called the Rocket.",
+          "vi": "Con tự nghĩ ra một chòm sao tên là Tên Lửa."
+        }
+      ]
+    },
+    {
+      "id": "v-science-071",
+      "en": "eclipse",
+      "vi": "nhật thực, nguyệt thực",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, there's an eclipse today!",
+          "vi": "Woa, hôm nay có nhật thực!"
+        },
+        {
+          "en": "Why does an eclipse happen?",
+          "vi": "Sao lại có nhật thực?"
+        },
+        {
+          "en": "Never look at an eclipse without special glasses.",
+          "vi": "Đừng bao giờ nhìn nhật thực mà không đeo kính chuyên dụng."
+        },
+        {
+          "en": "During an eclipse, the sky gets dark in the daytime.",
+          "vi": "Lúc nhật thực, trời tối dù đang ban ngày."
+        },
+        {
+          "en": "We watched the eclipse through a pinhole box.",
+          "vi": "Mình xem nhật thực qua hộp có lỗ nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-science-072",
+      "en": "beaker",
+      "vi": "cốc thí nghiệm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the liquid in the beaker turned purple!",
+          "vi": "Nhìn kìa, nước trong cốc thí nghiệm chuyển màu tím!"
+        },
+        {
+          "en": "How much water is in the beaker?",
+          "vi": "Trong cốc có bao nhiêu nước?"
+        },
+        {
+          "en": "Pour the water into the beaker carefully.",
+          "vi": "Đổ nước vô cốc thí nghiệm cẩn thận nha."
+        },
+        {
+          "en": "Beakers have lines to help us measure.",
+          "vi": "Cốc thí nghiệm có vạch để đo.",
+          "ipa": "/ˈbikɚz hæv laɪnz tu hɛlp ʌs ˈmɛʒɚ/"
+        },
+        {
+          "en": "I mixed baking soda and vinegar in a beaker.",
+          "vi": "Con trộn bột nở với giấm trong cốc thí nghiệm."
+        }
+      ]
+    },
+    {
+      "id": "v-science-073",
+      "en": "circuit",
+      "vi": "mạch điện",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the circuit made the bulb light up!",
+          "vi": "Nhìn nè, mạch điện làm bóng đèn sáng rồi!"
+        },
+        {
+          "en": "Why doesn't the circuit work?",
+          "vi": "Sao mạch điện không chạy vậy?"
+        },
+        {
+          "en": "Connect the wire to finish the circuit.",
+          "vi": "Nối dây để mạch điện kín nha."
+        },
+        {
+          "en": "A circuit needs a battery to work.",
+          "vi": "Mạch điện cần có pin mới chạy."
+        },
+        {
+          "en": "I built a circuit that makes a buzzer beep!",
+          "vi": "Con làm mạch điện cho cái còi kêu bíp!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-074",
+      "en": "friction",
+      "vi": "lực ma sát",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Rub your hands fast. Feel the friction?",
+          "vi": "Chà hai tay thật nhanh, thấy ma sát chưa?"
+        },
+        {
+          "en": "Why does friction make things warm?",
+          "vi": "Sao ma sát làm đồ nóng lên?"
+        },
+        {
+          "en": "Let's test friction with a toy car on carpet.",
+          "vi": "Mình thử ma sát bằng xe đồ chơi trên thảm nha."
+        },
+        {
+          "en": "Friction helps your shoes grip the ground.",
+          "vi": "Ma sát giúp giày con bám đất."
+        },
+        {
+          "en": "The slide was slow because of friction.",
+          "vi": "Cầu trượt chậm là do ma sát."
+        }
+      ]
+    },
+    {
+      "id": "v-science-075",
+      "en": "water cycle",
+      "vi": "vòng tuần hoàn nước",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Rain is part of the water cycle!",
+          "vi": "Mưa là một phần của vòng tuần hoàn nước!"
+        },
+        {
+          "en": "Can you explain the water cycle?",
+          "vi": "Con giải thích vòng tuần hoàn nước được không?"
+        },
+        {
+          "en": "Let's draw the water cycle with arrows.",
+          "vi": "Mình vẽ vòng tuần hoàn nước nha."
+        },
+        {
+          "en": "The water cycle never stops.",
+          "vi": "Vòng tuần hoàn nước không bao giờ dừng."
+        },
+        {
+          "en": "I learned that clouds are part of the water cycle.",
+          "vi": "Con mới biết mây là một phần của vòng tuần hoàn nước."
+        }
+      ]
+    },
+    {
+      "id": "v-science-076",
+      "en": "sink or float",
+      "vi": "chìm hay nổi",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Sink or float? Let's find out!",
+          "vi": "Chìm hay nổi? Mình thử coi!"
+        },
+        {
+          "en": "Will the apple sink or float?",
+          "vi": "Trái táo sẽ chìm hay nổi?"
+        },
+        {
+          "en": "Guess if it will sink or float, then drop it in.",
+          "vi": "Đoán coi nó chìm hay nổi rồi thả vô nha."
+        },
+        {
+          "en": "Sink or float is my favorite bath game.",
+          "vi": "Chìm hay nổi là trò chơi lúc tắm con thích nhất."
+        },
+        {
+          "en": "Let's play sink or float again!",
+          "vi": "Mình chơi chìm hay nổi nữa đi!"
+        }
+      ]
+    },
+    {
+      "id": "v-science-077",
+      "en": "spacewalk",
+      "vi": "đi bộ ngoài không gian",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the astronaut is doing a spacewalk!",
+          "vi": "Nhìn kìa, phi hành gia đang đi bộ ngoài không gian!"
+        },
+        {
+          "en": "How long does a spacewalk take?",
+          "vi": "Một lần đi bộ ngoài không gian mất bao lâu?"
+        },
+        {
+          "en": "Let's pretend we're on a spacewalk.",
+          "vi": "Mình giả bộ đang đi bộ ngoài không gian nha."
+        },
+        {
+          "en": "A spacewalk sounds exciting but a little scary.",
+          "vi": "Đi bộ ngoài không gian nghe hấp dẫn mà cũng hơi sợ."
+        },
+        {
+          "en": "If I become an astronaut, I'll do a spacewalk.",
+          "vi": "Nếu con làm phi hành gia, con sẽ đi bộ ngoài không gian."
+        }
+      ]
+    },
+    {
+      "id": "v-science-078",
+      "en": "lab",
+      "vi": "phòng thí nghiệm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Welcome to our kitchen lab!",
+          "vi": "Chào mừng tới phòng thí nghiệm nhà bếp!"
+        },
+        {
+          "en": "What do scientists do in a lab?",
+          "vi": "Các nhà khoa học làm gì trong phòng thí nghiệm?"
+        },
+        {
+          "en": "Put on your goggles before we enter the lab.",
+          "vi": "Đeo kính bảo hộ trước khi vào phòng thí nghiệm nha."
+        },
+        {
+          "en": "The lab is full of tubes and bottles.",
+          "vi": "Phòng thí nghiệm đầy ống với chai lọ."
+        },
+        {
+          "en": "We visited a real lab on our field trip.",
+          "vi": "Tụi con đi tham quan phòng thí nghiệm thật."
+        }
+      ]
     }
   ]
 }

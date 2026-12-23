@@ -1698,6 +1698,846 @@
           "vi": "Con bấm nút nguồn là nó mở lên!"
         }
       ]
+    },
+    {
+      "id": "v-technology-053",
+      "en": "cartoon",
+      "vi": "phim hoạt hình",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a funny cartoon!",
+          "vi": "Ồ, phim hoạt hình vui ghê!"
+        },
+        {
+          "en": "Which cartoon do you want?",
+          "vi": "Con muốn coi phim hoạt hình nào?"
+        },
+        {
+          "en": "One cartoon, then bath time.",
+          "vi": "Coi một tập hoạt hình rồi đi tắm nha."
+        },
+        {
+          "en": "This cartoon is about a little bear.",
+          "vi": "Phim hoạt hình này kể về một chú gấu nhỏ."
+        },
+        {
+          "en": "One more cartoon, please!",
+          "vi": "Thêm một tập hoạt hình nữa đi!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-054",
+      "en": "drone",
+      "vi": "máy bay điều khiển",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a drone in the sky!",
+          "vi": "Nhìn kìa, máy bay điều khiển trên trời!"
+        },
+        {
+          "en": "Do you hear the drone buzzing?",
+          "vi": "Con nghe tiếng máy bay điều khiển vo vo hông?"
+        },
+        {
+          "en": "Let's watch Daddy fly the drone.",
+          "vi": "Mình coi ba lái máy bay điều khiển nha."
+        },
+        {
+          "en": "The drone has four little propellers.",
+          "vi": "Máy bay điều khiển có bốn cánh quạt nhỏ."
+        },
+        {
+          "en": "The drone took a picture of our house!",
+          "vi": "Máy bay điều khiển chụp hình nhà mình!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-055",
+      "en": "dead battery",
+      "vi": "hết pin",
+      "pos": "noun",
+      "emoji": "🪫",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, dead battery!",
+          "vi": "Ui, hết pin rồi!"
+        },
+        {
+          "en": "Does your toy have a dead battery?",
+          "vi": "Đồ chơi của con hết pin hả?"
+        },
+        {
+          "en": "Let's swap out the dead battery.",
+          "vi": "Mình thay cục pin hết đi nha."
+        },
+        {
+          "en": "The remote won't work with a dead battery.",
+          "vi": "Hết pin thì cái remote hông chạy."
+        },
+        {
+          "en": "My robot has a dead battery.",
+          "vi": "Con robot của con hết pin rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-056",
+      "en": "video camera",
+      "vi": "máy quay phim",
+      "pos": "noun",
+      "emoji": "📹",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Smile at the video camera!",
+          "vi": "Cười lên với máy quay phim nè!"
+        },
+        {
+          "en": "Can you hold the video camera?",
+          "vi": "Con cầm máy quay phim được hông?"
+        },
+        {
+          "en": "Let's film your dance on the video camera.",
+          "vi": "Mình quay điệu nhảy của con bằng máy quay nha."
+        },
+        {
+          "en": "This video camera is old but works.",
+          "vi": "Máy quay phim này cũ mà còn xài được."
+        },
+        {
+          "en": "I recorded Grandpa with the video camera.",
+          "vi": "Con quay ông bằng máy quay phim."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-057",
+      "en": "touch screen",
+      "vi": "màn hình cảm ứng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Tap the touch screen!",
+          "vi": "Chạm vô màn hình cảm ứng nè!"
+        },
+        {
+          "en": "Is it a touch screen?",
+          "vi": "Đây là màn hình cảm ứng hả?"
+        },
+        {
+          "en": "Tap the touch screen gently, with one finger.",
+          "vi": "Chạm màn hình nhẹ nhẹ bằng một ngón tay nha."
+        },
+        {
+          "en": "Sticky fingers make the touch screen dirty.",
+          "vi": "Tay dính làm bẩn màn hình cảm ứng."
+        },
+        {
+          "en": "I can use the touch screen!",
+          "vi": "Con biết xài màn hình cảm ứng!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-058",
+      "en": "ringtone",
+      "vi": "nhạc chuông",
+      "pos": "noun",
+      "ipa": "ˈrɪŋˌtoʊn",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Listen, that's my ringtone!",
+          "vi": "Nghe nè, nhạc chuông của mình đó!",
+          "ipa": "/ˈlɪsən ðæts maɪ ˈrɪŋˌtoʊn/"
+        },
+        {
+          "en": "Do you like this ringtone?",
+          "vi": "Con thích nhạc chuông này hông?",
+          "ipa": "/du ju laɪk ðɪs ˈrɪŋˌtoʊn/"
+        },
+        {
+          "en": "Help me pick a new ringtone.",
+          "vi": "Phụ mình chọn nhạc chuông mới nha.",
+          "ipa": "/hɛlp mi pɪk ə nu ˈrɪŋˌtoʊn/"
+        },
+        {
+          "en": "This ringtone sounds like birds.",
+          "vi": "Nhạc chuông này nghe như tiếng chim.",
+          "ipa": "/ðɪs ˈrɪŋˌtoʊn saʊndz laɪk bɝdz/"
+        },
+        {
+          "en": "I heard Daddy's ringtone!",
+          "vi": "Con nghe nhạc chuông của ba!",
+          "ipa": "/aɪ hɝd ˈdædiz ˈrɪŋˌtoʊn/"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-059",
+      "en": "robot vacuum",
+      "vi": "robot hút bụi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the robot vacuum!",
+          "vi": "Nhìn nè, robot hút bụi!"
+        },
+        {
+          "en": "Where is the robot vacuum going?",
+          "vi": "Robot hút bụi đang đi đâu vậy?"
+        },
+        {
+          "en": "Pick up your toys for the robot vacuum.",
+          "vi": "Dọn đồ chơi cho robot hút bụi chạy nha."
+        },
+        {
+          "en": "The robot vacuum cleans all by itself.",
+          "vi": "Robot hút bụi tự dọn dẹp luôn."
+        },
+        {
+          "en": "Our dog chased the robot vacuum!",
+          "vi": "Con chó nhà mình rượt robot hút bụi!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-060",
+      "en": "zoom in",
+      "vi": "phóng to",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Zoom in, zoom in!",
+          "vi": "Phóng to, phóng to nè!"
+        },
+        {
+          "en": "Can you zoom in on the picture?",
+          "vi": "Con phóng to hình được hông?"
+        },
+        {
+          "en": "Spread two fingers to zoom in.",
+          "vi": "Kéo hai ngón tay ra để phóng to nha."
+        },
+        {
+          "en": "When you zoom in, the ant looks huge.",
+          "vi": "Phóng to lên thì con kiến nhìn to đùng."
+        },
+        {
+          "en": "I zoomed in on the cat's face!",
+          "vi": "Con phóng to mặt con mèo!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-061",
+      "en": "playlist",
+      "vi": "danh sách nhạc",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Let's play your playlist!",
+          "vi": "Mình mở danh sách nhạc của con nha!"
+        },
+        {
+          "en": "What songs are on your playlist?",
+          "vi": "Danh sách nhạc của con có bài gì?"
+        },
+        {
+          "en": "Add that song to the playlist.",
+          "vi": "Thêm bài đó vô danh sách nhạc đi."
+        },
+        {
+          "en": "Our car playlist is so fun.",
+          "vi": "Danh sách nhạc đi xe của mình vui ghê."
+        },
+        {
+          "en": "I made a bedtime playlist.",
+          "vi": "Con làm danh sách nhạc ru ngủ."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-062",
+      "en": "channel",
+      "vi": "kênh",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, this channel is fun!",
+          "vi": "Ồ, kênh này vui ghê!"
+        },
+        {
+          "en": "Which channel is your show on?",
+          "vi": "Chương trình của con ở kênh nào?"
+        },
+        {
+          "en": "Please don't change the channel.",
+          "vi": "Đừng đổi kênh nha con."
+        },
+        {
+          "en": "This channel is just for kids.",
+          "vi": "Kênh này dành cho trẻ em."
+        },
+        {
+          "en": "I found an animal channel!",
+          "vi": "Con tìm được kênh về động vật!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-063",
+      "en": "screenshot",
+      "vi": "chụp màn hình",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, take a screenshot!",
+          "vi": "Ồ, chụp màn hình lại đi!"
+        },
+        {
+          "en": "Did you take a screenshot?",
+          "vi": "Con chụp màn hình chưa?"
+        },
+        {
+          "en": "Take a screenshot of your drawing.",
+          "vi": "Chụp màn hình bức vẽ của con nha."
+        },
+        {
+          "en": "The screenshot saved the picture.",
+          "vi": "Chụp màn hình là lưu được hình rồi."
+        },
+        {
+          "en": "I took a screenshot of my high score!",
+          "vi": "Con chụp màn hình điểm cao của con!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-064",
+      "en": "notification",
+      "vi": "thông báo",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ding! A notification!",
+          "vi": "Ting! Có thông báo!"
+        },
+        {
+          "en": "Who sent that notification?",
+          "vi": "Ai gửi thông báo đó vậy?"
+        },
+        {
+          "en": "Let's turn off the notifications at dinner.",
+          "vi": "Ăn tối thì mình tắt thông báo nha."
+        },
+        {
+          "en": "Too many notifications are distracting.",
+          "vi": "Nhiều thông báo quá làm mình mất tập trung."
+        },
+        {
+          "en": "I got a notification that Grandma called.",
+          "vi": "Con nhận được thông báo bà gọi."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-065",
+      "en": "e-book",
+      "vi": "sách điện tử",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's read an e-book!",
+          "vi": "Mình đọc sách điện tử nha!"
+        },
+        {
+          "en": "Do you like e-books or paper books?",
+          "vi": "Con thích sách điện tử hay sách giấy?"
+        },
+        {
+          "en": "Swipe to turn the page of the e-book.",
+          "vi": "Vuốt để lật trang sách điện tử nha."
+        },
+        {
+          "en": "This e-book has sounds and pictures.",
+          "vi": "Sách điện tử này có âm thanh và hình ảnh."
+        },
+        {
+          "en": "I finished my e-book last night.",
+          "vi": "Tối qua con đọc xong cuốn sách điện tử."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-066",
+      "en": "QR code",
+      "vi": "mã QR",
+      "pos": "noun",
+      "ipa": "qr koʊd",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a QR code!",
+          "vi": "Nhìn nè, mã QR!",
+          "ipa": "/lʊk ə qr koʊd/"
+        },
+        {
+          "en": "Can you scan the QR code?",
+          "vi": "Con quét mã QR được hông?",
+          "ipa": "/kæn ju skæn ðə qr koʊd/"
+        },
+        {
+          "en": "Hold the phone over the QR code.",
+          "vi": "Đưa điện thoại lên trên mã QR nha.",
+          "ipa": "/hoʊld ðə foʊn ˈoʊvɚ ðə qr koʊd/"
+        },
+        {
+          "en": "We pay with a QR code at the market.",
+          "vi": "Ở chợ mình trả tiền bằng mã QR.",
+          "ipa": "/wi peɪ wɪð ə qr koʊd æt ðə ˈmɑɹkət/"
+        },
+        {
+          "en": "I scanned the QR code at the museum!",
+          "vi": "Con quét mã QR ở bảo tàng!",
+          "ipa": "/aɪ skænd ðə qr koʊd æt ðə mjuˈziəm/"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-067",
+      "en": "voice message",
+      "vi": "tin nhắn thoại",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's send Grandma a voice message!",
+          "vi": "Mình gửi tin nhắn thoại cho bà nha!"
+        },
+        {
+          "en": "Do you want to listen to the voice message?",
+          "vi": "Con muốn nghe tin nhắn thoại hông?"
+        },
+        {
+          "en": "Hold the button and record a voice message.",
+          "vi": "Giữ nút rồi nói tin nhắn thoại nha."
+        },
+        {
+          "en": "A voice message is easier than typing.",
+          "vi": "Gửi tin nhắn thoại dễ hơn gõ chữ."
+        },
+        {
+          "en": "I sent Daddy a voice message saying goodnight.",
+          "vi": "Con gửi tin nhắn thoại chúc ba ngủ ngon."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-068",
+      "en": "restart",
+      "vi": "khởi động lại",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, let's restart it.",
+          "vi": "Ui, mình khởi động lại nha."
+        },
+        {
+          "en": "Did you try to restart the tablet?",
+          "vi": "Con thử khởi động lại máy tính bảng chưa?"
+        },
+        {
+          "en": "Hold this button to restart.",
+          "vi": "Giữ nút này để khởi động lại."
+        },
+        {
+          "en": "Sometimes a restart fixes everything.",
+          "vi": "Đôi khi khởi động lại là hết lỗi."
+        },
+        {
+          "en": "I restarted the game and it worked!",
+          "vi": "Con khởi động lại trò chơi là chạy được!"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-069",
+      "en": "webcam",
+      "vi": "webcam",
+      "pos": "noun",
+      "ipa": "ˈwɛbˌkæm",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wave at the webcam!",
+          "vi": "Vẫy tay với webcam nè!",
+          "ipa": "/weɪv æt ðə ˈwɛbˌkæm/"
+        },
+        {
+          "en": "Is the webcam on?",
+          "vi": "Webcam bật chưa?",
+          "ipa": "/ɪz ðə ˈwɛbˌkæm ɑn/"
+        },
+        {
+          "en": "Look at the webcam when you talk.",
+          "vi": "Nói chuyện thì nhìn vô webcam nha.",
+          "ipa": "/lʊk æt ðə ˈwɛbˌkæm wɛn ju tɔk/"
+        },
+        {
+          "en": "The webcam is the tiny camera on the laptop.",
+          "vi": "Webcam là cái camera nhỏ trên máy tính.",
+          "ipa": "/ðə ˈwɛbˌkæm ɪz ðə ˈtaɪni ˈkæmɚə ɑn ðə ˈlæpˌtɑp/"
+        },
+        {
+          "en": "I saw my cousins on the webcam!",
+          "vi": "Con thấy mấy anh chị họ qua webcam!",
+          "ipa": "/aɪ sɔ maɪ ˈkʌzənz ɑn ðə ˈwɛbˌkæm/"
+        }
+      ]
+    },
+    {
+      "id": "v-technology-070",
+      "en": "plug in",
+      "vi": "cắm điện",
+      "pos": "phrase",
+      "emoji": "🔌",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Okay, plug it in!",
+          "vi": "Rồi, cắm điện vô đi!"
+        },
+        {
+          "en": "Did you plug in the charger?",
+          "vi": "Con cắm sạc chưa?"
+        },
+        {
+          "en": "Ask a grown-up to plug it in.",
+          "vi": "Nhờ người lớn cắm điện nha."
+        },
+        {
+          "en": "Never plug things in with wet hands.",
+          "vi": "Đừng bao giờ cắm điện khi tay ướt."
+        },
+        {
+          "en": "I asked Daddy to plug in my lamp.",
+          "vi": "Con nhờ ba cắm đèn cho con."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-071",
+      "en": "power bank",
+      "vi": "sạc dự phòng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Good thing we have a power bank!",
+          "vi": "May mà có sạc dự phòng!"
+        },
+        {
+          "en": "Is the power bank charged?",
+          "vi": "Sạc dự phòng đầy pin chưa?"
+        },
+        {
+          "en": "Put the power bank in the bag.",
+          "vi": "Bỏ sạc dự phòng vô túi nha."
+        },
+        {
+          "en": "A power bank charges your phone anywhere.",
+          "vi": "Sạc dự phòng sạc điện thoại ở đâu cũng được."
+        },
+        {
+          "en": "We used the power bank on the long trip.",
+          "vi": "Nhà mình xài sạc dự phòng trong chuyến đi dài."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-072",
+      "en": "log out",
+      "vi": "đăng xuất",
+      "pos": "phrase",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "All done? Log out!",
+          "vi": "Xong chưa? Đăng xuất nha!"
+        },
+        {
+          "en": "Did you log out of the game?",
+          "vi": "Con đăng xuất khỏi trò chơi chưa?"
+        },
+        {
+          "en": "Always log out on the school computer.",
+          "vi": "Luôn đăng xuất trên máy tính ở trường nha."
+        },
+        {
+          "en": "If you don't log out, someone could use your account.",
+          "vi": "Nếu hông đăng xuất, người khác có thể xài tài khoản của con."
+        },
+        {
+          "en": "I logged out before I turned off the tablet.",
+          "vi": "Con đăng xuất rồi mới tắt máy tính bảng."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-073",
+      "en": "account",
+      "vi": "tài khoản",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This is your learning account.",
+          "vi": "Đây là tài khoản học tập của con."
+        },
+        {
+          "en": "Do you remember your account?",
+          "vi": "Con nhớ tài khoản của con hông?"
+        },
+        {
+          "en": "Ask me before you make a new account.",
+          "vi": "Hỏi mình trước khi tạo tài khoản mới nha."
+        },
+        {
+          "en": "Your account keeps your progress saved.",
+          "vi": "Tài khoản lưu lại tiến độ của con."
+        },
+        {
+          "en": "My teacher made me a school account.",
+          "vi": "Cô giáo tạo cho con một tài khoản ở trường."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-074",
+      "en": "username",
+      "vi": "tên đăng nhập",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Type your username here.",
+          "vi": "Gõ tên đăng nhập vô đây nha."
+        },
+        {
+          "en": "What's your username?",
+          "vi": "Tên đăng nhập của con là gì?"
+        },
+        {
+          "en": "Pick a username that isn't your real name.",
+          "vi": "Chọn tên đăng nhập hông phải tên thật nha."
+        },
+        {
+          "en": "A fun username keeps you safer online.",
+          "vi": "Tên đăng nhập vui vui giúp con an toàn hơn trên mạng."
+        },
+        {
+          "en": "My username is a funny animal name.",
+          "vi": "Tên đăng nhập của con là tên một con vật vui nhộn."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-075",
+      "en": "upload",
+      "vi": "tải lên",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Okay, it's uploading!",
+          "vi": "Rồi, nó đang tải lên!"
+        },
+        {
+          "en": "Did the photo upload?",
+          "vi": "Hình tải lên chưa?"
+        },
+        {
+          "en": "Ask me before you upload anything.",
+          "vi": "Hỏi mình trước khi tải gì lên nha."
+        },
+        {
+          "en": "Uploading big videos takes a long time.",
+          "vi": "Tải video lớn lên mất nhiều thời gian lắm."
+        },
+        {
+          "en": "I uploaded my homework for my teacher.",
+          "vi": "Con tải bài tập lên cho cô rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-076",
+      "en": "online safety",
+      "vi": "an toàn trên mạng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Online safety is really important.",
+          "vi": "An toàn trên mạng quan trọng lắm."
+        },
+        {
+          "en": "What do you know about online safety?",
+          "vi": "Con biết gì về an toàn trên mạng?"
+        },
+        {
+          "en": "Let's go over our online safety rules.",
+          "vi": "Mình ôn lại luật an toàn trên mạng nha."
+        },
+        {
+          "en": "Online safety means never sharing your address.",
+          "vi": "An toàn trên mạng là hông bao giờ chia sẻ địa chỉ nhà."
+        },
+        {
+          "en": "We learned about online safety at school today.",
+          "vi": "Hôm nay ở trường con học về an toàn trên mạng."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-077",
+      "en": "device",
+      "vi": "thiết bị",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Okay, devices away!",
+          "vi": "Rồi, cất thiết bị đi nha!"
+        },
+        {
+          "en": "How many devices do we have at home?",
+          "vi": "Nhà mình có bao nhiêu thiết bị?"
+        },
+        {
+          "en": "Put your device in the basket at dinner.",
+          "vi": "Ăn tối thì để thiết bị vô giỏ nha."
+        },
+        {
+          "en": "Phones and tablets are both devices.",
+          "vi": "Điện thoại và máy tính bảng đều là thiết bị."
+        },
+        {
+          "en": "I charge my device in the living room at night.",
+          "vi": "Tối con sạc thiết bị ở phòng khách."
+        }
+      ]
+    },
+    {
+      "id": "v-technology-078",
+      "en": "glitch",
+      "vi": "lỗi máy",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, a glitch!",
+          "vi": "Ui, bị lỗi rồi!"
+        },
+        {
+          "en": "Did the game have a glitch?",
+          "vi": "Trò chơi bị lỗi hả?"
+        },
+        {
+          "en": "Let's close it and fix the glitch.",
+          "vi": "Mình tắt đi rồi sửa lỗi nha."
+        },
+        {
+          "en": "A little glitch made the screen freeze.",
+          "vi": "Một lỗi nhỏ làm màn hình bị đứng."
+        },
+        {
+          "en": "There was a glitch, so I lost my progress.",
+          "vi": "Bị lỗi nên con mất hết tiến độ."
+        }
+      ]
     }
   ]
 }

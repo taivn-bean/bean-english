@@ -1689,6 +1689,837 @@
           "vi": "Lần trước mình bị hết xăng, nhớ không?"
         }
       ]
+    },
+    {
+      "id": "v-vehicles-053",
+      "en": "scooter",
+      "vi": "xe trượt scooter",
+      "pos": "noun",
+      "emoji": "🛴",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a red scooter!",
+          "vi": "Nhìn nè, chiếc scooter màu đỏ!"
+        },
+        {
+          "en": "Do you want to ride your scooter?",
+          "vi": "Con muốn chạy scooter hông?"
+        },
+        {
+          "en": "Push with one foot on the scooter.",
+          "vi": "Đẩy một chân khi chạy scooter nha."
+        },
+        {
+          "en": "Your scooter is so fast!",
+          "vi": "Scooter của con chạy nhanh ghê!"
+        },
+        {
+          "en": "I can ride my scooter!",
+          "vi": "Con biết chạy scooter nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-054",
+      "en": "go-kart",
+      "vi": "xe go-kart",
+      "pos": "noun",
+      "ipa": "ˈɡoʊˌkɑrt",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Vroom, a go-kart!",
+          "vi": "Brừm, xe go-kart nè!",
+          "ipa": "/vɹum ə ˈɡoʊˌkɑrt/"
+        },
+        {
+          "en": "Do you want to drive a go-kart?",
+          "vi": "Con muốn lái xe go-kart hông?",
+          "ipa": "/du ju wɑnt tu dɹaɪv ə ˈɡoʊˌkɑrt/"
+        },
+        {
+          "en": "Hold the wheel tight in the go-kart.",
+          "vi": "Nắm chặt vô lăng khi lái go-kart nha.",
+          "ipa": "/hoʊld ðə wil taɪt ɪn ðə ˈɡoʊˌkɑrt/"
+        },
+        {
+          "en": "The go-kart is low and fast.",
+          "vi": "Xe go-kart thấp mà chạy nhanh.",
+          "ipa": "/ðə ˈɡoʊˌkɑrt ɪz loʊ ənd fæst/"
+        },
+        {
+          "en": "I drove a go-kart with Daddy!",
+          "vi": "Con lái xe go-kart với ba!",
+          "ipa": "/aɪ dɹoʊv ə ˈɡoʊˌkɑrt wɪð ˈdædi/"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-055",
+      "en": "monster truck",
+      "vi": "xe tải quái vật",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a monster truck!",
+          "vi": "Wow, xe tải quái vật!"
+        },
+        {
+          "en": "Look at the monster truck's big wheels!",
+          "vi": "Nhìn bánh xe to đùng của xe tải quái vật kìa!"
+        },
+        {
+          "en": "Let's race our monster trucks!",
+          "vi": "Mình đua xe tải quái vật nha!"
+        },
+        {
+          "en": "Monster trucks can jump so high!",
+          "vi": "Xe tải quái vật nhảy cao ghê!"
+        },
+        {
+          "en": "My monster truck is the biggest!",
+          "vi": "Xe tải quái vật của con to nhất!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-056",
+      "en": "ice cream truck",
+      "vi": "xe bán kem",
+      "pos": "noun",
+      "emoji": "🍦",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Listen, the ice cream truck!",
+          "vi": "Nghe nè, xe bán kem tới!"
+        },
+        {
+          "en": "Do you hear the ice cream truck music?",
+          "vi": "Con nghe nhạc xe bán kem hông?"
+        },
+        {
+          "en": "Let's wave at the ice cream truck!",
+          "vi": "Mình vẫy xe bán kem nha!"
+        },
+        {
+          "en": "The ice cream truck is pink and white.",
+          "vi": "Xe bán kem màu hồng với trắng."
+        },
+        {
+          "en": "I got a cone from the ice cream truck!",
+          "vi": "Con mua được cây kem từ xe bán kem!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-057",
+      "en": "bulldozer",
+      "vi": "xe ủi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big yellow bulldozer!",
+          "vi": "Nhìn nè, chiếc xe ủi màu vàng to ghê!"
+        },
+        {
+          "en": "What is the bulldozer pushing?",
+          "vi": "Xe ủi đang đẩy cái gì vậy?"
+        },
+        {
+          "en": "Let's push the sand like a bulldozer.",
+          "vi": "Mình đẩy cát như xe ủi nha."
+        },
+        {
+          "en": "The bulldozer has a giant blade.",
+          "vi": "Xe ủi có cái lưỡi xúc khổng lồ."
+        },
+        {
+          "en": "I saw a bulldozer on the road!",
+          "vi": "Con thấy xe ủi trên đường!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-058",
+      "en": "crane",
+      "vi": "xe cần cẩu",
+      "pos": "noun",
+      "emoji": "🏗️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a tall crane!",
+          "vi": "Wow, cần cẩu cao ghê!"
+        },
+        {
+          "en": "What is the crane lifting?",
+          "vi": "Cần cẩu đang nhấc cái gì vậy?"
+        },
+        {
+          "en": "Let's count the cranes on the building.",
+          "vi": "Mình đếm mấy cái cần cẩu trên tòa nhà nha."
+        },
+        {
+          "en": "The crane lifts heavy things up high.",
+          "vi": "Cần cẩu nhấc đồ nặng lên cao."
+        },
+        {
+          "en": "I built a crane with my blocks!",
+          "vi": "Con xếp hình được cái cần cẩu!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-059",
+      "en": "jet",
+      "vi": "máy bay phản lực",
+      "pos": "noun",
+      "emoji": "✈️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Whoosh, a jet!",
+          "vi": "Vút, máy bay phản lực!"
+        },
+        {
+          "en": "Did you hear the jet?",
+          "vi": "Con có nghe tiếng máy bay phản lực hông?"
+        },
+        {
+          "en": "Fly like a jet, arms out!",
+          "vi": "Dang tay bay như máy bay phản lực nè!"
+        },
+        {
+          "en": "Jets fly super fast and high.",
+          "vi": "Máy bay phản lực bay nhanh và cao lắm."
+        },
+        {
+          "en": "A jet left a white line in the sky!",
+          "vi": "Máy bay phản lực để lại vệt trắng trên trời!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-060",
+      "en": "horn",
+      "vi": "còi xe",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Beep beep! That's the horn!",
+          "vi": "Bíp bíp! Tiếng còi xe đó!"
+        },
+        {
+          "en": "Can you find the horn?",
+          "vi": "Con tìm cái còi được hông?"
+        },
+        {
+          "en": "Press the horn on your bike.",
+          "vi": "Bóp còi xe đạp của con đi."
+        },
+        {
+          "en": "That horn is really loud!",
+          "vi": "Cái còi đó to quá!"
+        },
+        {
+          "en": "I pressed my bike horn!",
+          "vi": "Con bóp còi xe đạp rồi nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-061",
+      "en": "tow truck",
+      "vi": "xe cứu hộ",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a tow truck!",
+          "vi": "Nhìn nè, xe cứu hộ!"
+        },
+        {
+          "en": "What is the tow truck pulling?",
+          "vi": "Xe cứu hộ đang kéo cái gì vậy?"
+        },
+        {
+          "en": "Let's play tow truck with your cars.",
+          "vi": "Mình chơi xe cứu hộ với mấy chiếc xe của con nha."
+        },
+        {
+          "en": "The tow truck helps broken cars.",
+          "vi": "Xe cứu hộ giúp mấy chiếc xe bị hư."
+        },
+        {
+          "en": "A tow truck took our car to the shop.",
+          "vi": "Xe cứu hộ kéo xe nhà mình đi sửa."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-062",
+      "en": "jeep",
+      "vi": "xe jeep",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a green jeep!",
+          "vi": "Ồ, xe jeep màu xanh!"
+        },
+        {
+          "en": "Can a jeep drive on bumpy roads?",
+          "vi": "Xe jeep chạy đường gồ ghề được hông?"
+        },
+        {
+          "en": "Hold on tight in the jeep!",
+          "vi": "Bám chặt khi ngồi xe jeep nha!"
+        },
+        {
+          "en": "The jeep has no roof.",
+          "vi": "Chiếc xe jeep này hông có mui."
+        },
+        {
+          "en": "We rode a jeep to see the animals.",
+          "vi": "Nhà mình đi xe jeep coi thú."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-063",
+      "en": "minivan",
+      "vi": "xe bảy chỗ",
+      "pos": "noun",
+      "emoji": "🚐",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here comes our minivan!",
+          "vi": "Xe bảy chỗ nhà mình tới rồi!"
+        },
+        {
+          "en": "How many seats are in the minivan?",
+          "vi": "Xe bảy chỗ có bao nhiêu ghế?"
+        },
+        {
+          "en": "Climb into the minivan, please.",
+          "vi": "Leo lên xe bảy chỗ nha con."
+        },
+        {
+          "en": "The minivan fits the whole family.",
+          "vi": "Xe bảy chỗ chở được cả nhà."
+        },
+        {
+          "en": "We took a minivan to the beach.",
+          "vi": "Nhà mình đi xe bảy chỗ ra biển."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-064",
+      "en": "pickup truck",
+      "vi": "xe bán tải",
+      "pos": "noun",
+      "emoji": "🛻",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a red pickup truck!",
+          "vi": "Nhìn nè, xe bán tải màu đỏ!"
+        },
+        {
+          "en": "What's in the back of the pickup truck?",
+          "vi": "Phía sau xe bán tải có gì vậy?"
+        },
+        {
+          "en": "Let's load the boxes into the pickup truck.",
+          "vi": "Mình chất mấy cái thùng lên xe bán tải nha."
+        },
+        {
+          "en": "A pickup truck has an open back.",
+          "vi": "Xe bán tải có thùng sau để hở."
+        },
+        {
+          "en": "Grandpa carried a tree in his pickup truck.",
+          "vi": "Ông chở cái cây bằng xe bán tải."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-065",
+      "en": "electric car",
+      "vi": "xe điện",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "That's an electric car!",
+          "vi": "Đó là xe điện!"
+        },
+        {
+          "en": "Does an electric car need gas?",
+          "vi": "Xe điện có cần đổ xăng hông?"
+        },
+        {
+          "en": "Let's plug in the electric car.",
+          "vi": "Mình cắm sạc cho xe điện nha."
+        },
+        {
+          "en": "Electric cars are really quiet.",
+          "vi": "Xe điện chạy êm lắm."
+        },
+        {
+          "en": "We charged the electric car at the station.",
+          "vi": "Nhà mình sạc xe điện ở trạm."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-066",
+      "en": "speedboat",
+      "vi": "xuồng máy",
+      "pos": "noun",
+      "emoji": "🚤",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Zoom! A speedboat!",
+          "vi": "Vút! Xuồng máy nè!"
+        },
+        {
+          "en": "Do you want to ride a speedboat?",
+          "vi": "Con muốn đi xuồng máy hông?"
+        },
+        {
+          "en": "Wear your life jacket on the speedboat.",
+          "vi": "Đi xuồng máy thì mặc áo phao nha."
+        },
+        {
+          "en": "The speedboat makes big splashes.",
+          "vi": "Xuồng máy làm nước bắn tung tóe."
+        },
+        {
+          "en": "We rode a speedboat to the island.",
+          "vi": "Nhà mình đi xuồng máy ra đảo."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-067",
+      "en": "rowboat",
+      "vi": "thuyền chèo",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a little rowboat!",
+          "vi": "Nhìn nè, chiếc thuyền chèo nhỏ!"
+        },
+        {
+          "en": "Can you row the rowboat?",
+          "vi": "Con chèo thuyền được hông?"
+        },
+        {
+          "en": "Sit still in the rowboat.",
+          "vi": "Ngồi yên trong thuyền nha."
+        },
+        {
+          "en": "The rowboat moves slowly on the lake.",
+          "vi": "Thuyền chèo đi chầm chậm trên hồ."
+        },
+        {
+          "en": "I helped Daddy row the rowboat!",
+          "vi": "Con phụ ba chèo thuyền!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-068",
+      "en": "headlights",
+      "vi": "đèn pha",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, bright headlights!",
+          "vi": "Nhìn nè, đèn pha sáng ghê!"
+        },
+        {
+          "en": "Can you turn on the headlights?",
+          "vi": "Con bật đèn pha được hông?"
+        },
+        {
+          "en": "Turn on the headlights, it's getting dark.",
+          "vi": "Bật đèn pha lên đi, trời tối rồi."
+        },
+        {
+          "en": "The headlights look like the car's eyes.",
+          "vi": "Đèn pha giống đôi mắt của xe."
+        },
+        {
+          "en": "The headlights lit up the road at night.",
+          "vi": "Đèn pha chiếu sáng đường ban đêm."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-069",
+      "en": "handlebars",
+      "vi": "tay lái xe đạp",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hold the handlebars!",
+          "vi": "Nắm tay lái nha!"
+        },
+        {
+          "en": "Are your hands on the handlebars?",
+          "vi": "Tay con để trên tay lái chưa?"
+        },
+        {
+          "en": "Keep both hands on the handlebars.",
+          "vi": "Giữ cả hai tay trên tay lái nha."
+        },
+        {
+          "en": "My handlebars have pink streamers.",
+          "vi": "Tay lái xe con có tua rua màu hồng."
+        },
+        {
+          "en": "I let go of the handlebars and almost fell.",
+          "vi": "Con buông tay lái suýt té."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-070",
+      "en": "windshield wipers",
+      "vi": "cần gạt nước",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Swish, swish, windshield wipers!",
+          "vi": "Xoẹt xoẹt, cần gạt nước nè!"
+        },
+        {
+          "en": "Can you turn on the windshield wipers?",
+          "vi": "Con bật cần gạt nước được hông?"
+        },
+        {
+          "en": "Watch the windshield wipers go.",
+          "vi": "Coi cần gạt nước chạy kìa."
+        },
+        {
+          "en": "Windshield wipers clear the rain away.",
+          "vi": "Cần gạt nước gạt nước mưa đi."
+        },
+        {
+          "en": "The windshield wipers went super fast in the storm.",
+          "vi": "Mưa bão nên cần gạt nước chạy nhanh lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-071",
+      "en": "steamroller",
+      "vi": "xe lu",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a steamroller!",
+          "vi": "Nhìn nè, xe lu!"
+        },
+        {
+          "en": "What does the steamroller do?",
+          "vi": "Xe lu dùng để làm gì?"
+        },
+        {
+          "en": "Roll the dough flat like a steamroller.",
+          "vi": "Cán bột dẹp lép như xe lu nè."
+        },
+        {
+          "en": "The steamroller makes the road flat.",
+          "vi": "Xe lu làm mặt đường bằng phẳng."
+        },
+        {
+          "en": "We saw a steamroller fixing the road.",
+          "vi": "Tụi con thấy xe lu đang sửa đường."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-072",
+      "en": "cyclo",
+      "vi": "xích lô",
+      "pos": "noun",
+      "ipa": "ˈsaɪkloʊ",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a cyclo!",
+          "vi": "Nhìn nè, xích lô!",
+          "ipa": "/lʊk ə ˈsaɪkloʊ/"
+        },
+        {
+          "en": "Do you want to ride a cyclo?",
+          "vi": "Con muốn đi xích lô hông?",
+          "ipa": "/du ju wɑnt tu ɹaɪd ə ˈsaɪkloʊ/"
+        },
+        {
+          "en": "Sit back and enjoy the cyclo ride.",
+          "vi": "Ngồi dựa ra ngắm phố khi đi xích lô nha.",
+          "ipa": "/sɪt bæk ənd ˌɛnˈdʒɔɪ ðə ˈsaɪkloʊ ɹaɪd/"
+        },
+        {
+          "en": "The driver pedals the cyclo from behind.",
+          "vi": "Bác tài đạp xích lô từ phía sau.",
+          "ipa": "/ðə ˈdɹaɪvɚ ˈpɛdəlz ðə ˈsaɪkloʊ fɹʌm bɪˈhaɪnd/"
+        },
+        {
+          "en": "We rode a cyclo around the old town.",
+          "vi": "Nhà mình đi xích lô quanh phố cổ.",
+          "ipa": "/wi ɹoʊd ə ˈsaɪkloʊ ɚˈaʊnd ðə oʊld taʊn/"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-073",
+      "en": "forklift",
+      "vi": "xe nâng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a forklift!",
+          "vi": "Nhìn nè, xe nâng!"
+        },
+        {
+          "en": "What is the forklift lifting?",
+          "vi": "Xe nâng đang nâng cái gì vậy?"
+        },
+        {
+          "en": "Stay away from the forklift, it's busy.",
+          "vi": "Tránh xa xe nâng nha, nó đang làm việc."
+        },
+        {
+          "en": "A forklift lifts heavy boxes with its forks.",
+          "vi": "Xe nâng nhấc thùng nặng bằng hai càng."
+        },
+        {
+          "en": "We saw a forklift at the big warehouse.",
+          "vi": "Tụi con thấy xe nâng ở nhà kho lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-074",
+      "en": "kayak",
+      "vi": "thuyền kayak",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a yellow kayak!",
+          "vi": "Ồ, thuyền kayak màu vàng!"
+        },
+        {
+          "en": "Do you want to paddle a kayak?",
+          "vi": "Con muốn chèo thuyền kayak hông?"
+        },
+        {
+          "en": "Paddle on both sides of the kayak.",
+          "vi": "Chèo hai bên thuyền kayak nha."
+        },
+        {
+          "en": "A kayak is long and narrow.",
+          "vi": "Thuyền kayak dài và hẹp."
+        },
+        {
+          "en": "I paddled a kayak in Ha Long Bay!",
+          "vi": "Con chèo kayak ở vịnh Hạ Long!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-075",
+      "en": "cruise ship",
+      "vi": "tàu du lịch",
+      "pos": "noun",
+      "emoji": "🛳️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a giant cruise ship!",
+          "vi": "Wow, tàu du lịch khổng lồ!"
+        },
+        {
+          "en": "How many people fit on a cruise ship?",
+          "vi": "Tàu du lịch chở được bao nhiêu người?"
+        },
+        {
+          "en": "Let's wave at the cruise ship!",
+          "vi": "Mình vẫy tay với tàu du lịch nha!"
+        },
+        {
+          "en": "A cruise ship has pools and restaurants inside.",
+          "vi": "Tàu du lịch có hồ bơi với nhà hàng ở trong."
+        },
+        {
+          "en": "I'd love to travel on a cruise ship someday.",
+          "vi": "Sau này con muốn đi tàu du lịch."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-076",
+      "en": "cargo ship",
+      "vi": "tàu chở hàng",
+      "pos": "noun",
+      "emoji": "🚢",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at that huge cargo ship!",
+          "vi": "Nhìn chiếc tàu chở hàng khổng lồ kìa!"
+        },
+        {
+          "en": "What do you think is in the cargo ship?",
+          "vi": "Con nghĩ trong tàu chở hàng có gì?"
+        },
+        {
+          "en": "Count the boxes on the cargo ship.",
+          "vi": "Đếm mấy cái thùng trên tàu chở hàng đi."
+        },
+        {
+          "en": "Cargo ships carry things around the world.",
+          "vi": "Tàu chở hàng chở đồ đi khắp thế giới."
+        },
+        {
+          "en": "My toys probably came on a cargo ship.",
+          "vi": "Đồ chơi của con chắc được chở bằng tàu chở hàng."
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-077",
+      "en": "bullet train",
+      "vi": "tàu cao tốc",
+      "pos": "noun",
+      "emoji": "🚄",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoosh! A bullet train!",
+          "vi": "Vút! Tàu cao tốc!"
+        },
+        {
+          "en": "How fast can a bullet train go?",
+          "vi": "Tàu cao tốc chạy nhanh cỡ nào?"
+        },
+        {
+          "en": "Let's ride the bullet train next trip.",
+          "vi": "Chuyến sau mình đi tàu cao tốc nha."
+        },
+        {
+          "en": "A bullet train has a long pointy nose.",
+          "vi": "Tàu cao tốc có cái mũi dài nhọn."
+        },
+        {
+          "en": "The bullet train was faster than a car!",
+          "vi": "Tàu cao tốc chạy nhanh hơn xe hơi!"
+        }
+      ]
+    },
+    {
+      "id": "v-vehicles-078",
+      "en": "tram",
+      "vi": "xe điện trên ray",
+      "pos": "noun",
+      "emoji": "🚋",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ding ding! Here comes the tram!",
+          "vi": "Leng keng! Xe điện tới rồi!"
+        },
+        {
+          "en": "Where does this tram go?",
+          "vi": "Chiếc xe điện này đi đâu?"
+        },
+        {
+          "en": "Hold the pole on the tram.",
+          "vi": "Nắm cây cột trên xe điện nha."
+        },
+        {
+          "en": "A tram runs on rails in the street.",
+          "vi": "Xe điện chạy trên đường ray giữa phố."
+        },
+        {
+          "en": "We took a tram to the old city.",
+          "vi": "Nhà mình đi xe điện tới phố cổ."
+        }
+      ]
     }
   ]
 }

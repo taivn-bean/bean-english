@@ -1698,6 +1698,831 @@
           "vi": "Con tự tô hết mấy đường chấm chấm luôn!"
         }
       ]
+    },
+    {
+      "id": "v-colors-shapes-053",
+      "en": "light pink",
+      "vi": "màu hồng nhạt",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, light pink!",
+          "vi": "Ồ, màu hồng nhạt!"
+        },
+        {
+          "en": "Do you want the light pink one?",
+          "vi": "Con muốn cái màu hồng nhạt hông?"
+        },
+        {
+          "en": "Color the flower light pink.",
+          "vi": "Tô bông hoa màu hồng nhạt nha."
+        },
+        {
+          "en": "Light pink is so soft and pretty.",
+          "vi": "Màu hồng nhạt nhẹ nhàng dễ thương ghê."
+        },
+        {
+          "en": "I like light pink!",
+          "vi": "Con thích màu hồng nhạt!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-054",
+      "en": "light green",
+      "vi": "màu xanh lá nhạt",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a light green leaf!",
+          "vi": "Nhìn nè, cái lá xanh nhạt!"
+        },
+        {
+          "en": "Where's the light green crayon?",
+          "vi": "Cây bút màu xanh lá nhạt đâu rồi?"
+        },
+        {
+          "en": "Let's paint the grass light green.",
+          "vi": "Mình tô cỏ màu xanh lá nhạt nha."
+        },
+        {
+          "en": "Light green looks fresh and new.",
+          "vi": "Màu xanh lá nhạt nhìn tươi mát ghê."
+        },
+        {
+          "en": "My cup is light green!",
+          "vi": "Ly của con màu xanh lá nhạt!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-055",
+      "en": "dark red",
+      "vi": "màu đỏ đậm",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, dark red cherries!",
+          "vi": "Wow, trái cherry đỏ đậm!"
+        },
+        {
+          "en": "Is this red or dark red?",
+          "vi": "Cái này màu đỏ hay đỏ đậm?"
+        },
+        {
+          "en": "Pick the dark red crayon.",
+          "vi": "Lấy cây bút màu đỏ đậm nha."
+        },
+        {
+          "en": "Dark red is deeper than red.",
+          "vi": "Màu đỏ đậm sẫm hơn màu đỏ."
+        },
+        {
+          "en": "My new shoes are dark red.",
+          "vi": "Đôi giày mới của con màu đỏ đậm."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-056",
+      "en": "sky blue",
+      "vi": "màu xanh da trời",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look up, it's sky blue!",
+          "vi": "Nhìn lên nè, màu xanh da trời!"
+        },
+        {
+          "en": "Do you have a sky blue crayon?",
+          "vi": "Con có bút màu xanh da trời hông?"
+        },
+        {
+          "en": "Color the sky sky blue.",
+          "vi": "Tô bầu trời màu xanh da trời nha."
+        },
+        {
+          "en": "Sky blue is a happy color.",
+          "vi": "Màu xanh da trời nhìn vui ghê."
+        },
+        {
+          "en": "I want the sky blue balloon!",
+          "vi": "Con muốn trái bong bóng màu xanh da trời!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-057",
+      "en": "navy blue",
+      "vi": "màu xanh đen",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "That's navy blue!",
+          "vi": "Đó là màu xanh đen!"
+        },
+        {
+          "en": "Is it navy blue or black?",
+          "vi": "Màu xanh đen hay màu đen vậy con?"
+        },
+        {
+          "en": "Wear your navy blue shorts today.",
+          "vi": "Hôm nay mặc quần đùi xanh đen nha."
+        },
+        {
+          "en": "Navy blue is a very dark blue.",
+          "vi": "Xanh đen là màu xanh rất đậm."
+        },
+        {
+          "en": "My school uniform is navy blue.",
+          "vi": "Đồng phục của con màu xanh đen."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-058",
+      "en": "turquoise",
+      "vi": "màu xanh ngọc",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, turquoise water!",
+          "vi": "Wow, nước màu xanh ngọc!"
+        },
+        {
+          "en": "Is turquoise more blue or green?",
+          "vi": "Xanh ngọc giống xanh dương hay xanh lá hơn?"
+        },
+        {
+          "en": "Let's mix blue and green for turquoise.",
+          "vi": "Mình pha xanh dương với xanh lá ra màu xanh ngọc nha."
+        },
+        {
+          "en": "Turquoise reminds me of the beach.",
+          "vi": "Màu xanh ngọc làm mình nhớ biển ghê."
+        },
+        {
+          "en": "I painted the sea turquoise.",
+          "vi": "Con tô biển màu xanh ngọc."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-059",
+      "en": "violet",
+      "vi": "màu tím violet",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, violet!",
+          "vi": "Ồ, màu tím violet!"
+        },
+        {
+          "en": "Can you find something violet?",
+          "vi": "Con tìm cái gì màu tím violet được hông?"
+        },
+        {
+          "en": "Point to the violet one.",
+          "vi": "Chỉ cái màu tím violet đi con."
+        },
+        {
+          "en": "Violet is a bluish purple.",
+          "vi": "Tím violet là màu tím ngả xanh."
+        },
+        {
+          "en": "The last color in the rainbow is violet.",
+          "vi": "Màu cuối của cầu vồng là tím violet."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-060",
+      "en": "beige",
+      "vi": "màu be",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This bag is beige.",
+          "vi": "Cái túi này màu be."
+        },
+        {
+          "en": "Do you like beige or brown?",
+          "vi": "Con thích màu be hay màu nâu?"
+        },
+        {
+          "en": "Grab your beige jacket, please.",
+          "vi": "Lấy cái áo khoác màu be nha con."
+        },
+        {
+          "en": "Beige is a light, sandy color.",
+          "vi": "Màu be là màu nhạt như cát."
+        },
+        {
+          "en": "Our couch is beige.",
+          "vi": "Ghế sofa nhà mình màu be."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-061",
+      "en": "lavender",
+      "vi": "màu tím oải hương",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Pretty lavender!",
+          "vi": "Màu tím oải hương đẹp ghê!"
+        },
+        {
+          "en": "Do you want the lavender paper?",
+          "vi": "Con muốn tờ giấy tím nhạt hông?"
+        },
+        {
+          "en": "Use lavender for the butterfly.",
+          "vi": "Tô con bướm màu tím nhạt nha."
+        },
+        {
+          "en": "Lavender is a soft, light purple.",
+          "vi": "Màu oải hương là màu tím nhạt nhẹ nhàng."
+        },
+        {
+          "en": "My blanket is lavender.",
+          "vi": "Cái mền của con màu tím nhạt."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-062",
+      "en": "pale",
+      "vi": "nhạt",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how pale this blue is!",
+          "vi": "Nhìn màu xanh này nhạt chưa!"
+        },
+        {
+          "en": "Is this yellow too pale?",
+          "vi": "Màu vàng này có nhạt quá hông?"
+        },
+        {
+          "en": "Add white to make it pale.",
+          "vi": "Thêm màu trắng vô cho nó nhạt đi."
+        },
+        {
+          "en": "The sky looks pale this morning.",
+          "vi": "Sáng nay bầu trời nhạt màu ghê."
+        },
+        {
+          "en": "I made a pale pink with lots of white.",
+          "vi": "Con pha nhiều trắng ra màu hồng nhạt."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-063",
+      "en": "darker",
+      "vi": "đậm hơn",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, this one is darker!",
+          "vi": "Ồ, cái này đậm hơn!"
+        },
+        {
+          "en": "Which green is darker?",
+          "vi": "Màu xanh nào đậm hơn?"
+        },
+        {
+          "en": "Press harder to make it darker.",
+          "vi": "Tô mạnh tay hơn cho màu đậm hơn nha."
+        },
+        {
+          "en": "Add black and it gets darker.",
+          "vi": "Thêm màu đen là nó đậm hơn."
+        },
+        {
+          "en": "My hair is darker than yours!",
+          "vi": "Tóc con đen đậm hơn tóc ba mẹ!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-064",
+      "en": "teal",
+      "vi": "màu xanh mòng két",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's teal, not blue!",
+          "vi": "Đó là màu xanh mòng két, hông phải xanh dương!"
+        },
+        {
+          "en": "Have you heard of the color teal?",
+          "vi": "Con biết màu xanh mòng két hông?"
+        },
+        {
+          "en": "Let's use teal for the ocean.",
+          "vi": "Mình dùng màu xanh mòng két tô biển nha."
+        },
+        {
+          "en": "Teal is a dark blue-green.",
+          "vi": "Xanh mòng két là màu xanh lục lam đậm."
+        },
+        {
+          "en": "I chose a teal backpack because it's unique.",
+          "vi": "Con chọn ba lô màu xanh mòng két vì nó lạ."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-065",
+      "en": "magenta",
+      "vi": "màu hồng sẫm",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, bright magenta!",
+          "vi": "Wow, màu hồng sẫm rực rỡ!"
+        },
+        {
+          "en": "Is magenta pink or purple?",
+          "vi": "Màu hồng sẫm là hồng hay tím ta?"
+        },
+        {
+          "en": "Try the magenta marker.",
+          "vi": "Thử cây bút lông màu hồng sẫm đi."
+        },
+        {
+          "en": "Magenta really stands out.",
+          "vi": "Màu hồng sẫm nổi bật ghê."
+        },
+        {
+          "en": "I mixed red and purple to make magenta.",
+          "vi": "Con pha đỏ với tím ra màu hồng sẫm."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-066",
+      "en": "maroon",
+      "vi": "màu đỏ nâu",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a maroon scarf!",
+          "vi": "Ồ, cái khăn màu đỏ nâu!"
+        },
+        {
+          "en": "Is it maroon or dark red?",
+          "vi": "Màu đỏ nâu hay đỏ đậm vậy?"
+        },
+        {
+          "en": "Wear your maroon sweater today.",
+          "vi": "Hôm nay mặc áo len màu đỏ nâu nha."
+        },
+        {
+          "en": "Maroon is a deep brownish red.",
+          "vi": "Đỏ nâu là màu đỏ ngả nâu đậm."
+        },
+        {
+          "en": "Our team shirts are maroon this year.",
+          "vi": "Áo đội con năm nay màu đỏ nâu."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-067",
+      "en": "neon",
+      "vi": "màu dạ quang",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, neon green!",
+          "vi": "Wow, xanh dạ quang!"
+        },
+        {
+          "en": "Do you like neon colors?",
+          "vi": "Con thích màu dạ quang hông?"
+        },
+        {
+          "en": "Use the neon marker for the title.",
+          "vi": "Dùng bút màu dạ quang viết tựa nha."
+        },
+        {
+          "en": "Neon colors are super bright.",
+          "vi": "Màu dạ quang sáng chói luôn."
+        },
+        {
+          "en": "My neon shoelaces glow in the sun!",
+          "vi": "Dây giày dạ quang của con sáng rực dưới nắng!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-068",
+      "en": "cross",
+      "vi": "hình chữ thập",
+      "pos": "noun",
+      "emoji": "✖️",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a cross!",
+          "vi": "Nhìn nè, hình chữ thập!"
+        },
+        {
+          "en": "Can you draw a cross?",
+          "vi": "Con vẽ hình chữ thập được hông?"
+        },
+        {
+          "en": "Make a cross with two sticks.",
+          "vi": "Lấy hai que làm hình chữ thập nè."
+        },
+        {
+          "en": "A cross has two lines that meet.",
+          "vi": "Hình chữ thập có hai đường cắt nhau."
+        },
+        {
+          "en": "I made a cross!",
+          "vi": "Con làm hình chữ thập nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-069",
+      "en": "hot pink",
+      "vi": "màu hồng đậm",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, hot pink!",
+          "vi": "Wow, màu hồng đậm!"
+        },
+        {
+          "en": "Do you want the hot pink cup?",
+          "vi": "Con muốn cái ly màu hồng đậm hông?"
+        },
+        {
+          "en": "Color the heart hot pink.",
+          "vi": "Tô trái tim màu hồng đậm nha."
+        },
+        {
+          "en": "Hot pink is so bright and fun.",
+          "vi": "Màu hồng đậm rực rỡ vui ghê."
+        },
+        {
+          "en": "My new bike is hot pink!",
+          "vi": "Xe đạp mới của con màu hồng đậm!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-070",
+      "en": "curvy",
+      "vi": "cong cong",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a curvy line!",
+          "vi": "Ồ, đường cong cong!"
+        },
+        {
+          "en": "Is this line straight or curvy?",
+          "vi": "Đường này thẳng hay cong?"
+        },
+        {
+          "en": "Draw a curvy road, like this.",
+          "vi": "Vẽ con đường cong cong vầy nè."
+        },
+        {
+          "en": "The slide is long and curvy.",
+          "vi": "Cầu tuột dài và cong cong."
+        },
+        {
+          "en": "I drew a curvy snake!",
+          "vi": "Con vẽ con rắn cong cong nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-071",
+      "en": "curve",
+      "vi": "đường cong",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "See the curve?",
+          "vi": "Thấy đường cong hông?"
+        },
+        {
+          "en": "Can you trace the curve?",
+          "vi": "Con tô theo đường cong được hông?"
+        },
+        {
+          "en": "Follow the curve with your finger.",
+          "vi": "Lấy ngón tay dò theo đường cong nha."
+        },
+        {
+          "en": "A curve bends, it's not straight.",
+          "vi": "Đường cong thì uốn, hông thẳng."
+        },
+        {
+          "en": "The letter C is one big curve.",
+          "vi": "Chữ C là một đường cong lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-072",
+      "en": "rounded",
+      "vi": "tròn tròn",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Feel the rounded edges!",
+          "vi": "Sờ mấy cạnh tròn tròn nè!"
+        },
+        {
+          "en": "Are the corners pointy or rounded?",
+          "vi": "Mấy góc nhọn hay tròn vậy con?"
+        },
+        {
+          "en": "Pick the block with rounded corners.",
+          "vi": "Lấy khối có góc tròn nha."
+        },
+        {
+          "en": "Rounded corners are safer for kids.",
+          "vi": "Góc bo tròn an toàn hơn cho trẻ em."
+        },
+        {
+          "en": "My table has rounded corners.",
+          "vi": "Cái bàn của con có góc bo tròn."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-073",
+      "en": "outline",
+      "vi": "đường viền",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, just the outline!",
+          "vi": "Nhìn nè, chỉ có đường viền thôi!"
+        },
+        {
+          "en": "Can you trace the outline?",
+          "vi": "Con tô theo đường viền được hông?"
+        },
+        {
+          "en": "Draw the outline first, then color it.",
+          "vi": "Vẽ đường viền trước rồi mới tô màu nha."
+        },
+        {
+          "en": "The outline is thick and black.",
+          "vi": "Đường viền dày và màu đen."
+        },
+        {
+          "en": "I traced the outline of my hand.",
+          "vi": "Con vẽ đường viền bàn tay con."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-074",
+      "en": "angle",
+      "vi": "góc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at that sharp angle!",
+          "vi": "Nhìn cái góc nhọn kìa!"
+        },
+        {
+          "en": "How many angles does a triangle have?",
+          "vi": "Hình tam giác có mấy góc?"
+        },
+        {
+          "en": "Point to the biggest angle.",
+          "vi": "Chỉ cái góc lớn nhất đi con."
+        },
+        {
+          "en": "A square has four right angles.",
+          "vi": "Hình vuông có bốn góc vuông."
+        },
+        {
+          "en": "We measured angles in math class today.",
+          "vi": "Hôm nay lớp con đo góc trong giờ toán."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-075",
+      "en": "symmetry",
+      "vi": "sự đối xứng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, perfect symmetry!",
+          "vi": "Wow, đối xứng hoàn hảo!"
+        },
+        {
+          "en": "Does a butterfly have symmetry?",
+          "vi": "Con bướm có đối xứng hông?"
+        },
+        {
+          "en": "Fold the paper to check the symmetry.",
+          "vi": "Gấp tờ giấy lại để xem có đối xứng hông."
+        },
+        {
+          "en": "Both sides match, that's symmetry.",
+          "vi": "Hai bên giống nhau, đó là đối xứng."
+        },
+        {
+          "en": "I found symmetry in a leaf!",
+          "vi": "Con tìm thấy sự đối xứng trên cái lá!"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-076",
+      "en": "parallelogram",
+      "vi": "hình bình hành",
+      "pos": "noun",
+      "ipa": "ˌpærəˈlɛləˌɡræm",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's a parallelogram!",
+          "vi": "Đó là hình bình hành!",
+          "ipa": "/ðæts ə ˌpærəˈlɛləˌɡræm/"
+        },
+        {
+          "en": "How is a parallelogram different from a rectangle?",
+          "vi": "Hình bình hành khác hình chữ nhật chỗ nào?",
+          "ipa": "/haʊ ɪz ə ˌpærəˈlɛləˌɡræm ˈdɪfərənt frʌm ə ˈrɛkˌtæŋɡəl/"
+        },
+        {
+          "en": "Find the parallelogram in the picture.",
+          "vi": "Tìm hình bình hành trong hình nha.",
+          "ipa": "/faɪnd ðə ˌpærəˈlɛləˌɡræm ɪn ðə ˈpɪktʃɚ/"
+        },
+        {
+          "en": "A parallelogram looks like a leaning rectangle.",
+          "vi": "Hình bình hành giống hình chữ nhật bị nghiêng.",
+          "ipa": "/ə ˌpærəˈlɛləˌɡræm lʊks laɪk ə ˈlinɪŋ ˈrɛkˌtæŋɡəl/"
+        },
+        {
+          "en": "I drew a parallelogram with my ruler.",
+          "vi": "Con lấy thước vẽ hình bình hành.",
+          "ipa": "/aɪ dru ə ˌpærəˈlɛləˌɡræm wɪð maɪ ˈrulɚ/"
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-077",
+      "en": "prism",
+      "vi": "hình lăng trụ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a glass prism!",
+          "vi": "Nhìn nè, khối lăng trụ thủy tinh!"
+        },
+        {
+          "en": "How many faces does this prism have?",
+          "vi": "Khối lăng trụ này có mấy mặt?"
+        },
+        {
+          "en": "Hold the prism up to the light.",
+          "vi": "Đưa khối lăng trụ lên chỗ có ánh sáng nha."
+        },
+        {
+          "en": "A prism can make a little rainbow.",
+          "vi": "Khối lăng trụ có thể tạo ra cầu vồng nhỏ."
+        },
+        {
+          "en": "I built a triangle prism from paper.",
+          "vi": "Con làm khối lăng trụ tam giác bằng giấy."
+        }
+      ]
+    },
+    {
+      "id": "v-colors-shapes-078",
+      "en": "3D shape",
+      "vi": "hình khối",
+      "pos": "noun",
+      "ipa": "ˌθriˈdi ʃeɪp",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "A ball is a 3D shape!",
+          "vi": "Trái banh là một hình khối!"
+        },
+        {
+          "en": "What 3D shapes can you find at home?",
+          "vi": "Ở nhà con tìm được hình khối nào?"
+        },
+        {
+          "en": "Let's sort the 3D shapes.",
+          "vi": "Mình phân loại mấy hình khối nha."
+        },
+        {
+          "en": "A 3D shape isn't flat, you can hold it.",
+          "vi": "Hình khối hông dẹt, con cầm lên được."
+        },
+        {
+          "en": "We built 3D shapes with clay at school.",
+          "vi": "Ở trường tụi con nặn hình khối bằng đất sét."
+        }
+      ]
     }
   ]
 }

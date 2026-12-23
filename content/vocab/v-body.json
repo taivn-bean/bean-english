@@ -1693,6 +1693,835 @@
           "vi": "Con nổi da gà khi xuống hồ bơi lạnh!"
         }
       ]
+    },
+    {
+      "id": "v-body-053",
+      "en": "big toe",
+      "vi": "ngón chân cái",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "This little piggy is your big toe!",
+          "vi": "Con heo nhỏ này là ngón chân cái của con nè!"
+        },
+        {
+          "en": "Where's your big toe?",
+          "vi": "Ngón chân cái của con đâu?"
+        },
+        {
+          "en": "Wiggle your big toe!",
+          "vi": "Ngọ nguậy ngón chân cái đi con!"
+        },
+        {
+          "en": "Ouch, I stubbed my big toe.",
+          "vi": "Ui, mình vấp trúng ngón chân cái rồi."
+        },
+        {
+          "en": "My big toe is so big!",
+          "vi": "Ngón chân cái của con to ghê!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-054",
+      "en": "toenails",
+      "vi": "móng chân",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, your toenails are so long!",
+          "vi": "Nhìn nè, móng chân con dài quá rồi!"
+        },
+        {
+          "en": "Can I cut your toenails now?",
+          "vi": "Mình cắt móng chân cho con nha?"
+        },
+        {
+          "en": "Hold still while I trim your toenails.",
+          "vi": "Con ngồi yên để mình cắt móng chân nha."
+        },
+        {
+          "en": "Your toenails look nice and short now.",
+          "vi": "Giờ móng chân con ngắn gọn đẹp rồi."
+        },
+        {
+          "en": "I painted my toenails pink!",
+          "vi": "Con sơn móng chân màu hồng nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-055",
+      "en": "boogers",
+      "vi": "gỉ mũi",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Eww, boogers! Get a tissue.",
+          "vi": "Eo, gỉ mũi! Lấy khăn giấy đi con.",
+          "ipa": "/ˈiu ˈbʊɡɚz ɡɛt ə ˈtɪˌsju/"
+        },
+        {
+          "en": "Do you have boogers in your nose?",
+          "vi": "Mũi con có gỉ mũi hả?",
+          "ipa": "/du ju hæv ˈbʊɡɚz ɪn jɔɹ noʊz/"
+        },
+        {
+          "en": "Wipe your boogers with a tissue, please.",
+          "vi": "Con lấy khăn giấy chùi gỉ mũi nha.",
+          "ipa": "/waɪp jɔɹ ˈbʊɡɚz wɪð ə ˈtɪˌsju pliz/"
+        },
+        {
+          "en": "Picking boogers isn't very nice at the table.",
+          "vi": "Ngồi bàn ăn mà ngoáy mũi thì không hay đâu.",
+          "ipa": "/ˈpɪkɪŋ ˈbʊɡɚz ˈɪzənt ˈvɛɹi naɪs æt ðə ˈteɪbəl/"
+        },
+        {
+          "en": "I got the boogers out!",
+          "vi": "Con lấy gỉ mũi ra rồi!",
+          "ipa": "/aɪ ɡɑt ðə ˈbʊɡɚz aʊt/"
+        }
+      ],
+      "ipa": "/ˈbʊɡɚz/"
+    },
+    {
+      "id": "v-body-056",
+      "en": "dimples",
+      "vi": "lúm đồng tiền",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at your cute dimples!",
+          "vi": "Nhìn lúm đồng tiền dễ thương của con kìa!"
+        },
+        {
+          "en": "Do you have dimples when you smile?",
+          "vi": "Con cười có lúm đồng tiền không?"
+        },
+        {
+          "en": "Smile big so I can see your dimples!",
+          "vi": "Cười thật tươi để mình thấy lúm đồng tiền nào!"
+        },
+        {
+          "en": "Your dimples show up when you laugh.",
+          "vi": "Con cười là lúm đồng tiền hiện ra liền."
+        },
+        {
+          "en": "Grandma says I have Daddy's dimples!",
+          "vi": "Bà nói con có lúm đồng tiền giống ba!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-057",
+      "en": "eyelids",
+      "vi": "mí mắt",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Your eyelids look so heavy. Sleepy?",
+          "vi": "Mí mắt con nặng trĩu rồi. Buồn ngủ hả?"
+        },
+        {
+          "en": "Can you close your eyelids for me?",
+          "vi": "Con nhắm mí mắt lại giùm mình nha?"
+        },
+        {
+          "en": "Close your eyelids and count to ten.",
+          "vi": "Nhắm mắt lại rồi đếm tới mười nha."
+        },
+        {
+          "en": "Your eyelids are fluttering like butterflies.",
+          "vi": "Mí mắt con chớp chớp như cánh bướm."
+        },
+        {
+          "en": "I can't keep my eyelids open!",
+          "vi": "Con mở mắt hết nổi rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-058",
+      "en": "nostrils",
+      "vi": "lỗ mũi",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, your nostrils get so big when you sniff!",
+          "vi": "Woa, con hít là lỗ mũi phồng to ghê!"
+        },
+        {
+          "en": "Why do we have two nostrils?",
+          "vi": "Sao mình có hai lỗ mũi vậy?"
+        },
+        {
+          "en": "Breathe in through your nostrils.",
+          "vi": "Con hít vào bằng mũi nha."
+        },
+        {
+          "en": "Horses have really big nostrils.",
+          "vi": "Ngựa có lỗ mũi to lắm."
+        },
+        {
+          "en": "I can flare my nostrils like a bull!",
+          "vi": "Con phồng lỗ mũi như con bò tót được nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-059",
+      "en": "ponytail",
+      "vi": "tóc đuôi ngựa",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a ponytail today!",
+          "vi": "Ồ, hôm nay cột tóc đuôi ngựa nè!"
+        },
+        {
+          "en": "Do you want a ponytail or pigtails?",
+          "vi": "Con muốn cột đuôi ngựa hay cột hai bên?",
+          "ipa": "/du ju wɑnt ə ˈpoʊniˌteɪl ɔɹ ˈpɪɡˌteɪlz/"
+        },
+        {
+          "en": "Turn around so I can do your ponytail.",
+          "vi": "Con quay lại để mình cột tóc đuôi ngựa nha."
+        },
+        {
+          "en": "Your ponytail swings when you run!",
+          "vi": "Con chạy là tóc đuôi ngựa đung đưa luôn!"
+        },
+        {
+          "en": "I want a high ponytail!",
+          "vi": "Con muốn cột đuôi ngựa cao!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-060",
+      "en": "mustache",
+      "vi": "ria mép",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, you have a milk mustache!",
+          "vi": "Nhìn kìa, con có ria mép bằng sữa nè!"
+        },
+        {
+          "en": "Does Grandpa have a mustache?",
+          "vi": "Ông có râu mép không con?"
+        },
+        {
+          "en": "Let's draw a funny mustache!",
+          "vi": "Mình vẽ cái ria mép thật buồn cười nha!"
+        },
+        {
+          "en": "Daddy's mustache feels so scratchy.",
+          "vi": "Ria mép của ba cọ vào nhột nhột."
+        },
+        {
+          "en": "I made a mustache with my finger!",
+          "vi": "Con lấy ngón tay làm ria mép nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-061",
+      "en": "palm",
+      "vi": "lòng bàn tay",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Open your hand. Look at your palm!",
+          "vi": "Mở tay ra nào. Nhìn lòng bàn tay con nè!"
+        },
+        {
+          "en": "Can I tickle your palm?",
+          "vi": "Mình cù lòng bàn tay con nha?"
+        },
+        {
+          "en": "Put the sticker on your palm.",
+          "vi": "Con dán hình lên lòng bàn tay nha."
+        },
+        {
+          "en": "Your palm is all sweaty!",
+          "vi": "Lòng bàn tay con ướt mồ hôi hết rồi!"
+        },
+        {
+          "en": "I drew a heart on my palm!",
+          "vi": "Con vẽ trái tim trong lòng bàn tay nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-062",
+      "en": "breathe",
+      "vi": "thở",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "ipa": "bɹið",
+      "examples": [
+        {
+          "en": "Breathe in... and breathe out.",
+          "vi": "Hít vào... rồi thở ra nào."
+        },
+        {
+          "en": "Can you breathe like a big balloon?",
+          "vi": "Con thở phồng bụng như trái bóng được không?"
+        },
+        {
+          "en": "Let's breathe slowly together.",
+          "vi": "Mình cùng thở chậm nha."
+        },
+        {
+          "en": "Breathing slowly helps you calm down.",
+          "vi": "Thở chậm giúp con bình tĩnh lại."
+        },
+        {
+          "en": "I breathed in the flower smell!",
+          "vi": "Con hít mùi hoa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-063",
+      "en": "freckles",
+      "vi": "tàn nhang",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, Grandpa has freckles on his nose!",
+          "vi": "Nhìn kìa, mũi ông có tàn nhang!"
+        },
+        {
+          "en": "Do freckles come from the sun?",
+          "vi": "Tàn nhang là do nắng hả mẹ?"
+        },
+        {
+          "en": "Let's count your freckles!",
+          "vi": "Mình đếm tàn nhang của con nha!"
+        },
+        {
+          "en": "Freckles are like tiny dots of sunshine.",
+          "vi": "Tàn nhang giống mấy chấm nắng nhỏ xíu."
+        },
+        {
+          "en": "I got more freckles at the beach.",
+          "vi": "Đi biển về con có thêm tàn nhang."
+        }
+      ]
+    },
+    {
+      "id": "v-body-064",
+      "en": "knuckles",
+      "vi": "khớp ngón tay",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Make a fist. See your knuckles?",
+          "vi": "Nắm tay lại. Thấy khớp ngón tay không?"
+        },
+        {
+          "en": "Why are your knuckles red?",
+          "vi": "Sao khớp tay con đỏ vậy?"
+        },
+        {
+          "en": "Knock with your knuckles, gently.",
+          "vi": "Con gõ bằng khớp ngón tay, nhẹ thôi."
+        },
+        {
+          "en": "Cracking your knuckles makes a funny pop.",
+          "vi": "Bẻ khớp tay kêu răng rắc buồn cười ghê."
+        },
+        {
+          "en": "I scraped my knuckles on the wall.",
+          "vi": "Con bị trầy khớp tay vì quẹt tường."
+        }
+      ]
+    },
+    {
+      "id": "v-body-065",
+      "en": "waist",
+      "vi": "eo",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Put your hands on your waist.",
+          "vi": "Con chống tay lên eo nào."
+        },
+        {
+          "en": "Can you spin the hula hoop around your waist?",
+          "vi": "Con lắc vòng quanh eo được không?"
+        },
+        {
+          "en": "Tie the apron around your waist.",
+          "vi": "Cột tạp dề quanh eo nha con."
+        },
+        {
+          "en": "These pants are too big at the waist.",
+          "vi": "Quần này rộng eo quá."
+        },
+        {
+          "en": "I wrapped the ribbon around my waist!",
+          "vi": "Con quấn dải ruy băng quanh eo nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-066",
+      "en": "jaw",
+      "vi": "hàm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the crocodile has a huge jaw!",
+          "vi": "Woa, cá sấu có cái hàm to ghê!"
+        },
+        {
+          "en": "Does your jaw hurt from chewing gum?",
+          "vi": "Con nhai kẹo cao su có mỏi hàm không?"
+        },
+        {
+          "en": "Open your jaw wide for the dentist.",
+          "vi": "Há hàm thật to cho nha sĩ nha."
+        },
+        {
+          "en": "Sharks have strong jaws.",
+          "vi": "Cá mập có hàm rất khỏe."
+        },
+        {
+          "en": "My jaw is tired from talking so much!",
+          "vi": "Con nói nhiều quá mỏi cả hàm!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-067",
+      "en": "thigh",
+      "vi": "đùi",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Slap your thighs to the beat!",
+          "vi": "Vỗ đùi theo nhịp nào!"
+        },
+        {
+          "en": "Where's your thigh? Point to it.",
+          "vi": "Đùi con đâu? Chỉ coi."
+        },
+        {
+          "en": "Rest the book on your thighs.",
+          "vi": "Để cuốn sách trên đùi nha."
+        },
+        {
+          "en": "My thighs are sore from the bike ride.",
+          "vi": "Đạp xe xong mỏi đùi ghê."
+        },
+        {
+          "en": "I got a mosquito bite on my thigh!",
+          "vi": "Con bị muỗi cắn ở đùi nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-068",
+      "en": "earlobe",
+      "vi": "dái tai",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Your earlobes are so soft!",
+          "vi": "Dái tai con mềm ghê!",
+          "ipa": "/jɔɹ ˈɪɹˌloʊbz ɑɹ soʊ sɑft/"
+        },
+        {
+          "en": "Can you touch your earlobe?",
+          "vi": "Con sờ dái tai được không?",
+          "ipa": "/kæn ju tʌtʃ jɔɹ ˈɪɹˌloʊb/"
+        },
+        {
+          "en": "Gently pull your earlobe like this.",
+          "vi": "Con kéo nhẹ dái tai vầy nè.",
+          "ipa": "/ˈdʒɛntli pʊl jɔɹ ˈɪɹˌloʊb laɪk ðɪs/"
+        },
+        {
+          "en": "Grandma has big earlobes.",
+          "vi": "Bà có dái tai to.",
+          "ipa": "/ˈɡɹændmɑ hæz bɪɡ ˈɪɹˌloʊbz/"
+        },
+        {
+          "en": "I rub my earlobe when I'm sleepy.",
+          "vi": "Con buồn ngủ là hay xoa dái tai.",
+          "ipa": "/aɪ ɹʌb maɪ ˈɪɹˌloʊb wɛn aɪm ˈslipi/"
+        }
+      ],
+      "ipa": "/ˈɪɹˌloʊb/"
+    },
+    {
+      "id": "v-body-069",
+      "en": "baby teeth",
+      "vi": "răng sữa",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, your baby teeth are so tiny!",
+          "vi": "Nhìn nè, răng sữa của con nhỏ xíu!"
+        },
+        {
+          "en": "How many baby teeth have you lost?",
+          "vi": "Con rụng mấy cái răng sữa rồi?"
+        },
+        {
+          "en": "Brush your baby teeth really well.",
+          "vi": "Con đánh răng sữa thật kỹ nha."
+        },
+        {
+          "en": "Baby teeth fall out to make room for new ones.",
+          "vi": "Răng sữa rụng để răng mới mọc lên."
+        },
+        {
+          "en": "I lost two baby teeth this year!",
+          "vi": "Năm nay con rụng hai cái răng sữa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-body-070",
+      "en": "stomach",
+      "vi": "dạ dày, bụng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your stomach is growling! Hungry?",
+          "vi": "Bụng con kêu ọt ọt kìa! Đói hả?"
+        },
+        {
+          "en": "Where does food go? Into your stomach!",
+          "vi": "Đồ ăn đi đâu? Vô dạ dày đó!"
+        },
+        {
+          "en": "Don't swim on a full stomach. Wait a bit.",
+          "vi": "Đừng bơi lúc no bụng, đợi chút nha."
+        },
+        {
+          "en": "Your stomach turns food into energy.",
+          "vi": "Dạ dày biến đồ ăn thành năng lượng."
+        },
+        {
+          "en": "I ate too fast and my stomach hurts.",
+          "vi": "Con ăn nhanh quá nên đau bao tử."
+        }
+      ]
+    },
+    {
+      "id": "v-body-071",
+      "en": "lungs",
+      "vi": "phổi",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Take a big breath and fill your lungs!",
+          "vi": "Hít một hơi thật sâu cho đầy phổi nào!"
+        },
+        {
+          "en": "What do your lungs do?",
+          "vi": "Phổi làm nhiệm vụ gì vậy con?"
+        },
+        {
+          "en": "Sing loud and use your lungs!",
+          "vi": "Hát to lên, dùng hết sức phổi nha!"
+        },
+        {
+          "en": "Smoke is really bad for your lungs.",
+          "vi": "Khói thuốc rất có hại cho phổi."
+        },
+        {
+          "en": "Swimming makes my lungs stronger.",
+          "vi": "Bơi giúp phổi con khỏe hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-body-072",
+      "en": "skeleton",
+      "vi": "bộ xương",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the dinosaur skeleton at the museum!",
+          "vi": "Nhìn bộ xương khủng long ở bảo tàng kìa!"
+        },
+        {
+          "en": "How many bones are in your skeleton?",
+          "vi": "Bộ xương của con có bao nhiêu cái xương?"
+        },
+        {
+          "en": "Let's build a paper skeleton for science class.",
+          "vi": "Mình làm bộ xương bằng giấy cho giờ khoa học nha."
+        },
+        {
+          "en": "Your skeleton holds your body up.",
+          "vi": "Bộ xương giúp cơ thể con đứng vững."
+        },
+        {
+          "en": "I learned that my skeleton keeps growing.",
+          "vi": "Con mới biết là bộ xương của con vẫn đang lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-body-073",
+      "en": "spine",
+      "vi": "xương sống",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Sit up straight and keep your spine tall.",
+          "vi": "Ngồi thẳng lưng, giữ xương sống thẳng nha."
+        },
+        {
+          "en": "Can you feel the bumps on your spine?",
+          "vi": "Con sờ thấy mấy đốt xương sống không?"
+        },
+        {
+          "en": "Bend forward slowly to stretch your spine.",
+          "vi": "Cúi người từ từ để duỗi xương sống nha."
+        },
+        {
+          "en": "Your spine protects important nerves.",
+          "vi": "Xương sống bảo vệ dây thần kinh quan trọng."
+        },
+        {
+          "en": "I sit straight so my spine stays healthy.",
+          "vi": "Con ngồi thẳng để xương sống khỏe."
+        }
+      ]
+    },
+    {
+      "id": "v-body-074",
+      "en": "ribs",
+      "vi": "xương sườn",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your ribs move when you breathe!",
+          "vi": "Con thở thì xương sườn cũng chuyển động đó!"
+        },
+        {
+          "en": "Can you count your ribs?",
+          "vi": "Con đếm được xương sườn không?"
+        },
+        {
+          "en": "Tickle, tickle, right on your ribs!",
+          "vi": "Cù lét ngay xương sườn nè!"
+        },
+        {
+          "en": "Your ribs protect your heart and lungs.",
+          "vi": "Xương sườn bảo vệ tim và phổi."
+        },
+        {
+          "en": "I bumped my ribs on the table and it hurt.",
+          "vi": "Con đụng xương sườn vô bàn đau ghê."
+        }
+      ]
+    },
+    {
+      "id": "v-body-075",
+      "en": "joints",
+      "vi": "khớp xương",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your knees and elbows are joints.",
+          "vi": "Đầu gối với khuỷu tay là khớp đó con."
+        },
+        {
+          "en": "Which joints help you bend your arm?",
+          "vi": "Khớp nào giúp con co tay?"
+        },
+        {
+          "en": "Let's warm up our joints before dancing.",
+          "vi": "Mình khởi động các khớp trước khi nhảy nha."
+        },
+        {
+          "en": "Without joints, we'd be stiff like robots.",
+          "vi": "Không có khớp thì mình cứng đơ như rô-bốt."
+        },
+        {
+          "en": "Grandpa says his joints ache when it rains.",
+          "vi": "Ông nói trời mưa là ông đau khớp."
+        }
+      ]
+    },
+    {
+      "id": "v-body-076",
+      "en": "taste buds",
+      "vi": "nụ vị giác",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your tongue is covered with taste buds!",
+          "vi": "Lưỡi con có đầy nụ vị giác đó!"
+        },
+        {
+          "en": "Which taste buds like sour things?",
+          "vi": "Nụ vị giác nào thích đồ chua?"
+        },
+        {
+          "en": "Close your eyes and let your taste buds guess.",
+          "vi": "Nhắm mắt lại để lưỡi đoán xem vị gì nha."
+        },
+        {
+          "en": "Spicy food wakes up your taste buds!",
+          "vi": "Đồ cay làm lưỡi con tỉnh cả người!"
+        },
+        {
+          "en": "My taste buds love sweet mango.",
+          "vi": "Lưỡi con mê xoài ngọt lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-body-077",
+      "en": "senses",
+      "vi": "giác quan",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We have five senses!",
+          "vi": "Mình có năm giác quan đó!"
+        },
+        {
+          "en": "Which senses do you use to eat?",
+          "vi": "Con dùng giác quan nào khi ăn?"
+        },
+        {
+          "en": "Use all your senses to explore the garden.",
+          "vi": "Dùng hết các giác quan để khám phá khu vườn nha."
+        },
+        {
+          "en": "Dogs' senses are much sharper than ours.",
+          "vi": "Giác quan của chó nhạy hơn mình nhiều."
+        },
+        {
+          "en": "I used my senses to guess what was in the box.",
+          "vi": "Con dùng giác quan để đoán trong hộp có gì."
+        }
+      ]
+    },
+    {
+      "id": "v-body-078",
+      "en": "fingerprint",
+      "vi": "dấu vân tay",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, your fingerprint on the window!",
+          "vi": "Nhìn kìa, dấu vân tay con trên cửa kính!"
+        },
+        {
+          "en": "Is everyone's fingerprint different?",
+          "vi": "Dấu vân tay mỗi người khác nhau hả?"
+        },
+        {
+          "en": "Press your finger in the paint to make a fingerprint.",
+          "vi": "Chấm ngón tay vào màu rồi in dấu vân tay nha."
+        },
+        {
+          "en": "No two fingerprints are the same.",
+          "vi": "Không có hai dấu vân tay nào giống nhau."
+        },
+        {
+          "en": "I opened the tablet with my fingerprint!",
+          "vi": "Con mở máy tính bảng bằng dấu vân tay!"
+        }
+      ]
     }
   ]
 }

@@ -138,7 +138,8 @@ for (const meta of deckList) {
   topicId = meta.id
   const words = parsed.data.words.map((w) => {
     unique(w.id)
-    const hw = w.en.toLowerCase()
+    // same rule as check-vocab: capitalised names (March) stay distinct from common words (march)
+    const hw = (/^[A-Z][a-z]/.test(w.en.trim()) ? "Cap:" : "") + w.en.toLowerCase()
     if (headwords.has(hw)) errors.push(`duplicate word "${w.en}": ${headwords.get(hw)}, ${w.id}`)
     headwords.set(hw, w.id)
     return {

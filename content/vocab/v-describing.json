@@ -1675,6 +1675,854 @@
           "vi": "Tối qua con mơ một giấc lạ lắm."
         }
       ]
+    },
+    {
+      "id": "v-describing-053",
+      "en": "spotted",
+      "vi": "có đốm",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a spotted dog!",
+          "vi": "Nhìn kìa, con chó có đốm!"
+        },
+        {
+          "en": "Is the ladybug spotted or striped?",
+          "vi": "Con bọ rùa có đốm hay có sọc?"
+        },
+        {
+          "en": "Let's find something spotted.",
+          "vi": "Mình tìm thứ gì có đốm nha."
+        },
+        {
+          "en": "The giraffe is spotted all over.",
+          "vi": "Con hươu cao cổ đốm khắp người."
+        },
+        {
+          "en": "I want the spotted socks!",
+          "vi": "Con muốn đôi vớ có đốm!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-054",
+      "en": "striped",
+      "vi": "có sọc",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a striped shirt!",
+          "vi": "Ồ, cái áo sọc nè!"
+        },
+        {
+          "en": "Which animal is striped?",
+          "vi": "Con vật nào có sọc?"
+        },
+        {
+          "en": "Pick the striped cup, please.",
+          "vi": "Lấy cái ly có sọc nha con."
+        },
+        {
+          "en": "Zebras are black and white striped.",
+          "vi": "Ngựa vằn có sọc đen trắng."
+        },
+        {
+          "en": "I drew a striped snake!",
+          "vi": "Con vẽ con rắn có sọc!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-055",
+      "en": "silky",
+      "vi": "mượt, mềm như lụa",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, so silky!",
+          "vi": "Ồ, mượt quá!"
+        },
+        {
+          "en": "Does this scarf feel silky?",
+          "vi": "Cái khăn này sờ có mượt không?"
+        },
+        {
+          "en": "Feel his ears. So silky!",
+          "vi": "Sờ tai nó đi. Mượt ghê!"
+        },
+        {
+          "en": "Your hair is so silky after your bath.",
+          "vi": "Tắm xong tóc con mượt quá."
+        },
+        {
+          "en": "Grandma's scarf feels silky and cool.",
+          "vi": "Khăn của bà sờ mượt và mát."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-056",
+      "en": "scratchy",
+      "vi": "ram ráp, cào da",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ouch, this sweater is scratchy!",
+          "vi": "Ui, áo len này cào da quá!"
+        },
+        {
+          "en": "Is the tag scratchy? Let's cut it off.",
+          "vi": "Cái nhãn cào hả? Để mình cắt đi."
+        },
+        {
+          "en": "Feel Daddy's scratchy chin!",
+          "vi": "Sờ cằm ba lởm chởm nè!"
+        },
+        {
+          "en": "Hay feels really scratchy.",
+          "vi": "Rơm sờ ram ráp lắm."
+        },
+        {
+          "en": "I don't want to wear it because it's scratchy.",
+          "vi": "Con không muốn mặc vì nó cào da."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-057",
+      "en": "twisty",
+      "vi": "xoắn, quanh co",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a twisty slide!",
+          "vi": "Oa, cầu trượt xoắn!"
+        },
+        {
+          "en": "Do you like twisty straws?",
+          "vi": "Con thích ống hút xoắn không?"
+        },
+        {
+          "en": "Let's make a twisty snake with play dough.",
+          "vi": "Mình nặn con rắn xoắn bằng đất nặn nha."
+        },
+        {
+          "en": "This road is so twisty!",
+          "vi": "Con đường này quanh co ghê!"
+        },
+        {
+          "en": "I went down the twisty slide three times!",
+          "vi": "Con trượt cầu trượt xoắn ba lần!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-058",
+      "en": "wrinkly",
+      "vi": "nhăn nheo",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, my fingers are wrinkly!",
+          "vi": "Nhìn nè, ngón tay con nhăn nheo!",
+          "ipa": "/lʊk maɪ ˈfɪŋɡɚz ɑɹ ˈɹɪŋkli/"
+        },
+        {
+          "en": "Why are your fingers wrinkly?",
+          "vi": "Sao ngón tay con nhăn vậy?",
+          "ipa": "/waɪ ɑɹ jɔɹ ˈfɪŋɡɚz ˈɹɪŋkli/"
+        },
+        {
+          "en": "Let's iron the wrinkly shirt.",
+          "vi": "Mình ủi cái áo nhăn nha.",
+          "ipa": "/lɛts ˈaɪɚn ðə ˈɹɪŋkli ʃɝt/"
+        },
+        {
+          "en": "Raisins are small and wrinkly.",
+          "vi": "Nho khô nhỏ và nhăn nheo.",
+          "ipa": "/ˈɹeɪzənz ɑɹ smɔl ənd ˈɹɪŋkli/"
+        },
+        {
+          "en": "My fingers got wrinkly in the bath!",
+          "vi": "Ngón tay con bị nhăn khi tắm!",
+          "ipa": "/maɪ ˈfɪŋɡɚz ɡɑt ˈɹɪŋkli ɪn ðə bæθ/"
+        }
+      ],
+      "ipa": "/ˈɹɪŋkli/"
+    },
+    {
+      "id": "v-describing-059",
+      "en": "enormous",
+      "vi": "khổng lồ",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, that's enormous!",
+          "vi": "Ối, to khổng lồ!"
+        },
+        {
+          "en": "How enormous is a blue whale?",
+          "vi": "Cá voi xanh to cỡ nào vậy?"
+        },
+        {
+          "en": "Let's build an enormous tower!",
+          "vi": "Mình xây cái tháp khổng lồ nha!"
+        },
+        {
+          "en": "That pizza slice is enormous!",
+          "vi": "Miếng pizza đó to ghê!"
+        },
+        {
+          "en": "I saw an enormous dinosaur skeleton at the museum.",
+          "vi": "Con thấy bộ xương khủng long khổng lồ ở bảo tàng."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-060",
+      "en": "chubby",
+      "vi": "mũm mĩm",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at those chubby cheeks!",
+          "vi": "Nhìn đôi má mũm mĩm kìa!"
+        },
+        {
+          "en": "Who has chubby little toes?",
+          "vi": "Ai có ngón chân mũm mĩm nè?"
+        },
+        {
+          "en": "Pinch Baby's chubby hands gently.",
+          "vi": "Nắm nhẹ bàn tay mũm mĩm của em bé nha."
+        },
+        {
+          "en": "The baby panda is so chubby!",
+          "vi": "Gấu trúc con mũm mĩm ghê!"
+        },
+        {
+          "en": "Baby has chubby legs!",
+          "vi": "Em bé có cái chân mũm mĩm!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-061",
+      "en": "neat",
+      "vi": "gọn gàng",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, so neat!",
+          "vi": "Oa, gọn gàng quá!"
+        },
+        {
+          "en": "Can you keep your desk neat?",
+          "vi": "Con giữ bàn học gọn gàng được không?"
+        },
+        {
+          "en": "Let's fold your clothes nice and neat.",
+          "vi": "Mình xếp quần áo cho gọn gàng nha."
+        },
+        {
+          "en": "Your writing is very neat today.",
+          "vi": "Hôm nay con viết chữ đẹp ghê."
+        },
+        {
+          "en": "I made my bed neat all by myself.",
+          "vi": "Con tự dọn giường gọn gàng luôn."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-062",
+      "en": "rusty",
+      "vi": "gỉ sét",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, this is rusty!",
+          "vi": "Ối, cái này bị gỉ rồi!"
+        },
+        {
+          "en": "Why did the bike get rusty?",
+          "vi": "Sao xe đạp bị gỉ vậy?"
+        },
+        {
+          "en": "Don't touch the rusty nail.",
+          "vi": "Đừng đụng cây đinh gỉ nha."
+        },
+        {
+          "en": "The old gate is all rusty and squeaky.",
+          "vi": "Cái cổng cũ gỉ sét và kêu cót két."
+        },
+        {
+          "en": "My bike got rusty because I left it in the rain.",
+          "vi": "Xe đạp con bị gỉ vì con để ngoài mưa."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-063",
+      "en": "brand new",
+      "vi": "mới tinh",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, brand new shoes!",
+          "vi": "Oa, giày mới tinh!"
+        },
+        {
+          "en": "Is that backpack brand new?",
+          "vi": "Cái ba lô đó mới tinh hả?"
+        },
+        {
+          "en": "Let's keep your brand new book clean.",
+          "vi": "Mình giữ cuốn sách mới tinh sạch sẽ nha."
+        },
+        {
+          "en": "It still smells brand new!",
+          "vi": "Nó vẫn còn mùi mới tinh!"
+        },
+        {
+          "en": "Grandma gave me a brand new bike.",
+          "vi": "Bà tặng con chiếc xe đạp mới tinh."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-064",
+      "en": "silly",
+      "vi": "ngộ nghĩnh, ngớ ngẩn",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "You're so silly!",
+          "vi": "Con ngộ nghĩnh ghê!"
+        },
+        {
+          "en": "Can you make a silly face?",
+          "vi": "Con làm mặt hề được không?"
+        },
+        {
+          "en": "Let's sing a silly song!",
+          "vi": "Mình hát một bài hát vui nhộn nha!"
+        },
+        {
+          "en": "Daddy is wearing a silly hat.",
+          "vi": "Ba đội cái nón buồn cười quá."
+        },
+        {
+          "en": "I did a silly dance and everyone laughed!",
+          "vi": "Con nhảy điệu buồn cười làm mọi người cười!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-065",
+      "en": "fizzy",
+      "vi": "có ga, sủi bọt",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, it's fizzy!",
+          "vi": "Ồ, nó sủi bọt nè!",
+          "ipa": "/u ɪts ˈfɪzi/"
+        },
+        {
+          "en": "Does fizzy water tickle your nose?",
+          "vi": "Nước có ga làm con nhột mũi hả?",
+          "ipa": "/dʌz ˈfɪzi ˈwɔtɚ ˈtɪkəl jɔɹ noʊz/"
+        },
+        {
+          "en": "Drop the tablet in and watch it fizz.",
+          "vi": "Thả viên vô rồi coi nó sủi bọt nha."
+        },
+        {
+          "en": "Fizzy drinks have lots of sugar.",
+          "vi": "Nước ngọt có ga nhiều đường lắm.",
+          "ipa": "/ˈfɪzi dɹɪŋks hæv lɑts ʌv ˈʃʊɡɚ/"
+        },
+        {
+          "en": "The bubbles went up my nose because it was so fizzy!",
+          "vi": "Bọt ga xộc lên mũi con vì nó sủi quá!",
+          "ipa": "/ðə ˈbʌbəlz wɛnt ʌp maɪ noʊz bɪˈkɔz ɪt wɑz soʊ ˈfɪzi/"
+        }
+      ],
+      "ipa": "/ˈfɪzi/"
+    },
+    {
+      "id": "v-describing-066",
+      "en": "sandy",
+      "vi": "dính cát",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Your feet are so sandy!",
+          "vi": "Chân con dính cát quá!"
+        },
+        {
+          "en": "Are your hands sandy?",
+          "vi": "Tay con dính cát hả?"
+        },
+        {
+          "en": "Shake out your sandy towel.",
+          "vi": "Giũ cái khăn dính cát đi con."
+        },
+        {
+          "en": "The beach is warm and sandy.",
+          "vi": "Bãi biển ấm và đầy cát."
+        },
+        {
+          "en": "My shoes got all sandy at the beach.",
+          "vi": "Giày con dính đầy cát ở biển."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-067",
+      "en": "greasy",
+      "vi": "dính dầu mỡ",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Eek, greasy fingers!",
+          "vi": "Ui, tay dính dầu mỡ!",
+          "ipa": "/ik ˈɡɹisi ˈfɪŋɡɚz/"
+        },
+        {
+          "en": "Are your hands greasy from the chicken?",
+          "vi": "Ăn gà xong tay con dính mỡ hả?"
+        },
+        {
+          "en": "Wipe your greasy hands on the napkin.",
+          "vi": "Lau tay dính mỡ vô khăn giấy nha."
+        },
+        {
+          "en": "Fries are yummy, but they're greasy.",
+          "vi": "Khoai tây chiên ngon mà nhiều dầu."
+        },
+        {
+          "en": "I washed the greasy pan with soap.",
+          "vi": "Con rửa cái chảo dính mỡ bằng xà bông."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-068",
+      "en": "melted",
+      "vi": "tan chảy",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, my ice cream melted!",
+          "vi": "Ôi, kem của con tan rồi!"
+        },
+        {
+          "en": "Did the chocolate melt in the car?",
+          "vi": "Sô-cô-la tan trong xe hả?"
+        },
+        {
+          "en": "Eat it before it's all melted!",
+          "vi": "Ăn đi kẻo nó tan hết!"
+        },
+        {
+          "en": "The snowman melted in the sun.",
+          "vi": "Người tuyết tan dưới nắng rồi."
+        },
+        {
+          "en": "The crayon melted because it was so hot.",
+          "vi": "Cây bút sáp chảy vì trời nóng quá."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-069",
+      "en": "crumbly",
+      "vi": "vụn, dễ vỡ vụn",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "So crumbly!",
+          "vi": "Vụn quá trời!",
+          "ipa": "/soʊ ˈkɹʌmbli/"
+        },
+        {
+          "en": "Why is this cookie so crumbly?",
+          "vi": "Sao bánh quy này vụn vậy?",
+          "ipa": "/waɪ ɪz ðɪs ˈkʊki soʊ ˈkɹʌmbli/"
+        },
+        {
+          "en": "Eat the crumbly cake over your plate.",
+          "vi": "Ăn bánh bông lan dễ vụn trên dĩa nha.",
+          "ipa": "/it ðə ˈkɹʌmbli keɪk ˈoʊvɚ jɔɹ pleɪt/"
+        },
+        {
+          "en": "Dry sand is crumbly, wet sand sticks.",
+          "vi": "Cát khô thì rời ra, cát ướt thì dính lại.",
+          "ipa": "/dɹaɪ sænd ɪz ˈkɹʌmbli wɛt sænd stɪks/"
+        },
+        {
+          "en": "The cookie was so crumbly it fell apart.",
+          "vi": "Bánh quy vụn quá nên rã ra luôn.",
+          "ipa": "/ðə ˈkʊki wɑz soʊ ˈkɹʌmbli ɪt fɛl əˈpɑɹt/"
+        }
+      ],
+      "ipa": "/ˈkɹʌmbli/"
+    },
+    {
+      "id": "v-describing-070",
+      "en": "bendy",
+      "vi": "dẻo, uốn cong được",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a bendy straw!",
+          "vi": "Nhìn nè, ống hút uốn được!"
+        },
+        {
+          "en": "Is this toy bendy?",
+          "vi": "Đồ chơi này uốn được không?"
+        },
+        {
+          "en": "Bend it! It's so bendy!",
+          "vi": "Uốn đi! Nó dẻo lắm!"
+        },
+        {
+          "en": "Gymnasts are so bendy.",
+          "vi": "Vận động viên thể dục dẻo ghê."
+        },
+        {
+          "en": "My bendy straw makes my drink fun!",
+          "vi": "Ống hút uốn làm con uống vui hơn!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-071",
+      "en": "squeaky",
+      "vi": "kêu chít chít, cót két",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Squeak! A squeaky toy!",
+          "vi": "Chít chít! Đồ chơi kêu chít chít!"
+        },
+        {
+          "en": "What's making that squeaky noise?",
+          "vi": "Cái gì kêu cót két vậy?"
+        },
+        {
+          "en": "Let's oil the squeaky door.",
+          "vi": "Mình tra dầu cái cửa kêu cót két nha."
+        },
+        {
+          "en": "Our puppy loves his squeaky duck.",
+          "vi": "Cún mê con vịt kêu chít chít."
+        },
+        {
+          "en": "My shoes are squeaky on the floor!",
+          "vi": "Giày con kêu chít chít trên sàn!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-072",
+      "en": "cuddly",
+      "vi": "mềm mại, dễ ôm",
+      "pos": "adjective",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, so cuddly!",
+          "vi": "Ôi, mềm dễ ôm quá!"
+        },
+        {
+          "en": "Is your bunny cuddly?",
+          "vi": "Con thỏ của con mềm không?"
+        },
+        {
+          "en": "Come here, my cuddly bear!",
+          "vi": "Lại đây, con gấu mềm của mình!"
+        },
+        {
+          "en": "Kittens are soft and cuddly.",
+          "vi": "Mèo con mềm và dễ ôm."
+        },
+        {
+          "en": "My blanket is so cuddly!",
+          "vi": "Cái mền của con mềm ghê!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-073",
+      "en": "see-through",
+      "vi": "trong suốt, nhìn xuyên qua được",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's see-through!",
+          "vi": "Nhìn nè, nó trong suốt!"
+        },
+        {
+          "en": "Is the bag see-through?",
+          "vi": "Cái túi đó có nhìn xuyên qua được không?"
+        },
+        {
+          "en": "Put the bugs in a see-through jar.",
+          "vi": "Bỏ mấy con bọ vô hũ trong suốt nha."
+        },
+        {
+          "en": "Jellyfish are almost see-through.",
+          "vi": "Sứa gần như trong suốt luôn."
+        },
+        {
+          "en": "I can see my snack through the see-through box.",
+          "vi": "Con thấy đồ ăn vặt qua hộp trong suốt."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-074",
+      "en": "glittery",
+      "vi": "lấp lánh kim tuyến",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, glittery shoes!",
+          "vi": "Ồ, giày lấp lánh!"
+        },
+        {
+          "en": "Do you want the glittery paper?",
+          "vi": "Con muốn tờ giấy kim tuyến không?"
+        },
+        {
+          "en": "Let's make a glittery card for Grandma.",
+          "vi": "Mình làm thiệp kim tuyến cho bà nha."
+        },
+        {
+          "en": "Glitter gets everywhere!",
+          "vi": "Kim tuyến dính khắp nơi luôn!"
+        },
+        {
+          "en": "My card is so glittery!",
+          "vi": "Thiệp của con lấp lánh ghê!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-075",
+      "en": "weird",
+      "vi": "kỳ lạ, kỳ cục",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, that's weird!",
+          "vi": "Hừm, kỳ ghê!"
+        },
+        {
+          "en": "Does this taste weird to you?",
+          "vi": "Con thấy cái này vị lạ không?"
+        },
+        {
+          "en": "Let's figure out that weird noise.",
+          "vi": "Mình tìm coi tiếng động lạ đó là gì nha."
+        },
+        {
+          "en": "That bug looks really weird.",
+          "vi": "Con bọ đó trông kỳ lạ thật."
+        },
+        {
+          "en": "I had a weird dream last night.",
+          "vi": "Tối qua con nằm mơ kỳ lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-076",
+      "en": "boring",
+      "vi": "chán",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ugh, this is boring!",
+          "vi": "Ơ, cái này chán quá!"
+        },
+        {
+          "en": "Why is it boring?",
+          "vi": "Sao con thấy chán?"
+        },
+        {
+          "en": "Let's make the boring chores a game!",
+          "vi": "Mình biến việc nhà chán thành trò chơi nha!"
+        },
+        {
+          "en": "Waiting in line can feel boring.",
+          "vi": "Xếp hàng chờ có thể thấy chán lắm."
+        },
+        {
+          "en": "The movie was boring, so I fell asleep.",
+          "vi": "Phim chán nên con ngủ quên luôn."
+        }
+      ]
+    },
+    {
+      "id": "v-describing-077",
+      "en": "exciting",
+      "vi": "thú vị, hào hứng",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, how exciting!",
+          "vi": "Oa, hào hứng quá!"
+        },
+        {
+          "en": "What's the most exciting part?",
+          "vi": "Đoạn nào thú vị nhất?"
+        },
+        {
+          "en": "Let's tell Daddy the exciting news!",
+          "vi": "Mình kể ba nghe tin vui nha!"
+        },
+        {
+          "en": "Going to the zoo is so exciting!",
+          "vi": "Đi sở thú vui ghê!"
+        },
+        {
+          "en": "Tomorrow is going to be exciting because it's my birthday!",
+          "vi": "Mai sẽ vui lắm vì là sinh nhật con!"
+        }
+      ]
+    },
+    {
+      "id": "v-describing-078",
+      "en": "simple",
+      "vi": "đơn giản",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, that's simple!",
+          "vi": "Ồ, đơn giản thôi!"
+        },
+        {
+          "en": "Is there a simple way to do it?",
+          "vi": "Có cách nào đơn giản hơn không?"
+        },
+        {
+          "en": "Let's start with a simple puzzle.",
+          "vi": "Mình bắt đầu với bộ xếp hình đơn giản nha."
+        },
+        {
+          "en": "This recipe is simple and yummy.",
+          "vi": "Món này làm đơn giản mà ngon."
+        },
+        {
+          "en": "The rules are simple, so I'll explain them.",
+          "vi": "Luật chơi đơn giản, để con giải thích cho."
+        }
+      ]
     }
   ]
 }

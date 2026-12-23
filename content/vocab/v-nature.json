@@ -1694,6 +1694,827 @@
           "vi": "Núi lửa của tụi con sủi bọt tràn ra, hay quá!"
         }
       ]
+    },
+    {
+      "id": "v-nature-053",
+      "en": "daisy",
+      "vi": "hoa cúc",
+      "pos": "noun",
+      "emoji": "🌼",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a little daisy!",
+          "vi": "Nhìn nè, bông hoa cúc nhỏ!"
+        },
+        {
+          "en": "Can you find a daisy?",
+          "vi": "Con tìm được bông hoa cúc hông?"
+        },
+        {
+          "en": "Smell the daisy, gently.",
+          "vi": "Ngửi bông hoa cúc nhẹ nhẹ nha."
+        },
+        {
+          "en": "Daisies are white and yellow.",
+          "vi": "Hoa cúc có màu trắng với vàng."
+        },
+        {
+          "en": "I picked a daisy for you!",
+          "vi": "Con hái bông hoa cúc tặng nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-054",
+      "en": "tulip",
+      "vi": "hoa tulip",
+      "pos": "noun",
+      "emoji": "🌷",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a red tulip!",
+          "vi": "Ồ, bông tulip đỏ!"
+        },
+        {
+          "en": "What color is this tulip?",
+          "vi": "Bông tulip này màu gì?"
+        },
+        {
+          "en": "Let's draw a tulip.",
+          "vi": "Mình vẽ bông tulip nha."
+        },
+        {
+          "en": "Tulips look like little cups.",
+          "vi": "Hoa tulip giống mấy cái ly nhỏ."
+        },
+        {
+          "en": "I like pink tulips!",
+          "vi": "Con thích hoa tulip hồng!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-055",
+      "en": "dandelion",
+      "vi": "hoa bồ công anh",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a fluffy dandelion!",
+          "vi": "Nhìn nè, bông bồ công anh xù xù!"
+        },
+        {
+          "en": "Do you want to blow the dandelion?",
+          "vi": "Con muốn thổi bông bồ công anh hông?"
+        },
+        {
+          "en": "Make a wish and blow the dandelion!",
+          "vi": "Ước một điều rồi thổi bồ công anh đi!"
+        },
+        {
+          "en": "The dandelion seeds float away.",
+          "vi": "Hạt bồ công anh bay đi xa."
+        },
+        {
+          "en": "I blew a dandelion!",
+          "vi": "Con thổi bông bồ công anh rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-056",
+      "en": "acorn",
+      "vi": "hạt sồi",
+      "pos": "noun",
+      "emoji": "🌰",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, an acorn!",
+          "vi": "Nhìn nè, hạt sồi!"
+        },
+        {
+          "en": "How many acorns can you find?",
+          "vi": "Con tìm được bao nhiêu hạt sồi?"
+        },
+        {
+          "en": "Put the acorn in your basket.",
+          "vi": "Bỏ hạt sồi vô giỏ nha."
+        },
+        {
+          "en": "The acorn has a little hat.",
+          "vi": "Hạt sồi có cái nón nhỏ xíu."
+        },
+        {
+          "en": "Squirrels eat acorns!",
+          "vi": "Sóc ăn hạt sồi đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-057",
+      "en": "twig",
+      "vi": "cành cây nhỏ",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a tiny twig!",
+          "vi": "Nhìn nè, cành cây nhỏ xíu!"
+        },
+        {
+          "en": "Can you find a twig?",
+          "vi": "Con tìm được cành cây nhỏ hông?"
+        },
+        {
+          "en": "Let's collect twigs for our craft.",
+          "vi": "Mình nhặt cành nhỏ làm đồ thủ công nha."
+        },
+        {
+          "en": "This twig is thin and bendy.",
+          "vi": "Cành cây này nhỏ và cong cong."
+        },
+        {
+          "en": "I found a twig shaped like a Y!",
+          "vi": "Con tìm được cành cây hình chữ Y!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-058",
+      "en": "coconut tree",
+      "vi": "cây dừa",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a tall coconut tree!",
+          "vi": "Nhìn nè, cây dừa cao ghê!"
+        },
+        {
+          "en": "Can you see the coconuts on the tree?",
+          "vi": "Con thấy trái dừa trên cây hông?"
+        },
+        {
+          "en": "Let's sit in the shade of the coconut tree.",
+          "vi": "Mình ngồi dưới bóng cây dừa nha."
+        },
+        {
+          "en": "Coconut trees grow near the beach.",
+          "vi": "Cây dừa mọc gần biển."
+        },
+        {
+          "en": "Grandpa has a coconut tree!",
+          "vi": "Ông có cây dừa nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-059",
+      "en": "fallen leaves",
+      "vi": "lá rụng",
+      "pos": "noun",
+      "emoji": "🍂",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Crunch, crunch! Fallen leaves!",
+          "vi": "Rột rột! Lá rụng nè!"
+        },
+        {
+          "en": "Do you want to jump in the fallen leaves?",
+          "vi": "Con muốn nhảy vô đống lá rụng hông?"
+        },
+        {
+          "en": "Let's rake the fallen leaves.",
+          "vi": "Mình cào lá rụng nha."
+        },
+        {
+          "en": "The fallen leaves are orange and brown.",
+          "vi": "Lá rụng có màu cam với nâu."
+        },
+        {
+          "en": "I jumped in a pile of fallen leaves!",
+          "vi": "Con nhảy vô đống lá rụng!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-060",
+      "en": "pine tree",
+      "vi": "cây thông",
+      "pos": "noun",
+      "emoji": "🌲",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a pine tree!",
+          "vi": "Nhìn nè, cây thông!"
+        },
+        {
+          "en": "Do pine trees have flowers?",
+          "vi": "Cây thông có hoa hông ta?"
+        },
+        {
+          "en": "Touch the pine needles, gently.",
+          "vi": "Sờ lá thông nhẹ nhẹ nha."
+        },
+        {
+          "en": "Pine trees stay green all year.",
+          "vi": "Cây thông xanh quanh năm."
+        },
+        {
+          "en": "We saw pine trees in Da Lat.",
+          "vi": "Tụi con thấy cây thông ở Đà Lạt."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-061",
+      "en": "soil",
+      "vi": "đất trồng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, dark soil!",
+          "vi": "Ồ, đất đen nè!"
+        },
+        {
+          "en": "Is the soil wet or dry?",
+          "vi": "Đất ướt hay khô vậy con?"
+        },
+        {
+          "en": "Dig a hole in the soil.",
+          "vi": "Đào cái lỗ trong đất nha."
+        },
+        {
+          "en": "Plants need good soil to grow.",
+          "vi": "Cây cần đất tốt mới lớn được."
+        },
+        {
+          "en": "I planted a seed in the soil.",
+          "vi": "Con gieo hạt xuống đất rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-062",
+      "en": "weed",
+      "vi": "cỏ dại",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Uh-oh, a weed!",
+          "vi": "Ui, cỏ dại kìa!"
+        },
+        {
+          "en": "Is this a flower or a weed?",
+          "vi": "Đây là hoa hay cỏ dại vậy?"
+        },
+        {
+          "en": "Let's pull out the weeds.",
+          "vi": "Mình nhổ cỏ dại nha."
+        },
+        {
+          "en": "Weeds grow really fast.",
+          "vi": "Cỏ dại mọc nhanh lắm."
+        },
+        {
+          "en": "I pulled a big weed with Grandpa.",
+          "vi": "Con với ông nhổ được cây cỏ dại to."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-063",
+      "en": "moss",
+      "vi": "rêu",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Feel the soft moss!",
+          "vi": "Sờ thử rêu mềm nè!"
+        },
+        {
+          "en": "Where does moss grow?",
+          "vi": "Rêu mọc ở đâu ta?"
+        },
+        {
+          "en": "Careful, moss is slippery.",
+          "vi": "Cẩn thận, rêu trơn lắm."
+        },
+        {
+          "en": "The moss is green and fuzzy.",
+          "vi": "Rêu xanh và mịn như nhung."
+        },
+        {
+          "en": "I found moss on a rock.",
+          "vi": "Con thấy rêu trên cục đá."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-064",
+      "en": "thorn",
+      "vi": "gai",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ouch, a thorn!",
+          "vi": "Á, gai!"
+        },
+        {
+          "en": "Did a thorn poke you?",
+          "vi": "Bị gai đâm hả con?"
+        },
+        {
+          "en": "Watch out for the thorns.",
+          "vi": "Coi chừng gai nha."
+        },
+        {
+          "en": "Rose stems have sharp thorns.",
+          "vi": "Cành hoa hồng có gai nhọn."
+        },
+        {
+          "en": "A thorn got stuck in my finger.",
+          "vi": "Con bị gai đâm vô ngón tay."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-065",
+      "en": "vine",
+      "vi": "dây leo",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a long vine!",
+          "vi": "Nhìn nè, dây leo dài ghê!"
+        },
+        {
+          "en": "Where is the vine climbing?",
+          "vi": "Dây leo đang leo lên đâu vậy?"
+        },
+        {
+          "en": "Let's help the vine climb the fence.",
+          "vi": "Mình giúp dây leo leo lên hàng rào nha."
+        },
+        {
+          "en": "The vine curls around the pole.",
+          "vi": "Dây leo quấn quanh cây cột."
+        },
+        {
+          "en": "Monkeys swing on vines!",
+          "vi": "Khỉ đu trên dây leo đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-066",
+      "en": "clover",
+      "vi": "cỏ ba lá",
+      "pos": "noun",
+      "emoji": "☘️",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a clover!",
+          "vi": "Nhìn nè, cỏ ba lá!"
+        },
+        {
+          "en": "How many leaves does this clover have?",
+          "vi": "Cây cỏ này có mấy lá?"
+        },
+        {
+          "en": "Let's look for a four-leaf clover!",
+          "vi": "Mình đi tìm cỏ bốn lá nha!"
+        },
+        {
+          "en": "Clover leaves look like little hearts.",
+          "vi": "Lá cỏ ba lá giống mấy trái tim nhỏ."
+        },
+        {
+          "en": "I found a clover in the grass.",
+          "vi": "Con tìm được cỏ ba lá trong cỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-067",
+      "en": "blossom",
+      "vi": "hoa nở",
+      "pos": "noun",
+      "emoji": "🌸",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, pink blossoms!",
+          "vi": "Wow, hoa hồng nở rộ!"
+        },
+        {
+          "en": "Do you see the blossoms on the tree?",
+          "vi": "Con thấy hoa nở trên cây hông?"
+        },
+        {
+          "en": "Smell the blossoms, they're sweet.",
+          "vi": "Ngửi hoa đi, thơm lắm."
+        },
+        {
+          "en": "The blossoms come out in spring.",
+          "vi": "Hoa nở vào mùa xuân."
+        },
+        {
+          "en": "A blossom fell on my head!",
+          "vi": "Một bông hoa rơi trúng đầu con!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-068",
+      "en": "meadow",
+      "vi": "đồng cỏ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a big green meadow!",
+          "vi": "Wow, đồng cỏ xanh rộng ghê!"
+        },
+        {
+          "en": "Do you want to run in the meadow?",
+          "vi": "Con muốn chạy trên đồng cỏ hông?"
+        },
+        {
+          "en": "Let's have a picnic in the meadow.",
+          "vi": "Mình đi picnic trên đồng cỏ nha."
+        },
+        {
+          "en": "The meadow is full of wildflowers.",
+          "vi": "Đồng cỏ đầy hoa dại."
+        },
+        {
+          "en": "We saw cows in the meadow.",
+          "vi": "Tụi con thấy bò trên đồng cỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-069",
+      "en": "boulder",
+      "vi": "tảng đá lớn",
+      "pos": "noun",
+      "emoji": "🪨",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a giant boulder!",
+          "vi": "Wow, tảng đá to khổng lồ!"
+        },
+        {
+          "en": "Can you push the boulder?",
+          "vi": "Con đẩy tảng đá đó được hông?"
+        },
+        {
+          "en": "Let's sit on that boulder and rest.",
+          "vi": "Mình ngồi lên tảng đá đó nghỉ chút nha."
+        },
+        {
+          "en": "A boulder is way bigger than a rock.",
+          "vi": "Tảng đá lớn to hơn cục đá nhiều."
+        },
+        {
+          "en": "I climbed a boulder at the park!",
+          "vi": "Con leo lên tảng đá ở công viên!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-070",
+      "en": "shore",
+      "vi": "bờ (biển, hồ)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the waves hit the shore!",
+          "vi": "Nhìn nè, sóng đánh vô bờ!"
+        },
+        {
+          "en": "Can you find shells on the shore?",
+          "vi": "Con tìm vỏ sò trên bờ được hông?"
+        },
+        {
+          "en": "Stay close to the shore, okay?",
+          "vi": "Ở gần bờ thôi nha con."
+        },
+        {
+          "en": "The shore is sandy and warm.",
+          "vi": "Bờ biển toàn cát và ấm áp."
+        },
+        {
+          "en": "We walked along the shore at sunset.",
+          "vi": "Nhà mình đi dọc bờ biển lúc hoàng hôn."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-071",
+      "en": "cliff",
+      "vi": "vách đá",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that tall cliff!",
+          "vi": "Wow, nhìn vách đá cao chưa kìa!"
+        },
+        {
+          "en": "How high do you think the cliff is?",
+          "vi": "Con nghĩ vách đá cao cỡ nào?"
+        },
+        {
+          "en": "Stay away from the edge of the cliff.",
+          "vi": "Tránh xa mép vách đá nha."
+        },
+        {
+          "en": "Birds build nests on the cliff.",
+          "vi": "Chim làm tổ trên vách đá."
+        },
+        {
+          "en": "We saw the ocean from the top of a cliff.",
+          "vi": "Tụi con ngắm biển từ trên vách đá."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-072",
+      "en": "fern",
+      "vi": "cây dương xỉ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a curly fern!",
+          "vi": "Nhìn nè, cây dương xỉ cuộn tròn!"
+        },
+        {
+          "en": "Do you know where ferns grow?",
+          "vi": "Con biết dương xỉ mọc ở đâu hông?"
+        },
+        {
+          "en": "Touch the fern leaves, they're feathery.",
+          "vi": "Sờ lá dương xỉ thử, mềm như lông vũ."
+        },
+        {
+          "en": "Ferns love shady, wet places.",
+          "vi": "Dương xỉ thích chỗ râm mát và ẩm."
+        },
+        {
+          "en": "Ferns are older than the dinosaurs!",
+          "vi": "Dương xỉ có từ trước cả khủng long đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-nature-073",
+      "en": "riverbank",
+      "vi": "bờ sông",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's sit on the riverbank.",
+          "vi": "Mình ngồi trên bờ sông nha."
+        },
+        {
+          "en": "Can you see ducks by the riverbank?",
+          "vi": "Con thấy vịt ở bờ sông hông?"
+        },
+        {
+          "en": "Stay on the riverbank, don't go too close.",
+          "vi": "Ở trên bờ thôi, đừng lại gần quá nha."
+        },
+        {
+          "en": "The riverbank is muddy after the rain.",
+          "vi": "Bờ sông lầy lội sau cơn mưa."
+        },
+        {
+          "en": "We had a picnic on the riverbank.",
+          "vi": "Nhà mình picnic bên bờ sông."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-074",
+      "en": "canyon",
+      "vi": "hẻm núi",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a deep canyon!",
+          "vi": "Wow, hẻm núi sâu ghê!"
+        },
+        {
+          "en": "How do you think the canyon was made?",
+          "vi": "Con nghĩ hẻm núi hình thành ra sao?"
+        },
+        {
+          "en": "Look down into the canyon, carefully.",
+          "vi": "Nhìn xuống hẻm núi cẩn thận nha."
+        },
+        {
+          "en": "A river carved this canyon over millions of years.",
+          "vi": "Dòng sông khoét nên hẻm núi này qua hàng triệu năm."
+        },
+        {
+          "en": "I want to visit a canyon someday.",
+          "vi": "Sau này con muốn đi thăm hẻm núi."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-075",
+      "en": "glacier",
+      "vi": "sông băng",
+      "pos": "noun",
+      "emoji": "🧊",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a giant glacier!",
+          "vi": "Nhìn nè, sông băng khổng lồ!"
+        },
+        {
+          "en": "Is a glacier made of ice?",
+          "vi": "Sông băng làm bằng băng hả?"
+        },
+        {
+          "en": "Let's watch a video about glaciers.",
+          "vi": "Mình coi video về sông băng nha."
+        },
+        {
+          "en": "Glaciers move very, very slowly.",
+          "vi": "Sông băng di chuyển rất rất chậm."
+        },
+        {
+          "en": "Glaciers are melting because the Earth is warmer.",
+          "vi": "Sông băng đang tan vì Trái Đất nóng lên."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-076",
+      "en": "swamp",
+      "vi": "đầm lầy",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, a muddy swamp!",
+          "vi": "Ồ, đầm lầy toàn bùn!"
+        },
+        {
+          "en": "What animals live in a swamp?",
+          "vi": "Con vật nào sống ở đầm lầy?"
+        },
+        {
+          "en": "Stay on the path near the swamp.",
+          "vi": "Đi trên lối đi gần đầm lầy thôi nha."
+        },
+        {
+          "en": "The swamp is wet and full of plants.",
+          "vi": "Đầm lầy ẩm ướt và đầy cây cỏ."
+        },
+        {
+          "en": "We saw a frog in the swamp.",
+          "vi": "Tụi con thấy con ếch ở đầm lầy."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-077",
+      "en": "creek",
+      "vi": "con lạch",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Listen, the creek is bubbling!",
+          "vi": "Nghe nè, con lạch chảy róc rách!"
+        },
+        {
+          "en": "Can we cross the creek on the stones?",
+          "vi": "Mình đi qua lạch trên mấy cục đá được hông?"
+        },
+        {
+          "en": "Let's dip our toes in the creek.",
+          "vi": "Mình nhúng chân xuống lạch nha."
+        },
+        {
+          "en": "A creek is smaller than a river.",
+          "vi": "Con lạch nhỏ hơn dòng sông."
+        },
+        {
+          "en": "I caught a tiny fish in the creek.",
+          "vi": "Con bắt được con cá nhỏ dưới lạch."
+        }
+      ]
+    },
+    {
+      "id": "v-nature-078",
+      "en": "environment",
+      "vi": "môi trường",
+      "pos": "noun",
+      "emoji": "🌍",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's take care of the environment!",
+          "vi": "Mình cùng bảo vệ môi trường nha!"
+        },
+        {
+          "en": "How can we help the environment?",
+          "vi": "Mình giúp môi trường bằng cách nào?"
+        },
+        {
+          "en": "Pick up litter to protect the environment.",
+          "vi": "Nhặt rác để bảo vệ môi trường nha."
+        },
+        {
+          "en": "A clean environment keeps animals healthy.",
+          "vi": "Môi trường sạch giúp thú vật khỏe mạnh."
+        },
+        {
+          "en": "We should use less plastic to save the environment.",
+          "vi": "Mình nên xài ít nhựa để bảo vệ môi trường."
+        }
+      ]
     }
   ]
 }

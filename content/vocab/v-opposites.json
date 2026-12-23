@@ -1675,6 +1675,820 @@
           "vi": "Con tự sửa được rồi!"
         }
       ]
+    },
+    {
+      "id": "v-opposites-053",
+      "en": "tall",
+      "vi": "cao",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you're getting so tall!",
+          "vi": "Woa, con cao lên nhiều quá!"
+        },
+        {
+          "en": "Who's taller, you or your friend?",
+          "vi": "Ai cao hơn, con hay bạn con?"
+        },
+        {
+          "en": "Stand up tall like a tree!",
+          "vi": "Đứng thẳng thật cao như cái cây nào!"
+        },
+        {
+          "en": "The giraffe is very tall.",
+          "vi": "Con hươu cao cổ cao lắm."
+        },
+        {
+          "en": "I'm tall enough for the slide!",
+          "vi": "Con đủ cao để chơi cầu trượt rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-054",
+      "en": "young",
+      "vi": "trẻ, nhỏ tuổi",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "You're too young for that ride.",
+          "vi": "Con còn nhỏ quá chưa chơi trò đó được."
+        },
+        {
+          "en": "Were you young when you got your teddy?",
+          "vi": "Lúc con được tặng gấu bông con còn nhỏ hả?"
+        },
+        {
+          "en": "Be gentle. The puppy is very young.",
+          "vi": "Nhẹ nhàng nha, chú cún còn nhỏ lắm."
+        },
+        {
+          "en": "Grandma looks so young in this photo!",
+          "vi": "Trong hình này bà nhìn trẻ ghê!"
+        },
+        {
+          "en": "When Daddy was young, he had long hair!",
+          "vi": "Hồi ba còn trẻ, ba để tóc dài đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-055",
+      "en": "lost",
+      "vi": "bị lạc, bị mất",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, your shoe is lost!",
+          "vi": "Ôi, chiếc giày của con mất đâu rồi!"
+        },
+        {
+          "en": "What do you do if you get lost?",
+          "vi": "Nếu bị lạc thì con làm gì?"
+        },
+        {
+          "en": "Let's look for your lost sock.",
+          "vi": "Mình đi tìm chiếc vớ bị mất nha."
+        },
+        {
+          "en": "The little puppy looks lost.",
+          "vi": "Chú cún nhỏ hình như bị lạc."
+        },
+        {
+          "en": "I found my lost toy under the bed!",
+          "vi": "Con tìm được món đồ chơi bị mất dưới gầm giường!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-056",
+      "en": "wrong",
+      "vi": "sai",
+      "pos": "adjective",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oops, wrong shoe! Try the other foot.",
+          "vi": "Ui, mang lộn giày rồi! Thử chân kia nè."
+        },
+        {
+          "en": "What went wrong?",
+          "vi": "Có chuyện gì không ổn vậy?"
+        },
+        {
+          "en": "It's okay to get it wrong. Try again!",
+          "vi": "Sai cũng không sao, làm lại nha!"
+        },
+        {
+          "en": "That puzzle piece goes in the wrong spot.",
+          "vi": "Miếng ghép đó đặt sai chỗ rồi."
+        },
+        {
+          "en": "I put my shirt on the wrong way!",
+          "vi": "Con mặc áo ngược rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-057",
+      "en": "unzip",
+      "vi": "kéo khóa ra",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Unzip your jacket. It's warm inside.",
+          "vi": "Kéo khóa áo khoác ra đi, trong nhà ấm mà."
+        },
+        {
+          "en": "Can you unzip your backpack?",
+          "vi": "Con kéo khóa cặp ra được không?"
+        },
+        {
+          "en": "Unzip it slowly so it doesn't get stuck.",
+          "vi": "Kéo từ từ cho khóa không bị kẹt nha."
+        },
+        {
+          "en": "Your pencil case is unzipped.",
+          "vi": "Hộp bút của con chưa kéo khóa kìa."
+        },
+        {
+          "en": "I unzipped it all by myself!",
+          "vi": "Con tự kéo khóa ra luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-058",
+      "en": "mine",
+      "vi": "của con, của tôi",
+      "pos": "pronoun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Is this cup yours or mine?",
+          "vi": "Ly này của con hay của mình?"
+        },
+        {
+          "en": "Which teddy is mine?",
+          "vi": "Con gấu nào là của mình?"
+        },
+        {
+          "en": "Say “That's mine, please give it back.”",
+          "vi": "Con nói “Cái đó của con, trả lại giùm nha.”"
+        },
+        {
+          "en": "That red one is mine, and the blue one is yours.",
+          "vi": "Cái màu đỏ của mình, cái màu xanh của con."
+        },
+        {
+          "en": "Mine! No, wait... let's share!",
+          "vi": "Của con! À không... mình chia nhau nha!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-059",
+      "en": "whole",
+      "vi": "nguyên, cả",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "You ate the whole banana!",
+          "vi": "Con ăn nguyên trái chuối luôn!"
+        },
+        {
+          "en": "Do you want half or the whole thing?",
+          "vi": "Con muốn một nửa hay nguyên cái?"
+        },
+        {
+          "en": "Read the whole page, then we'll stop.",
+          "vi": "Đọc hết nguyên trang rồi mình nghỉ nha."
+        },
+        {
+          "en": "The whole family came to the party.",
+          "vi": "Cả nhà ai cũng tới dự tiệc."
+        },
+        {
+          "en": "I drank the whole glass of milk!",
+          "vi": "Con uống hết nguyên ly sữa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-060",
+      "en": "nothing",
+      "vi": "không có gì",
+      "pos": "pronoun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, there's nothing in my hand!",
+          "vi": "Nhìn nè, tay mình không có gì hết!"
+        },
+        {
+          "en": "Why is there nothing in the fridge?",
+          "vi": "Sao trong tủ lạnh không có gì hết vậy?"
+        },
+        {
+          "en": "If there's nothing to do, let's read.",
+          "vi": "Nếu không có gì làm thì mình đọc sách nha."
+        },
+        {
+          "en": "Nothing is better than a big hug.",
+          "vi": "Không gì tuyệt bằng một cái ôm thật chặt."
+        },
+        {
+          "en": "I did nothing wrong, I promise!",
+          "vi": "Con không làm gì sai hết, con hứa!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-061",
+      "en": "everything",
+      "vi": "mọi thứ",
+      "pos": "pronoun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you ate everything!",
+          "vi": "Woa, con ăn hết sạch mọi thứ!"
+        },
+        {
+          "en": "Did you pack everything for school?",
+          "vi": "Con soạn đủ hết đồ đi học chưa?"
+        },
+        {
+          "en": "Put everything back in the toy box.",
+          "vi": "Cất hết mọi thứ vô thùng đồ chơi nha."
+        },
+        {
+          "en": "Everything is ready for the picnic.",
+          "vi": "Mọi thứ sẵn sàng cho buổi dã ngoại rồi."
+        },
+        {
+          "en": "I want to see everything at the zoo!",
+          "vi": "Con muốn coi hết mọi thứ ở sở thú!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-062",
+      "en": "nobody",
+      "vi": "không ai",
+      "pos": "pronoun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Nobody's home. Let's knock again!",
+          "vi": "Không có ai ở nhà. Gõ cửa lần nữa nha!"
+        },
+        {
+          "en": "Is nobody sitting here?",
+          "vi": "Chỗ này không có ai ngồi hả?"
+        },
+        {
+          "en": "Make sure nobody gets left out.",
+          "vi": "Nhớ đừng để ai bị bỏ ra ngoài nha."
+        },
+        {
+          "en": "Nobody is perfect, and that's okay.",
+          "vi": "Không ai hoàn hảo cả, vậy cũng không sao."
+        },
+        {
+          "en": "Nobody wanted to play tag, so we played hide-and-seek.",
+          "vi": "Không ai muốn chơi đuổi bắt nên tụi con chơi trốn tìm."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-063",
+      "en": "unlock",
+      "vi": "mở khóa",
+      "pos": "verb",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Click! The door is unlocked.",
+          "vi": "Cạch! Cửa mở khóa rồi."
+        },
+        {
+          "en": "Can you unlock the door with the key?",
+          "vi": "Con lấy chìa mở khóa cửa được không?"
+        },
+        {
+          "en": "Turn the key this way to unlock it.",
+          "vi": "Vặn chìa hướng này để mở khóa nha."
+        },
+        {
+          "en": "You need Daddy's code to unlock the tablet.",
+          "vi": "Máy tính bảng chỉ mở được bằng mật mã của ba."
+        },
+        {
+          "en": "I unlocked my bike lock by myself!",
+          "vi": "Con tự mở khóa xe đạp rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-064",
+      "en": "unfold",
+      "vi": "mở ra (đồ gấp)",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's unfold the map!",
+          "vi": "Mình mở bản đồ ra nào!"
+        },
+        {
+          "en": "Can you unfold the blanket for me?",
+          "vi": "Con mở cái mền ra giùm nha?"
+        },
+        {
+          "en": "Unfold your napkin and put it on your lap.",
+          "vi": "Mở khăn ăn ra để lên đùi nha."
+        },
+        {
+          "en": "The paper bird unfolds into a square.",
+          "vi": "Con chim giấy mở ra thành hình vuông."
+        },
+        {
+          "en": "I unfolded the towel and found my toy inside.",
+          "vi": "Con mở khăn ra thì thấy đồ chơi bên trong."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-065",
+      "en": "quick",
+      "vi": "nhanh",
+      "pos": "adjective",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Quick, the bus is coming!",
+          "vi": "Nhanh lên, xe buýt tới rồi!"
+        },
+        {
+          "en": "Can you take a quick bath tonight?",
+          "vi": "Tối nay con tắm nhanh được không?"
+        },
+        {
+          "en": "Let's have a quick snack before we go.",
+          "vi": "Mình ăn nhẹ nhanh rồi đi nha."
+        },
+        {
+          "en": "Wow, you were really quick!",
+          "vi": "Woa, con làm nhanh ghê!"
+        },
+        {
+          "en": "I took a quick look, but I didn't find it.",
+          "vi": "Con nhìn sơ qua rồi mà không thấy."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-066",
+      "en": "begin",
+      "vi": "bắt đầu",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Okay, let's begin!",
+          "vi": "Được rồi, mình bắt đầu nha!"
+        },
+        {
+          "en": "When does the movie begin?",
+          "vi": "Mấy giờ phim bắt đầu?"
+        },
+        {
+          "en": "Begin your homework after a snack.",
+          "vi": "Ăn nhẹ xong rồi bắt đầu làm bài nha."
+        },
+        {
+          "en": "The story begins in a tiny village.",
+          "vi": "Câu chuyện bắt đầu ở một ngôi làng nhỏ."
+        },
+        {
+          "en": "I'll begin practicing piano tomorrow.",
+          "vi": "Ngày mai con sẽ bắt đầu tập đàn."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-067",
+      "en": "better",
+      "vi": "tốt hơn, khá hơn",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Feeling better?",
+          "vi": "Con thấy đỡ hơn chưa?"
+        },
+        {
+          "en": "Which one is better, red or blue?",
+          "vi": "Cái nào đẹp hơn, đỏ hay xanh?"
+        },
+        {
+          "en": "Practice a little each day to get better.",
+          "vi": "Mỗi ngày tập một chút để giỏi hơn nha."
+        },
+        {
+          "en": "Your writing is getting better and better.",
+          "vi": "Chữ con ngày càng đẹp hơn."
+        },
+        {
+          "en": "I think the second drawing is better.",
+          "vi": "Con nghĩ bức vẽ thứ hai đẹp hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-068",
+      "en": "worse",
+      "vi": "tệ hơn",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, the rain is getting worse.",
+          "vi": "Ôi, mưa càng lúc càng to."
+        },
+        {
+          "en": "Is your cough better or worse today?",
+          "vi": "Hôm nay con ho đỡ hơn hay nặng hơn?"
+        },
+        {
+          "en": "Scratching will make the bite worse.",
+          "vi": "Gãi là vết cắn càng ngứa hơn đó."
+        },
+        {
+          "en": "Yelling only makes things worse.",
+          "vi": "La hét chỉ làm mọi chuyện tệ hơn."
+        },
+        {
+          "en": "My cold got worse, so I stayed home.",
+          "vi": "Con cảm nặng hơn nên ở nhà."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-069",
+      "en": "best",
+      "vi": "tốt nhất, giỏi nhất",
+      "pos": "adjective",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This is the best day ever!",
+          "vi": "Hôm nay là ngày vui nhất luôn!"
+        },
+        {
+          "en": "What's the best part of your day?",
+          "vi": "Phần vui nhất trong ngày của con là gì?"
+        },
+        {
+          "en": "Just try your best.",
+          "vi": "Con cứ cố gắng hết sức là được."
+        },
+        {
+          "en": "You're the best helper!",
+          "vi": "Con là người phụ giỏi nhất!"
+        },
+        {
+          "en": "I think pizza is the best food in the world.",
+          "vi": "Con nghĩ pizza là món ngon nhất thế giới."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-070",
+      "en": "worst",
+      "vi": "tệ nhất",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ugh, that was the worst traffic!",
+          "vi": "Trời, kẹt xe tệ nhất luôn!"
+        },
+        {
+          "en": "What was the worst part of your day?",
+          "vi": "Chuyện tệ nhất trong ngày của con là gì?"
+        },
+        {
+          "en": "Even on the worst days, you can talk to me.",
+          "vi": "Ngay cả ngày tệ nhất, con cứ kể với mình nha."
+        },
+        {
+          "en": "Losing my keys is the worst feeling.",
+          "vi": "Mất chìa khóa là cảm giác tệ nhất."
+        },
+        {
+          "en": "The worst part was waiting in line for an hour.",
+          "vi": "Tệ nhất là phải xếp hàng cả tiếng."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-071",
+      "en": "false",
+      "vi": "sai, không đúng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "True or false? Cats can fly!",
+          "vi": "Đúng hay sai? Mèo biết bay!"
+        },
+        {
+          "en": "Is that true or false?",
+          "vi": "Cái đó đúng hay sai?"
+        },
+        {
+          "en": "Circle true or false for each sentence.",
+          "vi": "Khoanh đúng hay sai cho từng câu nha."
+        },
+        {
+          "en": "That rumor turned out to be false.",
+          "vi": "Tin đồn đó hóa ra là sai."
+        },
+        {
+          "en": "I said false because spiders have eight legs, not six.",
+          "vi": "Con chọn sai vì nhện có tám chân, không phải sáu."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-072",
+      "en": "private",
+      "vi": "riêng tư",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your diary is private.",
+          "vi": "Nhật ký là chuyện riêng của con."
+        },
+        {
+          "en": "Which body parts are private?",
+          "vi": "Bộ phận nào trên cơ thể là riêng tư?"
+        },
+        {
+          "en": "Knock first. Bathrooms are private.",
+          "vi": "Gõ cửa trước nha, phòng tắm là chỗ riêng tư."
+        },
+        {
+          "en": "Passwords should always stay private.",
+          "vi": "Mật khẩu phải luôn giữ bí mật."
+        },
+        {
+          "en": "I keep my secret box private, but I'll show you.",
+          "vi": "Hộp bí mật của con là riêng tư, nhưng con cho mình coi."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-073",
+      "en": "interesting",
+      "vi": "thú vị",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, that's an interesting bug!",
+          "vi": "Ồ, con bọ này thú vị ghê!"
+        },
+        {
+          "en": "What's the most interesting thing you learned today?",
+          "vi": "Hôm nay con học được điều gì thú vị nhất?"
+        },
+        {
+          "en": "Let's find an interesting book at the library.",
+          "vi": "Mình tìm một cuốn sách thú vị ở thư viện nha."
+        },
+        {
+          "en": "Space is so interesting to learn about.",
+          "vi": "Tìm hiểu vũ trụ thú vị lắm."
+        },
+        {
+          "en": "The museum was more interesting than I expected.",
+          "vi": "Bảo tàng thú vị hơn con tưởng."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-074",
+      "en": "stale",
+      "vi": "bị ỉu, không còn tươi",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yuck, these crackers are stale.",
+          "vi": "Eo, bánh quy này ỉu rồi."
+        },
+        {
+          "en": "Is this bread stale?",
+          "vi": "Bánh mì này cũ chưa?"
+        },
+        {
+          "en": "Close the bag so the chips don't get stale.",
+          "vi": "Đóng túi lại kẻo bim bim bị ỉu nha."
+        },
+        {
+          "en": "Stale cookies are soft and chewy, not crunchy.",
+          "vi": "Bánh quy ỉu thì mềm, không còn giòn."
+        },
+        {
+          "en": "We fed the stale bread to the ducks.",
+          "vi": "Mình cho vịt ăn bánh mì cũ."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-075",
+      "en": "tame",
+      "vi": "đã thuần, hiền",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "The rabbits at the farm are tame.",
+          "vi": "Mấy con thỏ ở nông trại hiền lắm."
+        },
+        {
+          "en": "Is that horse tame enough to ride?",
+          "vi": "Con ngựa đó đủ hiền để cưỡi chưa?"
+        },
+        {
+          "en": "Only pet animals that are tame.",
+          "vi": "Chỉ vuốt ve con vật đã thuần thôi nha."
+        },
+        {
+          "en": "Wild animals aren't tame like pets.",
+          "vi": "Thú hoang không hiền như thú cưng."
+        },
+        {
+          "en": "The tame goat ate food right from my hand.",
+          "vi": "Con dê hiền ăn ngay trên tay con."
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-076",
+      "en": "uncover",
+      "vi": "mở ra, để lộ ra",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ta-da! Let's uncover the surprise!",
+          "vi": "Ta-da! Mở ra coi bất ngờ nào!"
+        },
+        {
+          "en": "What did the scientists uncover?",
+          "vi": "Các nhà khoa học đã tìm ra điều gì?"
+        },
+        {
+          "en": "Uncover the pot to check the rice.",
+          "vi": "Mở nắp nồi ra coi cơm chín chưa nha."
+        },
+        {
+          "en": "Digging can uncover old bones and shells.",
+          "vi": "Đào đất có thể làm lộ ra xương với vỏ sò cũ."
+        },
+        {
+          "en": "I uncovered a fossil in the sandbox!",
+          "vi": "Con tìm ra một hóa thạch trong hố cát!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-077",
+      "en": "impossible",
+      "vi": "không thể",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Nothing is impossible if you keep trying!",
+          "vi": "Không gì là không thể nếu con cứ cố gắng!"
+        },
+        {
+          "en": "Is it impossible to lick your elbow?",
+          "vi": "Liếm khuỷu tay mình có thể được không?"
+        },
+        {
+          "en": "Don't say it's impossible. Let's try first.",
+          "vi": "Đừng nói là không thể, mình thử trước đã."
+        },
+        {
+          "en": "Flying like a bird is impossible for people.",
+          "vi": "Người thì không thể bay như chim."
+        },
+        {
+          "en": "This level seemed impossible, but I finally beat it!",
+          "vi": "Màn này tưởng không thể qua, cuối cùng con cũng thắng!"
+        }
+      ]
+    },
+    {
+      "id": "v-opposites-078",
+      "en": "visible",
+      "vi": "nhìn thấy được",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "The moon is visible tonight!",
+          "vi": "Tối nay nhìn thấy trăng rõ ghê!"
+        },
+        {
+          "en": "Is the rainbow still visible?",
+          "vi": "Còn thấy cầu vồng không con?"
+        },
+        {
+          "en": "Wear something bright so you're visible on your bike.",
+          "vi": "Mặc đồ sáng màu để người khác thấy con khi đạp xe nha."
+        },
+        {
+          "en": "Germs are too small to be visible.",
+          "vi": "Vi trùng nhỏ quá nên không nhìn thấy được."
+        },
+        {
+          "en": "The stars weren't visible because of the clouds.",
+          "vi": "Không thấy sao vì có mây."
+        }
+      ]
     }
   ]
 }

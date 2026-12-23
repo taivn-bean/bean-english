@@ -423,45 +423,6 @@
       ]
     },
     {
-      "id": "v-kitchen-014",
-      "en": "lunchbox",
-      "vi": "hộp cơm",
-      "pos": "noun",
-      "emoji": "🍱",
-      "ages": [
-        "3-5",
-        "5-7"
-      ],
-      "ipa": "/ˈlʌntʃˌbɑks/",
-      "examples": [
-        {
-          "en": "Here's your lunchbox!",
-          "vi": "Hộp cơm của con nè!",
-          "ipa": "/hɪɹz jɔɹ ˈlʌntʃˌbɑks/"
-        },
-        {
-          "en": "Did you bring your lunchbox home?",
-          "vi": "Con mang hộp cơm về chưa?",
-          "ipa": "/dɪd ju bɹɪŋ jɔɹ ˈlʌntʃˌbɑks hoʊm/"
-        },
-        {
-          "en": "Put your lunchbox in your backpack.",
-          "vi": "Con bỏ hộp cơm vô cặp nha.",
-          "ipa": "/pʊt jɔɹ ˈlʌntʃˌbɑks ɪn jɔɹ ˈbækˌpæk/"
-        },
-        {
-          "en": "Your lunchbox is empty. Great job!",
-          "vi": "Hộp cơm sạch trơn. Giỏi quá!",
-          "ipa": "/jɔɹ ˈlʌntʃˌbɑks ɪz ˈɛmpti ɡɹeɪt dʒɑb/"
-        },
-        {
-          "en": "I ate everything in my lunchbox!",
-          "vi": "Con ăn hết sạch hộp cơm!",
-          "ipa": "/aɪ eɪt ˈɛvɹiˌθɪŋ ɪn maɪ ˈlʌntʃˌbɑks/"
-        }
-      ]
-    },
-    {
       "id": "v-kitchen-015",
       "en": "fridge",
       "vi": "cái tủ lạnh",
@@ -1685,6 +1646,833 @@
           "vi": "Con đổ đầy ly đong rồi!"
         }
       ]
+    },
+    {
+      "id": "v-kitchen-053",
+      "en": "oven mitt",
+      "vi": "găng tay nhấc nồi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Hot! Use the oven mitt!",
+          "vi": "Nóng đó! Mang găng tay vô!"
+        },
+        {
+          "en": "Where's the oven mitt?",
+          "vi": "Găng tay nhấc nồi đâu rồi?"
+        },
+        {
+          "en": "Put on the oven mitt first.",
+          "vi": "Mang găng tay vô trước nha."
+        },
+        {
+          "en": "The oven mitt looks like a big puppet!",
+          "vi": "Găng tay nhìn như con rối to!"
+        },
+        {
+          "en": "I wore the oven mitt like a puppet!",
+          "vi": "Con đeo găng tay làm con rối nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-054",
+      "en": "cookie cutter",
+      "vi": "khuôn cắt bánh quy",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ooh, a star cookie cutter!",
+          "vi": "Ồ, khuôn cắt bánh hình ngôi sao!"
+        },
+        {
+          "en": "Which cookie cutter do you want?",
+          "vi": "Con muốn khuôn cắt bánh nào?"
+        },
+        {
+          "en": "Press the cookie cutter down hard.",
+          "vi": "Ấn mạnh khuôn cắt bánh xuống nha."
+        },
+        {
+          "en": "This heart cookie cutter is so cute.",
+          "vi": "Khuôn trái tim này dễ thương ghê."
+        },
+        {
+          "en": "I made a dinosaur with the cookie cutter!",
+          "vi": "Con cắt được con khủng long nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-055",
+      "en": "cookie jar",
+      "vi": "hũ bánh quy",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, the cookie jar is empty!",
+          "vi": "Nhìn kìa, hũ bánh quy hết sạch rồi!"
+        },
+        {
+          "en": "Who's been in the cookie jar?",
+          "vi": "Ai lén mở hũ bánh quy vậy?"
+        },
+        {
+          "en": "Put the lid back on the cookie jar.",
+          "vi": "Đậy nắp hũ bánh quy lại nha."
+        },
+        {
+          "en": "The cookie jar is up high on the shelf.",
+          "vi": "Hũ bánh quy để trên kệ cao."
+        },
+        {
+          "en": "I can reach the cookie jar now!",
+          "vi": "Giờ con với tới hũ bánh quy rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-056",
+      "en": "baby bottle",
+      "vi": "bình sữa",
+      "pos": "noun",
+      "emoji": "🍼",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Baby's hungry. Where's the baby bottle?",
+          "vi": "Em bé đói rồi. Bình sữa đâu?"
+        },
+        {
+          "en": "Can you bring me the baby bottle?",
+          "vi": "Con đem bình sữa lại giùm nha?"
+        },
+        {
+          "en": "Hold the baby bottle like this.",
+          "vi": "Cầm bình sữa vầy nè."
+        },
+        {
+          "en": "The baby bottle is warm, not hot.",
+          "vi": "Bình sữa ấm thôi, không nóng."
+        },
+        {
+          "en": "I used to drink from a baby bottle!",
+          "vi": "Hồi nhỏ con cũng bú bình đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-057",
+      "en": "fruit bowl",
+      "vi": "đĩa trái cây, tô trái cây",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the fruit bowl is so full!",
+          "vi": "Woa, tô trái cây đầy ắp!"
+        },
+        {
+          "en": "What's in the fruit bowl today?",
+          "vi": "Hôm nay trong tô trái cây có gì?"
+        },
+        {
+          "en": "Pick a banana from the fruit bowl.",
+          "vi": "Con lấy một trái chuối trong tô trái cây nha."
+        },
+        {
+          "en": "Our fruit bowl looks like a rainbow.",
+          "vi": "Tô trái cây nhà mình nhiều màu như cầu vồng."
+        },
+        {
+          "en": "I put the oranges in the fruit bowl!",
+          "vi": "Con bỏ cam vô tô trái cây rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-058",
+      "en": "salt shaker",
+      "vi": "lọ rắc muối",
+      "pos": "noun",
+      "emoji": "🧂",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Shake, shake! That's the salt shaker.",
+          "vi": "Lắc lắc! Đó là lọ muối."
+        },
+        {
+          "en": "Can you pass me the salt shaker?",
+          "vi": "Con đưa lọ muối giùm nha?"
+        },
+        {
+          "en": "Just one shake of the salt shaker.",
+          "vi": "Rắc một cái thôi nha."
+        },
+        {
+          "en": "The salt shaker has tiny holes on top.",
+          "vi": "Lọ muối có mấy lỗ nhỏ xíu trên nắp."
+        },
+        {
+          "en": "I shook the salt shaker too hard!",
+          "vi": "Con lắc lọ muối mạnh quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-059",
+      "en": "counter",
+      "vi": "quầy bếp, mặt bếp",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Don't climb on the counter, please. Use the stool.",
+          "vi": "Đừng leo lên mặt bếp nha, dùng ghế đẩu nè."
+        },
+        {
+          "en": "Can you put the cups on the counter?",
+          "vi": "Con để mấy cái ly lên mặt bếp nha?"
+        },
+        {
+          "en": "Wipe the counter after you make your sandwich.",
+          "vi": "Làm bánh mì xong lau mặt bếp nha."
+        },
+        {
+          "en": "The kitchen counter is too high for you.",
+          "vi": "Mặt bếp cao quá với con."
+        },
+        {
+          "en": "I helped clean the counter!",
+          "vi": "Con phụ lau mặt bếp rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-060",
+      "en": "peeler",
+      "vi": "dao bào",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Here's the peeler for the carrots.",
+          "vi": "Dao bào để gọt cà rốt nè."
+        },
+        {
+          "en": "Can you use the peeler carefully?",
+          "vi": "Con dùng dao bào cẩn thận được không?"
+        },
+        {
+          "en": "Push the peeler away from your hand.",
+          "vi": "Đẩy dao bào ra xa tay nha."
+        },
+        {
+          "en": "The peeler makes long, curly strips.",
+          "vi": "Dao bào ra mấy sợi dài xoăn tít."
+        },
+        {
+          "en": "I peeled a cucumber with the peeler!",
+          "vi": "Con dùng dao bào gọt dưa leo rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-061",
+      "en": "grater",
+      "vi": "đồ bào",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Grab the grater for the cheese.",
+          "vi": "Lấy đồ bào để bào phô mai nha."
+        },
+        {
+          "en": "Why does the grater have holes?",
+          "vi": "Sao đồ bào có lỗ vậy?"
+        },
+        {
+          "en": "Watch your fingers on the grater!",
+          "vi": "Coi chừng ngón tay khi bào nha!"
+        },
+        {
+          "en": "The grater makes tiny bits of carrot.",
+          "vi": "Đồ bào làm cà rốt thành sợi nhỏ."
+        },
+        {
+          "en": "I used the grater to make cheese snow!",
+          "vi": "Con bào phô mai thành tuyết luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-062",
+      "en": "pitcher",
+      "vi": "bình rót nước",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big pitcher of lemonade!",
+          "vi": "Nhìn nè, bình nước chanh to ghê!"
+        },
+        {
+          "en": "Can you carry the pitcher with two hands?",
+          "vi": "Con cầm bình nước bằng hai tay được không?"
+        },
+        {
+          "en": "Pour from the pitcher slowly.",
+          "vi": "Rót từ bình từ từ nha."
+        },
+        {
+          "en": "The pitcher is too heavy when it's full.",
+          "vi": "Bình đầy thì nặng lắm."
+        },
+        {
+          "en": "I filled the pitcher with water!",
+          "vi": "Con đổ đầy bình nước rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-063",
+      "en": "teaspoon",
+      "vi": "muỗng cà phê",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Just one teaspoon of sugar.",
+          "vi": "Chỉ một muỗng cà phê đường thôi."
+        },
+        {
+          "en": "Where's the little teaspoon?",
+          "vi": "Cái muỗng cà phê nhỏ đâu rồi?"
+        },
+        {
+          "en": "Measure a teaspoon of salt, please.",
+          "vi": "Con đong một muỗng cà phê muối nha."
+        },
+        {
+          "en": "A teaspoon is smaller than a soup spoon.",
+          "vi": "Muỗng cà phê nhỏ hơn muỗng canh."
+        },
+        {
+          "en": "I stirred my milk with a teaspoon.",
+          "vi": "Con khuấy sữa bằng muỗng cà phê."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-064",
+      "en": "baking tray",
+      "vi": "khay nướng bánh",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "The baking tray is hot! Don't touch!",
+          "vi": "Khay nướng nóng đó! Đừng đụng!"
+        },
+        {
+          "en": "Can you put the cookies on the baking tray?",
+          "vi": "Con xếp bánh lên khay nướng nha?"
+        },
+        {
+          "en": "Leave space between the cookies on the baking tray.",
+          "vi": "Chừa chỗ giữa mấy cái bánh trên khay nha."
+        },
+        {
+          "en": "The baking tray is full of cookies!",
+          "vi": "Khay nướng đầy bánh quy luôn!"
+        },
+        {
+          "en": "I lined the baking tray with paper.",
+          "vi": "Con lót giấy lên khay nướng rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-065",
+      "en": "egg carton",
+      "vi": "vỉ trứng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Count the eggs in the egg carton!",
+          "vi": "Đếm trứng trong vỉ nào!"
+        },
+        {
+          "en": "How many eggs are left in the egg carton?",
+          "vi": "Trong vỉ còn mấy quả trứng?"
+        },
+        {
+          "en": "Close the egg carton gently.",
+          "vi": "Đóng vỉ trứng nhẹ nhàng nha."
+        },
+        {
+          "en": "The egg carton keeps the eggs safe.",
+          "vi": "Vỉ trứng giữ trứng không bị vỡ."
+        },
+        {
+          "en": "I made a caterpillar out of an egg carton!",
+          "vi": "Con làm con sâu bằng vỉ trứng nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-066",
+      "en": "dish rack",
+      "vi": "giá phơi chén",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Put the clean bowls in the dish rack.",
+          "vi": "Để chén sạch lên giá phơi nha."
+        },
+        {
+          "en": "Is the dish rack full?",
+          "vi": "Giá phơi chén đầy chưa?"
+        },
+        {
+          "en": "Take the cups out of the dish rack, please.",
+          "vi": "Con lấy ly trên giá phơi xuống giùm nha."
+        },
+        {
+          "en": "The dishes dry in the dish rack.",
+          "vi": "Chén bát phơi khô trên giá."
+        },
+        {
+          "en": "I stacked the plates in the dish rack.",
+          "vi": "Con xếp dĩa lên giá phơi rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-067",
+      "en": "wok",
+      "vi": "chảo sâu lòng",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, Daddy's tossing noodles in the wok!",
+          "vi": "Woa, ba đang xóc mì trong chảo kìa!"
+        },
+        {
+          "en": "Is the wok really hot?",
+          "vi": "Chảo nóng lắm hả?"
+        },
+        {
+          "en": "Stand back from the wok. It sizzles!",
+          "vi": "Đứng xa chảo ra, dầu bắn đó!",
+          "ipa": "/stænd bæk fɹʌm ðə wɑk ɪt ˈsɪzəlz/"
+        },
+        {
+          "en": "A wok is deep and round.",
+          "vi": "Chảo này sâu lòng và tròn."
+        },
+        {
+          "en": "Grandma cooks fried rice in a big wok.",
+          "vi": "Bà chiên cơm trong cái chảo to."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-068",
+      "en": "ice cube tray",
+      "vi": "khay làm đá",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Let's fill the ice cube tray!",
+          "vi": "Mình đổ nước vô khay làm đá nha!"
+        },
+        {
+          "en": "Is the ice cube tray frozen yet?",
+          "vi": "Khay đá đông chưa con?"
+        },
+        {
+          "en": "Twist the ice cube tray to pop them out.",
+          "vi": "Vặn khay cho đá bật ra nha."
+        },
+        {
+          "en": "We made juice pops in the ice cube tray.",
+          "vi": "Mình làm kem trái cây bằng khay đá."
+        },
+        {
+          "en": "I put the ice cube tray back in the freezer.",
+          "vi": "Con để khay đá lại vô ngăn đá rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-069",
+      "en": "air fryer",
+      "vi": "nồi chiên không dầu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Beep! The air fryer is done!",
+          "vi": "Bíp! Nồi chiên không dầu xong rồi!"
+        },
+        {
+          "en": "What should we cook in the air fryer?",
+          "vi": "Mình làm món gì bằng nồi chiên không dầu?"
+        },
+        {
+          "en": "Don't touch the air fryer. It's hot inside.",
+          "vi": "Đừng đụng nồi chiên, bên trong nóng lắm."
+        },
+        {
+          "en": "The air fryer makes fries crispy with less oil.",
+          "vi": "Nồi chiên không dầu làm khoai giòn mà ít dầu."
+        },
+        {
+          "en": "Daddy made chicken wings in the air fryer.",
+          "vi": "Ba làm cánh gà bằng nồi chiên không dầu."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-070",
+      "en": "strainer",
+      "vi": "cái rổ lọc, rây",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Pour the noodles into the strainer.",
+          "vi": "Đổ mì vô rổ cho ráo nước nha.",
+          "ipa": "/pɔɹ ðə ˈnudəlz ˈɪntu ðə ˈstɹeɪnɚ/"
+        },
+        {
+          "en": "Where did the strainer go?",
+          "vi": "Cái rổ lọc đâu rồi?",
+          "ipa": "/wɛɹ dɪd ðə ˈstɹeɪnɚ ɡoʊ/"
+        },
+        {
+          "en": "Rinse the berries in the strainer.",
+          "vi": "Rửa dâu trong rổ lọc nha.",
+          "ipa": "/ɹɪns ðə ˈbɛɹiz ɪn ðə ˈstɹeɪnɚ/"
+        },
+        {
+          "en": "A strainer keeps the food in and lets the water out.",
+          "vi": "Rổ lọc giữ đồ ăn lại và cho nước chảy ra.",
+          "ipa": "/ə ˈstɹeɪnɚ kips ðə fud ɪn ənd lɛts ðə ˈwɔtɚ aʊt/"
+        },
+        {
+          "en": "I used the strainer to wash the rice.",
+          "vi": "Con dùng rổ lọc để vo gạo.",
+          "ipa": "/aɪ juzd ðə ˈstɹeɪnɚ tu wɑʃ ðə ɹaɪs/"
+        }
+      ],
+      "ipa": "/ˈstɹeɪnɚ/"
+    },
+    {
+      "id": "v-kitchen-071",
+      "en": "can opener",
+      "vi": "đồ khui hộp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We need the can opener for the beans.",
+          "vi": "Mình cần đồ khui hộp để mở hộp đậu."
+        },
+        {
+          "en": "Do you know how to use a can opener?",
+          "vi": "Con biết dùng đồ khui hộp không?"
+        },
+        {
+          "en": "Turn the can opener slowly around the edge.",
+          "vi": "Vặn đồ khui từ từ quanh miệng hộp nha."
+        },
+        {
+          "en": "The lid is sharp after the can opener cuts it.",
+          "vi": "Khui xong nắp hộp sắc lắm đó."
+        },
+        {
+          "en": "I opened the tuna with the can opener!",
+          "vi": "Con dùng đồ khui để mở hộp cá ngừ!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-072",
+      "en": "foil",
+      "vi": "giấy bạc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wrap the sandwich in foil.",
+          "vi": "Gói bánh mì bằng giấy bạc nha."
+        },
+        {
+          "en": "Can you tear off a piece of foil?",
+          "vi": "Con xé một miếng giấy bạc được không?"
+        },
+        {
+          "en": "Cover the leftovers with foil, please.",
+          "vi": "Đậy đồ ăn thừa bằng giấy bạc nha."
+        },
+        {
+          "en": "Foil is shiny and crinkly.",
+          "vi": "Giấy bạc bóng và kêu sột soạt.",
+          "ipa": "/fɔɪl ɪz ˈʃaɪni ənd ˈkɹɪŋkli/"
+        },
+        {
+          "en": "I made a little ball out of foil.",
+          "vi": "Con vo giấy bạc thành viên nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-073",
+      "en": "plastic wrap",
+      "vi": "màng bọc thực phẩm",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Cover the bowl with plastic wrap.",
+          "vi": "Bọc tô lại bằng màng bọc nha."
+        },
+        {
+          "en": "Why does plastic wrap stick to itself?",
+          "vi": "Sao màng bọc tự dính vô nhau vậy?"
+        },
+        {
+          "en": "Pull the plastic wrap tight over the plate.",
+          "vi": "Kéo màng bọc thật căng trên dĩa nha."
+        },
+        {
+          "en": "Using less plastic wrap is better for the planet.",
+          "vi": "Xài ít màng bọc thì tốt cho trái đất hơn."
+        },
+        {
+          "en": "I got the plastic wrap stuck on my fingers!",
+          "vi": "Màng bọc dính hết vô tay con!"
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-074",
+      "en": "pantry",
+      "vi": "tủ đựng đồ khô",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's check the pantry for snacks.",
+          "vi": "Mình kiểm tra tủ đồ khô coi có đồ ăn vặt không."
+        },
+        {
+          "en": "Is there any rice left in the pantry?",
+          "vi": "Trong tủ còn gạo không con?"
+        },
+        {
+          "en": "Put the cereal back in the pantry, please.",
+          "vi": "Con cất ngũ cốc lại vô tủ nha."
+        },
+        {
+          "en": "The pantry is full of cans and jars.",
+          "vi": "Tủ đồ khô đầy hộp với hũ."
+        },
+        {
+          "en": "I organized the pantry by putting snacks on the bottom.",
+          "vi": "Con xếp lại tủ, để đồ ăn vặt ở ngăn dưới."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-075",
+      "en": "tablespoon",
+      "vi": "muỗng canh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Add two tablespoons of sugar.",
+          "vi": "Thêm hai muỗng canh đường nha."
+        },
+        {
+          "en": "Is a tablespoon bigger than a teaspoon?",
+          "vi": "Muỗng canh có to hơn muỗng cà phê không?"
+        },
+        {
+          "en": "Level off the tablespoon with a knife.",
+          "vi": "Lấy dao gạt cho bằng muỗng nha."
+        },
+        {
+          "en": "The recipe needs one tablespoon of oil.",
+          "vi": "Công thức cần một muỗng canh dầu."
+        },
+        {
+          "en": "I measured three tablespoons of flour myself.",
+          "vi": "Con tự đong ba muỗng canh bột."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-076",
+      "en": "kitchen scale",
+      "vi": "cân nhà bếp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's weigh the flour on the kitchen scale.",
+          "vi": "Mình cân bột trên cân nhà bếp nha."
+        },
+        {
+          "en": "What does the kitchen scale say?",
+          "vi": "Cân chỉ bao nhiêu vậy con?"
+        },
+        {
+          "en": "Put the bowl on the kitchen scale first.",
+          "vi": "Để cái tô lên cân trước nha."
+        },
+        {
+          "en": "A kitchen scale helps us follow the recipe exactly.",
+          "vi": "Cân nhà bếp giúp mình làm đúng công thức."
+        },
+        {
+          "en": "I weighed my apple on the kitchen scale.",
+          "vi": "Con cân trái táo trên cân nhà bếp."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-077",
+      "en": "thermos",
+      "vi": "bình giữ nhiệt",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Your soup is in the thermos.",
+          "vi": "Canh của con trong bình giữ nhiệt đó."
+        },
+        {
+          "en": "Is your thermos still warm?",
+          "vi": "Bình giữ nhiệt còn ấm không con?"
+        },
+        {
+          "en": "Screw the thermos lid on tight.",
+          "vi": "Vặn chặt nắp bình giữ nhiệt nha."
+        },
+        {
+          "en": "A thermos keeps hot drinks hot for hours.",
+          "vi": "Bình giữ nhiệt giữ đồ uống nóng cả mấy tiếng."
+        },
+        {
+          "en": "I brought cold water in my thermos to the park.",
+          "vi": "Con mang nước lạnh trong bình giữ nhiệt ra công viên."
+        }
+      ]
+    },
+    {
+      "id": "v-kitchen-078",
+      "en": "mortar and pestle",
+      "vi": "cối và chày",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's crush the garlic with the mortar and pestle.",
+          "vi": "Mình giã tỏi bằng cối và chày nha.",
+          "ipa": "/lɛts kɹʌʃ ðə ˈɡɑɹlɪk wɪð ðə ˈmɔɹtɚ ənd ˈpɛsəl/"
+        },
+        {
+          "en": "Can you help me use the mortar and pestle?",
+          "vi": "Con phụ mình giã cối chày được không?",
+          "ipa": "/kæn ju hɛlp mi jus ðə ˈmɔɹtɚ ənd ˈpɛsəl/"
+        },
+        {
+          "en": "Pound gently in the mortar and pestle.",
+          "vi": "Giã nhẹ thôi nha con.",
+          "ipa": "/paʊnd ˈdʒɛntli ɪn ðə ˈmɔɹtɚ ənd ˈpɛsəl/"
+        },
+        {
+          "en": "Grandma's mortar and pestle is made of stone.",
+          "vi": "Cối chày của bà làm bằng đá.",
+          "ipa": "/ˈɡɹændˌmɑz ˈmɔɹtɚ ənd ˈpɛsəl ɪz meɪd ʌv stoʊn/"
+        },
+        {
+          "en": "I smashed peanuts in the mortar and pestle!",
+          "vi": "Con giã đậu phộng bằng cối chày!",
+          "ipa": "/aɪ smæʃt ˈpinəts ɪn ðə ˈmɔɹtɚ ənd ˈpɛsəl/"
+        }
+      ],
+      "ipa": "/ˈmɔɹtɚ ənd ˈpɛsəl/"
     }
   ]
 }

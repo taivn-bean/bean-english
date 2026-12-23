@@ -1720,6 +1720,829 @@
           "vi": "Chim con nằm trong tổ kìa!"
         }
       ]
+    },
+    {
+      "id": "v-animals-053",
+      "en": "donkey",
+      "vi": "con lừa",
+      "pos": "noun",
+      "emoji": "🫏",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a little donkey!",
+          "vi": "Nhìn kìa, một con lừa nhỏ!"
+        },
+        {
+          "en": "Can you see its long ears?",
+          "vi": "Con thấy cái tai dài của nó không?"
+        },
+        {
+          "en": "Let's say hi to the donkey.",
+          "vi": "Mình chào con lừa đi."
+        },
+        {
+          "en": "The donkey is carrying a big bag.",
+          "vi": "Con lừa đang chở một cái bao to."
+        },
+        {
+          "en": "I rode a donkey at the farm!",
+          "vi": "Con được cưỡi lừa ở nông trại!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-054",
+      "en": "goose",
+      "vi": "con ngỗng",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big white goose!",
+          "vi": "Nhìn kìa, con ngỗng trắng to quá!"
+        },
+        {
+          "en": "What does the goose say?",
+          "vi": "Con ngỗng kêu sao con?"
+        },
+        {
+          "en": "Let's give the goose some space.",
+          "vi": "Mình đứng xa con ngỗng một chút nha."
+        },
+        {
+          "en": "The goose has a long neck.",
+          "vi": "Con ngỗng có cái cổ dài."
+        },
+        {
+          "en": "The goose chased me!",
+          "vi": "Con ngỗng rượt con!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-055",
+      "en": "chick",
+      "vi": "con gà con",
+      "pos": "noun",
+      "emoji": "🐥",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Oh, a tiny chick!",
+          "vi": "Ui, con gà con nhỏ xíu!"
+        },
+        {
+          "en": "Where's the chick's mommy?",
+          "vi": "Mẹ của gà con đâu rồi?"
+        },
+        {
+          "en": "Pet the chick gently.",
+          "vi": "Vuốt gà con nhẹ nhẹ thôi nha."
+        },
+        {
+          "en": "The chick is so soft.",
+          "vi": "Con gà con mềm quá."
+        },
+        {
+          "en": "Peep peep, I'm a chick!",
+          "vi": "Chíp chíp, con là gà con!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-056",
+      "en": "lamb",
+      "vi": "con cừu con",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look, a baby lamb!",
+          "vi": "Nhìn kìa, một con cừu con!"
+        },
+        {
+          "en": "Do you want to pet the lamb?",
+          "vi": "Con muốn vuốt cừu con không?"
+        },
+        {
+          "en": "Let's feed the lamb some grass.",
+          "vi": "Mình cho cừu con ăn cỏ nha."
+        },
+        {
+          "en": "The lamb is so fluffy and white.",
+          "vi": "Cừu con trắng và xù quá."
+        },
+        {
+          "en": "The lamb said baa!",
+          "vi": "Cừu con kêu be be!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-057",
+      "en": "piglet",
+      "vi": "con heo con",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Look at the little piglet!",
+          "vi": "Nhìn con heo con nhỏ xíu kìa!"
+        },
+        {
+          "en": "How many piglets can you count?",
+          "vi": "Con đếm được mấy con heo con?"
+        },
+        {
+          "en": "Let's watch the piglets play.",
+          "vi": "Mình coi mấy con heo con chơi nha."
+        },
+        {
+          "en": "The piglet has a curly tail.",
+          "vi": "Heo con có cái đuôi xoăn tít."
+        },
+        {
+          "en": "The piglet is so cute!",
+          "vi": "Heo con dễ thương quá!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-058",
+      "en": "bark",
+      "vi": "sủa",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Woof woof! The dog is barking!",
+          "vi": "Gâu gâu! Con chó đang sủa!"
+        },
+        {
+          "en": "Why is the puppy barking?",
+          "vi": "Sao con cún sủa vậy ta?"
+        },
+        {
+          "en": "Can you bark like a dog?",
+          "vi": "Con sủa giống con chó được không?"
+        },
+        {
+          "en": "That dog barks so loudly.",
+          "vi": "Con chó đó sủa to quá."
+        },
+        {
+          "en": "The dog barked at the mailman.",
+          "vi": "Con chó sủa ông đưa thư."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-059",
+      "en": "meow",
+      "vi": "kêu meo meo",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Meow! Here comes the kitty!",
+          "vi": "Meo! Mèo con tới kìa!"
+        },
+        {
+          "en": "Is the kitty hungry? Listen to her meow.",
+          "vi": "Mèo đói hả? Nghe nó kêu meo meo kìa."
+        },
+        {
+          "en": "Let's meow like cats!",
+          "vi": "Mình kêu meo meo giống mèo đi!"
+        },
+        {
+          "en": "The kitten has a soft little meow.",
+          "vi": "Mèo con kêu meo meo nhỏ xíu."
+        },
+        {
+          "en": "Meow, meow, I'm a kitty!",
+          "vi": "Meo meo, con là mèo con!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-060",
+      "en": "moo",
+      "vi": "kêu ụm bò",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Moo! That's a cow!",
+          "vi": "Ụm bò! Con bò đó!"
+        },
+        {
+          "en": "What does the cow say? Moo!",
+          "vi": "Con bò kêu sao? Ụm bò!"
+        },
+        {
+          "en": "Can you moo with me?",
+          "vi": "Con kêu ụm bò với mình được không?"
+        },
+        {
+          "en": "The cow moos really loudly.",
+          "vi": "Con bò kêu to lắm."
+        },
+        {
+          "en": "The cows said moo to us!",
+          "vi": "Mấy con bò kêu ụm bò với mình!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-061",
+      "en": "quack",
+      "vi": "kêu cạp cạp",
+      "pos": "verb",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Quack quack! Here come the ducks!",
+          "vi": "Cạp cạp! Bầy vịt tới kìa!"
+        },
+        {
+          "en": "What does the duck say?",
+          "vi": "Con vịt kêu sao con?"
+        },
+        {
+          "en": "Let's quack like little ducks!",
+          "vi": "Mình kêu cạp cạp như vịt con đi!"
+        },
+        {
+          "en": "The ducks quack so much.",
+          "vi": "Mấy con vịt kêu cạp cạp hoài."
+        },
+        {
+          "en": "The duck said quack to me!",
+          "vi": "Con vịt kêu cạp cạp với con!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-062",
+      "en": "roar",
+      "vi": "gầm",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Roar! I'm a big lion!",
+          "vi": "Gừ! Con là sư tử lớn!"
+        },
+        {
+          "en": "Can you roar like a tiger?",
+          "vi": "Con gầm như con cọp được không?"
+        },
+        {
+          "en": "Let's roar together, really loud!",
+          "vi": "Mình cùng gầm thật to nha!"
+        },
+        {
+          "en": "The lion's roar is so loud.",
+          "vi": "Tiếng sư tử gầm to quá."
+        },
+        {
+          "en": "I heard a lion roar at the zoo.",
+          "vi": "Con nghe sư tử gầm ở sở thú."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-063",
+      "en": "whiskers",
+      "vi": "râu (mèo)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at the cat's whiskers!",
+          "vi": "Nhìn râu của mèo kìa!"
+        },
+        {
+          "en": "How many whiskers does the cat have?",
+          "vi": "Con mèo có bao nhiêu sợi râu?"
+        },
+        {
+          "en": "Don't pull the whiskers, okay?",
+          "vi": "Đừng kéo râu mèo nha con."
+        },
+        {
+          "en": "Its whiskers are long and white.",
+          "vi": "Râu nó dài và trắng."
+        },
+        {
+          "en": "Bunnies have whiskers too!",
+          "vi": "Thỏ cũng có râu nữa!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-064",
+      "en": "rhino",
+      "vi": "con tê giác",
+      "pos": "noun",
+      "emoji": "🦏",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at that big rhino!",
+          "vi": "Wow, nhìn con tê giác to kìa!"
+        },
+        {
+          "en": "How many horns does the rhino have?",
+          "vi": "Con tê giác có mấy cái sừng?"
+        },
+        {
+          "en": "Let's find the rhino at the zoo.",
+          "vi": "Mình đi tìm con tê giác ở sở thú nha."
+        },
+        {
+          "en": "The rhino has thick gray skin.",
+          "vi": "Tê giác có lớp da xám dày."
+        },
+        {
+          "en": "The rhino was taking a mud bath!",
+          "vi": "Con tê giác đang tắm bùn đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-065",
+      "en": "wolf",
+      "vi": "con sói",
+      "pos": "noun",
+      "emoji": "🐺",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's a gray wolf!",
+          "vi": "Nhìn kìa, con sói xám!"
+        },
+        {
+          "en": "Do you know how a wolf howls?",
+          "vi": "Con biết sói hú thế nào không?"
+        },
+        {
+          "en": "Let's howl like a wolf!",
+          "vi": "Mình hú như sói đi!"
+        },
+        {
+          "en": "A wolf looks a lot like a dog.",
+          "vi": "Con sói nhìn giống con chó lắm."
+        },
+        {
+          "en": "Wolves live together in a big family.",
+          "vi": "Sói sống chung thành một đàn lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-066",
+      "en": "raccoon",
+      "vi": "con gấu mèo",
+      "pos": "noun",
+      "emoji": "🦝",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a raccoon in the tree!",
+          "vi": "Nhìn kìa, có con gấu mèo trên cây!"
+        },
+        {
+          "en": "Do you see the black mask on the raccoon?",
+          "vi": "Con thấy cái mặt nạ đen trên mặt gấu mèo không?"
+        },
+        {
+          "en": "Let's not leave food out for raccoons.",
+          "vi": "Mình đừng để đồ ăn ở ngoài cho gấu mèo nha."
+        },
+        {
+          "en": "The raccoon has a striped tail.",
+          "vi": "Gấu mèo có cái đuôi sọc."
+        },
+        {
+          "en": "A raccoon got into the trash last night!",
+          "vi": "Tối qua có con gấu mèo lục thùng rác!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-067",
+      "en": "hedgehog",
+      "vi": "con nhím",
+      "pos": "noun",
+      "emoji": "🦔",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh, a little hedgehog!",
+          "vi": "Ui, con nhím nhỏ xíu!"
+        },
+        {
+          "en": "Is the hedgehog prickly?",
+          "vi": "Con nhím có gai không?"
+        },
+        {
+          "en": "Hold the hedgehog very gently.",
+          "vi": "Cầm con nhím thật nhẹ nha."
+        },
+        {
+          "en": "The hedgehog rolls into a ball.",
+          "vi": "Con nhím cuộn tròn lại như trái banh."
+        },
+        {
+          "en": "My friend has a pet hedgehog!",
+          "vi": "Bạn con có nuôi một con nhím!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-068",
+      "en": "flamingo",
+      "vi": "con hồng hạc",
+      "pos": "noun",
+      "emoji": "🦩",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at the pink flamingos!",
+          "vi": "Nhìn mấy con hồng hạc màu hồng kìa!"
+        },
+        {
+          "en": "Can you stand on one leg like a flamingo?",
+          "vi": "Con đứng một chân như hồng hạc được không?"
+        },
+        {
+          "en": "Let's count the flamingos.",
+          "vi": "Mình đếm mấy con hồng hạc nha."
+        },
+        {
+          "en": "Flamingos have long skinny legs.",
+          "vi": "Hồng hạc có đôi chân dài ốm nhom."
+        },
+        {
+          "en": "The flamingo was sleeping on one leg!",
+          "vi": "Con hồng hạc ngủ bằng một chân luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-069",
+      "en": "swan",
+      "vi": "con thiên nga",
+      "pos": "noun",
+      "emoji": "🦢",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a white swan!",
+          "vi": "Nhìn kìa, con thiên nga trắng!"
+        },
+        {
+          "en": "Where is the swan swimming?",
+          "vi": "Con thiên nga đang bơi ở đâu?"
+        },
+        {
+          "en": "Let's watch the swans from here.",
+          "vi": "Mình đứng đây coi thiên nga nha."
+        },
+        {
+          "en": "The swan looks so elegant.",
+          "vi": "Con thiên nga nhìn thanh lịch quá."
+        },
+        {
+          "en": "We saw swans on the lake yesterday.",
+          "vi": "Hôm qua mình thấy thiên nga trên hồ."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-070",
+      "en": "guinea pig",
+      "vi": "con chuột lang",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look at the fluffy guinea pig!",
+          "vi": "Nhìn con chuột lang xù lông kìa!"
+        },
+        {
+          "en": "What does a guinea pig eat?",
+          "vi": "Chuột lang ăn gì vậy con?"
+        },
+        {
+          "en": "Let's give the guinea pig a carrot.",
+          "vi": "Mình cho chuột lang ăn cà rốt nha."
+        },
+        {
+          "en": "Guinea pigs make funny squeaky sounds.",
+          "vi": "Chuột lang kêu chít chít vui lắm."
+        },
+        {
+          "en": "Our class has a guinea pig!",
+          "vi": "Lớp con có nuôi một con chuột lang!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-071",
+      "en": "cub",
+      "vi": "con thú con",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a baby bear cub!",
+          "vi": "Nhìn kìa, một con gấu con!"
+        },
+        {
+          "en": "Is the cub looking for its mommy?",
+          "vi": "Con thú con đang tìm mẹ hả?"
+        },
+        {
+          "en": "Let's watch the lion cubs play.",
+          "vi": "Mình coi mấy con sư tử con chơi nha."
+        },
+        {
+          "en": "The cub stays close to its mom.",
+          "vi": "Con thú con ở sát bên mẹ nó."
+        },
+        {
+          "en": "The tiger cub was so playful!",
+          "vi": "Con cọp con nghịch quá trời!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-072",
+      "en": "hoof",
+      "vi": "cái móng guốc",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the horse's hoof!",
+          "vi": "Nhìn cái móng của con ngựa kìa!"
+        },
+        {
+          "en": "Can you hear the hooves on the road?",
+          "vi": "Con nghe tiếng móng ngựa trên đường không?"
+        },
+        {
+          "en": "Let's look at the cow's hooves.",
+          "vi": "Mình coi móng của con bò nha."
+        },
+        {
+          "en": "A hoof is hard like a fingernail.",
+          "vi": "Móng guốc cứng giống móng tay vậy."
+        },
+        {
+          "en": "Horses wear shoes on their hooves.",
+          "vi": "Ngựa mang giày ở móng chân đó."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-073",
+      "en": "mane",
+      "vi": "cái bờm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at the lion's mane!",
+          "vi": "Wow, nhìn cái bờm của sư tử kìa!"
+        },
+        {
+          "en": "Which animals have a mane?",
+          "vi": "Những con nào có bờm vậy con?"
+        },
+        {
+          "en": "Let's brush the mane gently.",
+          "vi": "Mình chải bờm nhẹ nhẹ nha."
+        },
+        {
+          "en": "The horse's mane blows in the wind.",
+          "vi": "Bờm con ngựa bay trong gió."
+        },
+        {
+          "en": "Only boy lions have a big mane.",
+          "vi": "Chỉ sư tử đực mới có bờm lớn."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-074",
+      "en": "cheetah",
+      "vi": "con báo săn",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look how fast that cheetah runs!",
+          "vi": "Nhìn con báo săn chạy nhanh chưa kìa!"
+        },
+        {
+          "en": "Do you know the fastest land animal?",
+          "vi": "Con biết con vật chạy nhanh nhất trên cạn không?"
+        },
+        {
+          "en": "Let's race like cheetahs!",
+          "vi": "Mình chạy đua như báo săn đi!"
+        },
+        {
+          "en": "A cheetah has black spots and long legs.",
+          "vi": "Báo săn có đốm đen và chân dài."
+        },
+        {
+          "en": "A cheetah can run faster than a car!",
+          "vi": "Báo săn có thể chạy nhanh hơn xe hơi!"
+        }
+      ]
+    },
+    {
+      "id": "v-animals-075",
+      "en": "ostrich",
+      "vi": "con đà điểu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, that ostrich is so tall!",
+          "vi": "Wow, con đà điểu cao quá!"
+        },
+        {
+          "en": "Can an ostrich fly?",
+          "vi": "Đà điểu bay được không con?"
+        },
+        {
+          "en": "Let's see how big an ostrich egg is.",
+          "vi": "Mình coi trứng đà điểu to cỡ nào nha."
+        },
+        {
+          "en": "An ostrich has really long legs.",
+          "vi": "Đà điểu có đôi chân dài thiệt dài."
+        },
+        {
+          "en": "Ostriches can't fly, but they run super fast.",
+          "vi": "Đà điểu không bay được nhưng chạy nhanh lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-076",
+      "en": "polar bear",
+      "vi": "con gấu Bắc Cực",
+      "pos": "noun",
+      "emoji": "🐻‍❄️",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a big white polar bear!",
+          "vi": "Nhìn kìa, con gấu Bắc Cực trắng to!"
+        },
+        {
+          "en": "Where do polar bears live?",
+          "vi": "Gấu Bắc Cực sống ở đâu con?"
+        },
+        {
+          "en": "Let's watch the polar bear swim.",
+          "vi": "Mình coi gấu Bắc Cực bơi nha."
+        },
+        {
+          "en": "Polar bears have thick white fur to stay warm.",
+          "vi": "Gấu Bắc Cực có bộ lông trắng dày để giữ ấm."
+        },
+        {
+          "en": "I think polar bears need lots of ice to live.",
+          "vi": "Con nghĩ gấu Bắc Cực cần nhiều băng để sống."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-077",
+      "en": "sloth",
+      "vi": "con lười",
+      "pos": "noun",
+      "emoji": "🦥",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a sloth hanging upside down!",
+          "vi": "Nhìn kìa, con lười treo ngược!"
+        },
+        {
+          "en": "Why does a sloth move so slowly?",
+          "vi": "Sao con lười di chuyển chậm vậy ta?"
+        },
+        {
+          "en": "Let's move slowly like a sloth.",
+          "vi": "Mình đi chậm chậm như con lười nha."
+        },
+        {
+          "en": "A sloth sleeps for most of the day.",
+          "vi": "Con lười ngủ gần như cả ngày."
+        },
+        {
+          "en": "I'm going to draw a sleepy sloth.",
+          "vi": "Con sẽ vẽ một con lười đang buồn ngủ."
+        }
+      ]
+    },
+    {
+      "id": "v-animals-078",
+      "en": "herd",
+      "vi": "đàn (thú)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a whole herd of elephants!",
+          "vi": "Nhìn kìa, cả một đàn voi!"
+        },
+        {
+          "en": "How many cows are in the herd?",
+          "vi": "Trong đàn có bao nhiêu con bò?"
+        },
+        {
+          "en": "Let's count the zebras in the herd.",
+          "vi": "Mình đếm ngựa vằn trong đàn nha."
+        },
+        {
+          "en": "The herd stays together to keep safe.",
+          "vi": "Cả đàn đi chung với nhau cho an toàn."
+        },
+        {
+          "en": "We saw a herd of deer on our trip.",
+          "vi": "Chuyến đi đó mình thấy một đàn nai."
+        }
+      ]
     }
   ]
 }

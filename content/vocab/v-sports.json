@@ -1709,6 +1709,838 @@
           "vi": "Lớp con thắng kéo co ngày hội thể thao!"
         }
       ]
+    },
+    {
+      "id": "v-sports-053",
+      "en": "stadium",
+      "vi": "sân vận động",
+      "pos": "noun",
+      "emoji": "🏟️",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, the stadium is so big!",
+          "vi": "Wow, sân vận động to quá!"
+        },
+        {
+          "en": "How many people fit in the stadium?",
+          "vi": "Sân vận động chứa được bao nhiêu người?"
+        },
+        {
+          "en": "Let's find our seats in the stadium.",
+          "vi": "Mình đi tìm chỗ ngồi trong sân nha."
+        },
+        {
+          "en": "The stadium gets so loud when they score.",
+          "vi": "Ghi bàn là cả sân vận động hò reo ầm ầm."
+        },
+        {
+          "en": "We watched a soccer game at the stadium!",
+          "vi": "Mình coi đá bóng ở sân vận động!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-054",
+      "en": "jog",
+      "vi": "chạy bộ",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Jog, jog, jog! Here we go!",
+          "vi": "Chạy chạy chạy! Đi nào!"
+        },
+        {
+          "en": "Do you want to jog with Daddy?",
+          "vi": "Con muốn chạy bộ với ba không?"
+        },
+        {
+          "en": "Let's jog to the end of the park.",
+          "vi": "Mình chạy bộ tới cuối công viên nha."
+        },
+        {
+          "en": "Jogging makes my heart go fast.",
+          "vi": "Chạy bộ làm tim mình đập nhanh."
+        },
+        {
+          "en": "I jogged with Mommy this morning!",
+          "vi": "Sáng nay con chạy bộ với mẹ!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-055",
+      "en": "yoga",
+      "vi": "yoga",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, I'm a tree in yoga!",
+          "vi": "Nhìn nè, mình làm cái cây trong yoga!"
+        },
+        {
+          "en": "Do you want to do yoga with me?",
+          "vi": "Con muốn tập yoga với mình không?"
+        },
+        {
+          "en": "Let's roll out the mat for yoga.",
+          "vi": "Mình trải thảm ra tập yoga nha."
+        },
+        {
+          "en": "Yoga makes my body feel calm.",
+          "vi": "Tập yoga làm cơ thể mình thư giãn."
+        },
+        {
+          "en": "I can do a yoga cat pose!",
+          "vi": "Con làm được tư thế con mèo trong yoga!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-056",
+      "en": "taekwondo",
+      "vi": "võ taekwondo",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hi-yah! Taekwondo kick!",
+          "vi": "Hây-a! Đá taekwondo!"
+        },
+        {
+          "en": "When is your taekwondo class?",
+          "vi": "Khi nào con học taekwondo?"
+        },
+        {
+          "en": "Put on your taekwondo uniform.",
+          "vi": "Mặc võ phục taekwondo vô nha."
+        },
+        {
+          "en": "Taekwondo teaches you to be strong and calm.",
+          "vi": "Taekwondo dạy mình mạnh mẽ và bình tĩnh."
+        },
+        {
+          "en": "I got a yellow belt in taekwondo!",
+          "vi": "Con được đai vàng taekwondo!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-057",
+      "en": "hockey",
+      "vi": "khúc côn cầu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, they're playing hockey on the ice!",
+          "vi": "Nhìn kìa, họ đang chơi khúc côn cầu trên băng!"
+        },
+        {
+          "en": "Have you ever watched hockey?",
+          "vi": "Con coi khúc côn cầu bao giờ chưa?"
+        },
+        {
+          "en": "Let's try hockey with these sticks.",
+          "vi": "Mình thử chơi khúc côn cầu với mấy cây gậy này nha."
+        },
+        {
+          "en": "Hockey players skate really fast.",
+          "vi": "Cầu thủ khúc côn cầu trượt băng nhanh lắm."
+        },
+        {
+          "en": "I think hockey looks harder than soccer.",
+          "vi": "Con nghĩ khúc côn cầu khó hơn đá bóng."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-058",
+      "en": "surfing",
+      "vi": "lướt sóng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at him surfing!",
+          "vi": "Wow, nhìn người đó lướt sóng kìa!"
+        },
+        {
+          "en": "Do you want to try surfing someday?",
+          "vi": "Sau này con muốn thử lướt sóng không?"
+        },
+        {
+          "en": "Let's watch the surfing from the beach.",
+          "vi": "Mình đứng trên bãi coi lướt sóng nha."
+        },
+        {
+          "en": "Surfing looks fun but tricky.",
+          "vi": "Lướt sóng nhìn vui mà khó."
+        },
+        {
+          "en": "I'm going to learn surfing when I'm bigger.",
+          "vi": "Khi lớn hơn con sẽ học lướt sóng."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-059",
+      "en": "skateboard",
+      "vi": "ván trượt",
+      "pos": "noun",
+      "emoji": "🛹",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a cool skateboard!",
+          "vi": "Nhìn nè, ván trượt ngầu quá!"
+        },
+        {
+          "en": "Can you stand on the skateboard?",
+          "vi": "Con đứng trên ván trượt được không?"
+        },
+        {
+          "en": "Wear your helmet on the skateboard.",
+          "vi": "Đội nón bảo hiểm khi đi ván trượt nha."
+        },
+        {
+          "en": "My skateboard has blue wheels.",
+          "vi": "Ván trượt của con có bánh xanh."
+        },
+        {
+          "en": "I rode my skateboard all the way!",
+          "vi": "Con đi ván trượt suốt đường luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-060",
+      "en": "ski",
+      "vi": "trượt tuyết",
+      "pos": "verb",
+      "emoji": "⛷️",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow! Look at them ski!",
+          "vi": "Wow! Nhìn họ trượt tuyết kìa!"
+        },
+        {
+          "en": "Do you want to learn to ski?",
+          "vi": "Con muốn học trượt tuyết không?"
+        },
+        {
+          "en": "Bend your knees when you ski.",
+          "vi": "Khi trượt tuyết nhớ khuỵu gối nha."
+        },
+        {
+          "en": "Skiing down the hill looks so fast.",
+          "vi": "Trượt tuyết xuống đồi nhìn nhanh quá."
+        },
+        {
+          "en": "I'd love to ski in the snow someday.",
+          "vi": "Con rất muốn có ngày được trượt tuyết."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-061",
+      "en": "cycling",
+      "vi": "đạp xe",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at all the cycling racers!",
+          "vi": "Nhìn mấy tay đua xe đạp kìa!"
+        },
+        {
+          "en": "Do you like cycling with Daddy?",
+          "vi": "Con thích đạp xe với ba không?"
+        },
+        {
+          "en": "Let's go cycling around the lake.",
+          "vi": "Mình đi đạp xe quanh hồ nha."
+        },
+        {
+          "en": "Cycling is great exercise for your legs.",
+          "vi": "Đạp xe là bài tập tốt cho chân."
+        },
+        {
+          "en": "We went cycling for an hour on Sunday.",
+          "vi": "Chủ nhật mình đạp xe một tiếng."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-062",
+      "en": "relay race",
+      "vi": "chạy tiếp sức",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Go, go! It's the relay race!",
+          "vi": "Cố lên! Tới phần chạy tiếp sức rồi!"
+        },
+        {
+          "en": "Who's running first in the relay race?",
+          "vi": "Ai chạy đầu tiên trong cuộc tiếp sức?"
+        },
+        {
+          "en": "Pass the baton fast in the relay race.",
+          "vi": "Chuyền gậy thật nhanh trong cuộc chạy tiếp sức nha."
+        },
+        {
+          "en": "A relay race needs good teamwork.",
+          "vi": "Chạy tiếp sức cần phối hợp tốt."
+        },
+        {
+          "en": "Our team won the relay race at sports day!",
+          "vi": "Đội con thắng chạy tiếp sức ở hội thao!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-063",
+      "en": "dodgeball",
+      "vi": "bóng né",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Watch out, it's dodgeball!",
+          "vi": "Coi chừng, chơi bóng né đó!",
+          "ipa": "/wɑtʃ aʊt ɪts ˈdɑdʒbɔl/"
+        },
+        {
+          "en": "Do you play dodgeball at school?",
+          "vi": "Ở trường con có chơi bóng né không?",
+          "ipa": "/du ju pleɪ ˈdɑdʒbɔl æt skul/"
+        },
+        {
+          "en": "Throw the dodgeball gently, okay?",
+          "vi": "Ném bóng né nhẹ thôi nha.",
+          "ipa": "/θɹoʊ ðə ˈdɑdʒbɔl ˈdʒɛntli ˌoʊˈkeɪ/"
+        },
+        {
+          "en": "Dodgeball is fun and really fast.",
+          "vi": "Bóng né vui và nhanh lắm.",
+          "ipa": "/ˈdɑdʒbɔl ɪz fʌn ənd ˈɹɪli fæst/"
+        },
+        {
+          "en": "I didn't get hit once in dodgeball!",
+          "vi": "Chơi bóng né con không bị trúng lần nào!",
+          "ipa": "/aɪ ˈdɪdənt ɡɛt hɪt wʌns ɪn ˈdɑdʒbɔl/"
+        }
+      ],
+      "ipa": "/ˈdɑdʒbɔl/"
+    },
+    {
+      "id": "v-sports-064",
+      "en": "jumping jacks",
+      "vi": "động tác bật nhảy dang tay",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Jumping jacks! One, two, three!",
+          "vi": "Bật nhảy nào! Một, hai, ba!"
+        },
+        {
+          "en": "How many jumping jacks can you do?",
+          "vi": "Con làm được bao nhiêu cái bật nhảy?"
+        },
+        {
+          "en": "Let's do ten jumping jacks.",
+          "vi": "Mình làm mười cái bật nhảy nha."
+        },
+        {
+          "en": "Jumping jacks make me so warm.",
+          "vi": "Bật nhảy làm người mình nóng lên."
+        },
+        {
+          "en": "I did twenty jumping jacks!",
+          "vi": "Con làm được hai mươi cái bật nhảy!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-065",
+      "en": "jersey",
+      "vi": "áo đấu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a new soccer jersey!",
+          "vi": "Wow, áo đá bóng mới!"
+        },
+        {
+          "en": "What number is on your jersey?",
+          "vi": "Áo đấu của con số mấy?"
+        },
+        {
+          "en": "Put on your team jersey before the game.",
+          "vi": "Mặc áo đội vô trước trận nha."
+        },
+        {
+          "en": "Our team jersey is bright orange.",
+          "vi": "Áo đội con màu cam tươi."
+        },
+        {
+          "en": "I'm going to wear my jersey to watch the game.",
+          "vi": "Con sẽ mặc áo đấu để coi trận."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-066",
+      "en": "knee pads",
+      "vi": "miếng bảo vệ đầu gối",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Knee pads on!",
+          "vi": "Mang đồ bảo vệ gối vô!"
+        },
+        {
+          "en": "Where are your knee pads?",
+          "vi": "Đồ bảo vệ gối của con đâu?"
+        },
+        {
+          "en": "Wear your knee pads when you skate.",
+          "vi": "Đi trượt nhớ mang bảo vệ gối nha."
+        },
+        {
+          "en": "Knee pads keep your knees safe.",
+          "vi": "Miếng bảo vệ gối giữ đầu gối an toàn."
+        },
+        {
+          "en": "My knee pads saved me when I fell!",
+          "vi": "Con té mà nhờ có bảo vệ gối nên không sao!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-067",
+      "en": "baseball bat",
+      "vi": "gậy bóng chày",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's your baseball bat!",
+          "vi": "Gậy bóng chày của con nè!"
+        },
+        {
+          "en": "Can you hold the baseball bat up high?",
+          "vi": "Con giơ gậy bóng chày lên cao được không?"
+        },
+        {
+          "en": "Swing the baseball bat when the ball comes.",
+          "vi": "Bóng tới thì vung gậy nha."
+        },
+        {
+          "en": "This baseball bat is light and easy to swing.",
+          "vi": "Gậy này nhẹ, dễ vung lắm."
+        },
+        {
+          "en": "I hit the ball with my baseball bat!",
+          "vi": "Con đánh trúng bóng bằng gậy bóng chày!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-068",
+      "en": "basketball hoop",
+      "vi": "rổ bóng rổ",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a basketball hoop!",
+          "vi": "Nhìn kìa, cái rổ bóng rổ!"
+        },
+        {
+          "en": "Can you reach the basketball hoop?",
+          "vi": "Con với tới rổ được không?"
+        },
+        {
+          "en": "Let's shoot the ball into the basketball hoop.",
+          "vi": "Mình ném bóng vô rổ nha."
+        },
+        {
+          "en": "Our basketball hoop is a little low.",
+          "vi": "Rổ bóng nhà mình hơi thấp."
+        },
+        {
+          "en": "I got the ball in the basketball hoop!",
+          "vi": "Con ném bóng vô rổ rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-069",
+      "en": "dribble",
+      "vi": "dẫn bóng, nhồi bóng",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Nice! You can dribble!",
+          "vi": "Giỏi! Con biết nhồi bóng rồi!"
+        },
+        {
+          "en": "Can you dribble with your other hand?",
+          "vi": "Con nhồi bóng bằng tay kia được không?"
+        },
+        {
+          "en": "Dribble the ball down to the cone.",
+          "vi": "Dẫn bóng tới cái nón nha."
+        },
+        {
+          "en": "Dribbling takes lots of practice.",
+          "vi": "Nhồi bóng phải tập nhiều."
+        },
+        {
+          "en": "I dribbled past two players!",
+          "vi": "Con dẫn bóng qua hai người!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-070",
+      "en": "teammate",
+      "vi": "đồng đội",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Great pass to your teammate!",
+          "vi": "Chuyền cho đồng đội hay lắm!"
+        },
+        {
+          "en": "Who's your teammate today?",
+          "vi": "Hôm nay ai là đồng đội của con?"
+        },
+        {
+          "en": "Cheer for your teammates, even when they miss.",
+          "vi": "Cổ vũ đồng đội kể cả khi họ đá hụt nha."
+        },
+        {
+          "en": "A good teammate helps everyone.",
+          "vi": "Đồng đội tốt giúp mọi người."
+        },
+        {
+          "en": "My teammate scored the last goal!",
+          "vi": "Đồng đội con ghi bàn cuối!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-071",
+      "en": "champion",
+      "vi": "nhà vô địch",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "You're the champion!",
+          "vi": "Con là nhà vô địch!"
+        },
+        {
+          "en": "Who was the champion this year?",
+          "vi": "Năm nay ai vô địch?"
+        },
+        {
+          "en": "Let's cheer for the champion!",
+          "vi": "Mình cổ vũ nhà vô địch nha!"
+        },
+        {
+          "en": "A true champion is kind even when they win.",
+          "vi": "Nhà vô địch thật sự tử tế cả khi thắng."
+        },
+        {
+          "en": "I want to be a swimming champion someday.",
+          "vi": "Sau này con muốn làm vô địch bơi lội."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-072",
+      "en": "tournament",
+      "vi": "giải đấu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's tournament day!",
+          "vi": "Hôm nay là ngày thi đấu!"
+        },
+        {
+          "en": "How many teams are in the tournament?",
+          "vi": "Giải đấu có bao nhiêu đội?"
+        },
+        {
+          "en": "Let's practice hard before the tournament.",
+          "vi": "Mình tập chăm trước giải đấu nha."
+        },
+        {
+          "en": "The tournament lasts the whole weekend.",
+          "vi": "Giải đấu kéo dài nguyên cuối tuần."
+        },
+        {
+          "en": "Our team made it to the final of the tournament!",
+          "vi": "Đội con vô tới chung kết giải đấu!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-073",
+      "en": "halftime",
+      "vi": "giờ nghỉ giữa hiệp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Halftime! Grab some water!",
+          "vi": "Nghỉ giữa hiệp! Uống nước đi!"
+        },
+        {
+          "en": "What's the score at halftime?",
+          "vi": "Nghỉ giữa hiệp tỉ số bao nhiêu?"
+        },
+        {
+          "en": "Rest and eat an orange at halftime.",
+          "vi": "Nghỉ giữa hiệp thì ăn miếng cam nha."
+        },
+        {
+          "en": "Halftime is a short break in the game.",
+          "vi": "Nghỉ giữa hiệp là lúc nghỉ ngắn trong trận."
+        },
+        {
+          "en": "Coach gave us tips at halftime.",
+          "vi": "Giờ nghỉ giữa hiệp huấn luyện viên chỉ tụi con."
+        }
+      ]
+    },
+    {
+      "id": "v-sports-074",
+      "en": "push-up",
+      "vi": "chống đẩy",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, Daddy's doing push-ups!",
+          "vi": "Nhìn kìa, ba đang hít đất!"
+        },
+        {
+          "en": "How many push-ups can you do?",
+          "vi": "Con hít đất được mấy cái?"
+        },
+        {
+          "en": "Keep your back straight for a push-up.",
+          "vi": "Hít đất thì giữ lưng thẳng nha."
+        },
+        {
+          "en": "Push-ups make your arms stronger.",
+          "vi": "Hít đất làm tay khoẻ hơn."
+        },
+        {
+          "en": "I did five push-ups without stopping!",
+          "vi": "Con hít đất năm cái không nghỉ!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-075",
+      "en": "cartwheel",
+      "vi": "lộn nhào nghiêng (bánh xe)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a cartwheel!",
+          "vi": "Wow, lộn bánh xe kìa!"
+        },
+        {
+          "en": "Can you do a cartwheel?",
+          "vi": "Con lộn bánh xe được không?"
+        },
+        {
+          "en": "Put your hands down first for a cartwheel.",
+          "vi": "Lộn bánh xe thì chống tay xuống trước nha."
+        },
+        {
+          "en": "Your cartwheel was so straight!",
+          "vi": "Con lộn thẳng quá!"
+        },
+        {
+          "en": "I did a cartwheel on the grass!",
+          "vi": "Con lộn bánh xe trên cỏ!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-076",
+      "en": "high jump",
+      "vi": "nhảy cao",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, what a high jump!",
+          "vi": "Wow, nhảy cao quá!"
+        },
+        {
+          "en": "How high can you go in the high jump?",
+          "vi": "Con nhảy cao được bao nhiêu?"
+        },
+        {
+          "en": "Run fast and then jump for the high jump.",
+          "vi": "Chạy nhanh rồi bật lên nha."
+        },
+        {
+          "en": "The high jump bar keeps going up.",
+          "vi": "Thanh xà nhảy cao cứ nâng lên hoài."
+        },
+        {
+          "en": "I cleared the bar in the high jump today!",
+          "vi": "Hôm nay con nhảy qua được thanh xà!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-077",
+      "en": "handstand",
+      "vi": "trồng chuối",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, I'm doing a handstand!",
+          "vi": "Nhìn nè, mình trồng chuối nè!"
+        },
+        {
+          "en": "Can you do a handstand against the wall?",
+          "vi": "Con trồng chuối dựa tường được không?"
+        },
+        {
+          "en": "Let's practice handstands on the soft mat.",
+          "vi": "Mình tập trồng chuối trên thảm mềm nha."
+        },
+        {
+          "en": "Handstands make your face go red!",
+          "vi": "Trồng chuối làm mặt đỏ lên!"
+        },
+        {
+          "en": "I did a handstand for five seconds!",
+          "vi": "Con trồng chuối được năm giây!"
+        }
+      ]
+    },
+    {
+      "id": "v-sports-078",
+      "en": "balance beam",
+      "vi": "cầu thăng bằng",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, she's on the balance beam!",
+          "vi": "Nhìn kìa, bạn đó đang đi cầu thăng bằng!"
+        },
+        {
+          "en": "Can you walk across the balance beam?",
+          "vi": "Con đi qua cầu thăng bằng được không?"
+        },
+        {
+          "en": "Hold your arms out on the balance beam.",
+          "vi": "Dang tay ra khi đi cầu thăng bằng nha."
+        },
+        {
+          "en": "The balance beam is narrow and a bit wobbly.",
+          "vi": "Cầu thăng bằng hẹp và hơi chòng chành."
+        },
+        {
+          "en": "I walked the balance beam without falling!",
+          "vi": "Con đi hết cầu thăng bằng mà không té!"
+        }
+      ]
     }
   ]
 }

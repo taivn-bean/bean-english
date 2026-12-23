@@ -1686,6 +1686,832 @@
      "vi": "Vịt cao su của con kêu chít chít!"
     }
    ]
+  },
+  {
+   "id": "v-bathroom-053",
+   "en": "soapy",
+   "vi": "đầy xà bông",
+   "pos": "adjective",
+   "emoji": "🫧",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Ooh, your hands are all soapy!",
+     "vi": "Ồ, tay con toàn xà bông nè!"
+    },
+    {
+     "en": "Are your hands soapy yet?",
+     "vi": "Tay con có xà bông chưa?"
+    },
+    {
+     "en": "Rub your soapy hands together.",
+     "vi": "Chà hai tay có xà bông vô nhau nha."
+    },
+    {
+     "en": "The soapy water is so slippery.",
+     "vi": "Nước xà bông trơn ghê."
+    },
+    {
+     "en": "My hair is all soapy!",
+     "vi": "Tóc con toàn xà bông nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-054",
+   "en": "hand towel",
+   "vi": "khăn lau tay",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "There's the hand towel!",
+     "vi": "Khăn lau tay đây nè!"
+    },
+    {
+     "en": "Where's the hand towel?",
+     "vi": "Khăn lau tay đâu rồi ta?"
+    },
+    {
+     "en": "Dry your hands on the hand towel.",
+     "vi": "Lau tay vô khăn lau tay nha."
+    },
+    {
+     "en": "This hand towel is nice and soft.",
+     "vi": "Cái khăn lau tay này mềm ghê."
+    },
+    {
+     "en": "I hung the hand towel back up!",
+     "vi": "Con treo khăn lau tay lên lại rồi nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-055",
+   "en": "bath toys",
+   "vi": "đồ chơi tắm",
+   "pos": "noun",
+   "emoji": "🦆",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Look, so many bath toys!",
+     "vi": "Nhìn nè, nhiều đồ chơi tắm ghê!"
+    },
+    {
+     "en": "Which bath toys do you want?",
+     "vi": "Con muốn lấy đồ chơi tắm nào?"
+    },
+    {
+     "en": "Let's put the bath toys away.",
+     "vi": "Mình cất đồ chơi tắm đi nha."
+    },
+    {
+     "en": "Your bath toys are floating!",
+     "vi": "Đồ chơi tắm của con nổi lên kìa!"
+    },
+    {
+     "en": "More bath toys, please!",
+     "vi": "Thêm đồ chơi tắm nữa đi!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-056",
+   "en": "shower curtain",
+   "vi": "rèm phòng tắm",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Oops, close the shower curtain!",
+     "vi": "Ui, kéo rèm phòng tắm lại nào!"
+    },
+    {
+     "en": "Can you pull the shower curtain?",
+     "vi": "Con kéo rèm phòng tắm giùm được hông?"
+    },
+    {
+     "en": "Keep the shower curtain inside the tub.",
+     "vi": "Để rèm phòng tắm vô trong bồn nha."
+    },
+    {
+     "en": "The shower curtain has little fish on it.",
+     "vi": "Rèm phòng tắm có in mấy con cá nhỏ nè."
+    },
+    {
+     "en": "I closed the shower curtain so the floor stayed dry.",
+     "vi": "Con kéo rèm lại nên sàn hông bị ướt."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-057",
+   "en": "shower head",
+   "vi": "vòi sen",
+   "pos": "noun",
+   "emoji": "🚿",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Whoosh! Water from the shower head!",
+     "vi": "Rào rào! Nước chảy từ vòi sen nè!"
+    },
+    {
+     "en": "Can you hold the shower head?",
+     "vi": "Con cầm vòi sen được hông?"
+    },
+    {
+     "en": "Point the shower head down, please.",
+     "vi": "Chĩa vòi sen xuống dưới nha con."
+    },
+    {
+     "en": "The shower head sprays like rain.",
+     "vi": "Vòi sen xịt nước như mưa vậy."
+    },
+    {
+     "en": "I washed my hair with the shower head.",
+     "vi": "Con dùng vòi sen gội đầu rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-058",
+   "en": "toilet seat",
+   "vi": "bệ ngồi bồn cầu",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Up on the toilet seat!",
+     "vi": "Leo lên bệ ngồi bồn cầu nào!"
+    },
+    {
+     "en": "Is the toilet seat too cold?",
+     "vi": "Bệ ngồi bồn cầu lạnh quá hả con?"
+    },
+    {
+     "en": "Put the toilet seat down, please.",
+     "vi": "Hạ bệ ngồi bồn cầu xuống nha."
+    },
+    {
+     "en": "This little toilet seat fits you.",
+     "vi": "Cái bệ ngồi nhỏ này vừa với con nè."
+    },
+    {
+     "en": "I sat on the big toilet seat!",
+     "vi": "Con ngồi lên bồn cầu lớn rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-059",
+   "en": "toilet lid",
+   "vi": "nắp bồn cầu",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Close the toilet lid, please.",
+     "vi": "Đậy nắp bồn cầu lại nha con."
+    },
+    {
+     "en": "Did you close the toilet lid?",
+     "vi": "Con đậy nắp bồn cầu chưa?"
+    },
+    {
+     "en": "Put the lid down before you flush.",
+     "vi": "Đậy nắp xuống rồi mới xả nước nha."
+    },
+    {
+     "en": "The toilet lid keeps the germs in.",
+     "vi": "Đậy nắp bồn cầu thì vi trùng hông bay ra."
+    },
+    {
+     "en": "I closed the toilet lid all by myself.",
+     "vi": "Con tự đậy nắp bồn cầu rồi nè."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-060",
+   "en": "toilet brush",
+   "vi": "cây cọ bồn cầu",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "That's the toilet brush, not a toy!",
+     "vi": "Đó là cây cọ bồn cầu, hông phải đồ chơi nha!"
+    },
+    {
+     "en": "Where does the toilet brush go?",
+     "vi": "Cây cọ bồn cầu để ở đâu ta?"
+    },
+    {
+     "en": "Don't touch the toilet brush, okay?",
+     "vi": "Đừng đụng vô cây cọ bồn cầu nha."
+    },
+    {
+     "en": "The toilet brush cleans the inside of the toilet.",
+     "vi": "Cây cọ bồn cầu dùng để chà bên trong bồn cầu."
+    },
+    {
+     "en": "Daddy cleaned the toilet with the toilet brush.",
+     "vi": "Ba lấy cây cọ chà bồn cầu sạch rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-061",
+   "en": "step stool",
+   "vi": "ghế bậc thang nhỏ",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "There's your step stool!",
+     "vi": "Ghế bậc nhỏ của con đây!"
+    },
+    {
+     "en": "Can you get your step stool?",
+     "vi": "Con lấy cái ghế bậc nhỏ được hông?"
+    },
+    {
+     "en": "Stand on the step stool to wash.",
+     "vi": "Đứng lên ghế bậc nhỏ để rửa tay nha."
+    },
+    {
+     "en": "With the step stool, you're tall enough!",
+     "vi": "Có ghế bậc nhỏ là con đủ cao rồi nè!"
+    },
+    {
+     "en": "I need my step stool!",
+     "vi": "Con cần ghế bậc nhỏ!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-062",
+   "en": "hamper",
+   "vi": "giỏ đựng đồ dơ",
+   "pos": "noun",
+   "emoji": "🧺",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Dirty clothes go in the hamper!",
+     "vi": "Đồ dơ bỏ vô giỏ nha!"
+    },
+    {
+     "en": "Can you find the hamper?",
+     "vi": "Con tìm cái giỏ đồ dơ được hông?"
+    },
+    {
+     "en": "Put your socks in the hamper, please.",
+     "vi": "Bỏ vớ vô giỏ đồ dơ nha con."
+    },
+    {
+     "en": "Wow, the hamper is full again.",
+     "vi": "Trời, giỏ đồ dơ lại đầy nữa rồi."
+    },
+    {
+     "en": "I threw my shirt in the hamper.",
+     "vi": "Con bỏ áo vô giỏ đồ dơ rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-063",
+   "en": "cotton swab",
+   "vi": "que tăm bông",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "That's a cotton swab.",
+     "vi": "Đó là que tăm bông."
+    },
+    {
+     "en": "Can you pass me a cotton swab?",
+     "vi": "Đưa mình một que tăm bông được hông?"
+    },
+    {
+     "en": "Never put a cotton swab in your ear.",
+     "vi": "Đừng bao giờ ngoáy tăm bông vô tai nha."
+    },
+    {
+     "en": "Cotton swabs are soft on both ends.",
+     "vi": "Que tăm bông mềm ở cả hai đầu."
+    },
+    {
+     "en": "I used a cotton swab to clean my craft.",
+     "vi": "Con lấy tăm bông lau đồ thủ công của con."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-064",
+   "en": "mouthwash",
+   "vi": "nước súc miệng",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Ooh, mint mouthwash!",
+     "vi": "Ồ, nước súc miệng vị bạc hà!"
+    },
+    {
+     "en": "Do you want to try mouthwash?",
+     "vi": "Con muốn thử nước súc miệng hông?"
+    },
+    {
+     "en": "Swish the mouthwash, then spit it out.",
+     "vi": "Súc nước súc miệng rồi nhổ ra nha."
+    },
+    {
+     "en": "Mouthwash is not for swallowing.",
+     "vi": "Nước súc miệng là hông được nuốt nha."
+    },
+    {
+     "en": "The mouthwash made my mouth feel fresh.",
+     "vi": "Nước súc miệng làm miệng con thơm mát."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-065",
+   "en": "conditioner",
+   "vi": "dầu xả",
+   "pos": "noun",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Here's the conditioner!",
+     "vi": "Dầu xả đây!"
+    },
+    {
+     "en": "Do you want some conditioner today?",
+     "vi": "Hôm nay con muốn xài dầu xả hông?"
+    },
+    {
+     "en": "Rub the conditioner into the ends.",
+     "vi": "Thoa dầu xả vô phần đuôi tóc nha."
+    },
+    {
+     "en": "Conditioner makes your hair soft and smooth.",
+     "vi": "Dầu xả làm tóc con mềm mượt."
+    },
+    {
+     "en": "I used conditioner so my hair won't tangle.",
+     "vi": "Con xài dầu xả để tóc hông bị rối."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-066",
+   "en": "hair tie",
+   "vi": "dây buộc tóc",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Oh, a purple hair tie!",
+     "vi": "Ồ, sợi dây buộc tóc màu tím!"
+    },
+    {
+     "en": "Where's your hair tie?",
+     "vi": "Dây buộc tóc của con đâu?"
+    },
+    {
+     "en": "Hold still, I'll put on your hair tie.",
+     "vi": "Ngồi yên, mình cột tóc cho con nha."
+    },
+    {
+     "en": "This hair tie is too tight.",
+     "vi": "Sợi dây buộc tóc này chặt quá."
+    },
+    {
+     "en": "I lost my hair tie at school.",
+     "vi": "Con làm mất dây buộc tóc ở trường rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-067",
+   "en": "warm water",
+   "vi": "nước ấm",
+   "pos": "noun",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Ahh, nice warm water!",
+     "vi": "A, nước ấm dễ chịu ghê!"
+    },
+    {
+     "en": "Is the warm water okay?",
+     "vi": "Nước ấm vậy được hông con?"
+    },
+    {
+     "en": "Let's fill the tub with warm water.",
+     "vi": "Mình xả nước ấm vô bồn nha."
+    },
+    {
+     "en": "Warm water feels so good.",
+     "vi": "Nước ấm dễ chịu quá."
+    },
+    {
+     "en": "I like warm water!",
+     "vi": "Con thích nước ấm!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-068",
+   "en": "towel rack",
+   "vi": "giá treo khăn",
+   "pos": "noun",
+   "ages": [
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Look, the towel rack!",
+     "vi": "Nhìn nè, giá treo khăn!"
+    },
+    {
+     "en": "Can you reach the towel rack?",
+     "vi": "Con với tới giá treo khăn hông?"
+    },
+    {
+     "en": "Hang your towel on the towel rack.",
+     "vi": "Treo khăn lên giá treo khăn nha."
+    },
+    {
+     "en": "The towel rack keeps towels dry.",
+     "vi": "Giá treo khăn giúp khăn mau khô."
+    },
+    {
+     "en": "I hung my towel on the towel rack.",
+     "vi": "Con treo khăn lên giá rồi."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-069",
+   "en": "soak",
+   "vi": "ngâm",
+   "pos": "verb",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Let's soak in the tub!",
+     "vi": "Mình ngâm mình trong bồn nha!"
+    },
+    {
+     "en": "Do you want to soak a little longer?",
+     "vi": "Con muốn ngâm thêm chút nữa hông?"
+    },
+    {
+     "en": "Soak your feet in the warm water.",
+     "vi": "Ngâm chân vô nước ấm đi con."
+    },
+    {
+     "en": "A long soak feels so relaxing.",
+     "vi": "Ngâm lâu lâu thấy thư giãn ghê."
+    },
+    {
+     "en": "I soaked so long my fingers looked funny.",
+     "vi": "Con ngâm lâu quá nên ngón tay nhăn nheo luôn."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-070",
+   "en": "take a bath",
+   "vi": "đi tắm",
+   "pos": "phrase",
+   "emoji": "🛁",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Time to take a bath!",
+     "vi": "Tới giờ đi tắm rồi!"
+    },
+    {
+     "en": "Do you want to take a bath now?",
+     "vi": "Con muốn đi tắm bây giờ hông?"
+    },
+    {
+     "en": "Let's take a bath before bed.",
+     "vi": "Mình tắm rồi đi ngủ nha."
+    },
+    {
+     "en": "You're all muddy, let's take a bath.",
+     "vi": "Con dính bùn hết rồi, đi tắm thôi."
+    },
+    {
+     "en": "I don't want to take a bath!",
+     "vi": "Con hông muốn tắm đâu!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-071",
+   "en": "brush your hair",
+   "vi": "chải tóc",
+   "pos": "phrase",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Okay, brush your hair!",
+     "vi": "Rồi, chải tóc nào!"
+    },
+    {
+     "en": "Can you brush your hair yourself?",
+     "vi": "Con tự chải tóc được hông?"
+    },
+    {
+     "en": "Brush your hair gently, like this.",
+     "vi": "Chải tóc nhẹ nhẹ vầy nè."
+    },
+    {
+     "en": "Wow, your hair looks so neat!",
+     "vi": "Wow, tóc con gọn gàng ghê!"
+    },
+    {
+     "en": "I can brush my hair!",
+     "vi": "Con tự chải tóc được nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-072",
+   "en": "smelly",
+   "vi": "hôi",
+   "pos": "adjective",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Phew, smelly socks!",
+     "vi": "Eo, vớ hôi quá!"
+    },
+    {
+     "en": "Who has smelly feet?",
+     "vi": "Ai có chân hôi nè?"
+    },
+    {
+     "en": "Let's wash those smelly feet.",
+     "vi": "Mình rửa cái chân hôi đó nha."
+    },
+    {
+     "en": "That diaper is really smelly.",
+     "vi": "Cái tã đó hôi quá trời."
+    },
+    {
+     "en": "My shoes are smelly!",
+     "vi": "Giày con hôi quá!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-073",
+   "en": "hand soap",
+   "vi": "xà bông rửa tay",
+   "pos": "noun",
+   "emoji": "🧼",
+   "ages": [
+    "3-5"
+   ],
+   "examples": [
+    {
+     "en": "Push the hand soap, one pump!",
+     "vi": "Bấm xà bông rửa tay, một cái thôi!"
+    },
+    {
+     "en": "Where's the hand soap?",
+     "vi": "Xà bông rửa tay đâu rồi?"
+    },
+    {
+     "en": "Use the hand soap, then rinse.",
+     "vi": "Xài xà bông rửa tay rồi xả nước nha."
+    },
+    {
+     "en": "This hand soap smells like flowers.",
+     "vi": "Xà bông rửa tay này thơm mùi hoa."
+    },
+    {
+     "en": "I pushed the hand soap!",
+     "vi": "Con bấm xà bông rồi!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-074",
+   "en": "foam",
+   "vi": "bọt",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Wow, look at all the foam!",
+     "vi": "Wow, nhìn bọt nhiều chưa!"
+    },
+    {
+     "en": "Can you make some foam?",
+     "vi": "Con làm ra bọt được hông?"
+    },
+    {
+     "en": "Put the foam on your head!",
+     "vi": "Đội bọt lên đầu đi con!"
+    },
+    {
+     "en": "The foam is soft like a cloud.",
+     "vi": "Bọt mềm như mây vậy."
+    },
+    {
+     "en": "I made a foam beard!",
+     "vi": "Con làm râu bằng bọt nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-075",
+   "en": "potty training",
+   "vi": "tập đi vệ sinh",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Potty training is going great!",
+     "vi": "Tập đi vệ sinh giỏi lắm nè!"
+    },
+    {
+     "en": "How's potty training going?",
+     "vi": "Tập đi vệ sinh tới đâu rồi?"
+    },
+    {
+     "en": "Let's keep practicing potty training.",
+     "vi": "Mình tiếp tục tập đi vệ sinh nha."
+    },
+    {
+     "en": "Potty training takes time, and that's okay.",
+     "vi": "Tập đi vệ sinh cần thời gian, hông sao đâu."
+    },
+    {
+     "en": "My little brother is potty training.",
+     "vi": "Em con đang tập đi vệ sinh."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-076",
+   "en": "wet hair",
+   "vi": "tóc ướt",
+   "pos": "noun",
+   "ages": [
+    "3-5",
+    "5-7"
+   ],
+   "examples": [
+    {
+     "en": "Ooh, wet hair!",
+     "vi": "Ồ, tóc ướt nhẹp!"
+    },
+    {
+     "en": "Is your hair still wet?",
+     "vi": "Tóc con còn ướt hả?"
+    },
+    {
+     "en": "Let's dry your wet hair first.",
+     "vi": "Mình sấy tóc ướt trước nha."
+    },
+    {
+     "en": "Wet hair can make you feel cold.",
+     "vi": "Tóc ướt dễ làm con lạnh đó."
+    },
+    {
+     "en": "My hair is wet and dripping!",
+     "vi": "Tóc con ướt nhỏ nước nè!"
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-077",
+   "en": "body wash",
+   "vi": "sữa tắm",
+   "pos": "noun",
+   "ages": [
+    "5-7",
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Here's your body wash!",
+     "vi": "Sữa tắm của con nè!"
+    },
+    {
+     "en": "Which body wash do you want?",
+     "vi": "Con muốn xài sữa tắm nào?"
+    },
+    {
+     "en": "Put a little body wash on the sponge.",
+     "vi": "Cho chút sữa tắm lên bông tắm nha."
+    },
+    {
+     "en": "This body wash smells like strawberries.",
+     "vi": "Sữa tắm này thơm mùi dâu."
+    },
+    {
+     "en": "I squeezed too much body wash.",
+     "vi": "Con lỡ bóp nhiều sữa tắm quá."
+    }
+   ]
+  },
+  {
+   "id": "v-bathroom-078",
+   "en": "plunger",
+   "vi": "cây thông bồn cầu",
+   "pos": "noun",
+   "emoji": "🪠",
+   "ages": [
+    "7-9"
+   ],
+   "examples": [
+    {
+     "en": "Uh-oh, we need the plunger!",
+     "vi": "Ui, cần cây thông bồn cầu rồi!"
+    },
+    {
+     "en": "Where did we put the plunger?",
+     "vi": "Mình để cây thông bồn cầu ở đâu ta?"
+    },
+    {
+     "en": "Stand back while Daddy uses the plunger.",
+     "vi": "Đứng ra xa trong lúc ba thông bồn cầu nha."
+    },
+    {
+     "en": "A plunger helps when the toilet gets clogged.",
+     "vi": "Cây thông giúp khi bồn cầu bị nghẹt."
+    },
+    {
+     "en": "The plunger fixed the toilet!",
+     "vi": "Cây thông làm bồn cầu hết nghẹt rồi!"
+    }
+   ]
   }
  ]
 }

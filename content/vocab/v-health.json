@@ -1723,6 +1723,826 @@
           "vi": "Con đi nạng nhanh lắm nè!"
         }
       ]
+    },
+    {
+      "id": "v-health-053",
+      "en": "catch a cold",
+      "vi": "bị cảm",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Achoo! Did you catch a cold?",
+          "vi": "Hắt xì! Con bị cảm hả?"
+        },
+        {
+          "en": "How did you catch a cold?",
+          "vi": "Sao con bị cảm vậy?"
+        },
+        {
+          "en": "Wear a jacket so you don't catch a cold.",
+          "vi": "Mặc áo khoác vô kẻo bị cảm nha."
+        },
+        {
+          "en": "It's easy to catch a cold when it's chilly.",
+          "vi": "Trời se lạnh dễ bị cảm lắm."
+        },
+        {
+          "en": "I caught a cold from my friend.",
+          "vi": "Con bị lây cảm từ bạn."
+        }
+      ]
+    },
+    {
+      "id": "v-health-054",
+      "en": "clinic",
+      "vi": "phòng khám",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here we are at the clinic!",
+          "vi": "Tới phòng khám rồi nè!"
+        },
+        {
+          "en": "Do you remember this clinic?",
+          "vi": "Con nhớ phòng khám này không?"
+        },
+        {
+          "en": "Let's sit quietly in the clinic.",
+          "vi": "Mình ngồi im lặng trong phòng khám nha."
+        },
+        {
+          "en": "The clinic is small and very clean.",
+          "vi": "Phòng khám nhỏ mà sạch sẽ lắm."
+        },
+        {
+          "en": "We went to the clinic for my cough.",
+          "vi": "Mình đi phòng khám vì con bị ho."
+        }
+      ]
+    },
+    {
+      "id": "v-health-055",
+      "en": "pharmacist",
+      "vi": "dược sĩ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the pharmacist is getting your medicine!",
+          "vi": "Nhìn kìa, cô dược sĩ đang lấy thuốc cho con!"
+        },
+        {
+          "en": "What does a pharmacist do?",
+          "vi": "Dược sĩ làm gì vậy con?"
+        },
+        {
+          "en": "Let's ask the pharmacist how to take it.",
+          "vi": "Mình hỏi dược sĩ cách uống nha."
+        },
+        {
+          "en": "The pharmacist knows a lot about medicine.",
+          "vi": "Dược sĩ biết nhiều về thuốc lắm."
+        },
+        {
+          "en": "The pharmacist gave me a sticker!",
+          "vi": "Cô dược sĩ cho con một miếng dán!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-056",
+      "en": "first aid kit",
+      "vi": "hộp sơ cứu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Quick, get the first aid kit!",
+          "vi": "Nhanh, lấy hộp sơ cứu đi!"
+        },
+        {
+          "en": "Where do we keep the first aid kit?",
+          "vi": "Nhà mình để hộp sơ cứu ở đâu?"
+        },
+        {
+          "en": "Let's pack the first aid kit for our trip.",
+          "vi": "Mình bỏ hộp sơ cứu vô hành lý nha."
+        },
+        {
+          "en": "The first aid kit has bandages and cream.",
+          "vi": "Hộp sơ cứu có băng keo và thuốc bôi."
+        },
+        {
+          "en": "I know where the first aid kit is!",
+          "vi": "Con biết hộp sơ cứu ở đâu!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-057",
+      "en": "bug bite",
+      "vi": "vết côn trùng cắn",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, a bug bite!",
+          "vi": "Ui, bị muỗi cắn rồi!"
+        },
+        {
+          "en": "Is your bug bite itchy?",
+          "vi": "Chỗ bị cắn có ngứa không con?"
+        },
+        {
+          "en": "Don't scratch your bug bite, okay?",
+          "vi": "Đừng gãi chỗ bị cắn nha."
+        },
+        {
+          "en": "The bug bite is red and puffy.",
+          "vi": "Chỗ bị cắn đỏ và sưng lên."
+        },
+        {
+          "en": "I got a bug bite at the park.",
+          "vi": "Con bị muỗi cắn ở công viên."
+        }
+      ]
+    },
+    {
+      "id": "v-health-058",
+      "en": "cough drop",
+      "vi": "viên ngậm ho",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here, have a cough drop.",
+          "vi": "Nè, ngậm viên kẹo ho đi con."
+        },
+        {
+          "en": "Does the cough drop taste like honey?",
+          "vi": "Viên ngậm ho có vị mật ong không?"
+        },
+        {
+          "en": "Suck the cough drop slowly, don't chew it.",
+          "vi": "Ngậm từ từ nha, đừng nhai."
+        },
+        {
+          "en": "A cough drop makes your throat feel better.",
+          "vi": "Viên ngậm ho làm cổ họng dễ chịu hơn."
+        },
+        {
+          "en": "The cough drop helped me stop coughing.",
+          "vi": "Ngậm viên ho xong con hết ho."
+        }
+      ]
+    },
+    {
+      "id": "v-health-059",
+      "en": "blister",
+      "vi": "vết phồng rộp",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ouch, you've got a blister on your heel!",
+          "vi": "Ui, gót chân con bị phồng rồi!"
+        },
+        {
+          "en": "Did your new shoes give you a blister?",
+          "vi": "Giày mới làm con bị phồng chân hả?"
+        },
+        {
+          "en": "Let's cover the blister with a bandage.",
+          "vi": "Mình dán băng lên chỗ phồng nha."
+        },
+        {
+          "en": "A blister is a little bubble on your skin.",
+          "vi": "Vết phồng là bọng nước nhỏ trên da."
+        },
+        {
+          "en": "I won't pop my blister because it can get worse.",
+          "vi": "Con không nặn chỗ phồng vì sẽ nặng hơn."
+        }
+      ]
+    },
+    {
+      "id": "v-health-060",
+      "en": "stitches",
+      "vi": "mũi khâu (vết thương)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the doctor gave you stitches!",
+          "vi": "Nhìn nè, bác sĩ khâu vết thương cho con rồi!"
+        },
+        {
+          "en": "Do your stitches still hurt?",
+          "vi": "Mấy mũi khâu còn đau không con?"
+        },
+        {
+          "en": "Keep your stitches dry for a few days.",
+          "vi": "Giữ chỗ khâu khô ráo vài ngày nha."
+        },
+        {
+          "en": "Stitches help a cut heal faster.",
+          "vi": "Khâu lại giúp vết đứt mau lành hơn."
+        },
+        {
+          "en": "I got three stitches, and I was brave.",
+          "vi": "Con bị khâu ba mũi mà con dũng cảm lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-health-061",
+      "en": "sling",
+      "vi": "cái băng treo tay",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, your arm is in a sling!",
+          "vi": "Ồ, tay con phải đeo băng treo rồi!"
+        },
+        {
+          "en": "How long do you need the sling?",
+          "vi": "Con phải đeo băng treo bao lâu?"
+        },
+        {
+          "en": "Let me help you put on your sling.",
+          "vi": "Để mình giúp con đeo băng treo nha."
+        },
+        {
+          "en": "The sling keeps your arm still.",
+          "vi": "Băng treo giữ cho tay không cử động."
+        },
+        {
+          "en": "I wore a sling after I hurt my arm.",
+          "vi": "Con đeo băng treo sau khi bị đau tay."
+        }
+      ]
+    },
+    {
+      "id": "v-health-062",
+      "en": "wheelchair",
+      "vi": "cái xe lăn",
+      "pos": "noun",
+      "emoji": "🦽",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, Grandpa has a new wheelchair!",
+          "vi": "Nhìn kìa, ông có xe lăn mới!"
+        },
+        {
+          "en": "Can I help push the wheelchair?",
+          "vi": "Con phụ đẩy xe lăn được không?"
+        },
+        {
+          "en": "Let's make room for the wheelchair.",
+          "vi": "Mình nhường đường cho xe lăn nha."
+        },
+        {
+          "en": "A wheelchair helps people get around.",
+          "vi": "Xe lăn giúp người ta đi lại."
+        },
+        {
+          "en": "My classmate uses a wheelchair, and she's super fast!",
+          "vi": "Bạn cùng lớp con đi xe lăn mà chạy nhanh lắm!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-063",
+      "en": "inhaler",
+      "vi": "bình xịt (hen suyễn)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's your inhaler!",
+          "vi": "Bình xịt của con nè!"
+        },
+        {
+          "en": "Did you bring your inhaler?",
+          "vi": "Con có mang bình xịt theo không?"
+        },
+        {
+          "en": "Take a slow breath with your inhaler.",
+          "vi": "Hít chậm với bình xịt nha con."
+        },
+        {
+          "en": "An inhaler helps you breathe easier.",
+          "vi": "Bình xịt giúp con thở dễ hơn."
+        },
+        {
+          "en": "I always keep my inhaler in my backpack.",
+          "vi": "Con luôn để bình xịt trong ba lô."
+        }
+      ]
+    },
+    {
+      "id": "v-health-064",
+      "en": "braces",
+      "vi": "niềng răng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, you've got braces now!",
+          "vi": "Wow, con niềng răng rồi!"
+        },
+        {
+          "en": "Do your braces feel funny?",
+          "vi": "Niềng răng con thấy lạ không?"
+        },
+        {
+          "en": "Brush carefully around your braces.",
+          "vi": "Đánh răng kỹ quanh chỗ niềng nha."
+        },
+        {
+          "en": "Braces help your teeth grow straight.",
+          "vi": "Niềng răng giúp răng mọc thẳng."
+        },
+        {
+          "en": "My cousin is going to get braces next week.",
+          "vi": "Tuần sau anh họ con đi niềng răng."
+        }
+      ]
+    },
+    {
+      "id": "v-health-065",
+      "en": "eye doctor",
+      "vi": "bác sĩ mắt",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We're seeing the eye doctor today!",
+          "vi": "Hôm nay mình đi bác sĩ mắt nha!"
+        },
+        {
+          "en": "Can you read the letters for the eye doctor?",
+          "vi": "Con đọc mấy chữ cho bác sĩ mắt được không?"
+        },
+        {
+          "en": "Let's tell the eye doctor what's blurry.",
+          "vi": "Mình nói bác sĩ mắt chỗ nào nhìn mờ nha."
+        },
+        {
+          "en": "The eye doctor is very gentle.",
+          "vi": "Bác sĩ mắt nhẹ nhàng lắm."
+        },
+        {
+          "en": "The eye doctor said I need glasses.",
+          "vi": "Bác sĩ mắt nói con cần đeo kính."
+        }
+      ]
+    },
+    {
+      "id": "v-health-066",
+      "en": "exercise",
+      "vi": "tập thể dục",
+      "pos": "verb",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Let's go, exercise time!",
+          "vi": "Đi nào, tới giờ tập thể dục!"
+        },
+        {
+          "en": "Do you want to exercise with me?",
+          "vi": "Con muốn tập thể dục với mình không?"
+        },
+        {
+          "en": "Let's exercise in the morning.",
+          "vi": "Mình tập thể dục buổi sáng nha."
+        },
+        {
+          "en": "Exercise makes your body strong.",
+          "vi": "Tập thể dục giúp cơ thể khoẻ mạnh."
+        },
+        {
+          "en": "I exercised with Daddy this morning!",
+          "vi": "Sáng nay con tập thể dục với ba!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-067",
+      "en": "get well",
+      "vi": "mau khoẻ",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Get well soon, sweetie!",
+          "vi": "Mau khoẻ nha con yêu!"
+        },
+        {
+          "en": "Can you make a card to help Grandma get well?",
+          "vi": "Con làm thiệp chúc bà mau khoẻ nha?"
+        },
+        {
+          "en": "Let's rest so you get well.",
+          "vi": "Mình nghỉ ngơi cho mau khoẻ nha."
+        },
+        {
+          "en": "Soup helps you get well.",
+          "vi": "Ăn cháo giúp mau khoẻ."
+        },
+        {
+          "en": "I want Grandpa to get well!",
+          "vi": "Con muốn ông mau khoẻ!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-068",
+      "en": "recover",
+      "vi": "bình phục, khoẻ lại",
+      "pos": "verb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hooray, you've recovered!",
+          "vi": "Hoan hô, con khoẻ lại rồi!"
+        },
+        {
+          "en": "How long will it take to recover?",
+          "vi": "Bao lâu thì khoẻ lại?"
+        },
+        {
+          "en": "Let's rest at home so you can recover.",
+          "vi": "Mình ở nhà nghỉ ngơi cho mau khoẻ nha."
+        },
+        {
+          "en": "Sleep helps your body recover.",
+          "vi": "Ngủ giúp cơ thể bình phục."
+        },
+        {
+          "en": "I recovered just in time for my birthday!",
+          "vi": "Con khoẻ lại vừa kịp sinh nhật!"
+        }
+      ]
+    },
+    {
+      "id": "v-health-069",
+      "en": "symptom",
+      "vi": "triệu chứng",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Hmm, a fever is one symptom of the flu.",
+          "vi": "Hmm, sốt là một triệu chứng của cúm."
+        },
+        {
+          "en": "What symptoms do you have?",
+          "vi": "Con có triệu chứng gì?"
+        },
+        {
+          "en": "Tell the doctor about every symptom.",
+          "vi": "Kể hết các triệu chứng cho bác sĩ nghe nha."
+        },
+        {
+          "en": "A cough and runny nose are common symptoms.",
+          "vi": "Ho và sổ mũi là triệu chứng thường gặp."
+        },
+        {
+          "en": "My only symptom was a sore throat.",
+          "vi": "Con chỉ bị mỗi đau họng thôi."
+        }
+      ]
+    },
+    {
+      "id": "v-health-070",
+      "en": "prescription",
+      "vi": "đơn thuốc",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here's your prescription from the doctor.",
+          "vi": "Đơn thuốc bác sĩ cho con nè."
+        },
+        {
+          "en": "Where do we take the prescription?",
+          "vi": "Mình mang đơn thuốc đi đâu?"
+        },
+        {
+          "en": "Let's pick up your prescription after school.",
+          "vi": "Tan học mình đi lấy thuốc theo đơn nha."
+        },
+        {
+          "en": "A prescription tells you which medicine to take.",
+          "vi": "Đơn thuốc ghi mình phải uống thuốc gì."
+        },
+        {
+          "en": "The doctor wrote me a prescription for my ear.",
+          "vi": "Bác sĩ kê đơn thuốc cho tai con."
+        }
+      ]
+    },
+    {
+      "id": "v-health-071",
+      "en": "emergency room",
+      "vi": "phòng cấp cứu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "That's the emergency room entrance.",
+          "vi": "Đó là lối vô phòng cấp cứu."
+        },
+        {
+          "en": "When do people go to the emergency room?",
+          "vi": "Khi nào người ta đi phòng cấp cứu?"
+        },
+        {
+          "en": "Stay close to me in the emergency room.",
+          "vi": "Ở sát bên mình trong phòng cấp cứu nha."
+        },
+        {
+          "en": "The emergency room helps people fast.",
+          "vi": "Phòng cấp cứu giúp người bệnh thật nhanh."
+        },
+        {
+          "en": "We went to the emergency room when I fell, but I was okay.",
+          "vi": "Hồi con té mình đi cấp cứu, mà con không sao."
+        }
+      ]
+    },
+    {
+      "id": "v-health-072",
+      "en": "vaccine",
+      "vi": "vắc-xin",
+      "pos": "noun",
+      "emoji": "💉",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Today you get your vaccine!",
+          "vi": "Hôm nay con đi chích ngừa nha!"
+        },
+        {
+          "en": "Do you know why we get vaccines?",
+          "vi": "Con biết sao mình phải chích ngừa không?"
+        },
+        {
+          "en": "Take a deep breath for your vaccine.",
+          "vi": "Hít thở sâu khi chích ngừa nha."
+        },
+        {
+          "en": "Vaccines help keep you from getting sick.",
+          "vi": "Vắc-xin giúp con không bị bệnh."
+        },
+        {
+          "en": "I got my vaccine and only cried a little.",
+          "vi": "Con chích ngừa xong mà chỉ khóc chút xíu."
+        }
+      ]
+    },
+    {
+      "id": "v-health-073",
+      "en": "pain",
+      "vi": "cơn đau",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, are you in pain?",
+          "vi": "Ôi, con đau hả?"
+        },
+        {
+          "en": "Where's the pain?",
+          "vi": "Đau ở đâu con?"
+        },
+        {
+          "en": "Show me where the pain is.",
+          "vi": "Chỉ cho mình chỗ đau đi."
+        },
+        {
+          "en": "The pain will go away soon.",
+          "vi": "Chút nữa là hết đau thôi."
+        },
+        {
+          "en": "The pain stopped after I took medicine.",
+          "vi": "Uống thuốc xong con hết đau rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-health-074",
+      "en": "swollen",
+      "vi": "bị sưng",
+      "pos": "adjective",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, your ankle is swollen!",
+          "vi": "Ôi, cổ chân con bị sưng rồi!"
+        },
+        {
+          "en": "Is your finger still swollen?",
+          "vi": "Ngón tay con còn sưng không?"
+        },
+        {
+          "en": "Put ice on it so it's less swollen.",
+          "vi": "Chườm đá cho bớt sưng nha."
+        },
+        {
+          "en": "A bee sting can make your skin swollen.",
+          "vi": "Ong chích có thể làm da sưng lên."
+        },
+        {
+          "en": "My lip was swollen after I bumped it.",
+          "vi": "Con bị va trúng nên môi sưng lên."
+        }
+      ]
+    },
+    {
+      "id": "v-health-075",
+      "en": "sick day",
+      "vi": "ngày nghỉ bệnh",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Today's a sick day, so let's stay in bed.",
+          "vi": "Hôm nay con nghỉ bệnh, mình nằm nghỉ nha."
+        },
+        {
+          "en": "Do you need a sick day?",
+          "vi": "Con có cần nghỉ ở nhà không?"
+        },
+        {
+          "en": "Let's call school and say it's a sick day.",
+          "vi": "Mình gọi trường báo con nghỉ bệnh nha."
+        },
+        {
+          "en": "A sick day is for resting, not playing games.",
+          "vi": "Nghỉ bệnh là để nghỉ ngơi, không phải chơi game."
+        },
+        {
+          "en": "On my sick day, I slept almost all day.",
+          "vi": "Hôm nghỉ bệnh con ngủ gần cả ngày."
+        }
+      ]
+    },
+    {
+      "id": "v-health-076",
+      "en": "chills",
+      "vi": "ớn lạnh",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, you've got the chills!",
+          "vi": "Ôi, con bị ớn lạnh rồi!"
+        },
+        {
+          "en": "Do you have the chills?",
+          "vi": "Con thấy ớn lạnh không?"
+        },
+        {
+          "en": "Get under the blanket if you have chills.",
+          "vi": "Ớn lạnh thì chui vô mền nha."
+        },
+        {
+          "en": "A fever can give you the chills.",
+          "vi": "Sốt có thể làm mình ớn lạnh."
+        },
+        {
+          "en": "I had chills last night, so I wore socks to bed.",
+          "vi": "Tối qua con ớn lạnh nên mang vớ đi ngủ."
+        }
+      ]
+    },
+    {
+      "id": "v-health-077",
+      "en": "feel sick",
+      "vi": "thấy mệt, thấy bệnh",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, do you feel sick?",
+          "vi": "Ôi, con thấy mệt hả?"
+        },
+        {
+          "en": "Where do you feel sick?",
+          "vi": "Con thấy khó chịu ở đâu?"
+        },
+        {
+          "en": "Tell me if you feel sick, okay?",
+          "vi": "Thấy mệt thì nói mình nghe nha."
+        },
+        {
+          "en": "You feel sick, so let's rest.",
+          "vi": "Con mệt rồi, mình nghỉ nha."
+        },
+        {
+          "en": "I feel sick, Mommy.",
+          "vi": "Mẹ ơi, con thấy mệt."
+        }
+      ]
+    },
+    {
+      "id": "v-health-078",
+      "en": "chicken pox",
+      "vi": "bệnh thuỷ đậu",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh dear, it looks like chicken pox!",
+          "vi": "Trời ơi, hình như bị thuỷ đậu rồi!"
+        },
+        {
+          "en": "Have you had chicken pox?",
+          "vi": "Con bị thuỷ đậu bao giờ chưa?"
+        },
+        {
+          "en": "Try not to scratch your chicken pox.",
+          "vi": "Đừng gãi chỗ thuỷ đậu nha con."
+        },
+        {
+          "en": "Chicken pox makes little itchy spots.",
+          "vi": "Thuỷ đậu nổi mấy nốt nhỏ ngứa lắm."
+        },
+        {
+          "en": "I stayed home for a week with chicken pox.",
+          "vi": "Con nghỉ học một tuần vì bị thuỷ đậu."
+        }
+      ]
     }
   ]
 }

@@ -1689,6 +1689,1206 @@
           "vi": "Trong tương lai con sẽ bay lên sao Hỏa!"
         }
       ]
+    },
+    {
+      "id": "v-time-053",
+      "en": "before",
+      "vi": "trước khi",
+      "pos": "preposition",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Let's pee before we leave.",
+          "vi": "Đi tè trước khi mình đi nha."
+        },
+        {
+          "en": "What do we do before bed?",
+          "vi": "Trước khi ngủ mình làm gì nè?"
+        },
+        {
+          "en": "Brush your teeth before story time.",
+          "vi": "Đánh răng trước giờ kể chuyện nha."
+        },
+        {
+          "en": "You were so tiny before!",
+          "vi": "Hồi trước con nhỏ xíu à!"
+        },
+        {
+          "en": "I ate my snack before school!",
+          "vi": "Con ăn bữa phụ trước khi đi học rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-054",
+      "en": "after",
+      "vi": "sau khi",
+      "pos": "preposition",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "We'll go to the park after lunch.",
+          "vi": "Ăn trưa xong mình đi công viên nha."
+        },
+        {
+          "en": "What comes after Monday?",
+          "vi": "Sau thứ Hai là thứ mấy?"
+        },
+        {
+          "en": "Clean up after you play, okay?",
+          "vi": "Chơi xong thì dọn dẹp nha?"
+        },
+        {
+          "en": "After the rain, the grass smells so fresh.",
+          "vi": "Sau cơn mưa cỏ thơm ghê."
+        },
+        {
+          "en": "Can I play outside after my nap?",
+          "vi": "Ngủ trưa dậy con ra ngoài chơi được không?"
+        }
+      ]
+    },
+    {
+      "id": "v-time-055",
+      "en": "daytime",
+      "vi": "ban ngày",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "It's daytime! The sun is up!",
+          "vi": "Ban ngày rồi! Mặt trời lên rồi!"
+        },
+        {
+          "en": "Do owls sleep in the daytime?",
+          "vi": "Cú mèo ngủ ban ngày hả?"
+        },
+        {
+          "en": "Let's play outside in the daytime.",
+          "vi": "Mình ra ngoài chơi lúc ban ngày nha."
+        },
+        {
+          "en": "The daytime sky is bright blue.",
+          "vi": "Trời ban ngày xanh trong."
+        },
+        {
+          "en": "I take a nap in the daytime!",
+          "vi": "Con ngủ trưa lúc ban ngày!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-056",
+      "en": "this morning",
+      "vi": "sáng nay",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look how much you ate this morning!",
+          "vi": "Coi nè, sáng nay con ăn nhiều ghê!"
+        },
+        {
+          "en": "What did you dream about this morning?",
+          "vi": "Sáng nay con mơ thấy gì?"
+        },
+        {
+          "en": "Let's remember what we did this morning.",
+          "vi": "Mình nhớ lại sáng nay đã làm gì nha."
+        },
+        {
+          "en": "It was so foggy this morning.",
+          "vi": "Sáng nay sương mù dày ghê."
+        },
+        {
+          "en": "I fed the fish this morning!",
+          "vi": "Sáng nay con cho cá ăn rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-057",
+      "en": "dinnertime",
+      "vi": "giờ ăn tối",
+      "pos": "noun",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Dinnertime! Come wash your hands!",
+          "vi": "Tới giờ ăn tối rồi! Đi rửa tay nào!"
+        },
+        {
+          "en": "Is it dinnertime yet?",
+          "vi": "Tới giờ ăn tối chưa?"
+        },
+        {
+          "en": "Turn off the TV. It's dinnertime.",
+          "vi": "Tắt TV đi con, giờ ăn tối rồi."
+        },
+        {
+          "en": "Dinnertime is family time.",
+          "vi": "Giờ ăn tối là giờ cả nhà quây quần."
+        },
+        {
+          "en": "I'm hungry. Is it dinnertime?",
+          "vi": "Con đói rồi. Tới giờ ăn tối chưa?"
+        }
+      ]
+    },
+    {
+      "id": "v-time-058",
+      "en": "in a minute",
+      "vi": "lát nữa, một chút nữa",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "I'll be there in a minute!",
+          "vi": "Một chút nữa mình tới liền!"
+        },
+        {
+          "en": "Can you wait just a minute?",
+          "vi": "Con đợi một chút được không?"
+        },
+        {
+          "en": "Shoes on. We're leaving in a minute.",
+          "vi": "Mang giày vô nha, một chút nữa mình đi."
+        },
+        {
+          "en": "The cookies will be ready in a minute.",
+          "vi": "Một chút nữa bánh quy chín rồi."
+        },
+        {
+          "en": "In a minute, Mommy!",
+          "vi": "Một chút nữa nha mẹ!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-059",
+      "en": "right now",
+      "vi": "ngay bây giờ",
+      "pos": "phrase",
+      "ages": [
+        "3-5"
+      ],
+      "examples": [
+        {
+          "en": "Let's clean up right now.",
+          "vi": "Mình dọn dẹp ngay bây giờ nha."
+        },
+        {
+          "en": "Do you want to go right now?",
+          "vi": "Con muốn đi ngay bây giờ không?"
+        },
+        {
+          "en": "Bath time, right now, please.",
+          "vi": "Đi tắm ngay bây giờ nha con."
+        },
+        {
+          "en": "I'm busy right now. Give me two minutes.",
+          "vi": "Bây giờ mình đang bận, đợi mình hai phút nha."
+        },
+        {
+          "en": "I want ice cream right now!",
+          "vi": "Con muốn ăn kem ngay bây giờ!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-060",
+      "en": "time's up",
+      "vi": "hết giờ",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Okay, time's up! Bath time!",
+          "vi": "Được rồi, hết giờ! Đi tắm thôi!"
+        },
+        {
+          "en": "Is time's up already?",
+          "vi": "Hết giờ rồi hả?"
+        },
+        {
+          "en": "When the timer beeps, time's up.",
+          "vi": "Khi đồng hồ kêu bíp là hết giờ nha."
+        },
+        {
+          "en": "Time's up for the tablet. Let's put it away.",
+          "vi": "Hết giờ chơi máy tính bảng rồi, cất đi nha."
+        },
+        {
+          "en": "Time's up! It's my turn now!",
+          "vi": "Hết giờ rồi! Tới lượt con!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-061",
+      "en": "every night",
+      "vi": "mỗi tối",
+      "pos": "phrase",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "We read a story every night.",
+          "vi": "Tối nào mình cũng đọc truyện."
+        },
+        {
+          "en": "Do you brush your teeth every night?",
+          "vi": "Tối nào con cũng đánh răng chứ?"
+        },
+        {
+          "en": "Let's say good night to the moon every night.",
+          "vi": "Tối nào mình cũng chúc trăng ngủ ngon nha."
+        },
+        {
+          "en": "The frogs sing every night.",
+          "vi": "Ếch kêu mỗi tối."
+        },
+        {
+          "en": "I hug Daddy every night before bed!",
+          "vi": "Tối nào trước khi ngủ con cũng ôm ba!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-062",
+      "en": "date",
+      "vi": "ngày (tháng)",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "What's the date today?",
+          "vi": "Hôm nay ngày mấy?"
+        },
+        {
+          "en": "Can you find today's date on the calendar?",
+          "vi": "Con tìm ngày hôm nay trên lịch được không?"
+        },
+        {
+          "en": "Write the date at the top of the page.",
+          "vi": "Ghi ngày ở đầu trang nha."
+        },
+        {
+          "en": "Your birthday is a special date.",
+          "vi": "Sinh nhật con là một ngày đặc biệt."
+        },
+        {
+          "en": "My teacher writes the date on the board every day.",
+          "vi": "Ngày nào cô cũng ghi ngày lên bảng."
+        }
+      ]
+    },
+    {
+      "id": "v-time-063",
+      "en": "weekday",
+      "vi": "ngày thường",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Today's a weekday, so it's a school day.",
+          "vi": "Hôm nay là ngày thường nên đi học nha."
+        },
+        {
+          "en": "Is Saturday a weekday?",
+          "vi": "Thứ Bảy có phải ngày thường không?"
+        },
+        {
+          "en": "On weekdays, let's go to bed early.",
+          "vi": "Ngày thường mình đi ngủ sớm nha."
+        },
+        {
+          "en": "Weekdays are busy, and weekends are relaxing.",
+          "vi": "Ngày thường thì bận, cuối tuần thì thư giãn."
+        },
+        {
+          "en": "I have swimming class on a weekday.",
+          "vi": "Con học bơi vào ngày thường."
+        }
+      ]
+    },
+    {
+      "id": "v-time-064",
+      "en": "last week",
+      "vi": "tuần trước",
+      "pos": "phrase",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "We went to the zoo last week!",
+          "vi": "Tuần trước mình đi sở thú nè!"
+        },
+        {
+          "en": "What did you do last week at school?",
+          "vi": "Tuần trước ở trường con làm gì?"
+        },
+        {
+          "en": "Tell Grandma about last week's trip.",
+          "vi": "Kể bà nghe chuyến đi tuần trước nha."
+        },
+        {
+          "en": "Last week was so rainy.",
+          "vi": "Tuần trước mưa nhiều ghê."
+        },
+        {
+          "en": "I lost a tooth last week!",
+          "vi": "Tuần trước con rụng một cái răng!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-065",
+      "en": "next year",
+      "vi": "năm sau",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Next year you'll be in first grade!",
+          "vi": "Năm sau con vô lớp một rồi!"
+        },
+        {
+          "en": "Where should we go on vacation next year?",
+          "vi": "Năm sau mình đi chơi ở đâu?"
+        },
+        {
+          "en": "Let's save money for a trip next year.",
+          "vi": "Mình để dành tiền cho chuyến đi năm sau nha."
+        },
+        {
+          "en": "Next year sounds so far away.",
+          "vi": "Năm sau nghe còn xa lắm."
+        },
+        {
+          "en": "Next year I'm going to learn to swim.",
+          "vi": "Năm sau con sẽ học bơi."
+        }
+      ]
+    },
+    {
+      "id": "v-time-066",
+      "en": "last year",
+      "vi": "năm ngoái",
+      "pos": "phrase",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, this is you last year!",
+          "vi": "Nhìn nè, đây là con năm ngoái!"
+        },
+        {
+          "en": "Do you remember Tet last year?",
+          "vi": "Con còn nhớ Tết năm ngoái không?"
+        },
+        {
+          "en": "Let's try the shoes from last year.",
+          "vi": "Mình thử đôi giày năm ngoái coi nha."
+        },
+        {
+          "en": "You've grown so much since last year!",
+          "vi": "Từ năm ngoái tới giờ con lớn nhiều quá!"
+        },
+        {
+          "en": "Last year I couldn't ride a bike, but now I can.",
+          "vi": "Năm ngoái con chưa biết đạp xe, giờ con biết rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-time-067",
+      "en": "hour hand",
+      "vi": "kim giờ",
+      "pos": "noun",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "The short one is the hour hand.",
+          "vi": "Cây kim ngắn là kim giờ."
+        },
+        {
+          "en": "Where is the hour hand pointing?",
+          "vi": "Kim giờ đang chỉ số mấy?"
+        },
+        {
+          "en": "Watch the hour hand. It moves so slowly!",
+          "vi": "Coi kim giờ nè, nó chạy chậm ghê!"
+        },
+        {
+          "en": "The hour hand is shorter than the minute hand.",
+          "vi": "Kim giờ ngắn hơn kim phút."
+        },
+        {
+          "en": "I moved the hour hand on my toy clock!",
+          "vi": "Con xoay kim giờ trên đồng hồ đồ chơi!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-068",
+      "en": "hourglass",
+      "vi": "đồng hồ cát",
+      "pos": "noun",
+      "emoji": "⏳",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the sand is running down the hourglass!",
+          "vi": "Nhìn kìa, cát trong đồng hồ cát đang chảy xuống!"
+        },
+        {
+          "en": "Can you flip the hourglass?",
+          "vi": "Con lật đồng hồ cát được không?"
+        },
+        {
+          "en": "Brush until the hourglass is empty.",
+          "vi": "Đánh răng tới khi cát chảy hết nha."
+        },
+        {
+          "en": "The hourglass is so quiet and pretty.",
+          "vi": "Đồng hồ cát êm và đẹp ghê."
+        },
+        {
+          "en": "I finished my puzzle before the hourglass ran out!",
+          "vi": "Con xếp xong hình trước khi cát chảy hết!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-069",
+      "en": "all night",
+      "vi": "cả đêm",
+      "pos": "phrase",
+      "ages": [
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Did you sleep all night in your bed?",
+          "vi": "Con ngủ trên giường cả đêm hả?"
+        },
+        {
+          "en": "Why was Baby crying all night?",
+          "vi": "Sao em bé khóc cả đêm vậy?"
+        },
+        {
+          "en": "Leave the night-light on all night.",
+          "vi": "Để đèn ngủ sáng cả đêm nha."
+        },
+        {
+          "en": "It rained all night long.",
+          "vi": "Mưa suốt cả đêm."
+        },
+        {
+          "en": "I slept all night without waking up!",
+          "vi": "Con ngủ một mạch cả đêm luôn!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-070",
+      "en": "quarter past",
+      "vi": "mười lăm phút (giờ hơn)",
+      "pos": "phrase",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's quarter past seven. Let's go!",
+          "vi": "Bảy giờ mười lăm rồi, đi thôi!"
+        },
+        {
+          "en": "Is it quarter past or half past?",
+          "vi": "Giờ hơn mười lăm hay ba mươi phút?"
+        },
+        {
+          "en": "Be ready by quarter past eight, okay?",
+          "vi": "Tám giờ mười lăm chuẩn bị xong nha?"
+        },
+        {
+          "en": "Quarter past means fifteen minutes after the hour.",
+          "vi": "Hơn mười lăm phút là qua giờ chẵn mười lăm phút."
+        },
+        {
+          "en": "The bus came at quarter past nine today.",
+          "vi": "Hôm nay xe buýt tới lúc chín giờ mười lăm."
+        }
+      ]
+    },
+    {
+      "id": "v-time-071",
+      "en": "ago",
+      "vi": "trước đây",
+      "pos": "adverb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "We moved here two years ago.",
+          "vi": "Mình chuyển tới đây hai năm trước."
+        },
+        {
+          "en": "How long ago did dinosaurs live?",
+          "vi": "Khủng long sống cách đây bao lâu?"
+        },
+        {
+          "en": "Long ago, people didn't have phones.",
+          "vi": "Ngày xưa người ta không có điện thoại."
+        },
+        {
+          "en": "That feels like a long time ago!",
+          "vi": "Nghe như lâu lắm rồi!"
+        },
+        {
+          "en": "I finished my homework an hour ago.",
+          "vi": "Con làm bài xong một tiếng trước rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-time-072",
+      "en": "decade",
+      "vi": "thập kỷ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "A decade is ten years!",
+          "vi": "Một thập kỷ là mười năm đó!"
+        },
+        {
+          "en": "What will you be doing in a decade?",
+          "vi": "Mười năm nữa con sẽ làm gì?"
+        },
+        {
+          "en": "Let's look at photos from the last decade.",
+          "vi": "Mình coi hình mười năm qua nha."
+        },
+        {
+          "en": "The world changes a lot in a decade.",
+          "vi": "Thế giới thay đổi nhiều trong một thập kỷ."
+        },
+        {
+          "en": "In a decade, I'll be old enough to drive!",
+          "vi": "Mười năm nữa con đủ tuổi lái xe rồi!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-073",
+      "en": "century",
+      "vi": "thế kỷ",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "A century is a hundred years!",
+          "vi": "Một thế kỷ là một trăm năm!"
+        },
+        {
+          "en": "Was this temple built a century ago?",
+          "vi": "Ngôi chùa này xây cách đây một thế kỷ hả?"
+        },
+        {
+          "en": "Imagine life a century from now.",
+          "vi": "Thử tưởng tượng cuộc sống một trăm năm sau coi."
+        },
+        {
+          "en": "Some turtles live for over a century.",
+          "vi": "Có con rùa sống hơn một trăm năm."
+        },
+        {
+          "en": "I wonder what toys kids had a century ago.",
+          "vi": "Con thắc mắc trẻ con thế kỷ trước chơi đồ chơi gì."
+        }
+      ]
+    },
+    {
+      "id": "v-time-074",
+      "en": "finally",
+      "vi": "cuối cùng",
+      "pos": "adverb",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Finally, we're here!",
+          "vi": "Cuối cùng cũng tới nơi!"
+        },
+        {
+          "en": "Did you finally finish your book?",
+          "vi": "Cuối cùng con đọc xong cuốn sách chưa?"
+        },
+        {
+          "en": "Let's finally clean out that messy drawer.",
+          "vi": "Mình dọn cái ngăn kéo bừa bộn đó luôn nha."
+        },
+        {
+          "en": "The rain finally stopped.",
+          "vi": "Cuối cùng mưa cũng tạnh."
+        },
+        {
+          "en": "I finally learned to tie my shoelaces!",
+          "vi": "Cuối cùng con cũng biết cột dây giày!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-075",
+      "en": "stopwatch",
+      "vi": "đồng hồ bấm giờ",
+      "pos": "noun",
+      "emoji": "⏱️",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Ready? I'll start the stopwatch!",
+          "vi": "Sẵn sàng chưa? Mình bấm giờ nha!"
+        },
+        {
+          "en": "How fast was your time on the stopwatch?",
+          "vi": "Đồng hồ bấm giờ ghi con chạy mất bao lâu?"
+        },
+        {
+          "en": "Press the stopwatch when you cross the line.",
+          "vi": "Bấm đồng hồ khi con qua vạch nha."
+        },
+        {
+          "en": "The stopwatch shows every second.",
+          "vi": "Đồng hồ bấm giờ hiện từng giây."
+        },
+        {
+          "en": "I beat my best time on the stopwatch!",
+          "vi": "Con phá kỷ lục của mình trên đồng hồ bấm giờ!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-076",
+      "en": "leap year",
+      "vi": "năm nhuận",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "This year is a leap year!",
+          "vi": "Năm nay là năm nhuận đó!"
+        },
+        {
+          "en": "How often is there a leap year?",
+          "vi": "Bao lâu thì có một năm nhuận?"
+        },
+        {
+          "en": "Let's find February 29 on the calendar. It's a leap year!",
+          "vi": "Mình tìm ngày 29 tháng Hai trên lịch nha, năm nhuận mà!"
+        },
+        {
+          "en": "A leap year has one extra day.",
+          "vi": "Năm nhuận có thêm một ngày."
+        },
+        {
+          "en": "My cousin was born in a leap year, so her birthday is rare!",
+          "vi": "Chị họ con sinh năm nhuận nên ít khi có ngày sinh nhật!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-077",
+      "en": "until",
+      "vi": "cho tới khi",
+      "pos": "preposition",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wait until the light turns green.",
+          "vi": "Đợi tới khi đèn xanh nha."
+        },
+        {
+          "en": "How long until we get there?",
+          "vi": "Còn bao lâu nữa mới tới?"
+        },
+        {
+          "en": "Keep stirring until it gets thick.",
+          "vi": "Cứ khuấy tới khi đặc lại nha."
+        },
+        {
+          "en": "You can play until dinner is ready.",
+          "vi": "Con chơi tới khi cơm dọn xong nha."
+        },
+        {
+          "en": "I stayed up until ten for the fireworks!",
+          "vi": "Con thức tới mười giờ để coi pháo hoa!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-078",
+      "en": "sundial",
+      "vi": "đồng hồ mặt trời",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a sundial in the garden!",
+          "vi": "Nhìn kìa, đồng hồ mặt trời trong vườn!"
+        },
+        {
+          "en": "How does a sundial tell the time?",
+          "vi": "Đồng hồ mặt trời xem giờ thế nào?"
+        },
+        {
+          "en": "Let's make a sundial with a stick and stones.",
+          "vi": "Mình làm đồng hồ mặt trời bằng que với đá nha."
+        },
+        {
+          "en": "A sundial doesn't work on cloudy days.",
+          "vi": "Trời mây thì đồng hồ mặt trời không chạy."
+        },
+        {
+          "en": "People used a sundial long before clocks were invented.",
+          "vi": "Ngày xưa người ta dùng đồng hồ mặt trời trước khi có đồng hồ."
+        }
+      ]
+    },
+    {
+      "id": "v-time-079",
+      "en": "January",
+      "vi": "tháng Một",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's January, a brand new year!",
+          "vi": "Tháng Một rồi, năm mới rồi nè!"
+        },
+        {
+          "en": "What do you want to do this January?",
+          "vi": "Tháng Một này con muốn làm gì?"
+        },
+        {
+          "en": "Let's find January on the calendar.",
+          "vi": "Mình tìm tháng Một trên lịch nha."
+        },
+        {
+          "en": "January is the first month of the year.",
+          "vi": "Tháng Một là tháng đầu tiên của năm."
+        },
+        {
+          "en": "Sometimes Tet comes at the end of January.",
+          "vi": "Có năm Tết rơi vào cuối tháng Một đó."
+        }
+      ]
+    },
+    {
+      "id": "v-time-080",
+      "en": "February",
+      "vi": "tháng Hai",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, it's already February!",
+          "vi": "Ồ, tháng Hai rồi đó!"
+        },
+        {
+          "en": "Is Tet in February this year?",
+          "vi": "Năm nay Tết có rơi vào tháng Hai không?"
+        },
+        {
+          "en": "Can you count the days in February?",
+          "vi": "Con đếm thử tháng Hai có mấy ngày nha?"
+        },
+        {
+          "en": "February is the shortest month.",
+          "vi": "Tháng Hai là tháng ngắn nhất."
+        },
+        {
+          "en": "We visited Grandma during Tet in February.",
+          "vi": "Tháng Hai mình về thăm bà dịp Tết."
+        }
+      ]
+    },
+    {
+      "id": "v-time-081",
+      "en": "March",
+      "vi": "tháng Ba",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Here comes March!",
+          "vi": "Tháng Ba tới rồi nè!"
+        },
+        {
+          "en": "What month comes after March?",
+          "vi": "Sau tháng Ba là tháng mấy con?"
+        },
+        {
+          "en": "Let's write March on the calendar.",
+          "vi": "Mình viết chữ tháng Ba lên lịch nha."
+        },
+        {
+          "en": "March is the third month.",
+          "vi": "Tháng Ba là tháng thứ ba."
+        },
+        {
+          "en": "My friend's birthday is in March!",
+          "vi": "Sinh nhật bạn con vào tháng Ba đó!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-082",
+      "en": "April",
+      "vi": "tháng Tư",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's April now!",
+          "vi": "Giờ là tháng Tư rồi!"
+        },
+        {
+          "en": "Is it hot in April?",
+          "vi": "Tháng Tư có nóng không con?"
+        },
+        {
+          "en": "Let's turn the calendar page to April.",
+          "vi": "Mình lật lịch sang tháng Tư nha."
+        },
+        {
+          "en": "April is getting really hot.",
+          "vi": "Tháng Tư trời bắt đầu nóng lắm."
+        },
+        {
+          "en": "I think April comes before May.",
+          "vi": "Con nghĩ tháng Tư đứng trước tháng Năm."
+        }
+      ]
+    },
+    {
+      "id": "v-time-083",
+      "en": "May",
+      "vi": "tháng Năm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's May already!",
+          "vi": "Nhìn nè, tháng Năm rồi!"
+        },
+        {
+          "en": "Does school end in May?",
+          "vi": "Tháng Năm có nghỉ học chưa con?"
+        },
+        {
+          "en": "Let's plan something fun for May.",
+          "vi": "Mình lên kế hoạch đi chơi tháng Năm nha."
+        },
+        {
+          "en": "May is the fifth month.",
+          "vi": "Tháng Năm là tháng thứ năm."
+        },
+        {
+          "en": "Summer break starts after May!",
+          "vi": "Hết tháng Năm là được nghỉ hè!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-084",
+      "en": "June",
+      "vi": "tháng Sáu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's June!",
+          "vi": "Yeah, tháng Sáu rồi!"
+        },
+        {
+          "en": "What do kids celebrate in June?",
+          "vi": "Tháng Sáu thiếu nhi có ngày gì vui?"
+        },
+        {
+          "en": "Let's go to the beach in June.",
+          "vi": "Tháng Sáu mình đi biển nha."
+        },
+        {
+          "en": "Children's Day is the first of June.",
+          "vi": "Ngày Quốc tế Thiếu nhi là mùng một tháng Sáu."
+        },
+        {
+          "en": "I got a present in June!",
+          "vi": "Tháng Sáu con được tặng quà!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-085",
+      "en": "July",
+      "vi": "tháng Bảy",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's July, summer time!",
+          "vi": "Tháng Bảy rồi, mùa hè nè!"
+        },
+        {
+          "en": "Where should we go in July?",
+          "vi": "Tháng Bảy mình đi đâu chơi ta?"
+        },
+        {
+          "en": "Let's swim a lot in July.",
+          "vi": "Tháng Bảy mình đi bơi thật nhiều nha."
+        },
+        {
+          "en": "July is hot and sometimes rainy.",
+          "vi": "Tháng Bảy trời nóng, có khi mưa."
+        },
+        {
+          "en": "We're still on summer break in July.",
+          "vi": "Tháng Bảy mình vẫn còn nghỉ hè."
+        }
+      ]
+    },
+    {
+      "id": "v-time-086",
+      "en": "August",
+      "vi": "tháng Tám",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh, it's August now!",
+          "vi": "Ồ, giờ là tháng Tám rồi!"
+        },
+        {
+          "en": "Is summer almost over in August?",
+          "vi": "Tháng Tám là sắp hết hè rồi hả?"
+        },
+        {
+          "en": "Let's get your school bag ready in August.",
+          "vi": "Tháng Tám mình chuẩn bị cặp đi học nha."
+        },
+        {
+          "en": "August is the last month of summer break.",
+          "vi": "Tháng Tám là tháng cuối của kỳ nghỉ hè."
+        },
+        {
+          "en": "I'm going to miss summer after August.",
+          "vi": "Hết tháng Tám con sẽ nhớ mùa hè lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-time-087",
+      "en": "September",
+      "vi": "tháng Chín",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's September, school time!",
+          "vi": "Tháng Chín rồi, đi học thôi!"
+        },
+        {
+          "en": "Are you excited for school in September?",
+          "vi": "Tháng Chín đi học con háo hức không?"
+        },
+        {
+          "en": "Let's make a lantern in September.",
+          "vi": "Tháng Chín mình làm lồng đèn nha."
+        },
+        {
+          "en": "Mid-Autumn is often in September.",
+          "vi": "Trung Thu thường vào tháng Chín."
+        },
+        {
+          "en": "I met my new teacher in September!",
+          "vi": "Tháng Chín con gặp cô giáo mới!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-088",
+      "en": "October",
+      "vi": "tháng Mười",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, it's October!",
+          "vi": "Nhìn nè, tháng Mười rồi!"
+        },
+        {
+          "en": "What month comes before October?",
+          "vi": "Trước tháng Mười là tháng mấy?"
+        },
+        {
+          "en": "In October, we give Mom flowers.",
+          "vi": "Tháng Mười mình tặng hoa cho mẹ nha."
+        },
+        {
+          "en": "October feels a little cooler.",
+          "vi": "Tháng Mười trời mát hơn chút."
+        },
+        {
+          "en": "I made Grandma a card in October!",
+          "vi": "Tháng Mười con làm thiệp tặng bà nè!"
+        }
+      ]
+    },
+    {
+      "id": "v-time-089",
+      "en": "November",
+      "vi": "tháng Mười Một",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "It's November now!",
+          "vi": "Giờ là tháng Mười Một rồi!"
+        },
+        {
+          "en": "What can we give your teacher in November?",
+          "vi": "Tháng Mười Một mình tặng cô gì ta?"
+        },
+        {
+          "en": "Let's make a card for your teacher in November.",
+          "vi": "Tháng Mười Một mình làm thiệp tặng cô nha."
+        },
+        {
+          "en": "Teachers' Day is in November.",
+          "vi": "Ngày Nhà giáo là trong tháng Mười Một."
+        },
+        {
+          "en": "I gave my teacher flowers in November.",
+          "vi": "Tháng Mười Một con tặng hoa cho cô."
+        }
+      ]
+    },
+    {
+      "id": "v-time-090",
+      "en": "December",
+      "vi": "tháng Mười Hai",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Yay, it's December!",
+          "vi": "Yeah, tháng Mười Hai rồi!"
+        },
+        {
+          "en": "What do you want for Christmas in December?",
+          "vi": "Giáng Sinh tháng Mười Hai con muốn quà gì?"
+        },
+        {
+          "en": "Let's decorate the tree in December.",
+          "vi": "Tháng Mười Hai mình trang trí cây thông nha."
+        },
+        {
+          "en": "December is the last month of the year.",
+          "vi": "Tháng Mười Hai là tháng cuối năm."
+        },
+        {
+          "en": "We're going to see the lights in December!",
+          "vi": "Tháng Mười Hai mình sẽ đi xem đèn!"
+        }
+      ]
     }
   ]
 }

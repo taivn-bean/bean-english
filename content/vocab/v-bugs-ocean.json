@@ -1721,6 +1721,853 @@
           "vi": "Con mở mắt dưới nước ở hồ bơi!"
         }
       ]
+    },
+    {
+      "id": "v-bugs-ocean-053",
+      "en": "fly",
+      "vi": "con ruồi",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "emoji": "🪰",
+      "examples": [
+        {
+          "en": "Uh-oh, a fly!",
+          "vi": "Ối, con ruồi!"
+        },
+        {
+          "en": "Where did that fly go?",
+          "vi": "Con ruồi bay đâu rồi ta?"
+        },
+        {
+          "en": "Cover the food so flies can't land.",
+          "vi": "Đậy đồ ăn lại để ruồi không đậu nha."
+        },
+        {
+          "en": "That fly is so buzzy!",
+          "vi": "Con ruồi kêu vo ve quá!"
+        },
+        {
+          "en": "A fly landed on my nose!",
+          "vi": "Con ruồi đậu lên mũi con!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-054",
+      "en": "flea",
+      "vi": "con bọ chét",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, the dog might have fleas!",
+          "vi": "Ôi, chắc cún bị bọ chét rồi!"
+        },
+        {
+          "en": "Do fleas make dogs itchy?",
+          "vi": "Bọ chét làm chó ngứa hả?"
+        },
+        {
+          "en": "Let's give the dog a flea bath.",
+          "vi": "Mình tắm trị bọ chét cho chó nha."
+        },
+        {
+          "en": "Fleas are tiny, but they jump really far.",
+          "vi": "Bọ chét tí xíu mà nhảy xa lắm."
+        },
+        {
+          "en": "The vet said our puppy doesn't have fleas.",
+          "vi": "Bác sĩ thú y nói cún nhà mình không có bọ chét."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-055",
+      "en": "centipede",
+      "vi": "con rết",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a centipede! So many legs!",
+          "vi": "Nhìn kìa, con rết! Nhiều chân ghê!"
+        },
+        {
+          "en": "How many legs does a centipede have?",
+          "vi": "Con rết có bao nhiêu chân vậy?"
+        },
+        {
+          "en": "Don't touch the centipede, it can bite.",
+          "vi": "Đừng đụng con rết nha, nó cắn đó."
+        },
+        {
+          "en": "A centipede can move really fast.",
+          "vi": "Con rết bò nhanh lắm."
+        },
+        {
+          "en": "I saw a centipede under a rock!",
+          "vi": "Con thấy con rết dưới cục đá!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-056",
+      "en": "termite",
+      "vi": "con mối",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Oh no, termites in the wood!",
+          "vi": "Trời ơi, có mối trong gỗ!"
+        },
+        {
+          "en": "Did termites eat this chair leg?",
+          "vi": "Mối ăn chân ghế này hả?"
+        },
+        {
+          "en": "Let's check the door for termites.",
+          "vi": "Mình kiểm tra coi cửa có mối không nha."
+        },
+        {
+          "en": "Termites love to chew on wood.",
+          "vi": "Mối rất thích gặm gỗ."
+        },
+        {
+          "en": "I read that termites build huge mounds.",
+          "vi": "Con đọc thấy mối xây tổ cao lắm."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-057",
+      "en": "cicada",
+      "vi": "con ve sầu",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Listen! The cicadas are singing!",
+          "vi": "Nghe nè! Ve sầu đang kêu!"
+        },
+        {
+          "en": "Can you hear the cicadas outside?",
+          "vi": "Con nghe ve sầu kêu ngoài kia không?"
+        },
+        {
+          "en": "Let's look for a cicada on the tree.",
+          "vi": "Mình tìm con ve sầu trên cây nha."
+        },
+        {
+          "en": "Cicadas are so loud in summer!",
+          "vi": "Mùa hè ve kêu to ghê!"
+        },
+        {
+          "en": "When the cicadas sing, summer break is coming.",
+          "vi": "Khi ve kêu là sắp nghỉ hè rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-058",
+      "en": "stick insect",
+      "vi": "con bọ que",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, that stick is moving! It's a stick insect!",
+          "vi": "Oa, cành cây đang bò! Là con bọ que!"
+        },
+        {
+          "en": "Can you find the stick insect?",
+          "vi": "Con tìm ra con bọ que không?"
+        },
+        {
+          "en": "Hold out your hand slowly for the stick insect.",
+          "vi": "Đưa tay từ từ cho bọ que bò lên nha."
+        },
+        {
+          "en": "Stick insects are great at hiding.",
+          "vi": "Bọ que trốn giỏi lắm."
+        },
+        {
+          "en": "I didn't see the stick insect at first.",
+          "vi": "Lúc đầu con không thấy con bọ que."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-059",
+      "en": "ant hill",
+      "vi": "tổ kiến (ụ đất)",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, an ant hill!",
+          "vi": "Nhìn kìa, tổ kiến!"
+        },
+        {
+          "en": "Do the ants live in that ant hill?",
+          "vi": "Kiến sống trong ụ đất đó hả?"
+        },
+        {
+          "en": "Let's step around the ant hill.",
+          "vi": "Mình bước vòng qua tổ kiến nha."
+        },
+        {
+          "en": "The ants are so busy at their ant hill.",
+          "vi": "Kiến ở tổ bận rộn ghê."
+        },
+        {
+          "en": "I found a giant ant hill in the yard!",
+          "vi": "Con thấy tổ kiến to đùng ngoài sân!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-060",
+      "en": "cocoon",
+      "vi": "cái kén",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a cocoon on the leaf!",
+          "vi": "Nhìn kìa, cái kén trên lá!"
+        },
+        {
+          "en": "What's inside the cocoon?",
+          "vi": "Trong cái kén có gì vậy?"
+        },
+        {
+          "en": "Let's wait and watch the cocoon.",
+          "vi": "Mình chờ coi cái kén nha."
+        },
+        {
+          "en": "The caterpillar is sleeping in its cocoon.",
+          "vi": "Con sâu đang ngủ trong kén."
+        },
+        {
+          "en": "A butterfly will come out of the cocoon soon.",
+          "vi": "Sắp có con bướm chui ra khỏi kén rồi."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-061",
+      "en": "antenna",
+      "vi": "râu (côn trùng)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at those antennae!",
+          "vi": "Nhìn mấy cái râu kìa!"
+        },
+        {
+          "en": "Why do bugs have antennae?",
+          "vi": "Sao côn trùng có râu vậy?"
+        },
+        {
+          "en": "Put your fingers up like antennae!",
+          "vi": "Giơ ngón tay lên làm râu nè!"
+        },
+        {
+          "en": "Bugs use their antennae to smell and feel.",
+          "vi": "Côn trùng dùng râu để ngửi và cảm nhận."
+        },
+        {
+          "en": "The butterfly's antennae have little balls at the end.",
+          "vi": "Râu con bướm có cục tròn ở đầu."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-062",
+      "en": "slug",
+      "vi": "con sên trần",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Ew, a slimy slug!",
+          "vi": "Ui, con sên nhớt quá!",
+          "ipa": "/ˈiu ə ˈslaɪmi slʌɡ/"
+        },
+        {
+          "en": "Does a slug have a shell?",
+          "vi": "Con sên có vỏ không ta?"
+        },
+        {
+          "en": "Let's put the slug back on the leaf.",
+          "vi": "Mình để con sên lại trên lá nha."
+        },
+        {
+          "en": "Slugs are like snails with no shells.",
+          "vi": "Sên trần giống ốc sên mà không có vỏ."
+        },
+        {
+          "en": "I saw a slug after the rain!",
+          "vi": "Con thấy con sên sau cơn mưa!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-063",
+      "en": "earthworm",
+      "vi": "con giun đất",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a wiggly earthworm!",
+          "vi": "Nhìn kìa, con giun đất ngọ nguậy!"
+        },
+        {
+          "en": "Did you find an earthworm in the dirt?",
+          "vi": "Con tìm thấy giun đất trong đất hả?"
+        },
+        {
+          "en": "Let's put the earthworm back gently.",
+          "vi": "Mình thả con giun lại nhẹ nhàng nha."
+        },
+        {
+          "en": "Earthworms help plants grow.",
+          "vi": "Giun đất giúp cây lớn đó."
+        },
+        {
+          "en": "I dug up three earthworms!",
+          "vi": "Con đào được ba con giun đất!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-064",
+      "en": "swarm",
+      "vi": "đàn, bầy (côn trùng)",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Whoa, a swarm of bees!",
+          "vi": "Ối, một đàn ong!"
+        },
+        {
+          "en": "Where is that swarm going?",
+          "vi": "Đàn ong đó bay đi đâu vậy?"
+        },
+        {
+          "en": "Stay calm and walk away from the swarm.",
+          "vi": "Bình tĩnh và đi ra xa đàn ong nha."
+        },
+        {
+          "en": "A swarm of gnats is flying over the pond.",
+          "vi": "Có một bầy muỗi nhỏ bay trên ao."
+        },
+        {
+          "en": "We saw a huge swarm of bugs before the rain.",
+          "vi": "Tụi con thấy cả đàn côn trùng trước khi mưa."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-065",
+      "en": "flutter",
+      "vi": "vỗ cánh, bay chập chờn",
+      "pos": "verb",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, the butterfly is fluttering!",
+          "vi": "Nhìn kìa, con bướm đang vỗ cánh!"
+        },
+        {
+          "en": "Can you flutter your arms like wings?",
+          "vi": "Con vỗ tay như cánh bướm được không?"
+        },
+        {
+          "en": "Flutter, flutter, fly away!",
+          "vi": "Vỗ cánh, vỗ cánh, bay đi nào!"
+        },
+        {
+          "en": "Its wings flutter so softly.",
+          "vi": "Cánh nó vỗ nhẹ nhàng ghê."
+        },
+        {
+          "en": "A butterfly fluttered onto my hand!",
+          "vi": "Con bướm bay đậu lên tay con!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-066",
+      "en": "clownfish",
+      "vi": "cá hề",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a clownfish!",
+          "vi": "Nhìn kìa, cá hề!",
+          "ipa": "/lʊk ə ˈklaʊnfɪʃ/"
+        },
+        {
+          "en": "What color is the clownfish?",
+          "vi": "Cá hề màu gì vậy con?",
+          "ipa": "/wʌt ˈkʌlɚ ɪz ðə ˈklaʊnfɪʃ/"
+        },
+        {
+          "en": "Let's find the clownfish in the tank.",
+          "vi": "Mình tìm con cá hề trong bể nha.",
+          "ipa": "/lɛts faɪnd ðə ˈklaʊnfɪʃ ɪn ðə tæŋk/"
+        },
+        {
+          "en": "Clownfish have orange and white stripes.",
+          "vi": "Cá hề có sọc cam và trắng.",
+          "ipa": "/ˈklaʊnfɪʃ hæv ˈɔɹəndʒ ənd waɪt stɹaɪps/"
+        },
+        {
+          "en": "My favorite fish is the clownfish!",
+          "vi": "Con cá con thích nhất là cá hề!",
+          "ipa": "/maɪ ˈfeɪvɚɪt fɪʃ ɪz ðə ˈklaʊnfɪʃ/"
+        }
+      ],
+      "ipa": "/ˈklaʊnfɪʃ/"
+    },
+    {
+      "id": "v-bugs-ocean-067",
+      "en": "hermit crab",
+      "vi": "ốc mượn hồn",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look, a hermit crab!",
+          "vi": "Nhìn kìa, ốc mượn hồn!"
+        },
+        {
+          "en": "Where is the hermit crab hiding?",
+          "vi": "Ốc mượn hồn trốn đâu rồi?"
+        },
+        {
+          "en": "Hold still so the hermit crab comes out.",
+          "vi": "Đứng yên để ốc mượn hồn bò ra nha."
+        },
+        {
+          "en": "A hermit crab lives in a borrowed shell.",
+          "vi": "Ốc mượn hồn sống trong vỏ ốc mượn."
+        },
+        {
+          "en": "I found a hermit crab at the beach!",
+          "vi": "Con bắt được ốc mượn hồn ở biển!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-068",
+      "en": "sea urchin",
+      "vi": "con nhím biển",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Careful, a sea urchin!",
+          "vi": "Cẩn thận, nhím biển kìa!"
+        },
+        {
+          "en": "Why is the sea urchin so spiky?",
+          "vi": "Sao nhím biển nhiều gai vậy?"
+        },
+        {
+          "en": "Don't step on the sea urchins.",
+          "vi": "Đừng giẫm lên nhím biển nha."
+        },
+        {
+          "en": "Sea urchins look like little spiky balls.",
+          "vi": "Nhím biển giống mấy trái banh đầy gai."
+        },
+        {
+          "en": "I saw a purple sea urchin in the tide pool.",
+          "vi": "Con thấy nhím biển tím trong vũng nước biển."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-069",
+      "en": "sea lion",
+      "vi": "sư tử biển",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Look! The sea lion is clapping!",
+          "vi": "Nhìn kìa! Sư tử biển vỗ tay!"
+        },
+        {
+          "en": "What does a sea lion say?",
+          "vi": "Sư tử biển kêu sao con?"
+        },
+        {
+          "en": "Let's bark like a sea lion!",
+          "vi": "Mình kêu như sư tử biển nha!"
+        },
+        {
+          "en": "Sea lions are great swimmers.",
+          "vi": "Sư tử biển bơi giỏi lắm."
+        },
+        {
+          "en": "We saw sea lions at the aquarium!",
+          "vi": "Tụi con thấy sư tử biển ở thủy cung!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-070",
+      "en": "walrus",
+      "vi": "con hải mã",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a big walrus!",
+          "vi": "Oa, con hải mã to ghê!"
+        },
+        {
+          "en": "Can you see the walrus tusks?",
+          "vi": "Con thấy ngà con hải mã không?"
+        },
+        {
+          "en": "Let's make walrus tusks with straws!",
+          "vi": "Mình lấy ống hút làm ngà hải mã nha!"
+        },
+        {
+          "en": "Walruses have bushy whiskers.",
+          "vi": "Hải mã có râu rậm lắm."
+        },
+        {
+          "en": "The walrus was sleeping on the ice.",
+          "vi": "Con hải mã đang ngủ trên băng."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-071",
+      "en": "manatee",
+      "vi": "lợn biển",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a gentle manatee!",
+          "vi": "Nhìn kìa, con lợn biển hiền ghê!"
+        },
+        {
+          "en": "What do manatees eat?",
+          "vi": "Lợn biển ăn gì vậy?"
+        },
+        {
+          "en": "Let's swim slowly like a manatee.",
+          "vi": "Mình bơi chậm như lợn biển nha."
+        },
+        {
+          "en": "Manatees are big, slow, and very gentle.",
+          "vi": "Lợn biển to, chậm và rất hiền."
+        },
+        {
+          "en": "People call manatees sea cows because they eat sea grass.",
+          "vi": "Người ta gọi lợn biển là bò biển vì nó ăn cỏ biển."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-072",
+      "en": "oyster",
+      "vi": "con hàu",
+      "pos": "noun",
+      "ages": [
+        "3-5",
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, an oyster shell!",
+          "vi": "Nhìn kìa, vỏ con hàu!"
+        },
+        {
+          "en": "Is there a pearl in the oyster?",
+          "vi": "Trong con hàu có ngọc trai không?"
+        },
+        {
+          "en": "Let's open the oyster carefully.",
+          "vi": "Mình mở con hàu cẩn thận nha."
+        },
+        {
+          "en": "Oyster shells are bumpy outside.",
+          "vi": "Vỏ hàu bên ngoài sần sùi lắm."
+        },
+        {
+          "en": "Grandpa told me pearls grow inside oysters.",
+          "vi": "Ông kể ngọc trai mọc trong con hàu."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-073",
+      "en": "sand dollar",
+      "vi": "đồng tiền biển",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a sand dollar!",
+          "vi": "Nhìn kìa, đồng tiền biển!"
+        },
+        {
+          "en": "Can you see the star on the sand dollar?",
+          "vi": "Con thấy hình ngôi sao trên đồng tiền biển không?"
+        },
+        {
+          "en": "Let's look for sand dollars on the beach.",
+          "vi": "Mình đi tìm đồng tiền biển trên bãi cát nha."
+        },
+        {
+          "en": "Sand dollars are flat and round.",
+          "vi": "Đồng tiền biển dẹt và tròn."
+        },
+        {
+          "en": "I found a white sand dollar today!",
+          "vi": "Hôm nay con nhặt được đồng tiền biển màu trắng!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-074",
+      "en": "narwhal",
+      "vi": "kỳ lân biển",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, a narwhal!",
+          "vi": "Oa, kỳ lân biển!",
+          "ipa": "/waʊ ə ˈnɑɹwəl/"
+        },
+        {
+          "en": "Is a narwhal a real animal?",
+          "vi": "Kỳ lân biển có thật không?",
+          "ipa": "/ɪz ə ˈnɑɹwəl ə ɹil ˈænəməl/"
+        },
+        {
+          "en": "Let's draw a narwhal with a long tusk.",
+          "vi": "Mình vẽ con kỳ lân biển có cái ngà dài nha.",
+          "ipa": "/lɛts dɹɔ ə ˈnɑɹwəl wɪð ə lɔŋ tʌsk/"
+        },
+        {
+          "en": "Narwhals swim in very cold oceans.",
+          "vi": "Kỳ lân biển bơi ở vùng biển rất lạnh.",
+          "ipa": "/ˈnɑɹwəlz swɪm ɪn ˈvɛɹi koʊld ˈoʊʃənz/"
+        },
+        {
+          "en": "A narwhal is like a unicorn of the sea!",
+          "vi": "Kỳ lân biển giống kỳ lân của biển cả!",
+          "ipa": "/ə ˈnɑɹwəl ɪz laɪk ə ˈjunɪˌkɔɹn ʌv ðə si/"
+        }
+      ],
+      "ipa": "/ˈnɑɹwəl/"
+    },
+    {
+      "id": "v-bugs-ocean-075",
+      "en": "swordfish",
+      "vi": "cá kiếm",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look at the swordfish's long nose!",
+          "vi": "Nhìn cái mũi dài của cá kiếm nè!"
+        },
+        {
+          "en": "Why is it called a swordfish?",
+          "vi": "Sao gọi là cá kiếm vậy?"
+        },
+        {
+          "en": "Let's swim fast like a swordfish!",
+          "vi": "Mình bơi nhanh như cá kiếm nha!"
+        },
+        {
+          "en": "Swordfish are super fast swimmers.",
+          "vi": "Cá kiếm bơi siêu nhanh."
+        },
+        {
+          "en": "I think the swordfish is the coolest fish.",
+          "vi": "Con nghĩ cá kiếm là con cá ngầu nhất."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-076",
+      "en": "coral reef",
+      "vi": "rạn san hô",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Wow, look at the coral reef!",
+          "vi": "Oa, nhìn rạn san hô kìa!"
+        },
+        {
+          "en": "Who lives in the coral reef?",
+          "vi": "Ai sống ở rạn san hô vậy?"
+        },
+        {
+          "en": "Let's be careful not to touch the coral reef.",
+          "vi": "Mình cẩn thận đừng đụng vô rạn san hô nha."
+        },
+        {
+          "en": "The coral reef is full of colorful fish.",
+          "vi": "Rạn san hô đầy cá nhiều màu."
+        },
+        {
+          "en": "If the ocean gets too warm, coral reefs can get sick.",
+          "vi": "Nếu biển nóng quá, rạn san hô có thể bị bệnh."
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-077",
+      "en": "school of fish",
+      "vi": "đàn cá",
+      "pos": "noun",
+      "ages": [
+        "5-7",
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, a school of fish!",
+          "vi": "Nhìn kìa, một đàn cá!"
+        },
+        {
+          "en": "Why do fish swim in a school?",
+          "vi": "Sao cá bơi thành đàn vậy?"
+        },
+        {
+          "en": "Let's count the school of fish!",
+          "vi": "Mình đếm đàn cá nha!"
+        },
+        {
+          "en": "A school of fish moves like one big fish.",
+          "vi": "Đàn cá bơi như một con cá lớn."
+        },
+        {
+          "en": "We swam right next to a school of fish!",
+          "vi": "Tụi con bơi ngay cạnh một đàn cá!"
+        }
+      ]
+    },
+    {
+      "id": "v-bugs-ocean-078",
+      "en": "gills",
+      "vi": "mang (cá)",
+      "pos": "noun",
+      "ages": [
+        "7-9"
+      ],
+      "examples": [
+        {
+          "en": "Look, the fish's gills are moving!",
+          "vi": "Nhìn kìa, mang cá đang động đậy!"
+        },
+        {
+          "en": "Do sharks have gills too?",
+          "vi": "Cá mập cũng có mang hả?"
+        },
+        {
+          "en": "Point to the fish's gills.",
+          "vi": "Chỉ cái mang cá đi con."
+        },
+        {
+          "en": "Fish breathe underwater with their gills.",
+          "vi": "Cá thở dưới nước bằng mang."
+        },
+        {
+          "en": "We can't breathe underwater because we don't have gills.",
+          "vi": "Mình không thở dưới nước được vì mình không có mang."
+        }
+      ]
     }
   ]
 }
