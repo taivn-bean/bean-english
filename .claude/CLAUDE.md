@@ -37,6 +37,7 @@ App học tiếng Anh cho **ba mẹ + con nhỏ (3 tuổi)**. Ba mẹ không th�
 | `pnpm dev` | build nội dung + chạy dev server |
 | `pnpm audio` | sinh audio cho câu mới/đổi (Kokoro local → HE-AAC) và gói thành **1 patch mới**; gói cũ không đổi; dừng giữa chừng chạy lại sẽ tiếp tục |
 | `pnpm audio:compact` | dựng lại 1 gói base/chủ đề, bỏ patch + byte chết (user tải lại audio 1 lần) |
+| `pnpm test:unit` | unit test (lọc nội dung theo người học, …) |
 | `pnpm content:check` | validate nội dung + báo thiếu audio |
 | `pnpm build` / `pnpm preview` | build production (fail nếu thiếu audio) / chạy thử bản build |
 | `pnpm test:offline` | Playwright: offline, deep link, audio, tiến độ (cần `pnpm preview` đang chạy) |
