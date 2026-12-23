@@ -243,3 +243,171 @@ html:active-view-transition-type(tab)::view-transition-new(root) { animation: vt
 @media (prefers-reduced-motion: reduce) {
   .skeleton::after, .shimmer::after, .wave-bar, .animate-bob, .animate-wiggle, .animate-flicker, .animate-hint, .animate-wave, .avatar-eyes { animation: none; }
 }
+
+/* ───────── rarity tiers (src/shared/rarity.ts) ─────────
+   Per-tier tokens --tier-<id>-{border,fill,glow,bg,label,ribbon,ink}; `[data-tier]` maps them to --tier-*.
+   Dark values: keep both dark blocks in sync. */
+:root {
+  --tier-common-border: #b3bcc6;
+  --tier-common-fill: #ffffff;
+  --tier-common-glow: rgb(150 162 176 / 0.35);
+  --tier-common-bg: linear-gradient(160deg, #ffffff, #eef1f4);
+  --tier-common-label: #4b5560;
+  --tier-common-ribbon: #e6eaee;
+  --tier-common-ink: #36404a;
+  --tier-uncommon-border: #47b45c;
+  --tier-uncommon-fill: #5cc56f;
+  --tier-uncommon-glow: rgb(71 180 92 / 0.35);
+  --tier-uncommon-bg: linear-gradient(160deg, #f2fbf3, #d7f1db);
+  --tier-uncommon-label: #24753a;
+  --tier-uncommon-ribbon: #3a9f4e;
+  --tier-uncommon-ink: #ffffff;
+  --tier-rare-border: #3b8de4;
+  --tier-rare-fill: #4a9bf0;
+  --tier-rare-glow: rgb(59 141 228 / 0.4);
+  --tier-rare-bg: linear-gradient(160deg, #eff6ff, #d3e6fc);
+  --tier-rare-label: #1c5ea8;
+  --tier-rare-ribbon: #2c7bd2;
+  --tier-rare-ink: #ffffff;
+  --tier-epic-border: #ee8426;
+  --tier-epic-fill: #f6973c;
+  --tier-epic-glow: rgb(238 132 38 / 0.42);
+  --tier-epic-bg: linear-gradient(160deg, #fff5eb, #ffdcbc);
+  --tier-epic-label: #a4510a;
+  --tier-epic-ribbon: #d96f14;
+  --tier-epic-ink: #ffffff;
+  --tier-legendary-border: #ddae17;
+  --tier-legendary-fill: #f7cb3a;
+  --tier-legendary-glow: rgb(245 196 58 / 0.55);
+  --tier-legendary-bg: linear-gradient(160deg, #fffbe5, #ffeca3);
+  --tier-legendary-label: #7d5f00;
+  --tier-legendary-ribbon: #e0ae1c;
+  --tier-legendary-ink: #3a2b00;
+  --tier-mythic-border: #e0414a;
+  --tier-mythic-fill: #ef5a5f;
+  --tier-mythic-glow: rgb(224 65 74 / 0.48);
+  --tier-mythic-bg: linear-gradient(160deg, #fff1f1, #ffd0d2);
+  --tier-mythic-label: #ab1f28;
+  --tier-mythic-ribbon: #d3333c;
+  --tier-mythic-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --tier-common-border: #dfe5ea;
+    --tier-common-glow: rgb(255 255 255 / 0.22);
+    --tier-common-bg: linear-gradient(160deg, #2b3833, #36463f);
+    --tier-common-label: #e6ebef;
+    --tier-common-ribbon: #dfe5ea;
+    --tier-uncommon-border: #5fd176;
+    --tier-uncommon-glow: rgb(95 209 118 / 0.3);
+    --tier-uncommon-bg: linear-gradient(160deg, #1e3a26, #265331);
+    --tier-uncommon-label: #93e5a2;
+    --tier-rare-border: #5aa7f5;
+    --tier-rare-glow: rgb(90 167 245 / 0.35);
+    --tier-rare-bg: linear-gradient(160deg, #1b2f47, #21426c);
+    --tier-rare-label: #a3cffb;
+    --tier-epic-border: #f7a04f;
+    --tier-epic-glow: rgb(247 160 79 / 0.35);
+    --tier-epic-bg: linear-gradient(160deg, #3d2a17, #5b3914);
+    --tier-epic-label: #ffc995;
+    --tier-legendary-border: #f7d04a;
+    --tier-legendary-glow: rgb(247 208 74 / 0.4);
+    --tier-legendary-bg: linear-gradient(160deg, #3a3312, #5b4a0d);
+    --tier-legendary-label: #ffe37f;
+    --tier-mythic-border: #f2666c;
+    --tier-mythic-glow: rgb(242 102 108 / 0.4);
+    --tier-mythic-bg: linear-gradient(160deg, #3f1d20, #5f2329);
+    --tier-mythic-label: #ffb0b3;
+  }
+}
+:root[data-theme='dark'] {
+  --tier-common-border: #dfe5ea;
+  --tier-common-glow: rgb(255 255 255 / 0.22);
+  --tier-common-bg: linear-gradient(160deg, #2b3833, #36463f);
+  --tier-common-label: #e6ebef;
+  --tier-common-ribbon: #dfe5ea;
+  --tier-uncommon-border: #5fd176;
+  --tier-uncommon-glow: rgb(95 209 118 / 0.3);
+  --tier-uncommon-bg: linear-gradient(160deg, #1e3a26, #265331);
+  --tier-uncommon-label: #93e5a2;
+  --tier-rare-border: #5aa7f5;
+  --tier-rare-glow: rgb(90 167 245 / 0.35);
+  --tier-rare-bg: linear-gradient(160deg, #1b2f47, #21426c);
+  --tier-rare-label: #a3cffb;
+  --tier-epic-border: #f7a04f;
+  --tier-epic-glow: rgb(247 160 79 / 0.35);
+  --tier-epic-bg: linear-gradient(160deg, #3d2a17, #5b3914);
+  --tier-epic-label: #ffc995;
+  --tier-legendary-border: #f7d04a;
+  --tier-legendary-glow: rgb(247 208 74 / 0.4);
+  --tier-legendary-bg: linear-gradient(160deg, #3a3312, #5b4a0d);
+  --tier-legendary-label: #ffe37f;
+  --tier-mythic-border: #f2666c;
+  --tier-mythic-glow: rgb(242 102 108 / 0.4);
+  --tier-mythic-bg: linear-gradient(160deg, #3f1d20, #5f2329);
+  --tier-mythic-label: #ffb0b3;
+}
+[data-tier='common'] { --tier-border: var(--tier-common-border); --tier-fill: var(--tier-common-fill); --tier-glow: var(--tier-common-glow); --tier-bg: var(--tier-common-bg); --tier-label: var(--tier-common-label); --tier-ribbon: var(--tier-common-ribbon); --tier-ink: var(--tier-common-ink); }
+[data-tier='uncommon'] { --tier-border: var(--tier-uncommon-border); --tier-fill: var(--tier-uncommon-fill); --tier-glow: var(--tier-uncommon-glow); --tier-bg: var(--tier-uncommon-bg); --tier-label: var(--tier-uncommon-label); --tier-ribbon: var(--tier-uncommon-ribbon); --tier-ink: var(--tier-uncommon-ink); }
+[data-tier='rare'] { --tier-border: var(--tier-rare-border); --tier-fill: var(--tier-rare-fill); --tier-glow: var(--tier-rare-glow); --tier-bg: var(--tier-rare-bg); --tier-label: var(--tier-rare-label); --tier-ribbon: var(--tier-rare-ribbon); --tier-ink: var(--tier-rare-ink); }
+[data-tier='epic'] { --tier-border: var(--tier-epic-border); --tier-fill: var(--tier-epic-fill); --tier-glow: var(--tier-epic-glow); --tier-bg: var(--tier-epic-bg); --tier-label: var(--tier-epic-label); --tier-ribbon: var(--tier-epic-ribbon); --tier-ink: var(--tier-epic-ink); }
+[data-tier='legendary'] { --tier-border: var(--tier-legendary-border); --tier-fill: var(--tier-legendary-fill); --tier-glow: var(--tier-legendary-glow); --tier-bg: var(--tier-legendary-bg); --tier-label: var(--tier-legendary-label); --tier-ribbon: var(--tier-legendary-ribbon); --tier-ink: var(--tier-legendary-ink); }
+[data-tier='mythic'] { --tier-border: var(--tier-mythic-border); --tier-fill: var(--tier-mythic-fill); --tier-glow: var(--tier-mythic-glow); --tier-bg: var(--tier-mythic-bg); --tier-label: var(--tier-mythic-label); --tier-ribbon: var(--tier-mythic-ribbon); --tier-ink: var(--tier-mythic-ink); }
+
+/* Badge: tier frame + glow; ribbon with the tier name. */
+.tier-card {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid var(--tier-border);
+  background: var(--tier-bg);
+  box-shadow: 0 2px 10px var(--tier-glow);
+}
+.tier-ribbon { background: var(--tier-ribbon); color: var(--tier-ink); }
+.tier-label { color: var(--tier-label); }
+/* Locked: dashed tier outline, the sticker as a flat tier-coloured silhouette. */
+.tier-locked { border: 2px dashed color-mix(in srgb, var(--tier-border) 55%, transparent); background: var(--color-surface); }
+.tier-silhouette { color: transparent; text-shadow: 0 0 0 var(--tier-border); opacity: 0.4; }
+/* Rare+: a still diagonal sheen. */
+.tier-shine::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgb(255 255 255 / 0.55) 0%, transparent 38%);
+}
+/* Legendary+: holo sweep every few seconds (transform only). */
+@keyframes holo {
+  0% { transform: translateX(-120%); }
+  45%, 100% { transform: translateX(120%); }
+}
+.tier-holo::after {
+  content: '';
+  position: absolute;
+  inset: -10%;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.6) 44%, rgb(255 236 160 / 0.45) 50%, rgb(180 220 255 / 0.45) 56%, transparent 70%);
+  mix-blend-mode: soft-light;
+  animation: holo 3.2s ease-in-out infinite;
+}
+[data-tier='mythic'].tier-holo::after { animation-duration: 2.4s; }
+
+/* Avatar frame: highlight arc spinning around legendary/mythic rings. */
+@keyframes spin { to { transform: rotate(360deg); } }
+.frame-spin { transform-box: view-box; transform-origin: 50px 50px; animation: spin 4s linear infinite; }
+
+/* Streak flame: tier colours; hollow below 3 days. */
+.streak-flame { fill: var(--tier-fill, transparent); stroke: var(--tier-border, currentColor); }
+.streak-flame-glow { filter: drop-shadow(0 0 4px var(--tier-glow)); }
+
+/* New sticker reveal: soft tier glow pulsing behind the sticker. */
+@keyframes glow-pulse {
+  0%, 100% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+.tier-aura { background: radial-gradient(circle, var(--tier-glow) 0%, transparent 70%); animation: glow-pulse 1.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tier-holo::after, .frame-spin, .tier-aura { animation: none; }
+  .tier-holo::after { opacity: 0; }
+}
+

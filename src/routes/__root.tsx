@@ -15,6 +15,7 @@ import { useDueCount } from '@/features/cards/useCards'
 import { useAppBadge } from '@/features/cards/useAppBadge'
 import { useActiveProfile } from '@/features/profile/useProfile'
 import { NewStickerPopup } from '@/features/rewards/NewStickerPopup'
+import { StreakToast } from '@/features/profile/StreakToast'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   component: RootLayout,
@@ -71,6 +72,7 @@ function RootLayout() {
       <PlaylistBar />
       <UpdateBanner />
       <NewStickerPopup />
+      <StreakToast />
       {!onOnboarding && <BottomNav badges={{ '/cards': dueCards }} />}
     </div>
   )

@@ -8,6 +8,7 @@ import { useCardStats } from '@/features/cards/useCards'
 import { contentIndexQuery } from '@/features/content/content'
 import { dayKey } from '@/features/profile/activity'
 import { Avatar } from '@/features/profile/Avatar'
+import { StreakFlame } from '@/features/profile/StreakFlame'
 import { useActiveProfile, useAudience, useAudienceLabel, useGroupT, useProfiles, useProgressMap, useStreak, useWeekActivity } from '@/features/profile/useProfile'
 import { visiblePhraseIds } from '@/shared/learner'
 import { useSettings } from '@/shared/settings'
@@ -49,7 +50,7 @@ function ProgressPage() {
           <Stat label={tg('progress.parentLearned')} value={parentTotal} total={total} color="bg-leaf-400" />
           <Stat label={tg('progress.childSaid')} value={childTotal} total={total} color="bg-peach" />
           <Stat label={t('progress.wordsLearned')} value={cards.learned} icon={<Layers size={18} className="text-leaf-600" />} to="/cards" />
-          <Stat label={t('streak.current')} value={streak.current} icon={<Flame size={18} className="text-peach" />} to="/avatar" />
+          <Stat label={t('streak.current')} value={streak.current} icon={<StreakFlame days={streak.current} alive={streak.activeToday} size={18} />} to="/avatar" />
         </section>
 
         <WeekChart />

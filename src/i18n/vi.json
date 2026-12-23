@@ -177,30 +177,58 @@
     "animal": "Con vật",
     "color": "Màu nền",
     "accessory": "Phụ kiện",
-    "unlockAt": "🔒 {{days}} ngày",
     "animals": {
       "cat": "Mèo",
       "dog": "Cún",
       "bunny": "Thỏ",
       "bear": "Gấu",
       "panda": "Gấu trúc",
-      "fox": "Cáo"
+      "fox": "Cáo",
+      "mouse": "Chuột",
+      "koala": "Gấu túi",
+      "pig": "Heo",
+      "tiger": "Hổ",
+      "lion": "Sư tử"
     },
     "accessories": {
       "none": "Không",
       "bow": "Nơ",
       "glasses": "Kính",
       "party-hat": "Mũ tiệc",
-      "crown": "Vương miện"
-    }
+      "crown": "Vương miện",
+      "flower": "Hoa",
+      "headphones": "Tai nghe",
+      "star-clip": "Kẹp sao",
+      "wizard-hat": "Mũ phù thuỷ",
+      "halo": "Vòng sáng"
+    },
+    "unlockTier": "🔒 Sticker {{tier}}",
+    "frame": "Khung avatar",
+    "frameHint": "Nhận sticker hạng nào là mở khung hạng đó.",
+    "frameHint_learner": "Nhận sticker hạng nào là mở khung hạng đó."
   },
   "streak": {
     "chip": "{{count}} ngày",
     "current": "Chuỗi hiện tại",
     "best": "Dài nhất",
-    "doneToday": "Hôm nay đã học rồi 🎉 Mai nhớ quay lại nha!",
-    "notYet": "Hôm nay chưa học — nghe 1 câu để giữ chuỗi nhé!",
-    "calendar": "4 tuần gần đây"
+    "doneToday": "Hôm nay ba mẹ và bé đã học rồi 🎉",
+    "notYet": "Hôm nay nghe 1 câu cùng bé là chuỗi lên thêm 1 ngày nhé.",
+    "calendar": "4 tuần gần đây",
+    "notYet_learner": "Hôm nay nghe 1 câu là chuỗi lên thêm 1 ngày nhé.",
+    "doneToday_learner": "Hôm nay bạn đã học rồi 🎉",
+    "week": "7 ngày gần đây",
+    "mark": {
+      "done": "đã học",
+      "frozen": "được giữ bằng ngày nghỉ",
+      "missed": "nghỉ",
+      "today": "hôm nay"
+    },
+    "freezes": "Ngày nghỉ: {{count}}/{{max}}",
+    "nextFreeze": "Học thêm {{count}} ngày để có thêm 1 ngày nghỉ — lỡ bận 1 hôm, chuỗi vẫn được giữ.",
+    "freezesFull": "Đã đủ ngày nghỉ — lỡ bận 1 hôm, chuỗi vẫn được giữ.",
+    "milestone": "Chuỗi {{count}} ngày! Ba mẹ và bé giỏi quá",
+    "milestone_learner": "Chuỗi {{count}} ngày! Bạn giỏi quá",
+    "chipLabel": "Chuỗi {{count}} ngày, dài nhất {{best}} ngày"
   },
   "diary": {
     "title": "Nhật ký của bé",
@@ -269,10 +297,24 @@
       "studied": "Học {{count}} từ",
       "learned": "Thuộc {{count}} từ",
       "bestStreak": "Chuỗi {{count}} ngày",
-      "childSaid": "Nói {{count}} câu"
+      "childSaid": "Nói {{count}} câu",
+      "phrases": "Ba mẹ thuộc {{count}} câu",
+      "phrases_learner": "Thuộc {{count}} câu",
+      "topics": "Xong {{count}} chủ đề",
+      "games": "Chơi xong {{count}} lượt",
+      "childSaid_learner": "Nói to {{count}} câu"
     },
     "title_learner": "Sticker của bạn",
-    "newTitle_learner": "Bạn nhận được {{count}} sticker mới! 🎉"
+    "newTitle_learner": "Bạn nhận được {{count}} sticker mới! 🎉",
+    "hint": {
+      "studied": "{{value}}/{{need}} từ",
+      "learned": "{{value}}/{{need}} từ",
+      "bestStreak": "{{value}}/{{need}} ngày",
+      "childSaid": "{{value}}/{{need}} câu",
+      "phrases": "{{value}}/{{need}} câu",
+      "topics": "{{value}}/{{need}} chủ đề",
+      "games": "{{value}}/{{need}} lượt"
+    }
   },
   "reminder": {
     "title": "Nhắc học mỗi ngày",
@@ -428,15 +470,23 @@
     "avatar": {
       "avatar-streak": {
         "title": "Chuỗi ngày học",
-        "body": "Ngày nào có nghe câu hoặc ôn thẻ là thêm 1 ngày. Chuỗi càng dài, càng mở khoá nhiều phụ kiện cho avatar."
+        "body": "Ngày nào có nghe câu hoặc ôn thẻ là thêm 1 ngày. Ngọn lửa đổi màu theo độ dài chuỗi: trắng → xanh lục → xanh lam → cam → vàng → đỏ."
+      },
+      "avatar-freeze": {
+        "title": "Ngày nghỉ",
+        "body": "Cứ 7 ngày học được tặng 1 ngày nghỉ (giữ tối đa 2). Lỡ bận 1 hôm, ngày nghỉ tự giữ chuỗi giúp bạn."
       },
       "avatar-stickers": {
-        "title": "Sticker",
-        "body": "Bé nhận sticker khi đạt mốc: số lần học, số từ đã thuộc, chuỗi ngày, số câu bé nói được."
+        "title": "Sticker theo độ hiếm",
+        "body": "Sticker có 6 hạng: Thường, Khá, Hiếm, Sử thi, Huyền thoại, Thần thoại. Bấm chip màu để lọc; sticker chưa có hiện tiến độ."
       },
       "avatar-look": {
         "title": "Đổi hình cho bé",
         "body": "Chọn con vật, màu và phụ kiện đã mở khoá — bé sẽ thích tự chọn đấy!"
+      },
+      "avatar-frame": {
+        "title": "Khung avatar",
+        "body": "Nhận sticker hạng nào là mở khung và phụ kiện hạng đó cho avatar."
       }
     },
     "settings": {
@@ -564,5 +614,15 @@
     "nameKids": "Tên bé (không bắt buộc)",
     "namePlaceholder": "Biệt danh cũng được",
     "done": "Bắt đầu học"
+  },
+  "rarity": {
+    "common": "Thường",
+    "uncommon": "Khá",
+    "rare": "Hiếm",
+    "epic": "Sử thi",
+    "legendary": "Huyền thoại",
+    "mythic": "Thần thoại",
+    "all": "Tất cả",
+    "filter": "Lọc theo độ hiếm"
   }
 }

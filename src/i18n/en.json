@@ -177,30 +177,58 @@
     "animal": "Animal",
     "color": "Background",
     "accessory": "Accessory",
-    "unlockAt": "🔒 {{days}} days",
     "animals": {
       "cat": "Cat",
       "dog": "Puppy",
       "bunny": "Bunny",
       "bear": "Bear",
       "panda": "Panda",
-      "fox": "Fox"
+      "fox": "Fox",
+      "mouse": "Mouse",
+      "koala": "Koala",
+      "pig": "Piggy",
+      "tiger": "Tiger",
+      "lion": "Lion"
     },
     "accessories": {
       "none": "None",
       "bow": "Bow",
       "glasses": "Glasses",
       "party-hat": "Party hat",
-      "crown": "Crown"
-    }
+      "crown": "Crown",
+      "flower": "Flower",
+      "headphones": "Headphones",
+      "star-clip": "Star clip",
+      "wizard-hat": "Wizard hat",
+      "halo": "Halo"
+    },
+    "unlockTier": "🔒 {{tier}} sticker",
+    "frame": "Avatar frame",
+    "frameHint": "Earn a sticker of a tier to unlock that frame.",
+    "frameHint_learner": "Earn a sticker of a tier to unlock that frame."
   },
   "streak": {
     "chip": "{{count}} days",
     "current": "Current streak",
     "best": "Best",
-    "doneToday": "Done for today 🎉 See you tomorrow!",
-    "notYet": "Not yet today — play one phrase to keep the streak!",
-    "calendar": "Last 4 weeks"
+    "doneToday": "You two learned today 🎉",
+    "notYet": "Play one phrase together today to add a day.",
+    "calendar": "Last 4 weeks",
+    "notYet_learner": "Play one phrase today to add a day.",
+    "doneToday_learner": "You learned today 🎉",
+    "week": "Last 7 days",
+    "mark": {
+      "done": "learned",
+      "frozen": "kept by a rest day",
+      "missed": "rest",
+      "today": "today"
+    },
+    "freezes": "Rest days: {{count}}/{{max}}",
+    "nextFreeze": "{{count}} more day(s) to earn a rest day — miss a day and your streak stays.",
+    "freezesFull": "Rest days full — miss a day and your streak stays.",
+    "milestone": "{{count}}-day streak! Great job, you two",
+    "milestone_learner": "{{count}}-day streak! Great job",
+    "chipLabel": "{{count}}-day streak, best {{best}}"
   },
   "diary": {
     "title": "Child's diary",
@@ -269,10 +297,24 @@
       "studied": "Study {{count}} words",
       "learned": "Learn {{count}} words",
       "bestStreak": "{{count}}-day streak",
-      "childSaid": "Say {{count}} phrases"
+      "childSaid": "Say {{count}} phrases",
+      "phrases": "Parent learns {{count}} phrases",
+      "phrases_learner": "Learn {{count}} phrases",
+      "topics": "Finish {{count}} topic(s)",
+      "games": "Finish {{count}} game(s)",
+      "childSaid_learner": "Say {{count}} phrases aloud"
     },
     "title_learner": "Sticker album",
-    "newTitle_learner": "{{count}} new sticker(s)! 🎉"
+    "newTitle_learner": "{{count}} new sticker(s)! 🎉",
+    "hint": {
+      "studied": "{{value}}/{{need}} words",
+      "learned": "{{value}}/{{need}} words",
+      "bestStreak": "{{value}}/{{need}} days",
+      "childSaid": "{{value}}/{{need}} phrases",
+      "phrases": "{{value}}/{{need}} phrases",
+      "topics": "{{value}}/{{need}} topics",
+      "games": "{{value}}/{{need}} games"
+    }
   },
   "reminder": {
     "title": "Daily reminder",
@@ -428,15 +470,23 @@
     "avatar": {
       "avatar-streak": {
         "title": "Streak",
-        "body": "Any day with a phrase played or a card reviewed counts. Longer streaks unlock avatar accessories."
+        "body": "Any day with a phrase played or a card reviewed counts. The flame changes colour as it grows: white → green → blue → orange → gold → red."
+      },
+      "avatar-freeze": {
+        "title": "Rest days",
+        "body": "Every 7 days of learning earns a rest day (hold up to 2). Miss a day and it keeps your streak automatically."
       },
       "avatar-stickers": {
-        "title": "Stickers",
-        "body": "Earned at milestones: sessions, words learned, streak days, phrases your child said."
+        "title": "Sticker rarity",
+        "body": "Stickers come in 6 tiers: Common, Uncommon, Rare, Epic, Legendary, Mythic. Tap a chip to filter; locked ones show your progress."
       },
       "avatar-look": {
         "title": "Change the avatar",
         "body": "Pick an animal, colour and unlocked accessories — kids love choosing!"
+      },
+      "avatar-frame": {
+        "title": "Avatar frame",
+        "body": "Earning a sticker of a tier unlocks that tier’s frame and accessories."
       }
     },
     "settings": {
@@ -564,5 +614,15 @@
     "nameKids": "Child's name (optional)",
     "namePlaceholder": "A nickname is fine",
     "done": "Start learning"
+  },
+  "rarity": {
+    "common": "Common",
+    "uncommon": "Uncommon",
+    "rare": "Rare",
+    "epic": "Epic",
+    "legendary": "Legendary",
+    "mythic": "Mythic",
+    "all": "All",
+    "filter": "Filter by rarity"
   }
 }

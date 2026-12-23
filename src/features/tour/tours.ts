@@ -12,7 +12,7 @@ export const TOURS = {
   deck: ['deck-study', 'deck-game', 'deck-offline', 'deck-word'],
   study: ['study-card', 'study-flip', 'study-shuffle'],
   progress: ['progress-child', 'progress-stats', 'progress-week'],
-  avatar: ['avatar-streak', 'avatar-stickers', 'avatar-look'],
+  avatar: ['avatar-streak', 'avatar-freeze', 'avatar-stickers', 'avatar-look', 'avatar-frame'],
   onboarding: ['onboarding-who', 'onboarding-skip'],
   settings: ['settings-profiles', 'settings-learner', 'settings-reminder', 'settings-offline', 'settings-backup', 'settings-tour'],
 } as const satisfies Record<string, readonly string[]>

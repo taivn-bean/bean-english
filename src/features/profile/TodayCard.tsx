@@ -1,13 +1,15 @@
 import { Link } from '@tanstack/react-router'
 import clsx from 'clsx'
-import { BookOpen, CircleCheck, Flame, Layers } from 'lucide-react'
+import { BookOpen, CircleCheck, Layers } from 'lucide-react'
 import { m } from 'motion/react'
 import { useCardStats } from '@/features/cards/useCards'
 import { MAX_REVIEW } from '@/features/cards/cards'
 import type { TopicSummary } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
+import { streakTier } from '@/shared/rarity'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 import { useCountUp } from '@/shared/ui/motion'
+import { StreakFlame } from './StreakFlame'
 import { useActiveProfile, useGroupT, useStreak, useWeekActivity } from './useProfile'
 
 /** Things done with the child today (plays, marks, card reviews) that fill the daily ring. */
@@ -41,12 +43,19 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
         </h2>
         <Link
           to="/avatar"
+          data-tier={streakTier(streak.current) ?? undefined}
+          aria-label={t('streak.chipLabel', { count: streak.current, best: streak.best })}
           className={clsx(
-            'flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold',
-            streak.activeToday ? 'bg-peach text-white' : 'bg-peach/15 text-peach',
+            'flex min-h-9 items-center gap-1 rounded-full border-2 px-2.5 text-xs font-semibold',
+            streakTier(streak.current) ? 'tier-card tier-label' : 'border-line bg-surface text-muted',
           )}
         >
-          <Flame size={14} className={clsx(streak.activeToday && 'animate-flicker')} /> {t('streak.chip', { count: streakShown })}
+          <StreakFlame days={streak.current} alive={streak.activeToday} size={18} /> {t('streak.chip', { count: streakShown })}
+          {streak.freezes > 0 && (
+            <span className="ml-0.5 text-[10px] opacity-80" aria-hidden>
+              ❄{streak.freezes}
+            </span>
+          )}
         </Link>
       </div>
       <div className="grid grid-cols-2 gap-2">
