@@ -1,0 +1,483 @@
+{
+  "deckId": "v-body",
+  "items": [
+    {
+      "id": "v-body-001",
+      "en": "head",
+      "picturable": true,
+      "scene": "Bean pointing to the top of the head with both hands, big smile, head clearly round and centered."
+    },
+    {
+      "id": "v-body-002",
+      "en": "hair",
+      "picturable": true,
+      "scene": "Bean gently stroking long silky black hair falling over the shoulders, a small comb in the other hand, happy face."
+    },
+    {
+      "id": "v-body-003",
+      "en": "face",
+      "picturable": true,
+      "scene": "Bean's big round face filling the frame with a huge happy smile, rosy cheeks and sparkling eyes."
+    },
+    {
+      "id": "v-body-004",
+      "en": "eyes",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with very big shiny dark eyes wide open, one finger pointing to an eye."
+    },
+    {
+      "id": "v-body-005",
+      "en": "ears",
+      "picturable": true,
+      "scene": "Bean cupping one hand behind an ear to listen carefully, ear clearly visible, curious face."
+    },
+    {
+      "id": "v-body-006",
+      "en": "nose",
+      "picturable": true,
+      "scene": "Bean touching the tip of the nose with one finger, cross-eyed giggling face."
+    },
+    {
+      "id": "v-body-007",
+      "en": "mouth",
+      "picturable": true,
+      "scene": "Bean's face with a mouth opened wide in a big round O, one finger pointing to the mouth."
+    },
+    {
+      "id": "v-body-008",
+      "en": "teeth",
+      "picturable": true,
+      "scene": "Bean smiling wide showing a row of shiny white teeth, holding a small toothbrush."
+    },
+    {
+      "id": "v-body-009",
+      "en": "tongue",
+      "picturable": true,
+      "scene": "Bean sticking the pink tongue far out playfully, eyes squeezed shut, cheeky giggle."
+    },
+    {
+      "id": "v-body-010",
+      "en": "lips",
+      "picturable": true,
+      "scene": "Bean puckering lips for a kiss, lips pink and clearly shaped, eyes closed."
+    },
+    {
+      "id": "v-body-011",
+      "en": "cheeks",
+      "picturable": true,
+      "scene": "Bean with very puffed-out round rosy cheeks, both hands gently pressing them."
+    },
+    {
+      "id": "v-body-012",
+      "en": "chin",
+      "picturable": true,
+      "scene": "Bean resting the chin on one fist, a grain of rice on the chin, thoughtful look."
+    },
+    {
+      "id": "v-body-013",
+      "en": "neck",
+      "picturable": true,
+      "scene": "Bean stretching the neck up tall like a giraffe, one hand touching the neck, giggling."
+    },
+    {
+      "id": "v-body-014",
+      "en": "shoulders",
+      "picturable": true,
+      "scene": "Bean sitting high on Dad's shoulders, little hands holding Dad's head, both laughing happily."
+    },
+    {
+      "id": "v-body-015",
+      "en": "arm",
+      "picturable": true,
+      "scene": "Bean stretching one arm straight out to the side, the other hand pointing to it, proud face."
+    },
+    {
+      "id": "v-body-016",
+      "en": "elbow",
+      "picturable": true,
+      "scene": "Bean bending one arm and pointing to the elbow with the other hand, curious face."
+    },
+    {
+      "id": "v-body-017",
+      "en": "hand",
+      "picturable": true,
+      "scene": "Bean holding up one open hand with five fingers spread wide, palm facing forward, cheerful face."
+    },
+    {
+      "id": "v-body-018",
+      "en": "finger",
+      "picturable": true,
+      "scene": "Bean holding up one index finger high and pointing up, the other hand open, bright face."
+    },
+    {
+      "id": "v-body-019",
+      "en": "thumb",
+      "picturable": true,
+      "scene": "Bean giving a big thumbs up with one hand, cheerful wink and wide proud smile."
+    },
+    {
+      "id": "v-body-020",
+      "en": "fingernails",
+      "picturable": true,
+      "scene": "Bean holding one hand up showing fingernails painted soft pink, admiring them."
+    },
+    {
+      "id": "v-body-021",
+      "en": "tummy",
+      "picturable": true,
+      "scene": "Bean patting a round chubby tummy with both hands, yellow t-shirt pulled up slightly, satisfied smile."
+    },
+    {
+      "id": "v-body-022",
+      "en": "belly button",
+      "picturable": true,
+      "scene": "Bean lifting the yellow t-shirt a little to show the belly button, pointing at it and giggling."
+    },
+    {
+      "id": "v-body-023",
+      "en": "back",
+      "picturable": true,
+      "scene": "Bean riding piggyback on Dad's back, arms around Dad's neck, both smiling."
+    },
+    {
+      "id": "v-body-024",
+      "en": "heel",
+      "picturable": true,
+      "scene": "Bean sitting and holding one bare foot up, pointing to the round heel."
+    },
+    {
+      "id": "v-body-025",
+      "en": "leg",
+      "picturable": true,
+      "scene": "Bean standing on one leg with the other leg lifted high, balancing with arms out."
+    },
+    {
+      "id": "v-body-026",
+      "en": "knee",
+      "picturable": true,
+      "scene": "Bean sitting with one knee bent up, a small cartoon bandage on the knee, pointing to it."
+    },
+    {
+      "id": "v-body-027",
+      "en": "foot",
+      "picturable": true,
+      "scene": "One big chubby bare foot with five little toes, Bean sitting behind it smiling."
+    },
+    {
+      "id": "v-body-028",
+      "en": "toes",
+      "picturable": true,
+      "scene": "Bean sitting and wiggling bare toes, giggling hard, a soft feather tickling the little toes."
+    },
+    {
+      "id": "v-body-029",
+      "en": "ankle",
+      "picturable": true,
+      "scene": "Bean sitting holding one bare foot, a small sock slipped down around the ankle, pointing at the ankle."
+    },
+    {
+      "id": "v-body-030",
+      "en": "wrist",
+      "picturable": true,
+      "scene": "Bean holding up one arm showing a colorful toy watch on the wrist, proud face."
+    },
+    {
+      "id": "v-body-031",
+      "en": "chest",
+      "picturable": true,
+      "scene": "Bean taking a deep breath with chest puffed out big, hands on the chest, eyes closed."
+    },
+    {
+      "id": "v-body-032",
+      "en": "skin",
+      "picturable": true,
+      "scene": "Bean gently stroking the soft skin of one forearm, cozy smiling face."
+    },
+    {
+      "id": "v-body-033",
+      "en": "eyebrows",
+      "picturable": true,
+      "scene": "Bean raising both eyebrows very high in surprise, eyebrows thick and clear, big round eyes."
+    },
+    {
+      "id": "v-body-034",
+      "en": "eyelashes",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with eyes half-closed showing long curly eyelashes, sweet smile."
+    },
+    {
+      "id": "v-body-035",
+      "en": "forehead",
+      "picturable": true,
+      "scene": "Mom gently kissing the middle of Bean's forehead, Bean smiling with eyes closed and pointing to the spot."
+    },
+    {
+      "id": "v-body-036",
+      "en": "body",
+      "picturable": true,
+      "scene": "Bean standing in a star pose with arms and legs stretched wide, full body visible, joyful face."
+    },
+    {
+      "id": "v-body-037",
+      "en": "heartbeat",
+      "picturable": true,
+      "scene": "Mom pressing an ear to Bean's chest listening, a small red heart glowing on Bean's chest."
+    },
+    {
+      "id": "v-body-038",
+      "en": "brain",
+      "picturable": true,
+      "scene": "A cute pink cartoon brain with a happy face and a tiny sparkle."
+    },
+    {
+      "id": "v-body-039",
+      "en": "bones",
+      "picturable": true,
+      "scene": "Bean holding up a toy skeleton model showing white bones, curious face."
+    },
+    {
+      "id": "v-body-040",
+      "en": "muscles",
+      "picturable": true,
+      "scene": "Bean flexing both arms up showing round little muscles, proud strong face, puffed chest."
+    },
+    {
+      "id": "v-body-041",
+      "en": "throat",
+      "picturable": true,
+      "scene": "Bean opening the mouth wide saying ah while holding a hand to the throat, a doctor's tongue depressor near the mouth."
+    },
+    {
+      "id": "v-body-042",
+      "en": "hips",
+      "picturable": true,
+      "scene": "Bean dancing with hands on hips, hips swinging to one side, laughing, small motion lines."
+    },
+    {
+      "id": "v-body-043",
+      "en": "armpit",
+      "picturable": true,
+      "scene": "Bean lifting one arm high and pointing to the armpit, laughing ticklish face."
+    },
+    {
+      "id": "v-body-044",
+      "en": "lap",
+      "picturable": true,
+      "scene": "Mochi curled up and sleeping on Bean's lap, Bean sitting cross-legged and smiling."
+    },
+    {
+      "id": "v-body-045",
+      "en": "pinky",
+      "picturable": true,
+      "scene": "Bean holding up one hand with only the little pinky finger raised, playful smile."
+    },
+    {
+      "id": "v-body-046",
+      "en": "fist",
+      "picturable": true,
+      "scene": "Bean holding up one tightly clenched fist proudly in front of the body, determined smile."
+    },
+    {
+      "id": "v-body-047",
+      "en": "beard",
+      "picturable": true,
+      "scene": "Grandpa stroking his long fluffy white beard with one hand, cheerful smiling face and twinkling eyes."
+    },
+    {
+      "id": "v-body-048",
+      "en": "voice",
+      "picturable": true,
+      "scene": "Bean singing loudly with mouth wide open, hands cupped around mouth, little music notes floating out."
+    },
+    {
+      "id": "v-body-049",
+      "en": "sweat",
+      "picturable": true,
+      "scene": "Bean dripping with big sweat drops, red face, fanning with one hand after running."
+    },
+    {
+      "id": "v-body-050",
+      "en": "hiccups",
+      "picturable": true,
+      "scene": "Bean with a surprised face mid-hiccup, shoulders jumping up, hand over the mouth, tiny bubble lines."
+    },
+    {
+      "id": "v-body-051",
+      "en": "burp",
+      "picturable": true,
+      "scene": "Bean with puffed cheeks letting out a big burp, a little puff of air, embarrassed giggle, hand near mouth."
+    },
+    {
+      "id": "v-body-052",
+      "en": "goose bumps",
+      "picturable": true,
+      "scene": "Bean shivering and hugging the arms, tiny bumps on the arms, teeth chattering."
+    },
+    {
+      "id": "v-body-053",
+      "en": "big toe",
+      "picturable": true,
+      "scene": "Bean sitting on the floor holding up one bare foot and pointing proudly at its largest toe, giggling face."
+    },
+    {
+      "id": "v-body-054",
+      "en": "toenails",
+      "picturable": true,
+      "scene": "Close-up of Bean's bare foot with tiny shiny pink-painted nails on each toe, a small nail polish bottle beside it."
+    },
+    {
+      "id": "v-body-055",
+      "en": "boogers",
+      "picturable": true,
+      "scene": "Bean holding a tissue up to her nose with a scrunched-up silly face, a small box of tissues in the other hand."
+    },
+    {
+      "id": "v-body-056",
+      "en": "dimples",
+      "picturable": true,
+      "scene": "Close-up of Bean with a huge smile and two deep little dents in her round rosy cheeks, one finger pointing at a cheek."
+    },
+    {
+      "id": "v-body-057",
+      "en": "eyelids",
+      "picturable": true,
+      "scene": "Close-up of Bean's sleepy face with eyes half closed, heavy drooping lids, a small yawn and a tiny floating Z."
+    },
+    {
+      "id": "v-body-058",
+      "en": "nostrils",
+      "picturable": true,
+      "scene": "Bean making a funny face with her nose scrunched up and the two holes of her nose wide open, crossed eyes, giggling."
+    },
+    {
+      "id": "v-body-059",
+      "en": "ponytail",
+      "picturable": true,
+      "scene": "Bean seen from the side swishing her head so her hair tied high at the back swings, a pink hair tie, happy face."
+    },
+    {
+      "id": "v-body-060",
+      "en": "mustache",
+      "picturable": true,
+      "scene": "Grandpa with a big bushy gray mustache curled at both ends, smiling warmly and twirling one end with his fingers."
+    },
+    {
+      "id": "v-body-061",
+      "en": "palm",
+      "picturable": true,
+      "scene": "Bean holding up one open hand facing forward with fingers spread wide, a tiny drawn heart in the middle of her hand, smiling."
+    },
+    {
+      "id": "v-body-062",
+      "en": "breathe",
+      "picturable": true,
+      "scene": "Bean with eyes closed and cheeks puffed, hands on her round belly, calmly blowing out a gentle swirl of air."
+    },
+    {
+      "id": "v-body-063",
+      "en": "freckles",
+      "picturable": true,
+      "scene": "Close-up of Bin's happy face with a sprinkle of tiny light brown dots across his nose and cheeks."
+    },
+    {
+      "id": "v-body-064",
+      "en": "knuckles",
+      "picturable": true,
+      "scene": "Close-up of Bean's small closed fist held up, the four little bumps on top of the fingers clearly shown, curious face behind."
+    },
+    {
+      "id": "v-body-065",
+      "en": "waist",
+      "picturable": true,
+      "scene": "Bean standing with both hands on her hips, a colorful hula hoop spinning around her middle, little motion lines."
+    },
+    {
+      "id": "v-body-066",
+      "en": "jaw",
+      "picturable": true,
+      "scene": "Bean holding her lower face with one hand and moving her chin side to side, mouth slightly open, thoughtful face."
+    },
+    {
+      "id": "v-body-067",
+      "en": "thigh",
+      "picturable": true,
+      "scene": "Bean sitting cross-legged patting the tops of her upper legs with both hands in rhythm, singing happily."
+    },
+    {
+      "id": "v-body-068",
+      "en": "earlobe",
+      "picturable": true,
+      "scene": "Close-up side view of Bean gently pinching the soft bottom of her ear between two fingers, relaxed smile."
+    },
+    {
+      "id": "v-body-069",
+      "en": "baby teeth",
+      "picturable": true,
+      "scene": "Bean grinning wide showing small white teeth with one gap, holding a tiny tooth between two fingers, proud face."
+    },
+    {
+      "id": "v-body-070",
+      "en": "stomach",
+      "picturable": true,
+      "scene": "Bean rubbing her round belly with both hands and a satisfied full face, a few tiny happy sparkles around her middle."
+    },
+    {
+      "id": "v-body-071",
+      "en": "lungs",
+      "picturable": true,
+      "scene": "Bean taking a huge deep breath with her chest puffed out and cheeks full, two simple cute pink lung shapes glowing on her chest."
+    },
+    {
+      "id": "v-body-072",
+      "en": "skeleton",
+      "picturable": true,
+      "scene": "A friendly cartoon dinosaur fossil frame made of cream-colored bones standing on a small base, cute smiling skull."
+    },
+    {
+      "id": "v-body-073",
+      "en": "spine",
+      "picturable": true,
+      "scene": "Bean seen from the side sitting very straight on a stool with a perfect upright back, proud posture, a book balanced on her head."
+    },
+    {
+      "id": "v-body-074",
+      "en": "ribs",
+      "picturable": true,
+      "scene": "Bean giggling and squirming while holding her sides as Dad tickles her ribcage area with wiggling fingers."
+    },
+    {
+      "id": "v-body-075",
+      "en": "joints",
+      "picturable": false,
+      "scene": "",
+      "reason": "joints are hard to show without an anatomy chart",
+      "lettering": {
+        "text": "Joints",
+        "decoration": "a tiny cute bending elbow with a small sparkle"
+      }
+    },
+    {
+      "id": "v-body-076",
+      "en": "taste buds",
+      "picturable": true,
+      "scene": "Close-up of Bean sticking out her pink tongue covered in tiny cute bumps, a lemon slice in her hand, eyes squinting."
+    },
+    {
+      "id": "v-body-077",
+      "en": "senses",
+      "picturable": false,
+      "scene": "",
+      "reason": "five senses need several symbols at once",
+      "lettering": {
+        "text": "Senses",
+        "decoration": "a tiny eye, ear and nose in a row"
+      }
+    },
+    {
+      "id": "v-body-078",
+      "en": "fingerprint",
+      "picturable": true,
+      "scene": "A big swirly fingertip print in blue paint on white paper, Bean's painted finger hovering beside it, curious face."
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "deckId": "v-animals",
+  "items": [
+    {
+      "id": "v-animals-001",
+      "en": "dog",
+      "picturable": true,
+      "scene": "A friendly brown dog sitting upright with tongue out and tail wagging, floppy ears, happy open-mouth smile, shown in 3/4 view."
+    },
+    {
+      "id": "v-animals-002",
+      "en": "cat",
+      "picturable": true,
+      "scene": "A fluffy gray tabby cat sitting neatly with tail curled around its paws, pointed ears and big green eyes, calm content face."
+    },
+    {
+      "id": "v-animals-003",
+      "en": "puppy",
+      "picturable": true,
+      "scene": "A tiny chubby beige puppy with oversized paws and floppy ears tumbling forward playfully, tongue out, clearly a baby dog."
+    },
+    {
+      "id": "v-animals-004",
+      "en": "kitten",
+      "picturable": true,
+      "scene": "A tiny fluffy white-and-orange kitten sitting with oversized head and big round eyes, little pink nose, one paw raised, clearly a baby cat."
+    },
+    {
+      "id": "v-animals-005",
+      "en": "bunny",
+      "picturable": true,
+      "scene": "A round fluffy white bunny sitting up on its back legs with long upright ears, twitching pink nose and a little cotton tail."
+    },
+    {
+      "id": "v-animals-006",
+      "en": "hamster",
+      "picturable": true,
+      "scene": "A chubby golden-and-white hamster sitting up holding a sunflower seed in its tiny paws, cheeks puffed full."
+    },
+    {
+      "id": "v-animals-007",
+      "en": "bird",
+      "picturable": true,
+      "scene": "A small blue-and-white songbird perched on a short twig, beak open mid-song, wings tucked, round body."
+    },
+    {
+      "id": "v-animals-008",
+      "en": "parrot",
+      "picturable": true,
+      "scene": "A bright green parrot with a red head, yellow and blue wing feathers and a curved hooked beak, perched on a short branch."
+    },
+    {
+      "id": "v-animals-009",
+      "en": "chicken",
+      "picturable": true,
+      "scene": "A plump brown hen with a red comb and wattle standing on two yellow legs, soft feathers, pecking pose."
+    },
+    {
+      "id": "v-animals-010",
+      "en": "duck",
+      "picturable": true,
+      "scene": "A round yellow duck with an orange flat bill and orange webbed feet, waddling forward with wings slightly out."
+    },
+    {
+      "id": "v-animals-011",
+      "en": "cow",
+      "picturable": true,
+      "scene": "A black-and-white spotted dairy cow with small horns and a pink nose, standing in side view, mouth open mid-moo."
+    },
+    {
+      "id": "v-animals-012",
+      "en": "pig",
+      "picturable": true,
+      "scene": "A chubby pink pig standing in side view with a round snout, floppy ears and a curly little tail."
+    },
+    {
+      "id": "v-animals-013",
+      "en": "horse",
+      "picturable": true,
+      "scene": "A tall chestnut-brown horse standing in side view with a flowing dark mane and tail, one front hoof lifted."
+    },
+    {
+      "id": "v-animals-014",
+      "en": "sheep",
+      "picturable": true,
+      "scene": "A fluffy white sheep with a cloud-like wool coat, black face and black legs, standing in 3/4 view."
+    },
+    {
+      "id": "v-animals-015",
+      "en": "goat",
+      "picturable": true,
+      "scene": "A brown-and-white goat with small curved horns and a little chin beard, standing on a small rock."
+    },
+    {
+      "id": "v-animals-016",
+      "en": "frog",
+      "picturable": true,
+      "scene": "A bright green frog crouching with big bulging eyes and a wide smile, throat puffed out, legs ready to hop."
+    },
+    {
+      "id": "v-animals-017",
+      "en": "turtle",
+      "picturable": true,
+      "scene": "A green turtle with a domed brown patterned shell, head poking out, slowly walking."
+    },
+    {
+      "id": "v-animals-018",
+      "en": "mouse",
+      "picturable": true,
+      "scene": "A small gray mouse with big round pink ears, a long thin tail and tiny whiskers, sitting up on its back legs."
+    },
+    {
+      "id": "v-animals-019",
+      "en": "lion",
+      "picturable": true,
+      "scene": "A friendly golden lion sitting proudly with a big fluffy brown mane, mouth open in a soft roar, tail tufted."
+    },
+    {
+      "id": "v-animals-020",
+      "en": "tiger",
+      "picturable": true,
+      "scene": "An orange tiger with bold black stripes and white cheeks, walking forward in 3/4 view, long striped tail."
+    },
+    {
+      "id": "v-animals-021",
+      "en": "elephant",
+      "picturable": true,
+      "scene": "A big gray elephant in 3/4 view with large floppy ears, a long trunk curled up and small white tusks."
+    },
+    {
+      "id": "v-animals-022",
+      "en": "monkey",
+      "picturable": true,
+      "scene": "A brown monkey hanging from a short branch by one arm and its curly tail, big ears and a cheeky grin."
+    },
+    {
+      "id": "v-animals-023",
+      "en": "giraffe",
+      "picturable": true,
+      "scene": "A tall yellow giraffe with brown patches and a very long neck, small horn knobs on its head, standing."
+    },
+    {
+      "id": "v-animals-024",
+      "en": "zebra",
+      "picturable": true,
+      "scene": "A black-and-white striped zebra standing in side view with a short upright striped mane."
+    },
+    {
+      "id": "v-animals-025",
+      "en": "bear",
+      "picturable": true,
+      "scene": "A big brown bear standing on all fours in 3/4 view, round ears and a friendly face."
+    },
+    {
+      "id": "v-animals-026",
+      "en": "panda",
+      "picturable": true,
+      "scene": "A round black-and-white panda sitting and munching a green bamboo stalk, black eye patches and ears."
+    },
+    {
+      "id": "v-animals-027",
+      "en": "kangaroo",
+      "picturable": true,
+      "scene": "A tan kangaroo standing on big back feet with a strong tail, a tiny joey peeking out of its belly pouch."
+    },
+    {
+      "id": "v-animals-028",
+      "en": "koala",
+      "picturable": true,
+      "scene": "A gray koala hugging a eucalyptus branch with fluffy round ears, a big black nose and sleepy half-closed eyes."
+    },
+    {
+      "id": "v-animals-029",
+      "en": "hippo",
+      "picturable": true,
+      "scene": "A big round gray-purple hippo standing with a huge wide-open mouth showing two small stubby teeth."
+    },
+    {
+      "id": "v-animals-030",
+      "en": "crocodile",
+      "picturable": true,
+      "scene": "A long green crocodile in side view with a bumpy back, a long snout open showing rounded teeth, friendly eyes."
+    },
+    {
+      "id": "v-animals-031",
+      "en": "snake",
+      "picturable": true,
+      "scene": "A green snake with yellow belly coiled into a spiral, head raised, small forked tongue out, friendly eyes."
+    },
+    {
+      "id": "v-animals-032",
+      "en": "deer",
+      "picturable": true,
+      "scene": "A brown deer with white spots on its back, large ears and thin legs, standing alert with head turned."
+    },
+    {
+      "id": "v-animals-033",
+      "en": "fox",
+      "picturable": true,
+      "scene": "An orange fox with a white chest, pointy black-tipped ears and a big bushy white-tipped tail, sitting."
+    },
+    {
+      "id": "v-animals-034",
+      "en": "squirrel",
+      "picturable": true,
+      "scene": "A reddish-brown squirrel sitting up holding an acorn in its paws, with a big bushy curled tail."
+    },
+    {
+      "id": "v-animals-035",
+      "en": "owl",
+      "picturable": true,
+      "scene": "A round brown owl perched on a short branch with huge round yellow eyes, ear tufts and folded wings."
+    },
+    {
+      "id": "v-animals-036",
+      "en": "penguin",
+      "picturable": true,
+      "scene": "A black-and-white penguin standing upright with an orange beak and orange feet, flippers spread out."
+    },
+    {
+      "id": "v-animals-037",
+      "en": "peacock",
+      "picturable": true,
+      "scene": "A blue peacock with its huge green tail fanned open wide showing round eye-spot feathers."
+    },
+    {
+      "id": "v-animals-038",
+      "en": "camel",
+      "picturable": true,
+      "scene": "A tan camel with two humps standing in side view, long legs and a gentle face."
+    },
+    {
+      "id": "v-animals-039",
+      "en": "water buffalo",
+      "picturable": true,
+      "scene": "A dark gray Vietnamese water buffalo with large backward-curving horns, standing in side view."
+    },
+    {
+      "id": "v-animals-040",
+      "en": "rooster",
+      "picturable": true,
+      "scene": "A proud red-and-orange rooster with a big red comb, green-black curved tail feathers, head back crowing."
+    },
+    {
+      "id": "v-animals-041",
+      "en": "eagle",
+      "picturable": true,
+      "scene": "A brown bald eagle with a white head and yellow hooked beak soaring with huge wings spread wide."
+    },
+    {
+      "id": "v-animals-042",
+      "en": "lizard",
+      "picturable": true,
+      "scene": "A small green lizard clinging to a patch of wall, four splayed feet, long thin tail, head turned."
+    },
+    {
+      "id": "v-animals-043",
+      "en": "gorilla",
+      "picturable": true,
+      "scene": "A big black gorilla sitting with long strong arms, a silver back and a gentle face."
+    },
+    {
+      "id": "v-animals-044",
+      "en": "animal",
+      "picturable": true,
+      "scene": "A small group of a dog, a cat, a duck and a bunny sitting together in a cozy cluster."
+    },
+    {
+      "id": "v-animals-045",
+      "en": "pet",
+      "picturable": true,
+      "scene": "Bean hugging Mochi tightly with a big happy smile, Mochi licking Bean's cheek."
+    },
+    {
+      "id": "v-animals-046",
+      "en": "tail",
+      "picturable": true,
+      "scene": "Mochi seen from behind looking back over its shoulder, its fluffy tail wagging hard with motion lines."
+    },
+    {
+      "id": "v-animals-047",
+      "en": "paw",
+      "picturable": true,
+      "scene": "A close-up of a puppy's chubby front paw with pink toe beans, raised as if waving."
+    },
+    {
+      "id": "v-animals-048",
+      "en": "feather",
+      "picturable": true,
+      "scene": "One long soft white-and-gray bird feather floating at a gentle angle."
+    },
+    {
+      "id": "v-animals-049",
+      "en": "wing",
+      "picturable": true,
+      "scene": "A single large white bird wing fully spread open, layered feathers clearly visible."
+    },
+    {
+      "id": "v-animals-050",
+      "en": "fur",
+      "picturable": true,
+      "scene": "Bean gently petting a fluffy cat's thick soft fur with a cozy delighted face."
+    },
+    {
+      "id": "v-animals-051",
+      "en": "beak",
+      "picturable": true,
+      "scene": "A small bird head in side view with a big bright orange pointed beak opened slightly."
+    },
+    {
+      "id": "v-animals-052",
+      "en": "nest",
+      "picturable": true,
+      "scene": "A round twig bird nest holding three pale blue eggs."
+    },
+    {
+      "id": "v-animals-053",
+      "en": "donkey",
+      "picturable": true,
+      "scene": "A friendly gray donkey standing in 3/4 view with long fluffy ears, dark mane, white muzzle and a gentle smile."
+    },
+    {
+      "id": "v-animals-054",
+      "en": "goose",
+      "picturable": true,
+      "scene": "A plump white goose standing tall with a long curved neck, orange beak and orange webbed feet, wings tucked in."
+    },
+    {
+      "id": "v-animals-055",
+      "en": "chick",
+      "picturable": true,
+      "scene": "A tiny round fluffy yellow chick with a small orange beak and little feet, peeping happily with wings slightly raised."
+    },
+    {
+      "id": "v-animals-056",
+      "en": "lamb",
+      "picturable": true,
+      "scene": "A small fluffy white baby lamb with curly wool, little black legs and a sweet face, standing in 3/4 view."
+    },
+    {
+      "id": "v-animals-057",
+      "en": "piglet",
+      "picturable": true,
+      "scene": "A tiny round pink piglet with floppy ears, a little snout and a curly tail, trotting happily."
+    },
+    {
+      "id": "v-animals-058",
+      "en": "bark",
+      "picturable": true,
+      "scene": "Mochi standing firmly with mouth wide open mid-bark, ears perked, tail up, three small sound lines in front of the mouth."
+    },
+    {
+      "id": "v-animals-059",
+      "en": "meow",
+      "picturable": true,
+      "scene": "A small gray tabby kitten sitting upright with its mouth open in a cute meow, eyes half closed, two tiny sound lines."
+    },
+    {
+      "id": "v-animals-060",
+      "en": "moo",
+      "picturable": true,
+      "scene": "A black-and-white cow head and shoulders with mouth wide open mooing, eyes closed happily, two small sound lines."
+    },
+    {
+      "id": "v-animals-061",
+      "en": "quack",
+      "picturable": true,
+      "scene": "A yellow duckling with orange beak wide open quacking, wings flapping slightly, two small sound lines near its beak."
+    },
+    {
+      "id": "v-animals-062",
+      "en": "roar",
+      "picturable": true,
+      "scene": "A cute cartoon lion cub with a fluffy mane, mouth wide open in a big friendly roar, paws up playfully, small sound lines."
+    },
+    {
+      "id": "v-animals-063",
+      "en": "whiskers",
+      "picturable": true,
+      "scene": "Close-up of a cute orange cat face with very long white whiskers spread wide, big round eyes and a pink nose."
+    },
+    {
+      "id": "v-animals-064",
+      "en": "rhino",
+      "picturable": true,
+      "scene": "A sturdy gray rhinoceros in 3/4 view with two horns on its nose, thick folded skin and a calm friendly face."
+    },
+    {
+      "id": "v-animals-065",
+      "en": "wolf",
+      "picturable": true,
+      "scene": "A fluffy gray wolf sitting with its head tilted up howling, eyes closed, bushy tail curled around its paws."
+    },
+    {
+      "id": "v-animals-066",
+      "en": "raccoon",
+      "picturable": true,
+      "scene": "A cute raccoon standing on its hind legs with a dark eye mask, gray fur and a ringed striped tail, tiny paws held up."
+    },
+    {
+      "id": "v-animals-067",
+      "en": "hedgehog",
+      "picturable": true,
+      "scene": "A small round brown hedgehog with soft spines on its back, a pointy pink nose and tiny black eyes, walking forward."
+    },
+    {
+      "id": "v-animals-068",
+      "en": "flamingo",
+      "picturable": true,
+      "scene": "A bright pink flamingo standing on one long thin leg, the other leg tucked up, curved neck and black-tipped beak."
+    },
+    {
+      "id": "v-animals-069",
+      "en": "swan",
+      "picturable": true,
+      "scene": "A graceful white swan floating with its long neck curved in an S shape, orange beak, wings softly folded on a small ripple."
+    },
+    {
+      "id": "v-animals-070",
+      "en": "guinea pig",
+      "picturable": true,
+      "scene": "A chubby brown and white guinea pig with round body, tiny ears and no tail, nibbling a small carrot."
+    },
+    {
+      "id": "v-animals-071",
+      "en": "cub",
+      "picturable": true,
+      "scene": "A tiny brown bear cub sitting next to a big mother bear's paw, looking up with round curious eyes."
+    },
+    {
+      "id": "v-animals-072",
+      "en": "hoof",
+      "picturable": true,
+      "scene": "Close-up of a brown horse's lower leg showing one large dark hoof lifted mid-step, a little dust puff underneath."
+    },
+    {
+      "id": "v-animals-073",
+      "en": "mane",
+      "picturable": true,
+      "scene": "A proud lion head with a huge fluffy golden-brown mane all around its face, calm smiling expression."
+    },
+    {
+      "id": "v-animals-074",
+      "en": "cheetah",
+      "picturable": true,
+      "scene": "A slim spotted cheetah sprinting with its body stretched long, legs reaching far forward, black tear lines on its face, motion lines behind."
+    },
+    {
+      "id": "v-animals-075",
+      "en": "ostrich",
+      "picturable": true,
+      "scene": "A tall ostrich with fluffy black and white feathers, a long pink neck, small head and long strong legs, standing proudly."
+    },
+    {
+      "id": "v-animals-076",
+      "en": "polar bear",
+      "picturable": true,
+      "scene": "A big fluffy white polar bear standing on a small floating ice block, black nose, gentle smile."
+    },
+    {
+      "id": "v-animals-077",
+      "en": "sloth",
+      "picturable": true,
+      "scene": "A smiling brown sloth hanging from a single tree branch by its long curved claws, eyes half closed, very relaxed."
+    },
+    {
+      "id": "v-animals-078",
+      "en": "herd",
+      "picturable": true,
+      "scene": "A small herd of four gray elephants walking in a row, from big mother to tiny baby, trunks holding tails."
+    }
+  ]
+}

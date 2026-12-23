@@ -1,0 +1,483 @@
+{
+  "deckId": "v-weather",
+  "items": [
+    {
+      "id": "v-weather-001",
+      "en": "weather",
+      "picturable": true,
+      "scene": "Bean in a raincoat holding a small umbrella, with a little sun, a cloud and a raindrop floating around."
+    },
+    {
+      "id": "v-weather-002",
+      "en": "sunny",
+      "picturable": true,
+      "scene": "A big bright smiling yellow sun with round rays, Bean below in sunglasses holding an ice cream."
+    },
+    {
+      "id": "v-weather-003",
+      "en": "rainy",
+      "picturable": true,
+      "scene": "Bean in a yellow raincoat under a blue umbrella, raindrops falling all around."
+    },
+    {
+      "id": "v-weather-004",
+      "en": "cloudy",
+      "picturable": true,
+      "scene": "Several big gray and white puffy clouds clustered together, the sun almost hidden behind them."
+    },
+    {
+      "id": "v-weather-005",
+      "en": "windy",
+      "picturable": true,
+      "scene": "Bean leaning into strong wind holding a hat on the head, hair and shirt blowing sideways, curly wind lines."
+    },
+    {
+      "id": "v-weather-006",
+      "en": "snowy",
+      "picturable": true,
+      "scene": "Bean bundled in a puffy coat and knit hat standing in thick snow, snowflakes falling."
+    },
+    {
+      "id": "v-weather-007",
+      "en": "foggy",
+      "picturable": true,
+      "scene": "Bean in a raincoat half hidden in a thick soft white mist, only blurry outlines visible."
+    },
+    {
+      "id": "v-weather-008",
+      "en": "stormy",
+      "picturable": true,
+      "scene": "A dark gray storm cloud with heavy rain and a yellow zigzag lightning bolt, trees bending."
+    },
+    {
+      "id": "v-weather-009",
+      "en": "rain",
+      "picturable": true,
+      "scene": "A gray cloud with many blue raindrops falling down from it."
+    },
+    {
+      "id": "v-weather-010",
+      "en": "snow",
+      "picturable": true,
+      "scene": "Bean catching falling snowflakes on the tongue, white snow piled at the feet, rosy cheeks."
+    },
+    {
+      "id": "v-weather-011",
+      "en": "cloud",
+      "picturable": true,
+      "scene": "One big fluffy white cloud with soft rounded puffs, floating alone."
+    },
+    {
+      "id": "v-weather-012",
+      "en": "rainbow",
+      "picturable": true,
+      "scene": "A bright rainbow arch with seven color bands, a small fluffy cloud at each end."
+    },
+    {
+      "id": "v-weather-013",
+      "en": "thunder",
+      "picturable": true,
+      "scene": "A dark gray cloud with big jagged boom lines bursting out, Bean covering the ears below."
+    },
+    {
+      "id": "v-weather-014",
+      "en": "lightning",
+      "picturable": true,
+      "scene": "A bright yellow zigzag lightning bolt flashing from a dark gray cloud."
+    },
+    {
+      "id": "v-weather-015",
+      "en": "storm",
+      "picturable": true,
+      "scene": "A dark swirling storm cloud with heavy rain slanting sideways and a palm tree bending in the wind."
+    },
+    {
+      "id": "v-weather-016",
+      "en": "breeze",
+      "picturable": true,
+      "scene": "Bean with eyes closed smiling as a gentle breeze lifts the hair, soft curly wind lines, a leaf drifting by."
+    },
+    {
+      "id": "v-weather-017",
+      "en": "fog",
+      "picturable": true,
+      "scene": "A thick soft white fog drifting over a small green hill, the trees faint and blurry."
+    },
+    {
+      "id": "v-weather-018",
+      "en": "puddle",
+      "picturable": true,
+      "scene": "Bean in rain boots jumping into a big muddy puddle, water splashing high."
+    },
+    {
+      "id": "v-weather-019",
+      "en": "raindrop",
+      "picturable": true,
+      "scene": "One big shiny blue raindrop shaped like a teardrop with a glossy highlight."
+    },
+    {
+      "id": "v-weather-020",
+      "en": "snowflake",
+      "picturable": true,
+      "scene": "One large delicate six-pointed white and pale blue snowflake with intricate crystal branches."
+    },
+    {
+      "id": "v-weather-021",
+      "en": "snowman",
+      "picturable": true,
+      "scene": "A classic snowman with three white snowballs, a carrot nose, coal eyes, stick arms and a red scarf."
+    },
+    {
+      "id": "v-weather-022",
+      "en": "ice",
+      "picturable": true,
+      "scene": "A few clear shiny ice cubes stacked together, frosty edges, tiny cold sparkles."
+    },
+    {
+      "id": "v-weather-023",
+      "en": "icicle",
+      "picturable": true,
+      "scene": "Long pointed clear icicles hanging down from the edge of a snowy roof, dripping."
+    },
+    {
+      "id": "v-weather-024",
+      "en": "drizzle",
+      "picturable": true,
+      "scene": "Bean walking without an umbrella under a light gray cloud with tiny fine raindrops, barely wet."
+    },
+    {
+      "id": "v-weather-025",
+      "en": "pouring",
+      "picturable": true,
+      "scene": "Bean under an umbrella with heavy sheets of rain pouring down hard, rain bouncing off the umbrella."
+    },
+    {
+      "id": "v-weather-026",
+      "en": "warm",
+      "picturable": true,
+      "scene": "Bean basking in soft sunshine with eyes closed and a contented smile, arms open, rosy cheeks."
+    },
+    {
+      "id": "v-weather-027",
+      "en": "cool",
+      "picturable": true,
+      "scene": "Bean enjoying a cool breeze, light jacket on, sipping cold water, refreshed face."
+    },
+    {
+      "id": "v-weather-028",
+      "en": "chilly",
+      "picturable": true,
+      "scene": "Bean in a light sweater hugging the arms, a little shiver, a pale chilly breeze blowing."
+    },
+    {
+      "id": "v-weather-029",
+      "en": "freezing",
+      "picturable": true,
+      "scene": "Bean dipping a toe into icy water with a shocked face, shivering, teeth chattering, icy blue lips."
+    },
+    {
+      "id": "v-weather-030",
+      "en": "humid",
+      "picturable": true,
+      "scene": "Bean fanning the face with a hand, droopy and sticky, sweat drops everywhere, shirt damp."
+    },
+    {
+      "id": "v-weather-031",
+      "en": "sunshine",
+      "picturable": true,
+      "scene": "Bean dancing in bright golden sunshine with sun rays all around, arms up and smiling."
+    },
+    {
+      "id": "v-weather-032",
+      "en": "spring",
+      "picturable": true,
+      "scene": "A small cherry blossom branch with pink flowers, green buds and a little butterfly."
+    },
+    {
+      "id": "v-weather-033",
+      "en": "summer",
+      "picturable": true,
+      "scene": "Bean at the beach in a swimsuit holding a bucket and spade, a big sun shining above."
+    },
+    {
+      "id": "v-weather-034",
+      "en": "autumn",
+      "picturable": true,
+      "scene": "A few orange, red and yellow autumn leaves falling and swirling, one maple leaf large."
+    },
+    {
+      "id": "v-weather-035",
+      "en": "winter",
+      "picturable": true,
+      "scene": "Bean wrapped in a thick scarf, mittens and puffy coat, snowflakes falling around."
+    },
+    {
+      "id": "v-weather-036",
+      "en": "season",
+      "picturable": true,
+      "scene": "A round circle divided into four parts showing a spring flower, summer sun, autumn leaf and winter snowflake."
+    },
+    {
+      "id": "v-weather-037",
+      "en": "rainy season",
+      "picturable": true,
+      "scene": "Bean in a raincoat watching heavy monsoon rain from a porch, water flowing on the ground."
+    },
+    {
+      "id": "v-weather-038",
+      "en": "dry season",
+      "picturable": true,
+      "scene": "Cracked dry brown ground under a blazing sun, a small wilted plant drooping."
+    },
+    {
+      "id": "v-weather-039",
+      "en": "forecast",
+      "picturable": true,
+      "scene": "A TV screen showing a weather map with simple sun and cloud with raindrops icons."
+    },
+    {
+      "id": "v-weather-040",
+      "en": "dew",
+      "picturable": true,
+      "scene": "Fresh green grass blades with tiny sparkling round drops of morning dew."
+    },
+    {
+      "id": "v-weather-041",
+      "en": "degrees",
+      "picturable": true,
+      "scene": "A red mercury thermometer filled almost to the top, a hot sun beside it."
+    },
+    {
+      "id": "v-weather-042",
+      "en": "heat",
+      "picturable": true,
+      "scene": "Bean sweating under a blazing hot sun, tongue out, holding a melting popsicle."
+    },
+    {
+      "id": "v-weather-043",
+      "en": "frost",
+      "picturable": true,
+      "scene": "A car window covered with white feathery frost crystal patterns."
+    },
+    {
+      "id": "v-weather-044",
+      "en": "snowball",
+      "picturable": true,
+      "scene": "Bean holding up a perfectly round white snowball with both mittened hands, grinning."
+    },
+    {
+      "id": "v-weather-045",
+      "en": "tornado",
+      "picturable": true,
+      "scene": "A tall gray swirling tornado funnel spinning with dust and a few leaves."
+    },
+    {
+      "id": "v-weather-046",
+      "en": "hail",
+      "picturable": true,
+      "scene": "Small white round hailstones bouncing on the ground from a gray cloud, Bean holding an umbrella."
+    },
+    {
+      "id": "v-weather-047",
+      "en": "melt",
+      "picturable": true,
+      "scene": "An ice cream cone melting fast, drips running down onto Bean's hand, Bean's surprised face."
+    },
+    {
+      "id": "v-weather-048",
+      "en": "soaked",
+      "picturable": true,
+      "scene": "Bean completely soaked from head to toe, dripping water, hair plastered down, clothes soaked."
+    },
+    {
+      "id": "v-weather-049",
+      "en": "shiver",
+      "picturable": true,
+      "scene": "Bean shivering hard with arms wrapped around, teeth chattering, shake lines, blue lips."
+    },
+    {
+      "id": "v-weather-050",
+      "en": "flooded",
+      "picturable": true,
+      "scene": "A street flooded with water up to the wheels of a motorbike, small waves around."
+    },
+    {
+      "id": "v-weather-051",
+      "en": "thunderstorm",
+      "picturable": true,
+      "scene": "A dark gray thunderstorm cloud with heavy rain and two yellow lightning bolts."
+    },
+    {
+      "id": "v-weather-052",
+      "en": "gloomy",
+      "picturable": true,
+      "scene": "A dull gray sky full of heavy dark clouds, a small sad-faced Bean looking up from a window."
+    },
+    {
+      "id": "v-weather-053",
+      "en": "snow day",
+      "picturable": true,
+      "scene": "Bean in a puffy coat and knit hat throwing her arms up happily while fat snowflakes fall all around her."
+    },
+    {
+      "id": "v-weather-054",
+      "en": "muddy",
+      "picturable": true,
+      "scene": "Bean grinning with brown mud splattered on her face, clothes and rubber boots, standing in a small mud puddle."
+    },
+    {
+      "id": "v-weather-055",
+      "en": "rainy day",
+      "picturable": true,
+      "scene": "Bean sitting by a window with raindrops on the glass, hugging a teddy bear and watching the rain."
+    },
+    {
+      "id": "v-weather-056",
+      "en": "sunny day",
+      "picturable": true,
+      "scene": "Bean skipping happily under a big smiling yellow sun with round rays, arms swinging."
+    },
+    {
+      "id": "v-weather-057",
+      "en": "hot day",
+      "picturable": true,
+      "scene": "Bean in a sun hat licking a melting ice pop, cheeks pink, under a big bright yellow sun."
+    },
+    {
+      "id": "v-weather-058",
+      "en": "rainstorm",
+      "picturable": true,
+      "scene": "A fat dark gray cloud pouring heavy slanted rain, big raindrops splashing below."
+    },
+    {
+      "id": "v-weather-059",
+      "en": "rain cloud",
+      "picturable": true,
+      "scene": "One fat gray rain cloud with a sleepy face and blue raindrops falling from underneath."
+    },
+    {
+      "id": "v-weather-060",
+      "en": "dark clouds",
+      "picturable": true,
+      "scene": "Three big dark gray storm clouds bunched together, the edge of a pale sky peeking behind them."
+    },
+    {
+      "id": "v-weather-061",
+      "en": "breezy",
+      "picturable": true,
+      "scene": "Bean smiling with eyes closed as a gentle breeze lifts her hair, a few green leaves floating past with soft curly lines."
+    },
+    {
+      "id": "v-weather-062",
+      "en": "misty",
+      "picturable": true,
+      "scene": "Two small pine trees fading softly into a pale white mist, tiny water droplets floating in the air."
+    },
+    {
+      "id": "v-weather-063",
+      "en": "damp",
+      "picturable": true,
+      "scene": "Bean holding up a slightly wet towel with a few small drips, making a scrunched not-quite-dry face."
+    },
+    {
+      "id": "v-weather-064",
+      "en": "sunburn",
+      "picturable": true,
+      "scene": "Bean with bright pink-red cheeks, nose and shoulders, wincing a little and fanning herself under a strong sun."
+    },
+    {
+      "id": "v-weather-065",
+      "en": "frosty",
+      "picturable": true,
+      "scene": "A window pane covered in delicate white frost patterns, Bean's mitten pressed against the cold glass."
+    },
+    {
+      "id": "v-weather-066",
+      "en": "flood",
+      "picturable": true,
+      "scene": "Bean in a raincoat and boots standing on a step, brown flood water covering the street up to a mailbox."
+    },
+    {
+      "id": "v-weather-067",
+      "en": "heat wave",
+      "picturable": true,
+      "scene": "Bean flushed and sweating, fanning herself with a paper fan under a huge blazing orange sun with wavy heat lines."
+    },
+    {
+      "id": "v-weather-068",
+      "en": "clear sky",
+      "picturable": true,
+      "scene": "A wide bright blue round patch of sky with a small sun in the corner and not a single cloud."
+    },
+    {
+      "id": "v-weather-069",
+      "en": "typhoon",
+      "picturable": true,
+      "scene": "A big swirling spiral of gray-white clouds with rain streaks, seen like a round whirl in the sky."
+    },
+    {
+      "id": "v-weather-070",
+      "en": "overcast",
+      "picturable": true,
+      "scene": "A wide flat blanket of soft gray clouds covering a small round patch of sky completely, no sun visible."
+    },
+    {
+      "id": "v-weather-071",
+      "en": "sleet",
+      "picturable": true,
+      "scene": "Bean under a small umbrella with tiny icy pellets and half-frozen raindrops bouncing off it."
+    },
+    {
+      "id": "v-weather-072",
+      "en": "blizzard",
+      "picturable": true,
+      "scene": "Bean bundled up in a thick coat leaning into a swirling storm of heavy snow and white wind streaks."
+    },
+    {
+      "id": "v-weather-073",
+      "en": "drought",
+      "picturable": true,
+      "scene": "Cracked dry brown ground with one small wilted plant drooping in the middle under a hot sun."
+    },
+    {
+      "id": "v-weather-074",
+      "en": "climate",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract concept",
+      "lettering": {
+        "text": "Climate",
+        "decoration": "a tiny globe with a little sun and a snowflake beside it"
+      }
+    },
+    {
+      "id": "v-weather-075",
+      "en": "scorching",
+      "picturable": true,
+      "scene": "Bean hopping on tiptoe across bright hot sand, face scrunched, under a huge fierce sun with wavy heat lines."
+    },
+    {
+      "id": "v-weather-076",
+      "en": "gust",
+      "picturable": true,
+      "scene": "Bean holding an umbrella flipped inside out by a sudden strong blast of wind, curly wind lines and flying leaves."
+    },
+    {
+      "id": "v-weather-077",
+      "en": "mild",
+      "picturable": false,
+      "scene": "",
+      "reason": "mild weather has no clear single picture",
+      "lettering": {
+        "text": "Mild",
+        "decoration": "a small gentle sun peeking from a soft cloud"
+      }
+    },
+    {
+      "id": "v-weather-078",
+      "en": "weather report",
+      "picturable": true,
+      "scene": "Bean and Dad on the sofa watching a small TV showing a sun and a rain cloud picture."
+    }
+  ]
+}

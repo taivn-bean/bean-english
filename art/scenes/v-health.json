@@ -1,0 +1,493 @@
+{
+  "deckId": "v-health",
+  "items": [
+    {
+      "id": "v-health-001",
+      "en": "doctor",
+      "picturable": true,
+      "scene": "A friendly doctor in a white coat with a stethoscope around the neck, smiling and holding a clipboard."
+    },
+    {
+      "id": "v-health-002",
+      "en": "nurse",
+      "picturable": true,
+      "scene": "A friendly nurse in light blue scrubs with a cap, smiling and holding a small first-aid kit."
+    },
+    {
+      "id": "v-health-003",
+      "en": "dentist",
+      "picturable": true,
+      "scene": "A friendly dentist in a white coat and mask pulled down, holding a giant toothbrush and a small mirror tool."
+    },
+    {
+      "id": "v-health-004",
+      "en": "heal",
+      "picturable": true,
+      "scene": "Bean looking down at a knee with a small bandage, a few tiny sparkles showing it is healing, relieved smile."
+    },
+    {
+      "id": "v-health-005",
+      "en": "checkup",
+      "picturable": true,
+      "scene": "A friendly doctor listening to Bean's chest with a stethoscope while Bean sits on a small exam table."
+    },
+    {
+      "id": "v-health-006",
+      "en": "medicine",
+      "picturable": true,
+      "scene": "A small brown medicine bottle with a white cap next to a measuring spoon filled with pink liquid."
+    },
+    {
+      "id": "v-health-007",
+      "en": "pill",
+      "picturable": true,
+      "scene": "One small white round pill and one half-pink half-white capsule, shown large."
+    },
+    {
+      "id": "v-health-008",
+      "en": "cough syrup",
+      "picturable": true,
+      "scene": "A bottle of red cough syrup with a small plastic dosing cup filled on top."
+    },
+    {
+      "id": "v-health-009",
+      "en": "vitamins",
+      "picturable": true,
+      "scene": "A small jar of colorful chewable vitamins shaped like fruits and bears, a few spilled beside it."
+    },
+    {
+      "id": "v-health-010",
+      "en": "shot",
+      "picturable": true,
+      "scene": "A doctor gently giving Bean a quick shot in the upper arm with a small syringe, Bean bravely squeezing eyes shut."
+    },
+    {
+      "id": "v-health-011",
+      "en": "bandage",
+      "picturable": true,
+      "scene": "A beige adhesive bandage with a small star print, shown large and slightly curved."
+    },
+    {
+      "id": "v-health-012",
+      "en": "thermometer",
+      "picturable": true,
+      "scene": "A white digital thermometer, shown large and diagonal."
+    },
+    {
+      "id": "v-health-013",
+      "en": "temperature",
+      "picturable": true,
+      "scene": "Mom holding a thermometer under Bean's arm, checking it with a calm caring look."
+    },
+    {
+      "id": "v-health-014",
+      "en": "fever",
+      "picturable": true,
+      "scene": "Bean lying in bed with flushed red cheeks, sweaty forehead and a wet cloth on the forehead."
+    },
+    {
+      "id": "v-health-015",
+      "en": "cough",
+      "picturable": true,
+      "scene": "Bean coughing hard into the elbow, eyes squeezed, small puff lines coming out."
+    },
+    {
+      "id": "v-health-016",
+      "en": "sneeze",
+      "picturable": true,
+      "scene": "Bean in a huge sneeze, head jerking forward, eyes squeezed shut, tiny droplet spray into a tissue."
+    },
+    {
+      "id": "v-health-017",
+      "en": "runny nose",
+      "picturable": true,
+      "scene": "Bean with a drip running from one nostril, holding a tissue, sniffly sad face."
+    },
+    {
+      "id": "v-health-018",
+      "en": "stuffy nose",
+      "picturable": true,
+      "scene": "Bean with a red swollen nose, mouth open to breathe, pinching the nose with a frustrated face."
+    },
+    {
+      "id": "v-health-019",
+      "en": "sore throat",
+      "picturable": true,
+      "scene": "Bean holding the throat with one hand, wincing, a red glow on the neck showing pain."
+    },
+    {
+      "id": "v-health-020",
+      "en": "tummy ache",
+      "picturable": true,
+      "scene": "Bean bending forward hugging the tummy with both arms, sad pained face."
+    },
+    {
+      "id": "v-health-021",
+      "en": "headache",
+      "picturable": true,
+      "scene": "Bean holding the head with both hands, eyes squeezed, small zigzag pain lines around the head."
+    },
+    {
+      "id": "v-health-022",
+      "en": "earache",
+      "picturable": true,
+      "scene": "Bean covering one ear with a hand, wincing, a red glow and small pain lines around that ear."
+    },
+    {
+      "id": "v-health-023",
+      "en": "toothache",
+      "picturable": true,
+      "scene": "Bean holding one swollen cheek with a hand, wincing, small pain lines by the jaw."
+    },
+    {
+      "id": "v-health-024",
+      "en": "cavity",
+      "picturable": true,
+      "scene": "One big white molar tooth with a small dark hole on top and a sad face."
+    },
+    {
+      "id": "v-health-025",
+      "en": "sick",
+      "picturable": true,
+      "scene": "Bean wrapped in a blanket on the sofa, pale and tired, holding a tissue, droopy eyes."
+    },
+    {
+      "id": "v-health-026",
+      "en": "healthy",
+      "picturable": true,
+      "scene": "Bean flexing an arm muscle with a big grin, holding a green apple in the other hand."
+    },
+    {
+      "id": "v-health-027",
+      "en": "germs",
+      "picturable": true,
+      "scene": "A few cute green and purple fuzzy cartoon germ blobs with little tentacles and silly faces."
+    },
+    {
+      "id": "v-health-028",
+      "en": "allergy",
+      "picturable": true,
+      "scene": "Bean pointing to red puffy itchy spots on the cheek next to a single peanut, worried face."
+    },
+    {
+      "id": "v-health-029",
+      "en": "rash",
+      "picturable": true,
+      "scene": "Bean looking at a patch of small pink bumps on the forearm with a puzzled face."
+    },
+    {
+      "id": "v-health-030",
+      "en": "itchy",
+      "picturable": true,
+      "scene": "Bean scratching an itchy arm hard with a squirmy face, small wiggle lines."
+    },
+    {
+      "id": "v-health-031",
+      "en": "dizzy",
+      "picturable": true,
+      "scene": "Bean wobbling with swirly spiral eyes, little stars circling overhead."
+    },
+    {
+      "id": "v-health-032",
+      "en": "throw up",
+      "picturable": true,
+      "scene": "Bean leaning over a small bucket looking queasy and green-faced, Mom rubbing Bean's back."
+    },
+    {
+      "id": "v-health-033",
+      "en": "scrape",
+      "picturable": true,
+      "scene": "Bean looking at a scraped knee with a red rough patch of skin, lips wobbling."
+    },
+    {
+      "id": "v-health-034",
+      "en": "scratch",
+      "picturable": true,
+      "scene": "One thin red scratch line on the back of Bean's hand, Bean looking at it calmly."
+    },
+    {
+      "id": "v-health-035",
+      "en": "bruise",
+      "picturable": true,
+      "scene": "Bean pointing at a purple-blue bruise on the shin with a curious face."
+    },
+    {
+      "id": "v-health-036",
+      "en": "bump",
+      "picturable": true,
+      "scene": "Bean touching a round red bump on the forehead, eyes watery, a small throbbing line above it."
+    },
+    {
+      "id": "v-health-037",
+      "en": "splinter",
+      "picturable": true,
+      "scene": "Bean holding up one finger with a tiny wooden splinter stuck in it, worried face."
+    },
+    {
+      "id": "v-health-038",
+      "en": "boo-boo",
+      "picturable": true,
+      "scene": "Mom kissing a little bandaged boo-boo on Bean's knee, Bean smiling through a tear."
+    },
+    {
+      "id": "v-health-039",
+      "en": "ice pack",
+      "picturable": true,
+      "scene": "A blue gel ice pack with frost sparkles, shown large."
+    },
+    {
+      "id": "v-health-040",
+      "en": "cast",
+      "picturable": true,
+      "scene": "Bean proudly showing an arm in a bright white plaster cast covered in little star stickers."
+    },
+    {
+      "id": "v-health-041",
+      "en": "x-ray",
+      "picturable": true,
+      "scene": "A gray-and-white x-ray image of a child's hand bones shown large, glowing softly."
+    },
+    {
+      "id": "v-health-042",
+      "en": "stethoscope",
+      "picturable": true,
+      "scene": "A medical stethoscope with a silver chest piece and gray tubing, loosely curled."
+    },
+    {
+      "id": "v-health-043",
+      "en": "rest",
+      "picturable": true,
+      "scene": "Bean resting in bed under a blanket with a teddy bear, eyes half closed, peaceful."
+    },
+    {
+      "id": "v-health-044",
+      "en": "feel better",
+      "picturable": true,
+      "scene": "Bean sitting up in bed after being sick, smiling again and stretching arms with relief."
+    },
+    {
+      "id": "v-health-045",
+      "en": "face mask",
+      "picturable": true,
+      "scene": "A light blue disposable face mask with ear loops, shown large in front view."
+    },
+    {
+      "id": "v-health-046",
+      "en": "open wide",
+      "picturable": true,
+      "scene": "Bean opening mouth very wide with tongue out while a dentist shines a little light inside."
+    },
+    {
+      "id": "v-health-047",
+      "en": "appointment",
+      "picturable": false,
+      "scene": "",
+      "reason": "An appointment is a scheduled time; any picture just reads as doctor or calendar",
+      "lettering": {
+        "text": "Appointment",
+        "decoration": "a tiny alarm clock and a small stethoscope"
+      }
+    },
+    {
+      "id": "v-health-048",
+      "en": "waiting room",
+      "picturable": true,
+      "scene": "A row of small waiting chairs with Bean sitting swinging legs and holding a picture book."
+    },
+    {
+      "id": "v-health-049",
+      "en": "sore",
+      "picturable": true,
+      "scene": "Bean holding a sore shoulder with one hand, wincing slightly."
+    },
+    {
+      "id": "v-health-050",
+      "en": "flu",
+      "picturable": true,
+      "scene": "Bean in bed with a red nose, flushed cheeks, a thermometer in mouth and a blanket pulled up."
+    },
+    {
+      "id": "v-health-051",
+      "en": "eye drops",
+      "picturable": true,
+      "scene": "Mom gently putting eye drops from a small bottle into Bean's eye while Bean looks up."
+    },
+    {
+      "id": "v-health-052",
+      "en": "crutches",
+      "picturable": true,
+      "scene": "A pair of metal underarm crutches with gray rubber pads, standing crossed."
+    },
+    {
+      "id": "v-health-053",
+      "en": "catch a cold",
+      "picturable": true,
+      "scene": "Bean wrapped in a blanket with a red nose, holding a tissue and sneezing, a small steaming cup beside her."
+    },
+    {
+      "id": "v-health-054",
+      "en": "clinic",
+      "picturable": true,
+      "scene": "A small friendly clinic building with a white front, a big red cross above the door and a green awning."
+    },
+    {
+      "id": "v-health-055",
+      "en": "pharmacist",
+      "picturable": true,
+      "scene": "A smiling pharmacist woman in a white coat standing behind a counter holding up a small medicine bottle, shelves of boxes behind her."
+    },
+    {
+      "id": "v-health-056",
+      "en": "first aid kit",
+      "picturable": true,
+      "scene": "A white box with a red cross on the lid, opened slightly to show bandages, a small tube of cream and cotton balls."
+    },
+    {
+      "id": "v-health-057",
+      "en": "bug bite",
+      "picturable": true,
+      "scene": "Bean looking at a small red bump on her arm with a pouty face, a tiny cartoon mosquito flying away."
+    },
+    {
+      "id": "v-health-058",
+      "en": "cough drop",
+      "picturable": true,
+      "scene": "Two round amber honey-colored lozenges, one in a twisted clear wrapper and one unwrapped, shining softly."
+    },
+    {
+      "id": "v-health-059",
+      "en": "blister",
+      "picturable": true,
+      "scene": "Bean sitting and looking at her bare heel with a small round shiny bump on it, a new shoe beside her."
+    },
+    {
+      "id": "v-health-060",
+      "en": "stitches",
+      "picturable": true,
+      "scene": "Bean proudly showing a small neat bandage on her knee and giving a thumbs-up with a brave smile."
+    },
+    {
+      "id": "v-health-061",
+      "en": "sling",
+      "picturable": true,
+      "scene": "Bean smiling gently with her left arm bent and resting in a light blue cloth sling tied around her neck."
+    },
+    {
+      "id": "v-health-062",
+      "en": "wheelchair",
+      "picturable": true,
+      "scene": "Grandpa sitting in a wheelchair smiling while Bean happily pushes from behind with both hands."
+    },
+    {
+      "id": "v-health-063",
+      "en": "inhaler",
+      "picturable": true,
+      "scene": "A small blue asthma inhaler with a white mouthpiece shown in 3/4 view."
+    },
+    {
+      "id": "v-health-064",
+      "en": "braces",
+      "picturable": true,
+      "scene": "Bean grinning widely to show teeth with small shiny metal braces, pointing at her smile with one finger."
+    },
+    {
+      "id": "v-health-065",
+      "en": "eye doctor",
+      "picturable": true,
+      "scene": "A friendly doctor in a white coat shining a small penlight toward Bean's eye while Bean opens her eye wide."
+    },
+    {
+      "id": "v-health-066",
+      "en": "exercise",
+      "picturable": true,
+      "scene": "Bean doing star jumps with arms and legs spread wide in mid-air, cheerful face, small motion lines."
+    },
+    {
+      "id": "v-health-067",
+      "en": "get well",
+      "picturable": true,
+      "scene": "Bean handing a handmade card with a big red heart to Grandma, who is resting in bed under a blanket and smiling."
+    },
+    {
+      "id": "v-health-068",
+      "en": "recover",
+      "picturable": true,
+      "scene": "Bean jumping out of bed with arms raised in joy, a blanket and an empty medicine cup left behind."
+    },
+    {
+      "id": "v-health-069",
+      "en": "symptom",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract medical idea, no single picture",
+      "lettering": {
+        "text": "Symptom",
+        "decoration": "a tiny thermometer next to a small tissue"
+      }
+    },
+    {
+      "id": "v-health-070",
+      "en": "prescription",
+      "picturable": false,
+      "scene": "",
+      "reason": "A paper slip needs writing to be understood",
+      "lettering": {
+        "text": "Prescription",
+        "decoration": "a small medicine bottle with a tiny heart"
+      }
+    },
+    {
+      "id": "v-health-071",
+      "en": "emergency room",
+      "picturable": false,
+      "scene": "",
+      "reason": "Hard to tell from a normal hospital without text",
+      "lettering": {
+        "text": "Emergency room",
+        "decoration": "a tiny red cross with a small heart"
+      }
+    },
+    {
+      "id": "v-health-072",
+      "en": "vaccine",
+      "picturable": true,
+      "scene": "Bean sitting bravely with a small round bandage on her upper arm, holding a lollipop and smiling."
+    },
+    {
+      "id": "v-health-073",
+      "en": "pain",
+      "picturable": true,
+      "scene": "Bean holding her cheek with one hand, wincing with one eye shut, small zigzag pain marks near her jaw."
+    },
+    {
+      "id": "v-health-074",
+      "en": "swollen",
+      "picturable": true,
+      "scene": "Bean sitting with one puffy swollen ankle raised on a pillow, holding a blue ice pack on it."
+    },
+    {
+      "id": "v-health-075",
+      "en": "sick day",
+      "picturable": true,
+      "scene": "Bean tucked in bed with a thermometer in her mouth, a bowl of soup and a cup of water on the nightstand."
+    },
+    {
+      "id": "v-health-076",
+      "en": "chills",
+      "picturable": true,
+      "scene": "Bean shivering under a thick blanket wrapped up to her chin, teeth chattering, small shiver lines around her."
+    },
+    {
+      "id": "v-health-077",
+      "en": "feel sick",
+      "picturable": true,
+      "scene": "Bean lying on the couch with a droopy sad face, hand on her forehead, a small blanket over her legs."
+    },
+    {
+      "id": "v-health-078",
+      "en": "chicken pox",
+      "picturable": true,
+      "scene": "Bean in pajamas with small pink spots on her face and arms, looking itchy with a mittened hand near her cheek."
+    }
+  ]
+}

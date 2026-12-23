@@ -1,0 +1,473 @@
+{
+  "deckId": "v-fruits-veggies",
+  "items": [
+    {
+      "id": "v-fruits-veggies-001",
+      "en": "apple",
+      "picturable": true,
+      "scene": "One shiny red apple with a short brown stem and a single green leaf, 3/4 view."
+    },
+    {
+      "id": "v-fruits-veggies-002",
+      "en": "banana",
+      "picturable": true,
+      "scene": "One curved yellow banana with a brown stem tip, half peeled with the peel folding down."
+    },
+    {
+      "id": "v-fruits-veggies-003",
+      "en": "mango",
+      "picturable": true,
+      "scene": "One ripe yellow-orange mango with a blush of red, oval shape and a small stem, beside a cut cheek showing golden flesh."
+    },
+    {
+      "id": "v-fruits-veggies-004",
+      "en": "watermelon",
+      "picturable": true,
+      "scene": "A big round green striped watermelon with one triangle slice beside it showing red flesh and black seeds."
+    },
+    {
+      "id": "v-fruits-veggies-005",
+      "en": "grapes",
+      "picturable": true,
+      "scene": "A bunch of round purple grapes hanging from a short green stem with one leaf."
+    },
+    {
+      "id": "v-fruits-veggies-006",
+      "en": "strawberry",
+      "picturable": true,
+      "scene": "One big red strawberry with tiny yellow seeds and a green leafy cap."
+    },
+    {
+      "id": "v-fruits-veggies-007",
+      "en": "pineapple",
+      "picturable": true,
+      "scene": "One whole yellow-brown pineapple with diamond-patterned spiky skin and a crown of spiky green leaves."
+    },
+    {
+      "id": "v-fruits-veggies-008",
+      "en": "papaya",
+      "picturable": true,
+      "scene": "One papaya cut in half lengthwise showing bright orange flesh and many black seeds in the middle."
+    },
+    {
+      "id": "v-fruits-veggies-009",
+      "en": "dragon fruit",
+      "picturable": true,
+      "scene": "One bright pink dragon fruit with green-tipped scales beside a half showing white flesh with tiny black seeds."
+    },
+    {
+      "id": "v-fruits-veggies-010",
+      "en": "durian",
+      "picturable": true,
+      "scene": "One spiky green-brown durian with sharp thorns, split open to show creamy yellow pods inside."
+    },
+    {
+      "id": "v-fruits-veggies-011",
+      "en": "coconut",
+      "picturable": true,
+      "scene": "One brown hairy coconut cracked open in half showing white flesh, with a straw in it."
+    },
+    {
+      "id": "v-fruits-veggies-012",
+      "en": "lemon",
+      "picturable": true,
+      "scene": "One bright yellow oval lemon with a small pointed tip and a green leaf, beside a lemon slice."
+    },
+    {
+      "id": "v-fruits-veggies-013",
+      "en": "pear",
+      "picturable": true,
+      "scene": "One green pear with a round bottom, narrow top and a short brown stem."
+    },
+    {
+      "id": "v-fruits-veggies-014",
+      "en": "peach",
+      "picturable": true,
+      "scene": "One fuzzy orange-pink peach with a soft red blush, a small crease and one green leaf."
+    },
+    {
+      "id": "v-fruits-veggies-015",
+      "en": "cherry",
+      "picturable": true,
+      "scene": "Two shiny dark red cherries joined by their long green stems."
+    },
+    {
+      "id": "v-fruits-veggies-016",
+      "en": "blueberries",
+      "picturable": true,
+      "scene": "A small pile of round dark blue blueberries with tiny crowns, a few loose ones beside."
+    },
+    {
+      "id": "v-fruits-veggies-017",
+      "en": "kiwi",
+      "picturable": true,
+      "scene": "One fuzzy brown kiwi beside a kiwi half showing bright green flesh, a white center and tiny black seeds."
+    },
+    {
+      "id": "v-fruits-veggies-018",
+      "en": "avocado",
+      "picturable": true,
+      "scene": "One avocado cut in half showing pale green flesh and a big round brown pit, dark green skin."
+    },
+    {
+      "id": "v-fruits-veggies-019",
+      "en": "guava",
+      "picturable": true,
+      "scene": "One round green guava beside a slice showing pale pink flesh with small seeds."
+    },
+    {
+      "id": "v-fruits-veggies-020",
+      "en": "longan",
+      "picturable": true,
+      "scene": "A bunch of small round tan longans on a twig, one peeled showing translucent white flesh."
+    },
+    {
+      "id": "v-fruits-veggies-021",
+      "en": "lychee",
+      "picturable": true,
+      "scene": "A small bunch of bumpy red lychees on a twig, one peeled showing white juicy flesh."
+    },
+    {
+      "id": "v-fruits-veggies-022",
+      "en": "rambutan",
+      "picturable": true,
+      "scene": "Three red rambutans covered in soft hairy green-tipped spines, one opened showing white flesh."
+    },
+    {
+      "id": "v-fruits-veggies-023",
+      "en": "jackfruit",
+      "picturable": true,
+      "scene": "One huge oval green jackfruit with bumpy spiky skin, a piece cut open showing yellow pods."
+    },
+    {
+      "id": "v-fruits-veggies-024",
+      "en": "star fruit",
+      "picturable": true,
+      "scene": "One yellow star fruit beside a few star-shaped slices showing the five-point shape."
+    },
+    {
+      "id": "v-fruits-veggies-025",
+      "en": "mangosteen",
+      "picturable": true,
+      "scene": "One round dark purple mangosteen with a green leafy cap, beside one opened showing white segments."
+    },
+    {
+      "id": "v-fruits-veggies-026",
+      "en": "tangerine",
+      "picturable": true,
+      "scene": "One small round orange tangerine with a green leaf on top, beside a few peeled segments."
+    },
+    {
+      "id": "v-fruits-veggies-027",
+      "en": "fruit",
+      "picturable": true,
+      "scene": "A colorful pile of mixed fruits: an apple, a banana, a bunch of grapes and an orange together."
+    },
+    {
+      "id": "v-fruits-veggies-028",
+      "en": "carrot",
+      "picturable": true,
+      "scene": "One long orange carrot with feathery green leafy top."
+    },
+    {
+      "id": "v-fruits-veggies-029",
+      "en": "corn",
+      "picturable": true,
+      "scene": "One yellow corn on the cob with green husks peeled back."
+    },
+    {
+      "id": "v-fruits-veggies-030",
+      "en": "broccoli",
+      "picturable": true,
+      "scene": "One small green broccoli head shaped like a little tree, thick stalk and bumpy florets."
+    },
+    {
+      "id": "v-fruits-veggies-031",
+      "en": "potato",
+      "picturable": true,
+      "scene": "One brown potato with knobby skin and small eyes, oval and lumpy."
+    },
+    {
+      "id": "v-fruits-veggies-032",
+      "en": "sweet potato",
+      "picturable": true,
+      "scene": "One purple-skinned sweet potato, long and tapered, beside a piece cut showing yellow flesh."
+    },
+    {
+      "id": "v-fruits-veggies-033",
+      "en": "tomato",
+      "picturable": true,
+      "scene": "One round shiny red tomato with a green star-shaped stem cap."
+    },
+    {
+      "id": "v-fruits-veggies-034",
+      "en": "cucumber",
+      "picturable": true,
+      "scene": "One long green cucumber with bumpy skin beside a few round slices."
+    },
+    {
+      "id": "v-fruits-veggies-035",
+      "en": "onion",
+      "picturable": true,
+      "scene": "One round brown-gold onion with papery skin and a small sprouting tip, beside one half showing white rings."
+    },
+    {
+      "id": "v-fruits-veggies-036",
+      "en": "garlic",
+      "picturable": true,
+      "scene": "One white bulb of garlic with papery skin and a few separated cloves beside it."
+    },
+    {
+      "id": "v-fruits-veggies-037",
+      "en": "cabbage",
+      "picturable": true,
+      "scene": "One round green cabbage head with tightly wrapped leaves and outer leaves curling."
+    },
+    {
+      "id": "v-fruits-veggies-038",
+      "en": "lettuce",
+      "picturable": true,
+      "scene": "One head of fresh bright green leafy lettuce with ruffled wavy leaves."
+    },
+    {
+      "id": "v-fruits-veggies-039",
+      "en": "pumpkin",
+      "picturable": true,
+      "scene": "One big round orange pumpkin with deep ridges and a curly green stem."
+    },
+    {
+      "id": "v-fruits-veggies-040",
+      "en": "peas",
+      "picturable": true,
+      "scene": "One green pea pod split open showing a row of round green peas inside."
+    },
+    {
+      "id": "v-fruits-veggies-041",
+      "en": "green beans",
+      "picturable": true,
+      "scene": "A small bundle of long slim green beans tied together."
+    },
+    {
+      "id": "v-fruits-veggies-042",
+      "en": "spinach",
+      "picturable": true,
+      "scene": "A small bunch of dark green spinach leaves with stems, fresh and flat."
+    },
+    {
+      "id": "v-fruits-veggies-043",
+      "en": "mushroom",
+      "picturable": true,
+      "scene": "One brown-capped mushroom with a thick white stem, 3/4 view."
+    },
+    {
+      "id": "v-fruits-veggies-044",
+      "en": "bell pepper",
+      "picturable": true,
+      "scene": "One shiny red bell pepper with a green stem, blocky rounded shape."
+    },
+    {
+      "id": "v-fruits-veggies-045",
+      "en": "eggplant",
+      "picturable": true,
+      "scene": "One long shiny purple eggplant with a green leafy cap."
+    },
+    {
+      "id": "v-fruits-veggies-046",
+      "en": "bean sprouts",
+      "picturable": true,
+      "scene": "A small heap of white bean sprouts with tiny yellow-green tips and long thin tails."
+    },
+    {
+      "id": "v-fruits-veggies-047",
+      "en": "vegetables",
+      "picturable": true,
+      "scene": "A colorful pile of vegetables: a carrot, a broccoli, a tomato and a cucumber together."
+    },
+    {
+      "id": "v-fruits-veggies-048",
+      "en": "salad",
+      "picturable": true,
+      "scene": "A white bowl of fresh salad with lettuce, cherry tomatoes and cucumber slices."
+    },
+    {
+      "id": "v-fruits-veggies-049",
+      "en": "lime",
+      "picturable": true,
+      "scene": "One small round green lime beside a lime half showing juicy green segments."
+    },
+    {
+      "id": "v-fruits-veggies-050",
+      "en": "cauliflower",
+      "picturable": true,
+      "scene": "One white cauliflower head with bumpy florets wrapped in green leaves."
+    },
+    {
+      "id": "v-fruits-veggies-051",
+      "en": "pomelo",
+      "picturable": true,
+      "scene": "One huge round pale green pomelo with thick skin, beside a peeled segment of pink juicy flesh."
+    },
+    {
+      "id": "v-fruits-veggies-052",
+      "en": "taro",
+      "picturable": true,
+      "scene": "One round hairy brown taro root with ring marks, beside a cut half showing white flesh with purple specks."
+    },
+    {
+      "id": "v-fruits-veggies-053",
+      "en": "plum",
+      "picturable": true,
+      "scene": "A round dark purple plum with a dusty bloom, a short brown stem and one green leaf, a little highlight."
+    },
+    {
+      "id": "v-fruits-veggies-054",
+      "en": "raspberry",
+      "picturable": true,
+      "scene": "A small pile of three bright red raspberries with tiny bumpy drupelets, one green leaf beside them."
+    },
+    {
+      "id": "v-fruits-veggies-055",
+      "en": "blackberry",
+      "picturable": true,
+      "scene": "Two glossy deep purple-black blackberries on a short green stem with a serrated leaf."
+    },
+    {
+      "id": "v-fruits-veggies-056",
+      "en": "fig",
+      "picturable": true,
+      "scene": "A purple fig cut in half showing its pink juicy inside full of tiny seeds, the other whole fig beside it."
+    },
+    {
+      "id": "v-fruits-veggies-057",
+      "en": "grapefruit",
+      "picturable": true,
+      "scene": "A round yellow-orange grapefruit with one half cut open showing pink juicy segments."
+    },
+    {
+      "id": "v-fruits-veggies-058",
+      "en": "passion fruit",
+      "picturable": true,
+      "scene": "A purple wrinkly passion fruit cut in half showing yellow pulp with many black seeds."
+    },
+    {
+      "id": "v-fruits-veggies-059",
+      "en": "persimmon",
+      "picturable": true,
+      "scene": "A shiny round orange persimmon with a flat green four-leaf cap on top."
+    },
+    {
+      "id": "v-fruits-veggies-060",
+      "en": "pomegranate",
+      "picturable": true,
+      "scene": "A red pomegranate broken open showing many shiny ruby-red seeds, with a few loose seeds in front."
+    },
+    {
+      "id": "v-fruits-veggies-061",
+      "en": "cantaloupe",
+      "picturable": true,
+      "scene": "A round cantaloupe with a beige netted rind, one wedge cut out showing juicy orange flesh."
+    },
+    {
+      "id": "v-fruits-veggies-062",
+      "en": "melon",
+      "picturable": true,
+      "scene": "A round pale green honeydew-style melon with a smooth rind and one slice cut showing light green flesh."
+    },
+    {
+      "id": "v-fruits-veggies-063",
+      "en": "raisins",
+      "picturable": true,
+      "scene": "A small open red snack box spilling a little heap of wrinkly brown raisins."
+    },
+    {
+      "id": "v-fruits-veggies-064",
+      "en": "celery",
+      "picturable": true,
+      "scene": "A bunch of long pale green celery stalks with leafy tops, one stick in front."
+    },
+    {
+      "id": "v-fruits-veggies-065",
+      "en": "zucchini",
+      "picturable": true,
+      "scene": "A dark green glossy zucchini with a light stem end, with a few round slices cut in front."
+    },
+    {
+      "id": "v-fruits-veggies-066",
+      "en": "radish",
+      "picturable": true,
+      "scene": "Two round bright red radishes with white tips and leafy green tops."
+    },
+    {
+      "id": "v-fruits-veggies-067",
+      "en": "beet",
+      "picturable": true,
+      "scene": "A round deep purple-red beet with long green leaves and pink stems, one half cut showing rings."
+    },
+    {
+      "id": "v-fruits-veggies-068",
+      "en": "kale",
+      "picturable": true,
+      "scene": "A bunch of dark green curly kale leaves with ruffled edges and pale stems."
+    },
+    {
+      "id": "v-fruits-veggies-069",
+      "en": "asparagus",
+      "picturable": true,
+      "scene": "A small bundle of green asparagus spears tied with a string, pointed tips at the top."
+    },
+    {
+      "id": "v-fruits-veggies-070",
+      "en": "chili",
+      "picturable": true,
+      "scene": "A shiny bright red chili pepper with a curved tip and a small green stem."
+    },
+    {
+      "id": "v-fruits-veggies-071",
+      "en": "ginger",
+      "picturable": true,
+      "scene": "A knobby light brown ginger root with one end sliced showing pale yellow inside."
+    },
+    {
+      "id": "v-fruits-veggies-072",
+      "en": "green onion",
+      "picturable": true,
+      "scene": "A small bunch of green onions with long hollow green tops and white roots, tied with a band."
+    },
+    {
+      "id": "v-fruits-veggies-073",
+      "en": "bok choy",
+      "picturable": true,
+      "scene": "A small head of bok choy with thick white stems and dark green spoon-shaped leaves."
+    },
+    {
+      "id": "v-fruits-veggies-074",
+      "en": "okra",
+      "picturable": true,
+      "scene": "Two green ridged okra pods with one sliced into a few star-shaped rounds in front."
+    },
+    {
+      "id": "v-fruits-veggies-075",
+      "en": "lotus root",
+      "picturable": true,
+      "scene": "A pale tan lotus root with one end sliced into a round piece showing a flower-like pattern of holes."
+    },
+    {
+      "id": "v-fruits-veggies-076",
+      "en": "bitter melon",
+      "picturable": true,
+      "scene": "A long bumpy bright green bitter melon with wrinkled ridges, one end sliced showing white seeds inside."
+    },
+    {
+      "id": "v-fruits-veggies-077",
+      "en": "water spinach",
+      "picturable": true,
+      "scene": "A bunch of water spinach with long hollow green stems and pointed leaves, tied in the middle."
+    },
+    {
+      "id": "v-fruits-veggies-078",
+      "en": "sugarcane",
+      "picturable": true,
+      "scene": "Two long green-purple sugarcane stalks with joints and a few chewable peeled pieces beside them."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "deckId": "v-food",
+  "items": [
+    {
+      "id": "v-food-001",
+      "en": "rice",
+      "picturable": true,
+      "scene": "A round blue-and-white bowl filled with fluffy steaming white rice, a pair of wooden chopsticks resting across the top."
+    },
+    {
+      "id": "v-food-002",
+      "en": "noodles",
+      "picturable": true,
+      "scene": "A bowl of yellow noodles with wooden chopsticks lifting a long bundle of noodles up high, little steam curls rising."
+    },
+    {
+      "id": "v-food-003",
+      "en": "bread",
+      "picturable": true,
+      "scene": "A golden brown loaf of soft bread with one thick slice cut off and leaning against it."
+    },
+    {
+      "id": "v-food-004",
+      "en": "egg",
+      "picturable": true,
+      "scene": "A single smooth white chicken egg standing upright, shiny and oval, with a soft highlight on its shell."
+    },
+    {
+      "id": "v-food-005",
+      "en": "milk",
+      "picturable": true,
+      "scene": "A tall clear glass filled to the top with fresh white milk, a little milk splash at the rim."
+    },
+    {
+      "id": "v-food-006",
+      "en": "juice",
+      "picturable": true,
+      "scene": "A small green apple juice box with a bendy straw sticking out and a fresh red apple beside it."
+    },
+    {
+      "id": "v-food-007",
+      "en": "steamed bun",
+      "picturable": true,
+      "scene": "A big round fluffy white Vietnamese steamed bun with a pleated twist on top and a little curl of steam."
+    },
+    {
+      "id": "v-food-008",
+      "en": "soup",
+      "picturable": true,
+      "scene": "A bowl of clear Vietnamese vegetable soup with green leaves and carrot pieces, a ladle resting inside, steam rising."
+    },
+    {
+      "id": "v-food-009",
+      "en": "porridge",
+      "picturable": true,
+      "scene": "A bowl of smooth white rice porridge with a spoon resting in it and gentle steam curls rising."
+    },
+    {
+      "id": "v-food-010",
+      "en": "cookie",
+      "picturable": true,
+      "scene": "One big round golden chocolate chip cookie with dark chocolate chips and a few crumbs beside it."
+    },
+    {
+      "id": "v-food-011",
+      "en": "cake",
+      "picturable": true,
+      "scene": "A big round layered cake with white whipped frosting and bright red strawberries arranged on top."
+    },
+    {
+      "id": "v-food-012",
+      "en": "candy",
+      "picturable": true,
+      "scene": "Three hard candies in bright pink, yellow and blue wrappers twisted at both ends, piled together."
+    },
+    {
+      "id": "v-food-013",
+      "en": "ice cream",
+      "picturable": true,
+      "scene": "A crunchy waffle ice cream cone holding two round scoops, one pink strawberry and one white vanilla."
+    },
+    {
+      "id": "v-food-014",
+      "en": "cheese",
+      "picturable": true,
+      "scene": "A thick wedge of bright yellow cheese with several round holes, a small cheese cube beside it."
+    },
+    {
+      "id": "v-food-015",
+      "en": "meat",
+      "picturable": true,
+      "scene": "A big chunky piece of roasted brown meat on a white bone, juicy and glistening."
+    },
+    {
+      "id": "v-food-016",
+      "en": "pork",
+      "picturable": true,
+      "scene": "A small plate of Vietnamese caramelized braised pork pieces in brown sauce with a boiled egg and green onion."
+    },
+    {
+      "id": "v-food-017",
+      "en": "beef",
+      "picturable": true,
+      "scene": "A thick juicy raw red beef steak with marbling and a white fat edge on a small wooden board."
+    },
+    {
+      "id": "v-food-018",
+      "en": "sausage",
+      "picturable": true,
+      "scene": "Three plump grilled pink-brown sausages with little grill marks lying side by side on a white plate."
+    },
+    {
+      "id": "v-food-019",
+      "en": "pizza",
+      "picturable": true,
+      "scene": "A whole round pizza with golden crust, melted stretchy cheese, red tomato sauce and pepperoni slices."
+    },
+    {
+      "id": "v-food-020",
+      "en": "sandwich",
+      "picturable": true,
+      "scene": "A sandwich cut diagonally in half, the halves stacked to show green lettuce, yellow cheese and pink ham layers."
+    },
+    {
+      "id": "v-food-021",
+      "en": "spaghetti",
+      "picturable": true,
+      "scene": "A plate of spaghetti with red tomato sauce and a meatball, a fork twirling a big bundle of noodles."
+    },
+    {
+      "id": "v-food-022",
+      "en": "yogurt",
+      "picturable": true,
+      "scene": "A small clear cup of pink strawberry yogurt with a spoon in it and a fresh strawberry on the side."
+    },
+    {
+      "id": "v-food-023",
+      "en": "butter",
+      "picturable": true,
+      "scene": "A pale yellow block of butter on a small dish with a butter knife, one corner softly melting."
+    },
+    {
+      "id": "v-food-024",
+      "en": "jam",
+      "picturable": true,
+      "scene": "A glass jar of bright red strawberry jam with an open lid and a spoon full of jam beside it."
+    },
+    {
+      "id": "v-food-025",
+      "en": "honey",
+      "picturable": true,
+      "scene": "A round clay honey jar with thick golden honey dripping from a wooden honey dipper above it."
+    },
+    {
+      "id": "v-food-026",
+      "en": "cereal",
+      "picturable": true,
+      "scene": "A bowl of colorful cereal rings floating in white milk with a spoon dipping in."
+    },
+    {
+      "id": "v-food-027",
+      "en": "pancake",
+      "picturable": true,
+      "scene": "A tall stack of fluffy golden pancakes with a pat of butter on top and syrup dripping down the sides."
+    },
+    {
+      "id": "v-food-028",
+      "en": "fries",
+      "picturable": true,
+      "scene": "A red paper carton overflowing with long golden french fries, a few fries standing up straight."
+    },
+    {
+      "id": "v-food-029",
+      "en": "popcorn",
+      "picturable": true,
+      "scene": "A red-and-white striped paper bucket overflowing with fluffy white buttered popcorn, a few kernels spilling out."
+    },
+    {
+      "id": "v-food-030",
+      "en": "chocolate",
+      "picturable": true,
+      "scene": "A milk chocolate bar in half-open wrapper with two square pieces broken off and lying beside it."
+    },
+    {
+      "id": "v-food-031",
+      "en": "crackers",
+      "picturable": true,
+      "scene": "A small pile of square golden salty crackers with tiny dotted holes and a sprinkle of salt."
+    },
+    {
+      "id": "v-food-032",
+      "en": "snack",
+      "picturable": true,
+      "scene": "A small bowl of mixed snacks with crackers, apple slices, grapes and a few nuts, ready for snack time."
+    },
+    {
+      "id": "v-food-033",
+      "en": "breakfast",
+      "picturable": true,
+      "scene": "A breakfast plate with a sunny side up egg, a slice of toast and a glass of milk, a small rising sun above."
+    },
+    {
+      "id": "v-food-034",
+      "en": "lunch",
+      "picturable": true,
+      "scene": "A school lunch tray with rice, green vegetables and a piece of chicken, a bright midday sun above."
+    },
+    {
+      "id": "v-food-035",
+      "en": "dinner",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad sitting around a small dinner table with rice bowls and dishes, a crescent moon above."
+    },
+    {
+      "id": "v-food-036",
+      "en": "dessert",
+      "picturable": true,
+      "scene": "A small glass bowl of colorful layered fruit jelly dessert with whipped cream and a cherry on top."
+    },
+    {
+      "id": "v-food-037",
+      "en": "smoothie",
+      "picturable": true,
+      "scene": "A tall glass of bright orange mango smoothie with a straw and a mango slice on the rim."
+    },
+    {
+      "id": "v-food-038",
+      "en": "tea",
+      "picturable": true,
+      "scene": "A small cup of warm green tea on a saucer with gentle steam rising and a little teapot beside it."
+    },
+    {
+      "id": "v-food-039",
+      "en": "hot dog",
+      "picturable": true,
+      "scene": "A hot dog with a plump sausage in a soft long bun with a wavy line of yellow mustard."
+    },
+    {
+      "id": "v-food-040",
+      "en": "burger",
+      "picturable": true,
+      "scene": "A big tall burger with a sesame bun, beef patty, melted cheese, lettuce and tomato slices."
+    },
+    {
+      "id": "v-food-041",
+      "en": "salt",
+      "picturable": true,
+      "scene": "A white salt shaker tipped slightly with tiny white salt grains sprinkling out onto a small pile."
+    },
+    {
+      "id": "v-food-042",
+      "en": "sugar",
+      "picturable": true,
+      "scene": "A small bowl of sparkly white sugar with a spoonful of sugar lifted above it and a few sugar cubes beside it."
+    },
+    {
+      "id": "v-food-043",
+      "en": "ketchup",
+      "picturable": true,
+      "scene": "A red squeeze bottle of ketchup with a swirl of bright red ketchup on a small plate of fries."
+    },
+    {
+      "id": "v-food-044",
+      "en": "tofu",
+      "picturable": true,
+      "scene": "A plate of golden fried tofu cubes with soft white insides showing, a little dish of soy sauce beside."
+    },
+    {
+      "id": "v-food-045",
+      "en": "pho",
+      "picturable": true,
+      "scene": "A big bowl of Vietnamese pho with rice noodles, thin beef slices, fresh herbs, a lime wedge and steam rising."
+    },
+    {
+      "id": "v-food-046",
+      "en": "spring rolls",
+      "picturable": true,
+      "scene": "A plate of golden crispy Vietnamese fried spring rolls with lettuce leaves and a small bowl of dipping sauce."
+    },
+    {
+      "id": "v-food-047",
+      "en": "sticky rice",
+      "picturable": true,
+      "scene": "A green banana leaf holding a mound of white Vietnamese sticky rice topped with yellow mung beans and fried shallots."
+    },
+    {
+      "id": "v-food-048",
+      "en": "lollipop",
+      "picturable": true,
+      "scene": "A big round rainbow swirl lollipop on a white stick, bright stripes of red, yellow, green and blue."
+    },
+    {
+      "id": "v-food-049",
+      "en": "pudding",
+      "picturable": true,
+      "scene": "A wobbly golden caramel pudding flan on a small plate with shiny brown caramel sauce dripping down."
+    },
+    {
+      "id": "v-food-050",
+      "en": "cupcake",
+      "picturable": true,
+      "scene": "A cupcake in a striped paper cup topped with a swirl of pink frosting and colorful sprinkles."
+    },
+    {
+      "id": "v-food-051",
+      "en": "peanut butter",
+      "picturable": true,
+      "scene": "An open jar of creamy peanut butter with a knife spreading it on a slice of bread, a few peanuts beside."
+    },
+    {
+      "id": "v-food-052",
+      "en": "food",
+      "picturable": true,
+      "scene": "A happy mix of family foods together, a rice bowl, a red apple, a slice of bread and a boiled egg."
+    },
+    {
+      "id": "v-food-053",
+      "en": "treat",
+      "picturable": true,
+      "scene": "A small cute paper bag spilling a cookie, a wrapped candy and a little cupcake, with a tiny ribbon on top."
+    },
+    {
+      "id": "v-food-054",
+      "en": "meal",
+      "picturable": true,
+      "scene": "A cozy tray with a bowl of rice, a small bowl of soup, a plate of vegetables and a pair of chopsticks."
+    },
+    {
+      "id": "v-food-055",
+      "en": "popsicle",
+      "picturable": true,
+      "scene": "A bright red frozen fruit ice bar on a wooden stick with one drip running down and a tiny bite missing."
+    },
+    {
+      "id": "v-food-056",
+      "en": "waffle",
+      "picturable": true,
+      "scene": "A golden square grid-patterned breakfast cake topped with a pat of butter and a drizzle of syrup on a small plate."
+    },
+    {
+      "id": "v-food-057",
+      "en": "muffin",
+      "picturable": true,
+      "scene": "A puffy golden blueberry muffin in a paper cup with purple berries peeking through the domed top."
+    },
+    {
+      "id": "v-food-058",
+      "en": "donut",
+      "picturable": true,
+      "scene": "A round ring-shaped pastry with pink glaze and rainbow sprinkles, the hole in the middle clearly visible."
+    },
+    {
+      "id": "v-food-059",
+      "en": "fried egg",
+      "picturable": true,
+      "scene": "A sunny-side-up egg with a round bright yellow yolk and crispy white edges in a small black frying pan."
+    },
+    {
+      "id": "v-food-060",
+      "en": "peanuts",
+      "picturable": true,
+      "scene": "A small pile of beige peanuts in their wrinkly shells with one cracked open showing two nuts inside."
+    },
+    {
+      "id": "v-food-061",
+      "en": "marshmallow",
+      "picturable": true,
+      "scene": "A few soft puffy white cylinder candies, one on a stick lightly toasted golden brown."
+    },
+    {
+      "id": "v-food-062",
+      "en": "scrambled eggs",
+      "picturable": true,
+      "scene": "A plate of fluffy soft yellow curds of cooked egg with a fork and a slice of toast beside them."
+    },
+    {
+      "id": "v-food-063",
+      "en": "fried rice",
+      "picturable": true,
+      "scene": "A bowl of golden fried rice with green peas, diced carrot and bits of egg, chopsticks resting on top."
+    },
+    {
+      "id": "v-food-064",
+      "en": "dumplings",
+      "picturable": true,
+      "scene": "A bamboo steamer basket holding several plump pleated white dumplings with soft steam rising."
+    },
+    {
+      "id": "v-food-065",
+      "en": "meatballs",
+      "picturable": true,
+      "scene": "A small bowl of round brown balls of meat in red tomato sauce with a fork poking one."
+    },
+    {
+      "id": "v-food-066",
+      "en": "pasta",
+      "picturable": true,
+      "scene": "A plate of twirly pasta with tomato sauce and a little grated cheese, a fork twirling some up."
+    },
+    {
+      "id": "v-food-067",
+      "en": "oatmeal",
+      "picturable": true,
+      "scene": "A warm bowl of creamy beige porridge with banana slices and a few blueberries on top, a spoon resting in it."
+    },
+    {
+      "id": "v-food-068",
+      "en": "hot chocolate",
+      "picturable": true,
+      "scene": "A cozy mug of steaming brown cocoa topped with tiny marshmallows, curls of steam rising."
+    },
+    {
+      "id": "v-food-069",
+      "en": "chicken nuggets",
+      "picturable": true,
+      "scene": "A few golden crispy bite-sized fried chicken pieces on a small plate next to a little cup of ketchup."
+    },
+    {
+      "id": "v-food-070",
+      "en": "pie",
+      "picturable": true,
+      "scene": "A round golden baked pie with a crisscross lattice crust and one slice cut out showing apple filling."
+    },
+    {
+      "id": "v-food-071",
+      "en": "flan",
+      "picturable": true,
+      "scene": "A small wobbly golden custard dome with dark caramel sauce dripping down its sides on a little plate."
+    },
+    {
+      "id": "v-food-072",
+      "en": "baguette",
+      "picturable": true,
+      "scene": "A long golden crusty bread loaf with diagonal slits on top, sliced open and filled with herbs and cucumber."
+    },
+    {
+      "id": "v-food-073",
+      "en": "bubble tea",
+      "picturable": true,
+      "scene": "A clear plastic cup of creamy milk tea with chewy black tapioca pearls at the bottom and a wide straw."
+    },
+    {
+      "id": "v-food-074",
+      "en": "junk food",
+      "picturable": true,
+      "scene": "A small pile of greasy potato chips, a soda cup and a candy bar wrapper, with Bean pointing at them with a thoughtful frown."
+    },
+    {
+      "id": "v-food-075",
+      "en": "protein",
+      "picturable": false,
+      "scene": "",
+      "reason": "protein is a nutrient, not one specific food",
+      "lettering": {
+        "text": "Protein",
+        "decoration": "a tiny egg and a small fish side by side"
+      }
+    },
+    {
+      "id": "v-food-076",
+      "en": "dairy",
+      "picturable": true,
+      "scene": "A glass of milk, a wedge of yellow cheese and a small cup of yogurt grouped together."
+    },
+    {
+      "id": "v-food-077",
+      "en": "vegetarian",
+      "picturable": false,
+      "scene": "",
+      "reason": "vegetarian is a diet choice, hard to show in one picture",
+      "lettering": {
+        "text": "Vegetarian",
+        "decoration": "a tiny green leaf next to a small carrot"
+      }
+    },
+    {
+      "id": "v-food-078",
+      "en": "takeout",
+      "picturable": true,
+      "scene": "A white paper food box with a wire handle and a pair of chopsticks poking out, next to a small brown paper bag."
+    }
+  ]
+}

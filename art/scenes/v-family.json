@@ -1,0 +1,553 @@
+{
+  "deckId": "v-family",
+  "items": [
+    {
+      "id": "v-family-001",
+      "en": "mommy",
+      "picturable": true,
+      "scene": "Mom kneeling with arms wide open, smiling warmly as she hugs Bean close."
+    },
+    {
+      "id": "v-family-002",
+      "en": "daddy",
+      "picturable": true,
+      "scene": "Dad lifting Bean high up in the air with both hands, both laughing."
+    },
+    {
+      "id": "v-family-003",
+      "en": "baby",
+      "picturable": true,
+      "scene": "Baby sitting up and smiling with a pacifier, chubby arms raised, one tiny tuft of hair."
+    },
+    {
+      "id": "v-family-004",
+      "en": "brother",
+      "picturable": true,
+      "scene": "Bean standing next to a slightly taller older boy in a red t-shirt who has an arm around Bean's shoulders, both grinning."
+    },
+    {
+      "id": "v-family-005",
+      "en": "sister",
+      "picturable": true,
+      "scene": "Bean holding hands with a slightly taller older girl with pigtails in a pink dress, both smiling."
+    },
+    {
+      "id": "v-family-006",
+      "en": "grandma",
+      "picturable": true,
+      "scene": "Grandma smiling warmly and holding out her arms for a hug."
+    },
+    {
+      "id": "v-family-007",
+      "en": "grandpa",
+      "picturable": true,
+      "scene": "Grandpa waving cheerfully with one hand, the other resting on a wooden cane."
+    },
+    {
+      "id": "v-family-008",
+      "en": "family",
+      "picturable": true,
+      "scene": "Mom, Dad, Bean and Baby standing close together in a happy group hug, all smiling."
+    },
+    {
+      "id": "v-family-009",
+      "en": "aunt",
+      "picturable": false,
+      "scene": "",
+      "reason": "Needs a specific relationship to the parents; any woman pictured just reads as a lady",
+      "lettering": {
+        "text": "Aunt",
+        "decoration": "a tiny smiling woman's face with a pink flower hair clip and a small heart"
+      }
+    },
+    {
+      "id": "v-family-010",
+      "en": "uncle",
+      "picturable": false,
+      "scene": "",
+      "reason": "A man pictured alone cannot show he is a parent's brother",
+      "lettering": {
+        "text": "Uncle",
+        "decoration": "a tiny smiling man's face with glasses and a small heart"
+      }
+    },
+    {
+      "id": "v-family-011",
+      "en": "cousin",
+      "picturable": false,
+      "scene": "",
+      "reason": "Cousin relationship cannot be shown in a single picture",
+      "lettering": {
+        "text": "Cousin",
+        "decoration": "two tiny smiling toddler faces side by side with a small heart"
+      }
+    },
+    {
+      "id": "v-family-012",
+      "en": "boy",
+      "picturable": true,
+      "scene": "A little boy with short hair in a blue t-shirt and shorts, standing and waving with a big smile."
+    },
+    {
+      "id": "v-family-013",
+      "en": "girl",
+      "picturable": true,
+      "scene": "Bean standing and smiling with hands clasped behind her back, twirling slightly on one foot, happy and shy."
+    },
+    {
+      "id": "v-family-014",
+      "en": "man",
+      "picturable": true,
+      "scene": "A grown man with short hair and a beard in a plaid shirt, standing and smiling, hands in pockets."
+    },
+    {
+      "id": "v-family-015",
+      "en": "woman",
+      "picturable": true,
+      "scene": "A grown woman with long hair in a green dress, standing and smiling with a friendly wave."
+    },
+    {
+      "id": "v-family-016",
+      "en": "lady",
+      "picturable": true,
+      "scene": "A friendly older lady in a flowered dress and a sun hat, holding a small white puppy."
+    },
+    {
+      "id": "v-family-017",
+      "en": "kid",
+      "picturable": true,
+      "scene": "A small group of three happy little kids of different looks jumping together with arms up."
+    },
+    {
+      "id": "v-family-018",
+      "en": "people",
+      "picturable": true,
+      "scene": "A small crowd of five grown-ups and kids standing together side by side, all smiling."
+    },
+    {
+      "id": "v-family-019",
+      "en": "person",
+      "picturable": true,
+      "scene": "One friendly person in a plain blue outfit standing alone with arms relaxed, a simple full-body figure."
+    },
+    {
+      "id": "v-family-020",
+      "en": "neighbor",
+      "picturable": true,
+      "scene": "A friendly woman leaning over a low garden fence holding out a plate of cookies and waving."
+    },
+    {
+      "id": "v-family-021",
+      "en": "parents",
+      "picturable": true,
+      "scene": "Mom and Dad standing side by side holding Bean's hands between them, all smiling."
+    },
+    {
+      "id": "v-family-022",
+      "en": "grandparents",
+      "picturable": true,
+      "scene": "Grandma and Grandpa sitting side by side on a bench, smiling with their hands together."
+    },
+    {
+      "id": "v-family-023",
+      "en": "twins",
+      "picturable": true,
+      "scene": "Two identical little girls in matching red dresses and matching pigtails standing side by side, mirror poses."
+    },
+    {
+      "id": "v-family-024",
+      "en": "grown-up",
+      "picturable": true,
+      "scene": "Dad standing tall next to Bean, Bean on tiptoes stretching up to reach Dad's height."
+    },
+    {
+      "id": "v-family-025",
+      "en": "son",
+      "picturable": true,
+      "scene": "Dad proudly holding a little boy's hand, the boy in a small blue shirt grinning up at him."
+    },
+    {
+      "id": "v-family-026",
+      "en": "daughter",
+      "picturable": true,
+      "scene": "Mom proudly hugging Bean from behind, both cheek to cheek, big warm smiles."
+    },
+    {
+      "id": "v-family-027",
+      "en": "husband",
+      "picturable": false,
+      "scene": "",
+      "reason": "Husband needs context beyond a man and woman together; too abstract for a toddler",
+      "lettering": {
+        "text": "Husband",
+        "decoration": "a tiny smiling man's face with a gold ring and a small heart"
+      }
+    },
+    {
+      "id": "v-family-028",
+      "en": "wife",
+      "picturable": false,
+      "scene": "",
+      "reason": "Wife needs context beyond a man and woman together; too abstract for a toddler",
+      "lettering": {
+        "text": "Wife",
+        "decoration": "a tiny smiling woman's face with a gold ring and a small heart"
+      }
+    },
+    {
+      "id": "v-family-029",
+      "en": "name",
+      "picturable": false,
+      "scene": "",
+      "reason": "A name cannot be pictured without writing it",
+      "lettering": {
+        "text": "Name",
+        "decoration": "a tiny blank pastel badge with a star and Bean's face beside it"
+      }
+    },
+    {
+      "id": "v-family-030",
+      "en": "toddler",
+      "picturable": true,
+      "scene": "A wobbly toddler in a diaper and t-shirt taking first steps with arms out for balance."
+    },
+    {
+      "id": "v-family-031",
+      "en": "teenager",
+      "picturable": true,
+      "scene": "A teenage boy with headphones around his neck and a backpack, tall and lanky, giving a casual wave."
+    },
+    {
+      "id": "v-family-032",
+      "en": "relatives",
+      "picturable": true,
+      "scene": "A big crowd of grown-ups, grandparents and kids gathered around a Tet table with red decorations."
+    },
+    {
+      "id": "v-family-033",
+      "en": "nephew",
+      "picturable": false,
+      "scene": "",
+      "reason": "Nephew relationship cannot be shown in a single picture",
+      "lettering": {
+        "text": "Nephew",
+        "decoration": "a tiny smiling boy's face with a blue cap and a small heart"
+      }
+    },
+    {
+      "id": "v-family-034",
+      "en": "niece",
+      "picturable": false,
+      "scene": "",
+      "reason": "Niece relationship cannot be shown in a single picture",
+      "lettering": {
+        "text": "Niece",
+        "decoration": "a tiny smiling girl's face with a pink bow and a small heart"
+      }
+    },
+    {
+      "id": "v-family-035",
+      "en": "grandson",
+      "picturable": true,
+      "scene": "Grandma hugging a little boy in a blue shirt on her lap, both smiling."
+    },
+    {
+      "id": "v-family-036",
+      "en": "granddaughter",
+      "picturable": true,
+      "scene": "Grandpa holding hands with Bean, walking together, both smiling happily at each other."
+    },
+    {
+      "id": "v-family-037",
+      "en": "great-grandma",
+      "picturable": true,
+      "scene": "A very old tiny great-grandmother with white hair in a bun, a walking stick and a gentle smile, wrinkled face."
+    },
+    {
+      "id": "v-family-038",
+      "en": "great-grandpa",
+      "picturable": true,
+      "scene": "A very old great-grandfather with a long white beard sitting in a wooden armchair with a gentle smile."
+    },
+    {
+      "id": "v-family-039",
+      "en": "family photo",
+      "picturable": true,
+      "scene": "A wooden picture frame showing a family portrait of Mom, Dad, Bean and Baby smiling together."
+    },
+    {
+      "id": "v-family-040",
+      "en": "nickname",
+      "picturable": false,
+      "scene": "",
+      "reason": "A nickname cannot be pictured without writing it",
+      "lettering": {
+        "text": "Nickname",
+        "decoration": "a tiny smiling bean-shaped face with a heart"
+      }
+    },
+    {
+      "id": "v-family-041",
+      "en": "last name",
+      "picturable": false,
+      "scene": "",
+      "reason": "A last name cannot be pictured without writing it",
+      "lettering": {
+        "text": "Last name",
+        "decoration": "a tiny family house with a red heart on the roof"
+      }
+    },
+    {
+      "id": "v-family-042",
+      "en": "middle name",
+      "picturable": false,
+      "scene": "",
+      "reason": "A middle name cannot be pictured without writing it",
+      "lettering": {
+        "text": "Middle name",
+        "decoration": "three tiny pastel dots in a row, the middle one glowing"
+      }
+    },
+    {
+      "id": "v-family-043",
+      "en": "together",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad holding hands in a circle, all smiling together."
+    },
+    {
+      "id": "v-family-044",
+      "en": "newborn",
+      "picturable": true,
+      "scene": "A tiny newborn baby swaddled in a soft white blanket, eyes closed, sleeping peacefully."
+    },
+    {
+      "id": "v-family-045",
+      "en": "stranger",
+      "picturable": false,
+      "scene": "",
+      "reason": "Stranger is a social concept; any pictured person looks like a normal person",
+      "lettering": {
+        "text": "Stranger",
+        "decoration": "a tiny gray question-mark-shaped cloud and a small yellow caution dot"
+      }
+    },
+    {
+      "id": "v-family-046",
+      "en": "family tree",
+      "picturable": true,
+      "scene": "A small cartoon tree whose round branches hold little circle portraits of smiling family faces."
+    },
+    {
+      "id": "v-family-047",
+      "en": "only child",
+      "picturable": false,
+      "scene": "",
+      "reason": "Only child is an absent-sibling concept that one picture cannot show clearly",
+      "lettering": {
+        "text": "Only child",
+        "decoration": "one tiny smiling toddler face inside a small heart"
+      }
+    },
+    {
+      "id": "v-family-048",
+      "en": "look like",
+      "picturable": true,
+      "scene": "Dad and Bean side by side with the same face, same tuft of hair and same pose, mirroring each other."
+    },
+    {
+      "id": "v-family-049",
+      "en": "ancestors",
+      "picturable": true,
+      "scene": "A Vietnamese family altar table with incense sticks, a plate of fruit and two candles."
+    },
+    {
+      "id": "v-family-050",
+      "en": "guest",
+      "picturable": true,
+      "scene": "Mom opening the front door with a smile to two guests holding a gift basket of fruit."
+    },
+    {
+      "id": "v-family-051",
+      "en": "everyone",
+      "picturable": true,
+      "scene": "Bean, Mom, Dad, Grandma and Grandpa all waving together in a cheerful group."
+    },
+    {
+      "id": "v-family-052",
+      "en": "siblings",
+      "picturable": true,
+      "scene": "Bean with two slightly older siblings, a boy and a girl, standing in a row with arms around each other."
+    },
+    {
+      "id": "v-family-053",
+      "en": "big sister",
+      "picturable": true,
+      "scene": "Bean holding the hand of Baby and helping Baby walk, looking down proudly with a big-sister smile."
+    },
+    {
+      "id": "v-family-054",
+      "en": "big brother",
+      "picturable": true,
+      "scene": "Bin giving Baby a gentle piggyback ride, both laughing, Baby's arms around his neck."
+    },
+    {
+      "id": "v-family-055",
+      "en": "little sister",
+      "picturable": true,
+      "scene": "Bean kneeling and gently patting the head of Baby, who wears a tiny pink bow and giggles."
+    },
+    {
+      "id": "v-family-056",
+      "en": "little brother",
+      "picturable": true,
+      "scene": "Bean sitting on the floor stacking blocks with Baby in blue clothes, both smiling at the tower."
+    },
+    {
+      "id": "v-family-057",
+      "en": "mother",
+      "picturable": true,
+      "scene": "Mom kneeling and holding Bean in a warm hug, both with eyes closed and gentle smiles."
+    },
+    {
+      "id": "v-family-058",
+      "en": "father",
+      "picturable": true,
+      "scene": "Dad lifting Bean high up in the air with both arms, both laughing joyfully."
+    },
+    {
+      "id": "v-family-059",
+      "en": "babysitter",
+      "picturable": true,
+      "scene": "A friendly young woman with a ponytail sitting on a couch reading a picture book to Bean, who leans on her arm."
+    },
+    {
+      "id": "v-family-060",
+      "en": "family time",
+      "picturable": true,
+      "scene": "Mom, Dad and Bean sitting close together on a rug playing a board game, all laughing."
+    },
+    {
+      "id": "v-family-061",
+      "en": "family dinner",
+      "picturable": true,
+      "scene": "Mom, Dad, Bean and Grandma sitting around a round table with rice bowls and a big shared dish, smiling at each other."
+    },
+    {
+      "id": "v-family-062",
+      "en": "take care of",
+      "picturable": true,
+      "scene": "Bean gently putting a blanket over Grandpa, who is napping in an armchair, a finger on her lips."
+    },
+    {
+      "id": "v-family-063",
+      "en": "older",
+      "picturable": true,
+      "scene": "Bin standing tall next to Bean, holding his hand flat above her head to compare heights, both grinning."
+    },
+    {
+      "id": "v-family-064",
+      "en": "younger",
+      "picturable": true,
+      "scene": "Bean bending down to hold hands with Baby, comparing her bigger hand to Baby's tiny hand."
+    },
+    {
+      "id": "v-family-065",
+      "en": "oldest",
+      "picturable": true,
+      "scene": "Grandpa, Dad and Bin standing in a row from tallest to shortest, Grandpa at the front leaning on a cane and smiling."
+    },
+    {
+      "id": "v-family-066",
+      "en": "youngest",
+      "picturable": true,
+      "scene": "Baby sitting in the middle being cuddled by Bean and Bin on both sides, Baby giggling happily."
+    },
+    {
+      "id": "v-family-067",
+      "en": "middle child",
+      "picturable": true,
+      "scene": "Bin, Bean and Baby standing in a row by height, Bean in the middle raising both hands happily."
+    },
+    {
+      "id": "v-family-068",
+      "en": "born",
+      "picturable": true,
+      "scene": "Mom gently holding a tiny newborn wrapped in a soft white blanket, a little knitted cap on the baby's head."
+    },
+    {
+      "id": "v-family-069",
+      "en": "adopt",
+      "picturable": true,
+      "scene": "Bean hugging a small happy puppy with a red bow, Mom kneeling beside her smiling warmly."
+    },
+    {
+      "id": "v-family-070",
+      "en": "pregnant",
+      "picturable": true,
+      "scene": "Mom smiling with a round pregnant belly, both hands resting on it, while Bean presses her ear to the tummy in wonder."
+    },
+    {
+      "id": "v-family-071",
+      "en": "get married",
+      "picturable": true,
+      "scene": "Mom in a white wedding dress and Dad in a dark suit holding hands and smiling, small heart confetti around them."
+    },
+    {
+      "id": "v-family-072",
+      "en": "grandchildren",
+      "picturable": true,
+      "scene": "Grandma sitting on a bench with her arms around Bean, Bin and Baby, everyone squeezed close and beaming."
+    },
+    {
+      "id": "v-family-073",
+      "en": "stepmom",
+      "picturable": false,
+      "scene": "",
+      "reason": "Family role not shown without confusion with mom",
+      "lettering": {
+        "text": "Stepmom",
+        "decoration": "a small pink heart with a tiny flower"
+      }
+    },
+    {
+      "id": "v-family-074",
+      "en": "stepdad",
+      "picturable": false,
+      "scene": "",
+      "reason": "Family role not shown without confusion with dad",
+      "lettering": {
+        "text": "Stepdad",
+        "decoration": "a small blue heart with a tiny star"
+      }
+    },
+    {
+      "id": "v-family-075",
+      "en": "bride",
+      "picturable": true,
+      "scene": "A smiling young bride in a flowing white wedding dress and veil holding a small round bouquet of pink flowers."
+    },
+    {
+      "id": "v-family-076",
+      "en": "groom",
+      "picturable": true,
+      "scene": "A smiling young groom in a black tuxedo with a bow tie and a small white flower on his jacket, hands clasped happily."
+    },
+    {
+      "id": "v-family-077",
+      "en": "family reunion",
+      "picturable": true,
+      "scene": "Grandma, Grandpa, Mom, Dad, Bean and Baby huddled together waving and smiling as if posing for a group photo."
+    },
+    {
+      "id": "v-family-078",
+      "en": "first name",
+      "picturable": false,
+      "scene": "",
+      "reason": "Names need written letters; no picture without text",
+      "lettering": {
+        "text": "First name",
+        "decoration": "a tiny yellow pencil next to a small red heart"
+      }
+    }
+  ]
+}

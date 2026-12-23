@@ -1,0 +1,478 @@
+{
+  "deckId": "v-places",
+  "items": [
+    {
+      "id": "v-places-001",
+      "en": "store",
+      "picturable": true,
+      "scene": "A small cozy corner store building with a striped awning, an open door and goods in the window."
+    },
+    {
+      "id": "v-places-002",
+      "en": "supermarket",
+      "picturable": true,
+      "scene": "A big supermarket building front with glass doors and a shopping cart parked outside."
+    },
+    {
+      "id": "v-places-003",
+      "en": "market",
+      "picturable": true,
+      "scene": "A Vietnamese wet market stall with a vendor in a conical hat selling vegetables and fruit in baskets."
+    },
+    {
+      "id": "v-places-004",
+      "en": "hospital",
+      "picturable": true,
+      "scene": "A white hospital building with a big red cross on the front and an ambulance parked beside it."
+    },
+    {
+      "id": "v-places-005",
+      "en": "zoo",
+      "picturable": true,
+      "scene": "A zoo entrance gate with a giraffe and an elephant peeking over the fence."
+    },
+    {
+      "id": "v-places-006",
+      "en": "restaurant",
+      "picturable": true,
+      "scene": "A cozy restaurant front with an awning, a table set with plates, and a chef in a white hat waving."
+    },
+    {
+      "id": "v-places-007",
+      "en": "swimming pool",
+      "picturable": true,
+      "scene": "A blue rectangular swimming pool with a ladder and a floating ring, water splashing."
+    },
+    {
+      "id": "v-places-008",
+      "en": "mall",
+      "picturable": true,
+      "scene": "A large modern shopping mall building with glass walls and shopping bags in front."
+    },
+    {
+      "id": "v-places-009",
+      "en": "bakery",
+      "picturable": true,
+      "scene": "A cute bakery shop front with bread loaves and cakes in the window and a striped awning."
+    },
+    {
+      "id": "v-places-010",
+      "en": "farm",
+      "picturable": true,
+      "scene": "A red barn with a white fence, a cow and a chicken standing in front."
+    },
+    {
+      "id": "v-places-011",
+      "en": "museum",
+      "picturable": true,
+      "scene": "A grand museum building with white columns and a dinosaur skeleton visible through the doorway."
+    },
+    {
+      "id": "v-places-012",
+      "en": "pagoda",
+      "picturable": true,
+      "scene": "A Vietnamese pagoda with curved tiered roofs in red and gold, a lotus pond in front."
+    },
+    {
+      "id": "v-places-013",
+      "en": "temple",
+      "picturable": true,
+      "scene": "An ornate Asian temple with a red-and-gold curved roof, stone steps and incense smoke."
+    },
+    {
+      "id": "v-places-014",
+      "en": "church",
+      "picturable": true,
+      "scene": "A white church with a tall pointed steeple, a bell and a cross on top."
+    },
+    {
+      "id": "v-places-015",
+      "en": "gas station",
+      "picturable": true,
+      "scene": "A gas station pump with a hose nozzle and a small car parked beside it filling up."
+    },
+    {
+      "id": "v-places-016",
+      "en": "toy store",
+      "picturable": true,
+      "scene": "A toy store front with teddy bears, balls and toy cars stacked in the big window."
+    },
+    {
+      "id": "v-places-017",
+      "en": "bookstore",
+      "picturable": true,
+      "scene": "A bookstore front with tall shelves of colorful books visible through the window and a book display."
+    },
+    {
+      "id": "v-places-018",
+      "en": "coffee shop",
+      "picturable": true,
+      "scene": "A cozy coffee shop front with an awning, a steaming coffee cup on an outdoor table."
+    },
+    {
+      "id": "v-places-019",
+      "en": "ice cream shop",
+      "picturable": true,
+      "scene": "An ice cream shop front with a giant ice cream cone on the roof and a striped awning."
+    },
+    {
+      "id": "v-places-020",
+      "en": "aquarium",
+      "picturable": true,
+      "scene": "A big glass aquarium tank with colorful fish, a sea turtle and coral, Bean pressing hands on the glass."
+    },
+    {
+      "id": "v-places-021",
+      "en": "amusement park",
+      "picturable": true,
+      "scene": "A colorful amusement park with a Ferris wheel, a carousel and balloons clustered together."
+    },
+    {
+      "id": "v-places-022",
+      "en": "water park",
+      "picturable": true,
+      "scene": "A water park slide twisting into a splash pool with a big water splash at the bottom."
+    },
+    {
+      "id": "v-places-023",
+      "en": "movie theater",
+      "picturable": true,
+      "scene": "A movie theater with red seats facing a big glowing screen, a bucket of popcorn in front."
+    },
+    {
+      "id": "v-places-024",
+      "en": "hair salon",
+      "picturable": true,
+      "scene": "Bean sitting in a salon chair with a cape on while a hairdresser trims hair with scissors and comb."
+    },
+    {
+      "id": "v-places-025",
+      "en": "pet store",
+      "picturable": true,
+      "scene": "A pet store front with puppies and kittens in the window and a fish tank."
+    },
+    {
+      "id": "v-places-026",
+      "en": "flower shop",
+      "picturable": true,
+      "scene": "A flower shop front overflowing with buckets of colorful flowers and a watering can."
+    },
+    {
+      "id": "v-places-027",
+      "en": "night market",
+      "picturable": true,
+      "scene": "A Vietnamese night market with glowing paper lanterns strung over food stalls under a dark blue sky."
+    },
+    {
+      "id": "v-places-028",
+      "en": "gym",
+      "picturable": true,
+      "scene": "A small gym room with a treadmill, a dumbbell rack and a yoga mat."
+    },
+    {
+      "id": "v-places-029",
+      "en": "food court",
+      "picturable": true,
+      "scene": "A food court with several small food counters and a round table with trays of food."
+    },
+    {
+      "id": "v-places-030",
+      "en": "noodle shop",
+      "picturable": true,
+      "scene": "A Vietnamese noodle shop counter with a big steaming pot and a bowl of pho on the table."
+    },
+    {
+      "id": "v-places-031",
+      "en": "circus",
+      "picturable": true,
+      "scene": "A big red-and-white striped circus tent with flags on top."
+    },
+    {
+      "id": "v-places-032",
+      "en": "car wash",
+      "picturable": true,
+      "scene": "A small car going through a car wash with spinning blue brushes, soap bubbles and water spray."
+    },
+    {
+      "id": "v-places-033",
+      "en": "factory",
+      "picturable": true,
+      "scene": "A big factory building with tall smokestacks puffing white clouds and a conveyor belt."
+    },
+    {
+      "id": "v-places-034",
+      "en": "office",
+      "picturable": true,
+      "scene": "Dad sitting at an office desk with a laptop, a cup of coffee and a desk lamp."
+    },
+    {
+      "id": "v-places-035",
+      "en": "shoe store",
+      "picturable": true,
+      "scene": "A shoe store shelf lined with colorful shoes and a little foot-measuring stool in front."
+    },
+    {
+      "id": "v-places-036",
+      "en": "pizza place",
+      "picturable": true,
+      "scene": "A pizza shop counter with a whole pizza on a paddle coming out of a brick oven."
+    },
+    {
+      "id": "v-places-037",
+      "en": "entrance",
+      "picturable": true,
+      "scene": "An open double glass door with a welcome doormat in front, Bean stepping inside."
+    },
+    {
+      "id": "v-places-038",
+      "en": "exit",
+      "picturable": true,
+      "scene": "An open door with a green running-figure icon glowing above it, Bean walking out."
+    },
+    {
+      "id": "v-places-039",
+      "en": "indoor playground",
+      "picturable": true,
+      "scene": "A colorful indoor playground with a ball pit, a slide and padded climbing blocks."
+    },
+    {
+      "id": "v-places-040",
+      "en": "escalator",
+      "picturable": true,
+      "scene": "A shiny metal escalator with moving steps going up diagonally, Bean riding it holding the rail."
+    },
+    {
+      "id": "v-places-041",
+      "en": "restroom",
+      "picturable": true,
+      "scene": "A clean public restroom doorway with a sink and a toilet stall visible inside."
+    },
+    {
+      "id": "v-places-042",
+      "en": "carousel",
+      "picturable": true,
+      "scene": "A colorful carousel with painted horses on golden poles under a striped round canopy."
+    },
+    {
+      "id": "v-places-043",
+      "en": "roller coaster",
+      "picturable": true,
+      "scene": "A roller coaster car rushing down a steep looping track with happy riders, arms up."
+    },
+    {
+      "id": "v-places-044",
+      "en": "Ferris wheel",
+      "picturable": true,
+      "scene": "A giant Ferris wheel with colorful gondolas spinning against a pale sky."
+    },
+    {
+      "id": "v-places-045",
+      "en": "candy store",
+      "picturable": true,
+      "scene": "A candy store front with jars of colorful candies, lollipops and gumballs in the window."
+    },
+    {
+      "id": "v-places-046",
+      "en": "petting zoo",
+      "picturable": true,
+      "scene": "Bean gently petting a baby goat inside a small wooden fence, a bunny and a duck nearby."
+    },
+    {
+      "id": "v-places-047",
+      "en": "food stall",
+      "picturable": true,
+      "scene": "A Vietnamese street food stall with a small cart, a grill with skewers and tiny plastic stools."
+    },
+    {
+      "id": "v-places-048",
+      "en": "bubble tea shop",
+      "picturable": true,
+      "scene": "A bubble tea shop counter with a big cup of milk tea with black tapioca pearls and a straw."
+    },
+    {
+      "id": "v-places-049",
+      "en": "barbershop",
+      "picturable": true,
+      "scene": "Bean sitting in a barber chair while a barber trims hair with clippers, a striped barber pole beside."
+    },
+    {
+      "id": "v-places-050",
+      "en": "fruit stand",
+      "picturable": true,
+      "scene": "A wooden fruit stand piled with mangoes, watermelons, bananas and dragon fruit under an awning."
+    },
+    {
+      "id": "v-places-051",
+      "en": "convenience store",
+      "picturable": true,
+      "scene": "A small convenience store front with bright glass doors open all night, snacks and drinks inside."
+    },
+    {
+      "id": "v-places-052",
+      "en": "bus station",
+      "picturable": true,
+      "scene": "A bus station with a big bus parked at a covered platform and travelers with suitcases."
+    },
+    {
+      "id": "v-places-053",
+      "en": "pharmacy",
+      "picturable": true,
+      "scene": "A small friendly pharmacy shopfront with a green cross above the door, shelves of colorful medicine boxes in the window."
+    },
+    {
+      "id": "v-places-054",
+      "en": "food truck",
+      "picturable": true,
+      "scene": "A cheerful yellow food truck with an open side window, a striped awning and a little stack of buns on the counter."
+    },
+    {
+      "id": "v-places-055",
+      "en": "laundromat",
+      "picturable": true,
+      "scene": "A row of three round-window washing machines spinning colorful clothes inside, with a folded laundry basket in front."
+    },
+    {
+      "id": "v-places-056",
+      "en": "parking garage",
+      "picturable": false,
+      "scene": "",
+      "reason": "Hard to show a multi-level garage clearly without signs",
+      "lettering": {
+        "text": "Parking garage",
+        "decoration": "a tiny red car with a small key"
+      }
+    },
+    {
+      "id": "v-places-057",
+      "en": "department store",
+      "picturable": true,
+      "scene": "A tall elegant store building with big glass display windows showing a dress, shoes and a teddy bear, striped awnings above."
+    },
+    {
+      "id": "v-places-058",
+      "en": "gift shop",
+      "picturable": true,
+      "scene": "A cozy little shop counter piled with wrapped presents, a plush toy and snow globes, a red bow on top."
+    },
+    {
+      "id": "v-places-059",
+      "en": "hardware store",
+      "picturable": true,
+      "scene": "A small shop shelf neatly holding a hammer, screwdriver, wrench, a paint can and a box of nails."
+    },
+    {
+      "id": "v-places-060",
+      "en": "daycare",
+      "picturable": true,
+      "scene": "Baby and two toddlers playing with blocks on a soft colorful mat while a smiling teacher sits beside them."
+    },
+    {
+      "id": "v-places-061",
+      "en": "university",
+      "picturable": true,
+      "scene": "A grand old building with tall columns and a dome, wide front steps and two small trees on the sides."
+    },
+    {
+      "id": "v-places-062",
+      "en": "planetarium",
+      "picturable": true,
+      "scene": "Bean lying back in a reclining seat gazing up in awe at a dark dome filled with stars and colorful planets."
+    },
+    {
+      "id": "v-places-063",
+      "en": "science center",
+      "picturable": true,
+      "scene": "Bean inside a giant soap bubble ring, pulling a huge shimmering bubble up around herself with a big grin."
+    },
+    {
+      "id": "v-places-064",
+      "en": "vet clinic",
+      "picturable": true,
+      "scene": "Mochi sitting on an exam table while a smiling vet in a white coat listens to his chest with a stethoscope."
+    },
+    {
+      "id": "v-places-065",
+      "en": "nail salon",
+      "picturable": true,
+      "scene": "Mom holding out her hand with freshly painted pink nails, a little bottle of pink polish beside her, smiling."
+    },
+    {
+      "id": "v-places-066",
+      "en": "drive-through",
+      "picturable": true,
+      "scene": "Dad in a small red car handing money out of the window to a smiling worker at a little service window."
+    },
+    {
+      "id": "v-places-067",
+      "en": "cafeteria",
+      "picturable": true,
+      "scene": "Bean carrying a lunch tray with rice, vegetables and milk, walking carefully with a happy face."
+    },
+    {
+      "id": "v-places-068",
+      "en": "buffet",
+      "picturable": true,
+      "scene": "A long table with several trays of colorful food, a bowl of fruit and a small cake, with a stack of empty plates at one end."
+    },
+    {
+      "id": "v-places-069",
+      "en": "lost and found",
+      "picturable": true,
+      "scene": "A cardboard box overflowing with a single mitten, a cap, a water bottle and a small teddy bear."
+    },
+    {
+      "id": "v-places-070",
+      "en": "information desk",
+      "picturable": true,
+      "scene": "A friendly woman behind a round help counter with a small map and a desk bell, pointing helpfully to one side."
+    },
+    {
+      "id": "v-places-071",
+      "en": "ticket booth",
+      "picturable": true,
+      "scene": "A small red-and-white striped booth with a little window and a friendly worker handing out a paper ticket."
+    },
+    {
+      "id": "v-places-072",
+      "en": "lobby",
+      "picturable": true,
+      "scene": "A bright hotel lobby corner with a big soft armchair, a potted palm and a shiny round front desk bell on a counter."
+    },
+    {
+      "id": "v-places-073",
+      "en": "closed",
+      "picturable": true,
+      "scene": "Bean pressing her face sadly against the glass of a shop door with the lights off inside and a little padlock on the handle."
+    },
+    {
+      "id": "v-places-074",
+      "en": "photo booth",
+      "picturable": true,
+      "scene": "Bean and Bin squeezed together behind a small curtain, making silly faces and peace signs, a camera flash sparkle."
+    },
+    {
+      "id": "v-places-075",
+      "en": "fish market",
+      "picturable": true,
+      "scene": "A wooden market stall tray piled with ice and silver fish, a red crab and a few shrimp, true-to-life colors."
+    },
+    {
+      "id": "v-places-076",
+      "en": "palace",
+      "picturable": true,
+      "scene": "A grand traditional Vietnamese palace gate with curved golden-yellow tiled roofs, red pillars and wide steps."
+    },
+    {
+      "id": "v-places-077",
+      "en": "botanical garden",
+      "picturable": true,
+      "scene": "A small glass greenhouse dome filled with leafy green plants, bright flowers and a tall palm peeking out the top."
+    },
+    {
+      "id": "v-places-078",
+      "en": "rest stop",
+      "picturable": true,
+      "scene": "A small roadside rest house with a picnic table, a tree for shade and a family car parked beside it."
+    }
+  ]
+}

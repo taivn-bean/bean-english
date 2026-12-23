@@ -1,0 +1,473 @@
+{
+  "deckId": "v-home",
+  "items": [
+    {
+      "id": "v-home-001",
+      "en": "house",
+      "picturable": true,
+      "scene": "A small cozy house with a red roof, a yellow front wall, a wooden door and two windows."
+    },
+    {
+      "id": "v-home-002",
+      "en": "home",
+      "picturable": true,
+      "scene": "Bean running into the open arms of Mom at an open front door of a cozy little house."
+    },
+    {
+      "id": "v-home-003",
+      "en": "room",
+      "picturable": true,
+      "scene": "A small cozy room box view with a bed, a little rug and a window, tidy and bright."
+    },
+    {
+      "id": "v-home-004",
+      "en": "living room",
+      "picturable": true,
+      "scene": "A cozy living room set with a soft sofa, a little rug and a floor lamp beside it."
+    },
+    {
+      "id": "v-home-005",
+      "en": "bedroom",
+      "picturable": true,
+      "scene": "A small bed with a fluffy pillow and a star blanket, a teddy bear on top, nightlight beside it."
+    },
+    {
+      "id": "v-home-006",
+      "en": "dining room",
+      "picturable": true,
+      "scene": "A wooden dining table with four chairs, plates and a bowl of rice set on top."
+    },
+    {
+      "id": "v-home-007",
+      "en": "front door",
+      "picturable": true,
+      "scene": "A wooden front door with a round window and a doormat, a potted plant beside it."
+    },
+    {
+      "id": "v-home-008",
+      "en": "door",
+      "picturable": true,
+      "scene": "A plain wooden door standing slightly open, with a round brass doorknob."
+    },
+    {
+      "id": "v-home-009",
+      "en": "window",
+      "picturable": true,
+      "scene": "A square window with white wooden frames, open shutters and a small bird on the sill."
+    },
+    {
+      "id": "v-home-010",
+      "en": "stairs",
+      "picturable": true,
+      "scene": "A short wooden staircase with five steps and a railing, seen from the side."
+    },
+    {
+      "id": "v-home-011",
+      "en": "upstairs",
+      "picturable": true,
+      "scene": "Bean climbing up a short staircase, pointing upward at the top with an excited face."
+    },
+    {
+      "id": "v-home-012",
+      "en": "downstairs",
+      "picturable": true,
+      "scene": "Bean walking down a short staircase toward the bottom step, pointing down with a happy face."
+    },
+    {
+      "id": "v-home-013",
+      "en": "floor",
+      "picturable": true,
+      "scene": "A spilled cup of milk making a white puddle on a wooden floorboard patch."
+    },
+    {
+      "id": "v-home-014",
+      "en": "wall",
+      "picturable": true,
+      "scene": "A short section of light blue painted wall with a child's crayon drawing taped to it."
+    },
+    {
+      "id": "v-home-015",
+      "en": "ceiling",
+      "picturable": true,
+      "scene": "Bean lying on the floor looking straight up, pointing at a ceiling light high above."
+    },
+    {
+      "id": "v-home-016",
+      "en": "roof",
+      "picturable": true,
+      "scene": "A tiled red house roof with a chimney and a cat sitting on top."
+    },
+    {
+      "id": "v-home-017",
+      "en": "couch",
+      "picturable": true,
+      "scene": "A soft green couch with two cushions and a folded blanket."
+    },
+    {
+      "id": "v-home-018",
+      "en": "table",
+      "picturable": true,
+      "scene": "A round wooden table with four sturdy legs."
+    },
+    {
+      "id": "v-home-019",
+      "en": "chair",
+      "picturable": true,
+      "scene": "A small wooden chair for a child with a curved back."
+    },
+    {
+      "id": "v-home-020",
+      "en": "lamp",
+      "picturable": true,
+      "scene": "A table lamp with a round cream lampshade, glowing warm light."
+    },
+    {
+      "id": "v-home-021",
+      "en": "light",
+      "picturable": true,
+      "scene": "A glowing light bulb hanging from a short cord, with soft rays of light."
+    },
+    {
+      "id": "v-home-022",
+      "en": "light switch",
+      "picturable": true,
+      "scene": "Bean on tiptoes reaching up to flick a white light switch on a wall plate."
+    },
+    {
+      "id": "v-home-023",
+      "en": "fan",
+      "picturable": true,
+      "scene": "A white standing electric fan with a round grille, blades spinning, little breeze lines."
+    },
+    {
+      "id": "v-home-024",
+      "en": "air conditioner",
+      "picturable": true,
+      "scene": "A white wall-mounted air conditioner blowing cool air, with tiny snowflakes floating out."
+    },
+    {
+      "id": "v-home-025",
+      "en": "key",
+      "picturable": true,
+      "scene": "A small ring of shiny keys jingling, two brass keys and one silver key."
+    },
+    {
+      "id": "v-home-026",
+      "en": "doormat",
+      "picturable": true,
+      "scene": "A rectangular coir doormat with Bean's muddy shoes wiping on it."
+    },
+    {
+      "id": "v-home-027",
+      "en": "doorbell",
+      "picturable": true,
+      "scene": "Bean stretching up to press a round doorbell button beside a door, little sound waves around it."
+    },
+    {
+      "id": "v-home-028",
+      "en": "garden",
+      "picturable": true,
+      "scene": "A small garden patch with colorful flowers, a little watering can and a tomato plant."
+    },
+    {
+      "id": "v-home-029",
+      "en": "yard",
+      "picturable": true,
+      "scene": "A green grassy yard with a small swing and a ball on the grass."
+    },
+    {
+      "id": "v-home-030",
+      "en": "balcony",
+      "picturable": true,
+      "scene": "A small balcony with a railing and potted flowers, a little chair in the corner."
+    },
+    {
+      "id": "v-home-031",
+      "en": "closet",
+      "picturable": true,
+      "scene": "A wooden wardrobe with both doors open, clothes hanging inside on hangers."
+    },
+    {
+      "id": "v-home-032",
+      "en": "shelf",
+      "picturable": true,
+      "scene": "A single wooden wall shelf holding a few toys and a small plant."
+    },
+    {
+      "id": "v-home-033",
+      "en": "drawer",
+      "picturable": true,
+      "scene": "A wooden dresser with one drawer pulled open, colorful socks inside."
+    },
+    {
+      "id": "v-home-034",
+      "en": "curtains",
+      "picturable": true,
+      "scene": "A window with long flowing curtains tied back on both sides, sunlight coming through."
+    },
+    {
+      "id": "v-home-035",
+      "en": "rug",
+      "picturable": true,
+      "scene": "A soft round patterned rug with fringed edges, lying flat."
+    },
+    {
+      "id": "v-home-036",
+      "en": "mirror",
+      "picturable": true,
+      "scene": "Bean looking into a standing mirror and making a funny face at the reflection."
+    },
+    {
+      "id": "v-home-037",
+      "en": "cushion",
+      "picturable": true,
+      "scene": "A soft square cushion in pastel colors with a little tassel at each corner."
+    },
+    {
+      "id": "v-home-038",
+      "en": "bookshelf",
+      "picturable": true,
+      "scene": "A tall wooden bookshelf full of colorful children's picture books."
+    },
+    {
+      "id": "v-home-039",
+      "en": "hallway",
+      "picturable": true,
+      "scene": "A long narrow hallway with doors on both sides and a runner rug down the middle."
+    },
+    {
+      "id": "v-home-040",
+      "en": "garage",
+      "picturable": true,
+      "scene": "A small garage with the door open and a little family car parked inside."
+    },
+    {
+      "id": "v-home-041",
+      "en": "playroom",
+      "picturable": true,
+      "scene": "A bright playroom corner with a toy box, blocks, a rocking horse and a small play mat."
+    },
+    {
+      "id": "v-home-042",
+      "en": "rooftop",
+      "picturable": true,
+      "scene": "Bean on a flat rooftop with a low railing, flying a colorful kite into the sky."
+    },
+    {
+      "id": "v-home-043",
+      "en": "washing machine",
+      "picturable": true,
+      "scene": "A white front-loading washing machine with clothes spinning behind the round glass door."
+    },
+    {
+      "id": "v-home-044",
+      "en": "broom",
+      "picturable": true,
+      "scene": "A traditional Vietnamese straw broom with a short bamboo handle, sweeping a small dust pile."
+    },
+    {
+      "id": "v-home-045",
+      "en": "vacuum",
+      "picturable": true,
+      "scene": "A small upright vacuum cleaner sucking up crumbs from a rug, little motion lines."
+    },
+    {
+      "id": "v-home-046",
+      "en": "mop",
+      "picturable": true,
+      "scene": "A mop with a string head and a bucket of soapy water beside it."
+    },
+    {
+      "id": "v-home-047",
+      "en": "dust",
+      "picturable": true,
+      "scene": "A finger swiping through a thick layer of gray dust on a shelf, a little dust puff floating up."
+    },
+    {
+      "id": "v-home-048",
+      "en": "outlet",
+      "picturable": true,
+      "scene": "A white wall power outlet with a plastic safety cover pushed into it."
+    },
+    {
+      "id": "v-home-049",
+      "en": "chores",
+      "picturable": true,
+      "scene": "Bean happily helping with chores, carrying a laundry basket full of clothes, a small broom tucked under the arm."
+    },
+    {
+      "id": "v-home-050",
+      "en": "railing",
+      "picturable": true,
+      "scene": "Bean walking down a few steps holding onto a wooden stair railing with one hand."
+    },
+    {
+      "id": "v-home-051",
+      "en": "stool",
+      "picturable": true,
+      "scene": "Bean standing on a small wooden step stool to reach a bathroom sink."
+    },
+    {
+      "id": "v-home-052",
+      "en": "doorknob",
+      "picturable": true,
+      "scene": "Bean's small hand reaching up and turning a round brass doorknob on a wooden door."
+    },
+    {
+      "id": "v-home-053",
+      "en": "gate",
+      "picturable": true,
+      "scene": "A small green metal front gate with vertical bars, slightly open, between two short brick posts."
+    },
+    {
+      "id": "v-home-054",
+      "en": "fence",
+      "picturable": true,
+      "scene": "A short section of white wooden picket fence with pointed tops standing on a little strip of grass."
+    },
+    {
+      "id": "v-home-055",
+      "en": "armchair",
+      "picturable": true,
+      "scene": "A plump cozy mustard-yellow armchair with rounded arms and a small cushion."
+    },
+    {
+      "id": "v-home-056",
+      "en": "mess",
+      "picturable": true,
+      "scene": "Bean standing in the middle of scattered toys, blocks and crumpled papers on the floor, hands on her cheeks."
+    },
+    {
+      "id": "v-home-057",
+      "en": "tidy up",
+      "picturable": true,
+      "scene": "Bean happily dropping toy blocks into a big toy box, the floor around her clean."
+    },
+    {
+      "id": "v-home-058",
+      "en": "elevator",
+      "picturable": true,
+      "scene": "Shiny silver elevator doors sliding open, a small round call button glowing beside them, a bright empty cabin inside."
+    },
+    {
+      "id": "v-home-059",
+      "en": "ceiling fan",
+      "picturable": true,
+      "scene": "A white ceiling fan with four wooden blades hanging from a short rod, little swirl lines showing it spinning."
+    },
+    {
+      "id": "v-home-060",
+      "en": "vase",
+      "picturable": true,
+      "scene": "A blue ceramic vase holding a small bunch of pink and yellow flowers."
+    },
+    {
+      "id": "v-home-061",
+      "en": "porch",
+      "picturable": true,
+      "scene": "A small wooden front porch with two steps, a little roof overhead and a potted plant beside the door."
+    },
+    {
+      "id": "v-home-062",
+      "en": "wardrobe",
+      "picturable": true,
+      "scene": "A tall wooden wardrobe with two doors slightly open, showing a few hanging colorful clothes inside."
+    },
+    {
+      "id": "v-home-063",
+      "en": "picture frame",
+      "picturable": true,
+      "scene": "A wooden picture frame standing on a little stand, holding a simple child's crayon drawing of a sun."
+    },
+    {
+      "id": "v-home-064",
+      "en": "plant pot",
+      "picturable": true,
+      "scene": "A terracotta plant pot with a small green leafy plant growing out of it."
+    },
+    {
+      "id": "v-home-065",
+      "en": "dustpan",
+      "picturable": true,
+      "scene": "A red plastic dustpan with a short handle and a small matching hand brush beside it."
+    },
+    {
+      "id": "v-home-066",
+      "en": "shoe rack",
+      "picturable": true,
+      "scene": "A small wooden shoe rack with two shelves holding a few pairs of colorful kid and adult shoes."
+    },
+    {
+      "id": "v-home-067",
+      "en": "coat hook",
+      "picturable": true,
+      "scene": "A row of three wooden wall coat hooks with a small red raincoat hanging on the lowest one."
+    },
+    {
+      "id": "v-home-068",
+      "en": "blinds",
+      "picturable": true,
+      "scene": "A window covered by white horizontal slat blinds, half tilted open with sunlight peeking through the gaps."
+    },
+    {
+      "id": "v-home-069",
+      "en": "windowsill",
+      "picturable": true,
+      "scene": "A white window with a wide windowsill holding a tiny potted cactus in the sunlight."
+    },
+    {
+      "id": "v-home-070",
+      "en": "mosquito net",
+      "picturable": true,
+      "scene": "A small bed covered by a white sheer mosquito net hanging down from above like a soft tent."
+    },
+    {
+      "id": "v-home-071",
+      "en": "heater",
+      "picturable": true,
+      "scene": "A small white electric space heater with glowing orange coils and gentle wavy heat lines."
+    },
+    {
+      "id": "v-home-072",
+      "en": "basement",
+      "picturable": true,
+      "scene": "A cozy lit basement room with wooden stairs coming down and stacked cardboard boxes against the wall."
+    },
+    {
+      "id": "v-home-073",
+      "en": "attic",
+      "picturable": true,
+      "scene": "A cozy attic room under a slanted wooden roof with a small round window and an old trunk."
+    },
+    {
+      "id": "v-home-074",
+      "en": "apartment",
+      "picturable": true,
+      "scene": "A tall friendly apartment building with many rows of small windows, little balconies and plants."
+    },
+    {
+      "id": "v-home-075",
+      "en": "ironing board",
+      "picturable": true,
+      "scene": "A folding ironing board with a flowery cover and a clothes iron resting upright on its end."
+    },
+    {
+      "id": "v-home-076",
+      "en": "smoke alarm",
+      "picturable": true,
+      "scene": "A round white smoke alarm on a ceiling with a small red light glowing in the center."
+    },
+    {
+      "id": "v-home-077",
+      "en": "cabinet",
+      "picturable": true,
+      "scene": "A wooden wall cabinet with one door open showing neat stacks of cups and plates inside."
+    },
+    {
+      "id": "v-home-078",
+      "en": "clothesline",
+      "picturable": true,
+      "scene": "A clothesline strung between two poles with a few small shirts and socks pinned with wooden clothespins."
+    }
+  ]
+}

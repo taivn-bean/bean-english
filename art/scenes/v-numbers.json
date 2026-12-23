@@ -1,0 +1,672 @@
+{
+  "deckId": "v-numbers",
+  "items": [
+    {
+      "id": "v-numbers-001",
+      "en": "one",
+      "picturable": true,
+      "scene": "One single little blue bird perched alone, centered, with lots of empty space around it."
+    },
+    {
+      "id": "v-numbers-002",
+      "en": "two",
+      "picturable": true,
+      "scene": "Two little yellow ducklings standing side by side, facing forward, clearly separate."
+    },
+    {
+      "id": "v-numbers-003",
+      "en": "three",
+      "picturable": true,
+      "scene": "Three round red apples lined up in a neat row, evenly spaced."
+    },
+    {
+      "id": "v-numbers-004",
+      "en": "four",
+      "picturable": true,
+      "scene": "Four chubby brown puppies sitting in a neat row, each clearly separate."
+    },
+    {
+      "id": "v-numbers-005",
+      "en": "five",
+      "picturable": true,
+      "scene": "Bean holding up one open hand with all five fingers spread wide, smiling."
+    },
+    {
+      "id": "v-numbers-006",
+      "en": "six",
+      "picturable": true,
+      "scene": "Six white eggs in an open egg carton, two neat rows of three."
+    },
+    {
+      "id": "v-numbers-007",
+      "en": "seven",
+      "picturable": true,
+      "scene": "A birthday cake with seven lit candles in one evenly spaced row on top."
+    },
+    {
+      "id": "v-numbers-008",
+      "en": "eight",
+      "picturable": true,
+      "scene": "A friendly cartoon spider with eight long legs clearly spread out, smiling."
+    },
+    {
+      "id": "v-numbers-009",
+      "en": "nine",
+      "picturable": true,
+      "scene": "Nine round balloons in different colors arranged in a neat three-by-three grid, strings hanging down."
+    },
+    {
+      "id": "v-numbers-010",
+      "en": "ten",
+      "picturable": true,
+      "scene": "Bean holding up both hands with all ten fingers spread wide, beaming."
+    },
+    {
+      "id": "v-numbers-011",
+      "en": "eleven",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "11",
+        "decoration": "eleven tiny colorful dots in a neat row",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-012",
+      "en": "twelve",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "12",
+        "decoration": "a tiny egg carton with eggs",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-013",
+      "en": "thirteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "13",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-014",
+      "en": "fourteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "14",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-015",
+      "en": "fifteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "15",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-016",
+      "en": "sixteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "16",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-017",
+      "en": "seventeen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "17",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-018",
+      "en": "eighteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "18",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-019",
+      "en": "nineteen",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "19",
+        "decoration": "a tiny pile of colorful marbles",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-020",
+      "en": "twenty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "20",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-021",
+      "en": "thirty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "30",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-022",
+      "en": "forty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "40",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-023",
+      "en": "fifty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "50",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-024",
+      "en": "sixty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "60",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-025",
+      "en": "seventy",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "70",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-026",
+      "en": "eighty",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "80",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-027",
+      "en": "ninety",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "90",
+        "decoration": "a tiny stack of colorful toy blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-028",
+      "en": "hundred",
+      "picturable": false,
+      "scene": "",
+      "reason": "too many objects to count at 128px; would need a written numeral",
+      "lettering": {
+        "text": "100",
+        "decoration": "a tiny gold medal with confetti",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-029",
+      "en": "zero",
+      "picturable": true,
+      "scene": "An empty white plate with only a few crumbs left, Bean beside it shrugging with open empty palms."
+    },
+    {
+      "id": "v-numbers-030",
+      "en": "thousand",
+      "picturable": true,
+      "scene": "A huge sparkling night sky filled with countless tiny twinkling stars, shaped as a round cluster."
+    },
+    {
+      "id": "v-numbers-031",
+      "en": "first",
+      "picturable": true,
+      "scene": "Bean standing on the top step of a winners' podium, arms raised, wearing a shiny gold medal."
+    },
+    {
+      "id": "v-numbers-032",
+      "en": "third",
+      "picturable": true,
+      "scene": "Bean standing on the lowest step of a three-step winners' podium wearing a bronze medal, smiling bravely."
+    },
+    {
+      "id": "v-numbers-033",
+      "en": "last",
+      "picturable": true,
+      "scene": "A line of four toddlers in a queue with Bean standing at the very end, looking back."
+    },
+    {
+      "id": "v-numbers-034",
+      "en": "next",
+      "picturable": true,
+      "scene": "Bean waiting at the front of a short line, stepping forward eagerly while a child ahead leaves the slide."
+    },
+    {
+      "id": "v-numbers-035",
+      "en": "more",
+      "picturable": true,
+      "scene": "Bean holding out a bowl for more, while Mom adds another big scoop of rice into it."
+    },
+    {
+      "id": "v-numbers-036",
+      "en": "less",
+      "picturable": true,
+      "scene": "Two identical clear glasses side by side, one full of orange juice and one with only a little at the bottom."
+    },
+    {
+      "id": "v-numbers-037",
+      "en": "half",
+      "picturable": true,
+      "scene": "A round orange cut neatly into two equal halves, side by side."
+    },
+    {
+      "id": "v-numbers-038",
+      "en": "all",
+      "picturable": true,
+      "scene": "Bean showing an empty bowl upside down with a satisfied smile and full tummy, all gone."
+    },
+    {
+      "id": "v-numbers-039",
+      "en": "none",
+      "picturable": true,
+      "scene": "Bean peering into an empty cookie jar with a sad surprised face, nothing inside."
+    },
+    {
+      "id": "v-numbers-040",
+      "en": "some",
+      "picturable": true,
+      "scene": "A plate with a small handful of cookies and a few crumbs, about four or five scattered."
+    },
+    {
+      "id": "v-numbers-041",
+      "en": "a lot",
+      "picturable": true,
+      "scene": "Bean surrounded by a huge cloud of soap bubbles filling the whole space, laughing."
+    },
+    {
+      "id": "v-numbers-042",
+      "en": "a few",
+      "picturable": true,
+      "scene": "Bean holding out a small palm with just three blueberries in it."
+    },
+    {
+      "id": "v-numbers-043",
+      "en": "how many",
+      "picturable": true,
+      "scene": "Bean pointing at a flock of birds on a wire with a puzzled curious face, one finger raised counting."
+    },
+    {
+      "id": "v-numbers-044",
+      "en": "enough",
+      "picturable": true,
+      "scene": "Bean holding up a flat hand to stop Mom pouring more juice into an already full cup."
+    },
+    {
+      "id": "v-numbers-045",
+      "en": "pair",
+      "picturable": true,
+      "scene": "A pair of matching striped socks side by side, red and white."
+    },
+    {
+      "id": "v-numbers-046",
+      "en": "both",
+      "picturable": true,
+      "scene": "Bean holding one ice cream cone in each hand, both raised, grinning."
+    },
+    {
+      "id": "v-numbers-047",
+      "en": "each",
+      "picturable": true,
+      "scene": "Three children each holding exactly one balloon, all same size, standing in a row."
+    },
+    {
+      "id": "v-numbers-048",
+      "en": "count",
+      "picturable": true,
+      "scene": "Bean counting toy blocks aloud, pointing a finger at each block in a row, mouth open."
+    },
+    {
+      "id": "v-numbers-049",
+      "en": "number",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"number\" needs a written numeral to show",
+      "lettering": {
+        "text": "Number",
+        "decoration": "a tiny abacus with colorful beads"
+      }
+    },
+    {
+      "id": "v-numbers-050",
+      "en": "plus",
+      "picturable": false,
+      "scene": "",
+      "reason": "math symbol concept needs written numerals and symbols",
+      "lettering": {
+        "text": "+",
+        "decoration": "two tiny red apples coming together",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-051",
+      "en": "minus",
+      "picturable": false,
+      "scene": "",
+      "reason": "math symbol concept needs written numerals and symbols",
+      "lettering": {
+        "text": "−",
+        "decoration": "a tiny red apple with one bite taken",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-052",
+      "en": "equals",
+      "picturable": false,
+      "scene": "",
+      "reason": "math symbol concept needs written numerals and symbols",
+      "lettering": {
+        "text": "=",
+        "decoration": "two tiny matching balanced pans of a toy scale",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-numbers-053",
+      "en": "many",
+      "picturable": true,
+      "scene": "A big bunch of many colorful balloons tied together, Bean holding the strings and looking up in amazement."
+    },
+    {
+      "id": "v-numbers-054",
+      "en": "one more",
+      "picturable": true,
+      "scene": "Bean holding up one finger with a pleading grin, a plate with one last cookie in front of her."
+    },
+    {
+      "id": "v-numbers-055",
+      "en": "another",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract quantity word",
+      "lettering": {
+        "text": "Another",
+        "decoration": "two tiny identical apples side by side"
+      }
+    },
+    {
+      "id": "v-numbers-056",
+      "en": "one by one",
+      "picturable": true,
+      "scene": "Three yellow ducklings walking in a neat line behind each other, one after another, tiny footprints behind."
+    },
+    {
+      "id": "v-numbers-057",
+      "en": "only one",
+      "picturable": true,
+      "scene": "A small plate with just a single chocolate chip cookie in the middle, a few crumbs around it."
+    },
+    {
+      "id": "v-numbers-058",
+      "en": "extra",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract quantity word",
+      "lettering": {
+        "text": "Extra",
+        "decoration": "a tiny cupcake with one extra cherry on top"
+      }
+    },
+    {
+      "id": "v-numbers-059",
+      "en": "add",
+      "picturable": true,
+      "scene": "Bean placing one more red block on top of a small stack of two blocks, a happy focused face."
+    },
+    {
+      "id": "v-numbers-060",
+      "en": "take away",
+      "picturable": true,
+      "scene": "Bean lifting one cookie away from a plate of three cookies, looking at the two that are left."
+    },
+    {
+      "id": "v-numbers-061",
+      "en": "how old",
+      "picturable": true,
+      "scene": "Bean proudly holding up three fingers next to a small birthday cake with three lit candles."
+    },
+    {
+      "id": "v-numbers-062",
+      "en": "fourth",
+      "picturable": false,
+      "scene": "",
+      "reason": "ordinal needs a written numeral",
+      "lettering": {
+        "text": "4th",
+        "symbol": true,
+        "decoration": "a tiny ribbon medal"
+      }
+    },
+    {
+      "id": "v-numbers-063",
+      "en": "fifth",
+      "picturable": false,
+      "scene": "",
+      "reason": "ordinal needs a written numeral",
+      "lettering": {
+        "text": "5th",
+        "symbol": true,
+        "decoration": "a tiny birthday cupcake with a candle"
+      }
+    },
+    {
+      "id": "v-numbers-064",
+      "en": "tenth",
+      "picturable": false,
+      "scene": "",
+      "reason": "ordinal needs a written numeral",
+      "lettering": {
+        "text": "10th",
+        "symbol": true,
+        "decoration": "a tiny star badge"
+      }
+    },
+    {
+      "id": "v-numbers-065",
+      "en": "twice",
+      "picturable": false,
+      "scene": "",
+      "reason": "frequency is hard to show in one image",
+      "lettering": {
+        "text": "Twice",
+        "decoration": "two tiny bouncing balls side by side"
+      }
+    },
+    {
+      "id": "v-numbers-066",
+      "en": "double",
+      "picturable": true,
+      "scene": "A waffle cone with two big stacked scoops of ice cream, one strawberry and one vanilla."
+    },
+    {
+      "id": "v-numbers-067",
+      "en": "most",
+      "picturable": true,
+      "scene": "Three glass jars of marbles side by side, the middle one overflowing with the most marbles, the others nearly empty."
+    },
+    {
+      "id": "v-numbers-068",
+      "en": "fewer",
+      "picturable": true,
+      "scene": "Two small plates side by side, one with many red apples and one with only two apples."
+    },
+    {
+      "id": "v-numbers-069",
+      "en": "even number",
+      "picturable": false,
+      "scene": "",
+      "reason": "math concept needs numerals",
+      "lettering": {
+        "text": "2 4 6 8",
+        "symbol": true,
+        "decoration": "two tiny pairs of matching socks"
+      }
+    },
+    {
+      "id": "v-numbers-070",
+      "en": "odd number",
+      "picturable": false,
+      "scene": "",
+      "reason": "math concept needs numerals",
+      "lettering": {
+        "text": "1 3 5 7",
+        "symbol": true,
+        "decoration": "three tiny socks, one without a partner"
+      }
+    },
+    {
+      "id": "v-numbers-071",
+      "en": "least",
+      "picturable": true,
+      "scene": "Three glass jars side by side, two full of colorful candies and one with just a single candy at the bottom."
+    },
+    {
+      "id": "v-numbers-072",
+      "en": "dozen",
+      "picturable": true,
+      "scene": "An open egg carton holding twelve smooth brown eggs in two neat rows of six."
+    },
+    {
+      "id": "v-numbers-073",
+      "en": "million",
+      "picturable": false,
+      "scene": "",
+      "reason": "too large to show; needs a numeral",
+      "lettering": {
+        "text": "1,000,000",
+        "symbol": true,
+        "decoration": "a tiny pile of sparkling stars"
+      }
+    },
+    {
+      "id": "v-numbers-074",
+      "en": "times",
+      "picturable": false,
+      "scene": "",
+      "reason": "math operation needs a symbol",
+      "lettering": {
+        "text": "×",
+        "symbol": true,
+        "decoration": "two tiny groups of three dots"
+      }
+    },
+    {
+      "id": "v-numbers-075",
+      "en": "divide",
+      "picturable": true,
+      "scene": "A round pizza cut into four equal slices, a pizza cutter beside it, each slice slightly pulled apart."
+    },
+    {
+      "id": "v-numbers-076",
+      "en": "total",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract math word",
+      "lettering": {
+        "text": "Total",
+        "decoration": "a tiny pile of coins being added up"
+      }
+    },
+    {
+      "id": "v-numbers-077",
+      "en": "quarter",
+      "picturable": true,
+      "scene": "A round orange cut into four equal wedges, with one wedge pulled slightly away from the rest."
+    },
+    {
+      "id": "v-numbers-078",
+      "en": "digit",
+      "picturable": false,
+      "scene": "",
+      "reason": "concept needs numerals",
+      "lettering": {
+        "text": "0-9",
+        "symbol": true,
+        "decoration": "a tiny pocket calculator with round buttons"
+      }
+    }
+  ]
+}

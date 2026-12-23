@@ -1,0 +1,473 @@
+{
+  "deckId": "v-clothes",
+  "items": [
+    {
+      "id": "v-clothes-001",
+      "en": "clothes",
+      "picturable": true,
+      "scene": "A neat pile of folded children's clothes: a t-shirt, shorts, a dress and socks stacked together."
+    },
+    {
+      "id": "v-clothes-002",
+      "en": "shirt",
+      "picturable": true,
+      "scene": "A blue button-up shirt with a collar and short sleeves, laid flat in front view."
+    },
+    {
+      "id": "v-clothes-003",
+      "en": "t-shirt",
+      "picturable": true,
+      "scene": "A plain red short-sleeved t-shirt with a round neck, laid flat in front view."
+    },
+    {
+      "id": "v-clothes-004",
+      "en": "pants",
+      "picturable": true,
+      "scene": "A pair of long blue children's pants laid flat in front view, both legs fully visible."
+    },
+    {
+      "id": "v-clothes-005",
+      "en": "shorts",
+      "picturable": true,
+      "scene": "A pair of red children's shorts with an elastic waist, laid flat in front view."
+    },
+    {
+      "id": "v-clothes-006",
+      "en": "jeans",
+      "picturable": true,
+      "scene": "A pair of classic blue denim jeans with pockets and stitching, laid flat in front view."
+    },
+    {
+      "id": "v-clothes-007",
+      "en": "dress",
+      "picturable": true,
+      "scene": "A pretty pink sleeveless children's dress with a flared skirt and a small bow at the waist."
+    },
+    {
+      "id": "v-clothes-008",
+      "en": "skirt",
+      "picturable": true,
+      "scene": "A purple pleated children's skirt with an elastic waistband, laid flat in front view."
+    },
+    {
+      "id": "v-clothes-009",
+      "en": "socks",
+      "picturable": true,
+      "scene": "A pair of white children's socks with red stripes at the top, side by side."
+    },
+    {
+      "id": "v-clothes-010",
+      "en": "shoes",
+      "picturable": true,
+      "scene": "A pair of small brown leather children's shoes with velcro straps, side by side in 3/4 view."
+    },
+    {
+      "id": "v-clothes-011",
+      "en": "sneakers",
+      "picturable": true,
+      "scene": "A pair of colorful children's sneakers with white rubber soles and laces, side by side in 3/4 view."
+    },
+    {
+      "id": "v-clothes-012",
+      "en": "sandals",
+      "picturable": true,
+      "scene": "A pair of small children's sandals with crossed straps and back straps, side by side."
+    },
+    {
+      "id": "v-clothes-013",
+      "en": "flip-flops",
+      "picturable": true,
+      "scene": "A pair of bright blue rubber flip-flops with a thong strap between the toes, side by side."
+    },
+    {
+      "id": "v-clothes-014",
+      "en": "slippers",
+      "picturable": true,
+      "scene": "A pair of fluffy soft pink indoor slippers with bunny faces, side by side."
+    },
+    {
+      "id": "v-clothes-015",
+      "en": "boots",
+      "picturable": true,
+      "scene": "A pair of shiny yellow rubber rain boots, side by side in 3/4 view."
+    },
+    {
+      "id": "v-clothes-016",
+      "en": "hat",
+      "picturable": true,
+      "scene": "A round straw sun hat with a wide brim and a red ribbon band."
+    },
+    {
+      "id": "v-clothes-017",
+      "en": "cap",
+      "picturable": true,
+      "scene": "A green baseball cap with a curved front brim, shown in 3/4 view."
+    },
+    {
+      "id": "v-clothes-018",
+      "en": "jacket",
+      "picturable": true,
+      "scene": "A zipped-up orange children's jacket with a hood down and two front pockets."
+    },
+    {
+      "id": "v-clothes-019",
+      "en": "coat",
+      "picturable": true,
+      "scene": "A long warm navy wool coat with big buttons, shown in front view."
+    },
+    {
+      "id": "v-clothes-020",
+      "en": "sweater",
+      "picturable": true,
+      "scene": "A cozy knitted red children's sweater with a cable pattern, laid flat."
+    },
+    {
+      "id": "v-clothes-021",
+      "en": "hoodie",
+      "picturable": true,
+      "scene": "A gray children's hoodie with a hood that has little bear ears, laid flat."
+    },
+    {
+      "id": "v-clothes-022",
+      "en": "raincoat",
+      "picturable": true,
+      "scene": "A bright yellow children's raincoat with a hood and toggle buttons, a few raindrops on it."
+    },
+    {
+      "id": "v-clothes-023",
+      "en": "umbrella",
+      "picturable": true,
+      "scene": "A big open red umbrella with a curved handle, a few raindrops bouncing off the top."
+    },
+    {
+      "id": "v-clothes-024",
+      "en": "scarf",
+      "picturable": true,
+      "scene": "A long knitted scarf with red and white stripes and fringed ends, loosely curled."
+    },
+    {
+      "id": "v-clothes-025",
+      "en": "gloves",
+      "picturable": true,
+      "scene": "A pair of warm knitted blue five-finger gloves, side by side."
+    },
+    {
+      "id": "v-clothes-026",
+      "en": "belt",
+      "picturable": true,
+      "scene": "A brown leather belt with a shiny silver buckle, loosely curled."
+    },
+    {
+      "id": "v-clothes-027",
+      "en": "underwear",
+      "picturable": true,
+      "scene": "A pair of white children's underpants with a small star print, laid flat."
+    },
+    {
+      "id": "v-clothes-028",
+      "en": "swimsuit",
+      "picturable": true,
+      "scene": "A one-piece children's swimsuit in turquoise with little fish print, laid flat."
+    },
+    {
+      "id": "v-clothes-029",
+      "en": "leggings",
+      "picturable": true,
+      "scene": "A pair of purple sparkly children's leggings laid flat, both legs fully visible."
+    },
+    {
+      "id": "v-clothes-030",
+      "en": "sunglasses",
+      "picturable": true,
+      "scene": "A pair of round dark sunglasses with a bright red frame, front view."
+    },
+    {
+      "id": "v-clothes-031",
+      "en": "necklace",
+      "picturable": true,
+      "scene": "A delicate necklace of pearl beads with a small heart pendant, laid in a loop."
+    },
+    {
+      "id": "v-clothes-032",
+      "en": "bracelet",
+      "picturable": true,
+      "scene": "A rainbow-colored beaded bracelet in a round loop."
+    },
+    {
+      "id": "v-clothes-033",
+      "en": "hair clip",
+      "picturable": true,
+      "scene": "A small butterfly-shaped hair clip in pink and yellow, large and detailed."
+    },
+    {
+      "id": "v-clothes-034",
+      "en": "headband",
+      "picturable": true,
+      "scene": "A pink headband with a big polka-dot bow on top."
+    },
+    {
+      "id": "v-clothes-035",
+      "en": "button",
+      "picturable": true,
+      "scene": "One big round blue sewing button with four holes, shown large."
+    },
+    {
+      "id": "v-clothes-036",
+      "en": "zipper",
+      "picturable": true,
+      "scene": "A close-up of a metal zipper half open, the pull tab sliding upward with small motion lines."
+    },
+    {
+      "id": "v-clothes-037",
+      "en": "pocket",
+      "picturable": true,
+      "scene": "A pair of denim shorts with one front pocket shown large, a small toy car peeking out of it."
+    },
+    {
+      "id": "v-clothes-038",
+      "en": "sleeve",
+      "picturable": true,
+      "scene": "Bean holding up one arm to show the long striped sleeve of a sweater, pointing at the cuff."
+    },
+    {
+      "id": "v-clothes-039",
+      "en": "collar",
+      "picturable": true,
+      "scene": "A white shirt collar shown close-up with its two pointed tips neatly folded down."
+    },
+    {
+      "id": "v-clothes-040",
+      "en": "shoelaces",
+      "picturable": true,
+      "scene": "One sneaker with long white shoelaces untied and dangling loose to both sides."
+    },
+    {
+      "id": "v-clothes-041",
+      "en": "hood",
+      "picturable": true,
+      "scene": "Bean wearing a yellow raincoat with the hood pulled up over the head, smiling, raindrops around."
+    },
+    {
+      "id": "v-clothes-042",
+      "en": "get dressed",
+      "picturable": true,
+      "scene": "Bean pulling a t-shirt over the head, one arm through the sleeve, shorts already on."
+    },
+    {
+      "id": "v-clothes-043",
+      "en": "put on",
+      "picturable": true,
+      "scene": "Bean sitting and pulling a shoe onto one foot with both hands, concentrating."
+    },
+    {
+      "id": "v-clothes-044",
+      "en": "take off",
+      "picturable": true,
+      "scene": "Bean pulling off one muddy boot with both hands, leaning back, a small mud splash."
+    },
+    {
+      "id": "v-clothes-045",
+      "en": "zip up",
+      "picturable": true,
+      "scene": "Bean zipping up a jacket all the way to the chin with a proud smile, motion lines at the zipper."
+    },
+    {
+      "id": "v-clothes-046",
+      "en": "tie",
+      "picturable": true,
+      "scene": "Bean tying shoelaces into a bow on one sneaker with focused tongue-out face."
+    },
+    {
+      "id": "v-clothes-047",
+      "en": "inside out",
+      "picturable": true,
+      "scene": "Bean wearing a t-shirt inside out with visible seams and the tag sticking out at the front, looking down surprised."
+    },
+    {
+      "id": "v-clothes-048",
+      "en": "fold",
+      "picturable": true,
+      "scene": "Bean carefully folding a small t-shirt in half on a little stack of folded clothes."
+    },
+    {
+      "id": "v-clothes-049",
+      "en": "hanger",
+      "picturable": true,
+      "scene": "A plain wooden clothes hanger with a metal hook, a tiny shirt hanging on it."
+    },
+    {
+      "id": "v-clothes-050",
+      "en": "laundry",
+      "picturable": true,
+      "scene": "A laundry basket overflowing with a big heap of colorful clothes and socks."
+    },
+    {
+      "id": "v-clothes-051",
+      "en": "outfit",
+      "picturable": true,
+      "scene": "Bean posing proudly in a coordinated outfit of a cap, striped shirt, shorts and sneakers, arms out."
+    },
+    {
+      "id": "v-clothes-052",
+      "en": "fit",
+      "picturable": true,
+      "scene": "Bean trying on a new jacket that fits perfectly, giving a happy thumbs-up."
+    },
+    {
+      "id": "v-clothes-053",
+      "en": "vest",
+      "picturable": true,
+      "scene": "A small knitted button-up sleeveless vest in warm mustard yellow with a diamond pattern, shown flat from the front."
+    },
+    {
+      "id": "v-clothes-054",
+      "en": "overalls",
+      "picturable": true,
+      "scene": "A pair of small denim blue overalls with two shoulder straps, shiny buttons and a front bib pocket, shown flat from the front."
+    },
+    {
+      "id": "v-clothes-055",
+      "en": "tights",
+      "picturable": true,
+      "scene": "A pair of soft pink tights laid flat with long legs and little feet, gently stretched to show their shape."
+    },
+    {
+      "id": "v-clothes-056",
+      "en": "mittens",
+      "picturable": true,
+      "scene": "A pair of cozy red knitted mittens with white snowflake stitching and a soft string connecting them."
+    },
+    {
+      "id": "v-clothes-057",
+      "en": "earmuffs",
+      "picturable": true,
+      "scene": "Bean smiling and wearing big fluffy white earmuffs on a curved pink band, hands touching them happily."
+    },
+    {
+      "id": "v-clothes-058",
+      "en": "beanie",
+      "picturable": true,
+      "scene": "A soft knitted blue beanie hat with a folded brim and a fluffy white pom-pom on top."
+    },
+    {
+      "id": "v-clothes-059",
+      "en": "tank top",
+      "picturable": true,
+      "scene": "A small light green sleeveless tank top with wide armholes, shown flat from the front."
+    },
+    {
+      "id": "v-clothes-060",
+      "en": "onesie",
+      "picturable": true,
+      "scene": "A tiny white baby bodysuit with short sleeves, snap buttons at the bottom and small yellow duck prints, shown flat."
+    },
+    {
+      "id": "v-clothes-061",
+      "en": "earrings",
+      "picturable": true,
+      "scene": "A pair of small golden star-shaped earrings with tiny sparkles, lying side by side."
+    },
+    {
+      "id": "v-clothes-062",
+      "en": "ring",
+      "picturable": true,
+      "scene": "A single shiny gold ring with a small sparkling pink gem, shown at a 3/4 angle."
+    },
+    {
+      "id": "v-clothes-063",
+      "en": "wristwatch",
+      "picturable": true,
+      "scene": "A child-size analog wristwatch with a round white face, simple hands and a bright blue strap, shown flat."
+    },
+    {
+      "id": "v-clothes-064",
+      "en": "glasses",
+      "picturable": true,
+      "scene": "Bean wearing round red glasses, pushing them up her nose with one finger and smiling brightly."
+    },
+    {
+      "id": "v-clothes-065",
+      "en": "sun hat",
+      "picturable": true,
+      "scene": "A wide-brimmed straw hat with a pink ribbon tied around the crown, shown at a 3/4 angle."
+    },
+    {
+      "id": "v-clothes-066",
+      "en": "buckle",
+      "picturable": true,
+      "scene": "A brown leather belt end with a large shiny square metal buckle in the center, clearly shown."
+    },
+    {
+      "id": "v-clothes-067",
+      "en": "blouse",
+      "picturable": true,
+      "scene": "A soft white blouse with puffy short sleeves, a round collar and tiny pink flower print, shown flat."
+    },
+    {
+      "id": "v-clothes-068",
+      "en": "suit",
+      "picturable": true,
+      "scene": "Dad standing proudly in a dark navy suit with a white shirt and red tie, straightening his jacket and smiling."
+    },
+    {
+      "id": "v-clothes-069",
+      "en": "wear",
+      "picturable": true,
+      "scene": "Bean happily pulling a yellow sun hat onto her head with both hands, wearing a matching yellow dress."
+    },
+    {
+      "id": "v-clothes-070",
+      "en": "change clothes",
+      "picturable": true,
+      "scene": "Bean pulling a fresh striped shirt over her head, a small pile of folded clothes beside her."
+    },
+    {
+      "id": "v-clothes-071",
+      "en": "comfy",
+      "picturable": true,
+      "scene": "Bean in a soft oversized hoodie and fuzzy socks, hugging herself with eyes closed and a blissful smile."
+    },
+    {
+      "id": "v-clothes-072",
+      "en": "matching",
+      "picturable": true,
+      "scene": "Bean and Bin standing side by side grinning, both wearing identical red-and-white striped shirts."
+    },
+    {
+      "id": "v-clothes-073",
+      "en": "size",
+      "picturable": true,
+      "scene": "Three T-shirts of the same blue color in small, medium and large laid side by side from smallest to biggest."
+    },
+    {
+      "id": "v-clothes-074",
+      "en": "laundry basket",
+      "picturable": true,
+      "scene": "A round woven laundry basket with handles, filled to the top with colorful folded and crumpled clothes."
+    },
+    {
+      "id": "v-clothes-075",
+      "en": "dresser",
+      "picturable": true,
+      "scene": "A small wooden chest of drawers with three drawers and round knobs, one drawer slightly open showing folded clothes."
+    },
+    {
+      "id": "v-clothes-076",
+      "en": "try on",
+      "picturable": true,
+      "scene": "Bean in front of a mirror holding a new dress up against herself, tilting her head with a curious smile."
+    },
+    {
+      "id": "v-clothes-077",
+      "en": "untie",
+      "picturable": true,
+      "scene": "Bean sitting on the floor pulling the loop of a sneaker lace loose with both hands, concentrating with her tongue out."
+    },
+    {
+      "id": "v-clothes-078",
+      "en": "stain",
+      "picturable": true,
+      "scene": "A plain white T-shirt with one big round red sauce splotch in the middle of the chest, shown flat."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "deckId": "v-describing",
+  "items": [
+    {
+      "id": "v-describing-001",
+      "en": "shiny",
+      "picturable": true,
+      "scene": "A bright red toy car polished to a high gloss, gleaming white highlights and little sparkle glints on its hood."
+    },
+    {
+      "id": "v-describing-002",
+      "en": "sparkly",
+      "picturable": true,
+      "scene": "Bean holding up a magic wand covered in glitter, tiny star-shaped sparkles bursting around it, amazed shining eyes."
+    },
+    {
+      "id": "v-describing-003",
+      "en": "fluffy",
+      "picturable": true,
+      "scene": "A super fluffy round white kitten like a cotton ball, soft puffy fur sticking out everywhere, tiny pink nose."
+    },
+    {
+      "id": "v-describing-004",
+      "en": "fuzzy",
+      "picturable": true,
+      "scene": "Bean rubbing her cheek against a fuzzy peach held in both hands, soft fine fuzz visible, cozy smiling face."
+    },
+    {
+      "id": "v-describing-005",
+      "en": "furry",
+      "picturable": true,
+      "scene": "Bean hugging a big furry brown puppy with long shaggy thick fur, Bean's hands sinking into the fur, happy face."
+    },
+    {
+      "id": "v-describing-006",
+      "en": "sticky",
+      "picturable": true,
+      "scene": "Bean holding up both hands with honey dripping between spread fingers, strings stretching, a grossed-out funny face."
+    },
+    {
+      "id": "v-describing-007",
+      "en": "slimy",
+      "picturable": true,
+      "scene": "Bean holding a shiny wet green slime blob dripping between her fingers, glossy wet look, scrunched-up face."
+    },
+    {
+      "id": "v-describing-008",
+      "en": "squishy",
+      "picturable": true,
+      "scene": "Bean squeezing a soft pink stress ball in one hand, the ball squished between her fingers, delighted face."
+    },
+    {
+      "id": "v-describing-009",
+      "en": "bumpy",
+      "picturable": true,
+      "scene": "Bean riding a small tricycle over a very bumpy lumpy patch of rocks, bouncing up, wobbling with a surprised face."
+    },
+    {
+      "id": "v-describing-010",
+      "en": "slippery",
+      "picturable": true,
+      "scene": "Bean slipping on a wet floor with one foot sliding forward, arms flailing, a puddle under her shoe, surprised face."
+    },
+    {
+      "id": "v-describing-011",
+      "en": "bouncy",
+      "picturable": true,
+      "scene": "A rubber red ball bouncing high in a series of curved arcs, small motion lines under it."
+    },
+    {
+      "id": "v-describing-012",
+      "en": "stretchy",
+      "picturable": true,
+      "scene": "Bean pulling a piece of green slime very long between her two hands stretched wide, amazed grin."
+    },
+    {
+      "id": "v-describing-013",
+      "en": "wobbly",
+      "picturable": true,
+      "scene": "A small wooden table with uneven legs tilting and wobbling, curved wobble lines on both sides, a cup sliding."
+    },
+    {
+      "id": "v-describing-014",
+      "en": "spiky",
+      "picturable": true,
+      "scene": "A round green cactus covered in many sharp spikes standing in a small clay pot."
+    },
+    {
+      "id": "v-describing-015",
+      "en": "prickly",
+      "picturable": true,
+      "scene": "Bean poking a spiky green chestnut burr with one finger and pulling back, saying ouch, eyes squeezed."
+    },
+    {
+      "id": "v-describing-016",
+      "en": "pointy",
+      "picturable": true,
+      "scene": "Bean wearing a tall pointy cone party hat with a pom-pom on the very sharp tip, grinning."
+    },
+    {
+      "id": "v-describing-017",
+      "en": "round",
+      "picturable": true,
+      "scene": "A perfectly round red ball, big and circular, with a soft highlight."
+    },
+    {
+      "id": "v-describing-018",
+      "en": "flat",
+      "picturable": true,
+      "scene": "Bean looking sadly at a completely flat deflated beach ball lying on the floor like a pancake."
+    },
+    {
+      "id": "v-describing-019",
+      "en": "curly",
+      "picturable": true,
+      "scene": "Bean with very curly bouncy black hair in tight springy ringlets, smiling and touching one curl."
+    },
+    {
+      "id": "v-describing-020",
+      "en": "crooked",
+      "picturable": true,
+      "scene": "A small picture frame hanging crooked and tilted sideways on a nail, Bean tilting her head to match it, puzzled."
+    },
+    {
+      "id": "v-describing-021",
+      "en": "hollow",
+      "picturable": true,
+      "scene": "A big hollow tree log lying on its side, Bean peeking through the empty tunnel inside with a curious smile."
+    },
+    {
+      "id": "v-describing-022",
+      "en": "lumpy",
+      "picturable": true,
+      "scene": "A bowl of lumpy oatmeal with big clumps sticking up, a spoon standing in it, Bean frowning beside it."
+    },
+    {
+      "id": "v-describing-023",
+      "en": "gooey",
+      "picturable": true,
+      "scene": "Bean pulling a slice of pizza away from her mouth with long gooey melted cheese stretching between, delighted face."
+    },
+    {
+      "id": "v-describing-024",
+      "en": "soggy",
+      "picturable": true,
+      "scene": "A bowl of soggy cereal flakes floating limp in milk, a spoon drooping, Bean making a disappointed face."
+    },
+    {
+      "id": "v-describing-025",
+      "en": "dusty",
+      "picturable": true,
+      "scene": "Bean blowing on an old book covered in thick gray dust, a puff of dust cloud rising, Bean squinting."
+    },
+    {
+      "id": "v-describing-026",
+      "en": "glowing",
+      "picturable": true,
+      "scene": "Bean holding a small jar with a glowing yellow light inside, warm glow lighting up her amazed face."
+    },
+    {
+      "id": "v-describing-027",
+      "en": "colorful",
+      "picturable": true,
+      "scene": "Bean holding a big bunch of rainbow-colored balloons in red, orange, yellow, green, blue and purple, big smile."
+    },
+    {
+      "id": "v-describing-028",
+      "en": "beautiful",
+      "picturable": true,
+      "scene": "Mom in a flowing coral pink dress twirling, holding a bouquet of flowers, glowing graceful and beautiful."
+    },
+    {
+      "id": "v-describing-029",
+      "en": "pretty",
+      "picturable": true,
+      "scene": "Bean holding a small bunch of pretty pink and yellow flowers tied with a ribbon, admiring smile."
+    },
+    {
+      "id": "v-describing-030",
+      "en": "cute",
+      "picturable": true,
+      "scene": "Mochi sitting with head tilted, huge sparkly eyes, tiny tongue out, little pink hearts floating around."
+    },
+    {
+      "id": "v-describing-031",
+      "en": "funny",
+      "picturable": true,
+      "scene": "Bean wearing big silly glasses with a fake nose, making a goofy face, Mom laughing beside her."
+    },
+    {
+      "id": "v-describing-032",
+      "en": "heavy",
+      "picturable": true,
+      "scene": "Bean straining to lift a huge heavy box, knees bent, face red, sweat drops flying."
+    },
+    {
+      "id": "v-describing-033",
+      "en": "giant",
+      "picturable": true,
+      "scene": "Bean standing tiny next to a giant orange pumpkin many times bigger than her, looking up amazed."
+    },
+    {
+      "id": "v-describing-034",
+      "en": "noisy",
+      "picturable": true,
+      "scene": "Bean banging a toy drum loudly with sticks, jagged loud lines bursting around, Mochi covering its ears."
+    },
+    {
+      "id": "v-describing-035",
+      "en": "stinky",
+      "picturable": true,
+      "scene": "Bean pinching her nose and turning away from a pair of smelly socks with wavy green stink lines rising."
+    },
+    {
+      "id": "v-describing-036",
+      "en": "gentle",
+      "picturable": true,
+      "scene": "Bean gently stroking a tiny yellow chick cupped in her hand with one finger, soft careful face."
+    },
+    {
+      "id": "v-describing-037",
+      "en": "careful",
+      "picturable": true,
+      "scene": "Bean carefully carrying a full glass of milk with both hands, tiptoeing slowly, tongue out in concentration."
+    },
+    {
+      "id": "v-describing-038",
+      "en": "messy",
+      "picturable": true,
+      "scene": "Bean with paint smeared all over her hands, face and shirt, splatters everywhere, cheeky grin."
+    },
+    {
+      "id": "v-describing-039",
+      "en": "tidy",
+      "picturable": true,
+      "scene": "Bean proudly standing next to a neat shelf of toys lined up perfectly in rows, hands on hips."
+    },
+    {
+      "id": "v-describing-040",
+      "en": "busy",
+      "picturable": true,
+      "scene": "Bean juggling many tasks at once: holding a broom, a book and a toy under her arms, hurried face."
+    },
+    {
+      "id": "v-describing-041",
+      "en": "tangled",
+      "picturable": true,
+      "scene": "Bean holding up a big tangled knot of yarn threads, loops everywhere, confused face."
+    },
+    {
+      "id": "v-describing-042",
+      "en": "fancy",
+      "picturable": true,
+      "scene": "Bean dressed up in a fancy little bow tie suit and a top hat with a flower, posing proudly."
+    },
+    {
+      "id": "v-describing-043",
+      "en": "wild",
+      "picturable": true,
+      "scene": "A wild horse galloping freely with its long mane flying in the wind, hooves kicking up, motion lines."
+    },
+    {
+      "id": "v-describing-044",
+      "en": "amazing",
+      "picturable": true,
+      "scene": "Bean with jaw dropped and huge sparkling eyes, hands on cheeks, watching a big rainbow arch overhead."
+    },
+    {
+      "id": "v-describing-045",
+      "en": "awesome",
+      "picturable": true,
+      "scene": "Bean giving two big thumbs up with a huge grin, sparkles around her, eyes shining."
+    },
+    {
+      "id": "v-describing-046",
+      "en": "wonderful",
+      "picturable": true,
+      "scene": "Bean opening a gift box with a bright surprise inside, warm light glowing out, joyful face."
+    },
+    {
+      "id": "v-describing-047",
+      "en": "perfect",
+      "picturable": true,
+      "scene": "Bean placing the last puzzle piece into a completed puzzle, delighted face, small sparkle at the piece."
+    },
+    {
+      "id": "v-describing-048",
+      "en": "special",
+      "picturable": true,
+      "scene": "Bean holding a cupcake with a single candle and a little crown on top, proud excited face."
+    },
+    {
+      "id": "v-describing-049",
+      "en": "favorite",
+      "picturable": true,
+      "scene": "Bean hugging her beloved worn teddy bear tightly to her chest, eyes closed, a small heart above."
+    },
+    {
+      "id": "v-describing-050",
+      "en": "important",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; no picture clearly shows importance without text or symbols",
+      "lettering": {
+        "text": "Important",
+        "decoration": "a tiny red exclamation-shaped heart badge with sparkles"
+      }
+    },
+    {
+      "id": "v-describing-051",
+      "en": "useful",
+      "picturable": true,
+      "scene": "Bean using a small step stool to reach a high shelf, standing on it happily, pleased clever face."
+    },
+    {
+      "id": "v-describing-052",
+      "en": "strange",
+      "picturable": true,
+      "scene": "Bean looking puzzled at a bright blue banana in her hand, one eyebrow raised, head tilted."
+    },
+    {
+      "id": "v-describing-053",
+      "en": "spotted",
+      "picturable": true,
+      "scene": "A cute white puppy covered in big round black spots, sitting and smiling with its tongue out."
+    },
+    {
+      "id": "v-describing-054",
+      "en": "striped",
+      "picturable": true,
+      "scene": "A soft knitted sweater with bold horizontal red and white stripes, laid flat and slightly rumpled."
+    },
+    {
+      "id": "v-describing-055",
+      "en": "silky",
+      "picturable": true,
+      "scene": "Bean holding a flowing pink silk scarf up to her cheek, eyes closed, dreamy smile, the scarf rippling softly."
+    },
+    {
+      "id": "v-describing-056",
+      "en": "scratchy",
+      "picturable": true,
+      "scene": "Bean wearing a fuzzy wool sweater and scratching her neck with a wrinkled grumpy face, tiny squiggle lines at the collar."
+    },
+    {
+      "id": "v-describing-057",
+      "en": "twisty",
+      "picturable": true,
+      "scene": "A bright green drinking straw with big loopy twists and curls, a little pink juice inside one loop."
+    },
+    {
+      "id": "v-describing-058",
+      "en": "wrinkly",
+      "picturable": true,
+      "scene": "Bean in a little bathtub holding up both hands and staring at her wrinkly pruned fingertips with a surprised round mouth."
+    },
+    {
+      "id": "v-describing-059",
+      "en": "enormous",
+      "picturable": true,
+      "scene": "Bean standing tiny next to an enormous round orange pumpkin many times her size, looking up with mouth wide open in awe."
+    },
+    {
+      "id": "v-describing-060",
+      "en": "chubby",
+      "picturable": true,
+      "scene": "Baby sitting on the floor with round chubby cheeks, chubby arms and little rolls on her legs, giggling happily."
+    },
+    {
+      "id": "v-describing-061",
+      "en": "neat",
+      "picturable": true,
+      "scene": "Bean proudly standing beside a small shelf of neatly lined-up books and folded clothes, hands on hips, sparkle marks."
+    },
+    {
+      "id": "v-describing-062",
+      "en": "rusty",
+      "picturable": true,
+      "scene": "An old metal watering can covered in orange-brown rust patches, a few flakes peeling, sitting alone."
+    },
+    {
+      "id": "v-describing-063",
+      "en": "brand new",
+      "picturable": true,
+      "scene": "A shiny unworn pair of red sneakers sitting on top of their open shoebox with tissue paper, spotless soles, little sparkle stars."
+    },
+    {
+      "id": "v-describing-064",
+      "en": "silly",
+      "picturable": true,
+      "scene": "Bean making a silly face with her tongue out, eyes crossed and fingers wiggling by her ears, giggling."
+    },
+    {
+      "id": "v-describing-065",
+      "en": "fizzy",
+      "picturable": true,
+      "scene": "A clear glass of sparkling water with lots of rising bubbles and tiny droplets popping above the rim, a lemon slice on the edge."
+    },
+    {
+      "id": "v-describing-066",
+      "en": "sandy",
+      "picturable": true,
+      "scene": "Bean sitting and holding up one bare foot covered in sand grains, a few grains falling, laughing face."
+    },
+    {
+      "id": "v-describing-067",
+      "en": "greasy",
+      "picturable": true,
+      "scene": "Bean holding up shiny oily fingers with a crispy fried chicken leg in the other hand, scrunched face, glossy shine marks."
+    },
+    {
+      "id": "v-describing-068",
+      "en": "melted",
+      "picturable": true,
+      "scene": "A pink ice cream cone with the scoop melting and dripping down the sides into a small puddle, the scoop drooping sadly."
+    },
+    {
+      "id": "v-describing-069",
+      "en": "crumbly",
+      "picturable": true,
+      "scene": "A round golden cookie breaking in half with lots of little crumbs tumbling down, a small pile of crumbs below."
+    },
+    {
+      "id": "v-describing-070",
+      "en": "bendy",
+      "picturable": true,
+      "scene": "Bean bending a long colorful rubbery pencil into a U shape between her hands, amazed giggling face."
+    },
+    {
+      "id": "v-describing-071",
+      "en": "squeaky",
+      "picturable": true,
+      "scene": "A yellow rubber squeaky toy duck being squeezed in the middle, small curved sound marks popping out."
+    },
+    {
+      "id": "v-describing-072",
+      "en": "cuddly",
+      "picturable": true,
+      "scene": "Bean hugging a big soft fluffy teddy bear tightly with both arms, cheek pressed into its fur, eyes closed blissfully."
+    },
+    {
+      "id": "v-describing-073",
+      "en": "see-through",
+      "picturable": true,
+      "scene": "A clear glass jar with a lid and three red marbles visible inside, light glinting off the glass."
+    },
+    {
+      "id": "v-describing-074",
+      "en": "glittery",
+      "picturable": true,
+      "scene": "A pink star-shaped greeting card covered in sparkling glitter, a few loose glitter specks floating around it."
+    },
+    {
+      "id": "v-describing-075",
+      "en": "weird",
+      "picturable": true,
+      "scene": "Bean tilting her head with one eyebrow raised and a puzzled crooked mouth, staring at a sock that has a tiny green leaf sprouting from it."
+    },
+    {
+      "id": "v-describing-076",
+      "en": "boring",
+      "picturable": true,
+      "scene": "Bean slumped at a table with her chin resting on her hands, eyelids half closed, cheeks squished, bored flat mouth."
+    },
+    {
+      "id": "v-describing-077",
+      "en": "exciting",
+      "picturable": true,
+      "scene": "Bean jumping with fists pumped in the air, eyes sparkling and mouth wide open in a thrilled grin, little star bursts around."
+    },
+    {
+      "id": "v-describing-078",
+      "en": "simple",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract quality word",
+      "lettering": {
+        "text": "Simple",
+        "decoration": "a single small plain round button"
+      }
+    }
+  ]
+}

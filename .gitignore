@@ -34,3 +34,6 @@ audio/.staging
 
 # Worker local secrets (VAPID private key)
 .dev.vars
+
+# Local image generation (raw renders are large; stickers/ is committed)
+art/raw

@@ -1,0 +1,493 @@
+{
+  "deckId": "v-jobs",
+  "items": [
+    {
+      "id": "v-jobs-001",
+      "en": "job",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"job\" is abstract; covered by the specific job words in this deck",
+      "lettering": {
+        "text": "Job",
+        "decoration": "a tiny brown briefcase with a small yellow star"
+      }
+    },
+    {
+      "id": "v-jobs-002",
+      "en": "work",
+      "picturable": true,
+      "scene": "Dad heading off to work with a briefcase, waving goodbye, wearing a tie over his shirt."
+    },
+    {
+      "id": "v-jobs-003",
+      "en": "worker",
+      "picturable": true,
+      "scene": "A construction worker in a yellow hard hat and orange safety vest carrying a stack of bricks."
+    },
+    {
+      "id": "v-jobs-004",
+      "en": "tailor",
+      "picturable": true,
+      "scene": "A tailor with a tape measure around the neck sewing a shirt on a sewing machine."
+    },
+    {
+      "id": "v-jobs-005",
+      "en": "boss",
+      "picturable": true,
+      "scene": "A confident woman in a dark business suit sitting in a big office chair behind a wide desk, arms folded, giving orders with a pointing finger."
+    },
+    {
+      "id": "v-jobs-006",
+      "en": "uniform",
+      "picturable": true,
+      "scene": "A neat blue police uniform with a cap and a shiny badge hanging on a hanger."
+    },
+    {
+      "id": "v-jobs-007",
+      "en": "tool",
+      "picturable": true,
+      "scene": "A red toolbox open with a hammer, wrench, screwdriver and pliers inside."
+    },
+    {
+      "id": "v-jobs-008",
+      "en": "hammer",
+      "picturable": true,
+      "scene": "A wooden-handled hammer with a gray steel head, tilted, hitting a nail."
+    },
+    {
+      "id": "v-jobs-009",
+      "en": "wrench",
+      "picturable": true,
+      "scene": "One big shiny silver wrench lying diagonally, its open jaw end clearly visible, true-to-life metal color."
+    },
+    {
+      "id": "v-jobs-010",
+      "en": "screwdriver",
+      "picturable": true,
+      "scene": "One screwdriver with a chunky yellow plastic handle and a long silver tip, lying diagonally, turning a single screw."
+    },
+    {
+      "id": "v-jobs-011",
+      "en": "ladder",
+      "picturable": true,
+      "scene": "A tall wooden ladder with many rungs leaning slightly, standing upright and seen in 3/4 view."
+    },
+    {
+      "id": "v-jobs-012",
+      "en": "firefighter",
+      "picturable": true,
+      "scene": "A firefighter in a yellow fire suit and red helmet spraying water from a big hose."
+    },
+    {
+      "id": "v-jobs-013",
+      "en": "police officer",
+      "picturable": true,
+      "scene": "A friendly Vietnamese police officer in a green-yellow uniform and cap waving hello."
+    },
+    {
+      "id": "v-jobs-014",
+      "en": "farmer",
+      "picturable": true,
+      "scene": "A Vietnamese farmer in a conical hat planting rice seedlings in a muddy paddy."
+    },
+    {
+      "id": "v-jobs-015",
+      "en": "chef",
+      "picturable": true,
+      "scene": "Bean dressed as a chef in a tall white hat and apron stirring a pot with a wooden spoon."
+    },
+    {
+      "id": "v-jobs-016",
+      "en": "pilot",
+      "picturable": true,
+      "scene": "A pilot in a navy uniform and captain hat standing in front of a small airplane, saluting."
+    },
+    {
+      "id": "v-jobs-017",
+      "en": "builder",
+      "picturable": true,
+      "scene": "A builder in a hard hat laying bricks on a short wall with a trowel."
+    },
+    {
+      "id": "v-jobs-018",
+      "en": "mail carrier",
+      "picturable": true,
+      "scene": "A mail carrier in a blue uniform with a big shoulder bag stuffed with envelopes, handing one envelope forward with a smile."
+    },
+    {
+      "id": "v-jobs-019",
+      "en": "artist",
+      "picturable": true,
+      "scene": "Bean painting at an easel with a palette and brush, wearing a beret, paint spots on the cheeks."
+    },
+    {
+      "id": "v-jobs-020",
+      "en": "singer",
+      "picturable": true,
+      "scene": "Bean singing into a microphone with eyes closed and mouth wide open, musical notes floating out."
+    },
+    {
+      "id": "v-jobs-021",
+      "en": "vet",
+      "picturable": true,
+      "scene": "A vet in a white coat holding a stethoscope to Mochi's chest, Mochi wagging the tail."
+    },
+    {
+      "id": "v-jobs-022",
+      "en": "engineer",
+      "picturable": true,
+      "scene": "Bean in a yellow hard hat building a tall tower of colorful blocks, holding a blueprint roll."
+    },
+    {
+      "id": "v-jobs-023",
+      "en": "baker",
+      "picturable": true,
+      "scene": "A baker in a white hat holding a tray of fresh golden bread loaves out of an oven."
+    },
+    {
+      "id": "v-jobs-024",
+      "en": "shopkeeper",
+      "picturable": true,
+      "scene": "A shopkeeper behind a small counter with jars of candy, handing a bag to the viewer."
+    },
+    {
+      "id": "v-jobs-025",
+      "en": "mechanic",
+      "picturable": true,
+      "scene": "A mechanic in blue overalls lying under a small car, holding a wrench, only legs and head visible."
+    },
+    {
+      "id": "v-jobs-026",
+      "en": "plumber",
+      "picturable": true,
+      "scene": "A plumber in overalls fixing a leaking sink pipe under the sink with a wrench, water drops splashing."
+    },
+    {
+      "id": "v-jobs-027",
+      "en": "electrician",
+      "picturable": true,
+      "scene": "An electrician in a hard hat on a short ladder fixing a ceiling light bulb, small sparks."
+    },
+    {
+      "id": "v-jobs-028",
+      "en": "librarian",
+      "picturable": true,
+      "scene": "A librarian with glasses holding a stack of books and smiling, a book cart beside."
+    },
+    {
+      "id": "v-jobs-029",
+      "en": "lifeguard",
+      "picturable": true,
+      "scene": "A lifeguard in a red swimsuit sitting high on a tall white lifeguard chair holding a rescue float."
+    },
+    {
+      "id": "v-jobs-030",
+      "en": "zookeeper",
+      "picturable": true,
+      "scene": "A zookeeper in khaki clothes feeding a banana to a happy giraffe leaning down."
+    },
+    {
+      "id": "v-jobs-031",
+      "en": "waiter",
+      "picturable": true,
+      "scene": "A waiter in a white shirt and black vest carrying a tray with a bowl of soup and a drink."
+    },
+    {
+      "id": "v-jobs-032",
+      "en": "hairdresser",
+      "picturable": true,
+      "scene": "A hairdresser with scissors and a comb cutting Bean's hair while Bean sits in a salon chair with a cape."
+    },
+    {
+      "id": "v-jobs-033",
+      "en": "barber",
+      "picturable": true,
+      "scene": "A barber with clippers trimming Dad's hair in a barber chair, a little striped barber pole beside."
+    },
+    {
+      "id": "v-jobs-034",
+      "en": "garbage collector",
+      "picturable": true,
+      "scene": "A garbage collector in an orange vest tossing a garbage bag into the back of a green garbage truck."
+    },
+    {
+      "id": "v-jobs-035",
+      "en": "crossing guard",
+      "picturable": true,
+      "scene": "A crossing guard in a bright yellow vest holding up a hand, leading Bean across a zebra crosswalk."
+    },
+    {
+      "id": "v-jobs-036",
+      "en": "gardener",
+      "picturable": true,
+      "scene": "A gardener in a straw hat planting flowers in soil with a small trowel and a watering can."
+    },
+    {
+      "id": "v-jobs-037",
+      "en": "fisherman",
+      "picturable": true,
+      "scene": "A fisherman in a conical hat on a small round wooden boat pulling up a net with fish."
+    },
+    {
+      "id": "v-jobs-038",
+      "en": "photographer",
+      "picturable": true,
+      "scene": "A photographer holding up a big camera to one eye, crouching to take a picture."
+    },
+    {
+      "id": "v-jobs-039",
+      "en": "writer",
+      "picturable": true,
+      "scene": "Bean sitting at a desk writing with a pencil on paper, thinking face, a stack of books beside."
+    },
+    {
+      "id": "v-jobs-040",
+      "en": "dancer",
+      "picturable": true,
+      "scene": "A ballet dancer twirling on tiptoe with arms up in a curved shape, wearing a pink tutu."
+    },
+    {
+      "id": "v-jobs-041",
+      "en": "actor",
+      "picturable": true,
+      "scene": "An actor on a small stage in a costume crown and cape, bowing dramatically with a big gesture."
+    },
+    {
+      "id": "v-jobs-042",
+      "en": "reporter",
+      "picturable": true,
+      "scene": "A reporter holding a microphone and talking to a camera."
+    },
+    {
+      "id": "v-jobs-043",
+      "en": "programmer",
+      "picturable": true,
+      "scene": "Bean typing on a laptop with colorful code blocks floating on the screen, smiling."
+    },
+    {
+      "id": "v-jobs-044",
+      "en": "helper",
+      "picturable": true,
+      "scene": "Bean helping Mom carry groceries, holding a bag with both hands, proud smile."
+    },
+    {
+      "id": "v-jobs-045",
+      "en": "security guard",
+      "picturable": true,
+      "scene": "A security guard in a navy uniform and cap standing at a door holding a walkie-talkie."
+    },
+    {
+      "id": "v-jobs-046",
+      "en": "delivery driver",
+      "picturable": true,
+      "scene": "A delivery driver on a motorbike with a big delivery box on the back, handing over a package."
+    },
+    {
+      "id": "v-jobs-047",
+      "en": "badge",
+      "picturable": true,
+      "scene": "A shiny gold star-shaped badge with a pin on the back."
+    },
+    {
+      "id": "v-jobs-048",
+      "en": "meeting",
+      "picturable": true,
+      "scene": "Mom sitting at a laptop on a video call wearing a headset, finger to lips toward the viewer."
+    },
+    {
+      "id": "v-jobs-049",
+      "en": "grow up",
+      "picturable": true,
+      "scene": "Bean standing straight against a door frame stretching up on tiptoes while Dad marks the height with a pencil above Bean's head."
+    },
+    {
+      "id": "v-jobs-050",
+      "en": "dream job",
+      "picturable": true,
+      "scene": "Bean imagining a dream job, a thought bubble above showing Bean as a vet hugging a puppy."
+    },
+    {
+      "id": "v-jobs-051",
+      "en": "janitor",
+      "picturable": true,
+      "scene": "A janitor in a blue uniform mopping a shiny floor with a mop and bucket."
+    },
+    {
+      "id": "v-jobs-052",
+      "en": "carpenter",
+      "picturable": true,
+      "scene": "A carpenter in a tool belt sanding a wooden table, wood shavings around."
+    },
+    {
+      "id": "v-jobs-053",
+      "en": "bus driver",
+      "picturable": true,
+      "scene": "A cheerful bus driver in a cap and uniform holding a big steering wheel, smiling and waving, a yellow bus front behind."
+    },
+    {
+      "id": "v-jobs-054",
+      "en": "truck driver",
+      "picturable": true,
+      "scene": "A smiling truck driver in a cap leaning out of the window of a big red delivery truck, giving a thumbs-up."
+    },
+    {
+      "id": "v-jobs-055",
+      "en": "taxi driver",
+      "picturable": true,
+      "scene": "A friendly taxi driver in a cap sitting in a bright yellow taxi, holding the wheel and smiling out the window."
+    },
+    {
+      "id": "v-jobs-056",
+      "en": "sailor",
+      "picturable": true,
+      "scene": "A cheerful sailor in a white sailor hat and striped shirt holding a rope, standing on the deck of a small boat."
+    },
+    {
+      "id": "v-jobs-057",
+      "en": "captain",
+      "picturable": true,
+      "scene": "A ship captain with a white peaked cap and a navy jacket holding a big wooden ship wheel, looking proud."
+    },
+    {
+      "id": "v-jobs-058",
+      "en": "magician",
+      "picturable": true,
+      "scene": "A magician in a black top hat and cape pulling a fluffy white bunny out of the hat, little sparkles around."
+    },
+    {
+      "id": "v-jobs-059",
+      "en": "clown",
+      "picturable": true,
+      "scene": "A friendly smiling clown with a round red nose, rainbow wig, polka-dot suit and huge floppy shoes juggling three balls."
+    },
+    {
+      "id": "v-jobs-060",
+      "en": "painter",
+      "picturable": true,
+      "scene": "A house painter in white overalls and a cap rolling bright blue paint onto a wall with a long roller, a paint bucket at his feet."
+    },
+    {
+      "id": "v-jobs-061",
+      "en": "musician",
+      "picturable": true,
+      "scene": "A happy musician strumming a guitar with eyes closed and a smile, colorful music notes floating up."
+    },
+    {
+      "id": "v-jobs-062",
+      "en": "hard hat",
+      "picturable": true,
+      "scene": "A shiny bright yellow construction hard hat seen from the front at a slight angle, with a small brim."
+    },
+    {
+      "id": "v-jobs-063",
+      "en": "florist",
+      "picturable": true,
+      "scene": "A smiling florist in a green apron arranging a colorful bouquet of roses and tulips, buckets of flowers beside her."
+    },
+    {
+      "id": "v-jobs-064",
+      "en": "park ranger",
+      "picturable": true,
+      "scene": "A friendly park ranger in a wide-brimmed hat and khaki uniform holding binoculars, standing beside a pine tree."
+    },
+    {
+      "id": "v-jobs-065",
+      "en": "construction worker",
+      "picturable": true,
+      "scene": "A construction worker in a yellow hard hat and orange safety vest carrying a stack of bricks, smiling."
+    },
+    {
+      "id": "v-jobs-066",
+      "en": "flight attendant",
+      "picturable": true,
+      "scene": "A smiling flight attendant in a neat uniform and small scarf pushing a drinks cart down an airplane aisle."
+    },
+    {
+      "id": "v-jobs-067",
+      "en": "detective",
+      "picturable": true,
+      "scene": "Bean dressed as a detective in a checked cap and little coat, peering through a big magnifying glass at footprints."
+    },
+    {
+      "id": "v-jobs-068",
+      "en": "inventor",
+      "picturable": true,
+      "scene": "Bean in safety goggles proudly holding up a little cardboard robot she built, a glowing light bulb above her head."
+    },
+    {
+      "id": "v-jobs-069",
+      "en": "go to work",
+      "picturable": true,
+      "scene": "Dad with a backpack and helmet waving goodbye at the door, smiling, Bean waving back."
+    },
+    {
+      "id": "v-jobs-070",
+      "en": "day off",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract time concept",
+      "lettering": {
+        "text": "Day off",
+        "decoration": "a tiny calendar page with a little smiling sun"
+      }
+    },
+    {
+      "id": "v-jobs-071",
+      "en": "architect",
+      "picturable": true,
+      "scene": "An architect with glasses studying a big rolled-out blue house blueprint, holding a pencil, a small model house beside it."
+    },
+    {
+      "id": "v-jobs-072",
+      "en": "designer",
+      "picturable": true,
+      "scene": "A designer with a measuring tape around her neck sketching a colorful dress on a pad, fabric swatches beside her."
+    },
+    {
+      "id": "v-jobs-073",
+      "en": "judge",
+      "picturable": true,
+      "scene": "A kind judge in a black robe sitting at a tall wooden desk holding a small wooden gavel, calm and fair-looking."
+    },
+    {
+      "id": "v-jobs-074",
+      "en": "surgeon",
+      "picturable": true,
+      "scene": "A surgeon in green scrubs, cap and face mask giving a thumbs-up with gloved hands, kind eyes smiling."
+    },
+    {
+      "id": "v-jobs-075",
+      "en": "paramedic",
+      "picturable": true,
+      "scene": "A paramedic in a navy uniform carrying a red first-aid bag, standing beside the back of a white ambulance, ready to help."
+    },
+    {
+      "id": "v-jobs-076",
+      "en": "salary",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract money concept",
+      "lettering": {
+        "text": "Salary",
+        "decoration": "a tiny stack of coins beside a small envelope"
+      }
+    },
+    {
+      "id": "v-jobs-077",
+      "en": "career",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract concept",
+      "lettering": {
+        "text": "Career",
+        "decoration": "a tiny briefcase with a small star"
+      }
+    },
+    {
+      "id": "v-jobs-078",
+      "en": "coworker",
+      "picturable": true,
+      "scene": "Mom and a friendly coworker woman sitting side by side at a desk with a laptop, smiling and giving a high five."
+    }
+  ]
+}

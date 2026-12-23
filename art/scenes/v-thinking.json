@@ -1,0 +1,588 @@
+{
+  "deckId": "v-thinking",
+  "items": [
+    {
+      "id": "v-thinking-001",
+      "en": "think",
+      "picturable": true,
+      "scene": "Bean with one finger tapping the chin, eyes looking up, thoughtful face, a few small thought bubbles floating up."
+    },
+    {
+      "id": "v-thinking-002",
+      "en": "know",
+      "picturable": true,
+      "scene": "Bean raising a hand confidently with a big knowing smile, eyes bright, pointing one finger up."
+    },
+    {
+      "id": "v-thinking-003",
+      "en": "remember",
+      "picturable": true,
+      "scene": "Bean tapping the forehead with a sudden bright happy face, a small sparkle above the head."
+    },
+    {
+      "id": "v-thinking-004",
+      "en": "forget",
+      "picturable": true,
+      "scene": "Bean slapping the forehead with an oops face, looking at the shoes with untied laces."
+    },
+    {
+      "id": "v-thinking-005",
+      "en": "guess",
+      "picturable": true,
+      "scene": "Bean squinting at two closed hands held out by Mom, finger hovering, trying to pick which hides a candy."
+    },
+    {
+      "id": "v-thinking-006",
+      "en": "idea",
+      "picturable": true,
+      "scene": "Bean with a big glowing yellow light bulb above the head, eyes wide and mouth open in excitement."
+    },
+    {
+      "id": "v-thinking-007",
+      "en": "because",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"because\" is a connecting word; no picture explains it",
+      "lettering": {
+        "text": "Because",
+        "decoration": "a tiny lightbulb with a small heart"
+      }
+    },
+    {
+      "id": "v-thinking-008",
+      "en": "maybe",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"maybe\" is abstract; no picture explains it clearly",
+      "lettering": {
+        "text": "Maybe",
+        "decoration": "a tiny shrugging smiling cloud"
+      }
+    },
+    {
+      "id": "v-thinking-009",
+      "en": "why",
+      "picturable": true,
+      "scene": "Bean shrugging with both palms up and head tilted, a big curious puzzled face."
+    },
+    {
+      "id": "v-thinking-010",
+      "en": "what",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"what\" is a question word; no single picture explains it",
+      "lettering": {
+        "text": "What?",
+        "decoration": "a tiny curious face with a raised eyebrow"
+      }
+    },
+    {
+      "id": "v-thinking-011",
+      "en": "who",
+      "picturable": true,
+      "scene": "Bean opening the front door and pointing in happy surprise at Grandpa standing there with open arms."
+    },
+    {
+      "id": "v-thinking-012",
+      "en": "where",
+      "picturable": true,
+      "scene": "Bean looking around with a hand over the eyebrows like a visor, searching, toy box spilled beside."
+    },
+    {
+      "id": "v-thinking-013",
+      "en": "when",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"when\" is an abstract time question word",
+      "lettering": {
+        "text": "When?",
+        "decoration": "a tiny alarm clock with a curious face"
+      }
+    },
+    {
+      "id": "v-thinking-014",
+      "en": "how",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"how\" is an abstract question word",
+      "lettering": {
+        "text": "How?",
+        "decoration": "a tiny gear with a curious face"
+      }
+    },
+    {
+      "id": "v-thinking-015",
+      "en": "which",
+      "picturable": true,
+      "scene": "Bean pointing back and forth between a red apple and a green pear, puzzled undecided face."
+    },
+    {
+      "id": "v-thinking-016",
+      "en": "whose",
+      "picturable": true,
+      "scene": "Bean holding up one big grown-up shoe with a puzzled face, looking around for its owner."
+    },
+    {
+      "id": "v-thinking-017",
+      "en": "question",
+      "picturable": true,
+      "scene": "Bean with a big curious tilted head and one hand raised high, eyebrows up, mouth open to ask."
+    },
+    {
+      "id": "v-thinking-018",
+      "en": "answer",
+      "picturable": true,
+      "scene": "Bean raising a hand high and answering proudly with mouth open, the teacher nodding."
+    },
+    {
+      "id": "v-thinking-019",
+      "en": "explain",
+      "picturable": true,
+      "scene": "Dad pointing at a picture of a plant growing while explaining to Bean, who listens closely."
+    },
+    {
+      "id": "v-thinking-020",
+      "en": "decide",
+      "picturable": true,
+      "scene": "Bean standing between two paths, finger on lip, then pointing firmly at one with a determined face."
+    },
+    {
+      "id": "v-thinking-021",
+      "en": "choose",
+      "picturable": true,
+      "scene": "Bean picking one red balloon from a bunch of colorful balloons, happy and decisive."
+    },
+    {
+      "id": "v-thinking-022",
+      "en": "understand",
+      "picturable": true,
+      "scene": "Bean nodding with a bright aha face, eyes wide, lips in a round oh shape, a little sparkle."
+    },
+    {
+      "id": "v-thinking-023",
+      "en": "mean",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"mean\" (signify) is abstract",
+      "lettering": {
+        "text": "Mean",
+        "decoration": "a tiny open book with a small lightbulb"
+      }
+    },
+    {
+      "id": "v-thinking-024",
+      "en": "true",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"true\" is abstract",
+      "lettering": {
+        "text": "True",
+        "decoration": "a tiny green check-mark-shaped leaf and a sparkle"
+      }
+    },
+    {
+      "id": "v-thinking-025",
+      "en": "agree",
+      "picturable": true,
+      "scene": "Bean and Dad nodding together and giving thumbs up, both smiling."
+    },
+    {
+      "id": "v-thinking-026",
+      "en": "disagree",
+      "picturable": true,
+      "scene": "Bean shaking the head firmly with arms crossed and a polite frown, one hand raised in a no gesture."
+    },
+    {
+      "id": "v-thinking-027",
+      "en": "opinion",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"opinion\" is abstract",
+      "lettering": {
+        "text": "Opinion",
+        "decoration": "a tiny thought cloud with a small heart inside"
+      }
+    },
+    {
+      "id": "v-thinking-028",
+      "en": "plan",
+      "picturable": true,
+      "scene": "Bean and Dad looking at a big paper with simple drawings of a path, tree and house, Dad pointing."
+    },
+    {
+      "id": "v-thinking-029",
+      "en": "reason",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"reason\" is abstract",
+      "lettering": {
+        "text": "Reason",
+        "decoration": "a tiny glowing lightbulb"
+      }
+    },
+    {
+      "id": "v-thinking-030",
+      "en": "imagine",
+      "picturable": true,
+      "scene": "Bean with eyes closed dreamily, a big cloud bubble above showing Bean flying like an astronaut among stars."
+    },
+    {
+      "id": "v-thinking-031",
+      "en": "wonder",
+      "picturable": true,
+      "scene": "Bean lying on grass looking up at the sky with a curious dreamy face, chin on hand."
+    },
+    {
+      "id": "v-thinking-032",
+      "en": "sure",
+      "picturable": true,
+      "scene": "Bean nodding with a confident smile and a firm thumbs-up."
+    },
+    {
+      "id": "v-thinking-033",
+      "en": "say",
+      "picturable": true,
+      "scene": "Bean posing for a photo with a wide toothy smile, mouth open mid-speech, while Mom holds up a camera."
+    },
+    {
+      "id": "v-thinking-034",
+      "en": "tell",
+      "picturable": true,
+      "scene": "Bean telling Grandma something exciting with arms spread wide, Grandma listening with a smile."
+    },
+    {
+      "id": "v-thinking-035",
+      "en": "ask",
+      "picturable": true,
+      "scene": "Bean tugging Mom's sleeve and looking up with a question face, one hand raised."
+    },
+    {
+      "id": "v-thinking-036",
+      "en": "whisper",
+      "picturable": true,
+      "scene": "Bean cupping a hand to Mochi's ear and whispering softly, eyes sparkling with a secret."
+    },
+    {
+      "id": "v-thinking-037",
+      "en": "shout",
+      "picturable": true,
+      "scene": "Bean shouting with cupped hands around the mouth, big sound lines bursting out."
+    },
+    {
+      "id": "v-thinking-038",
+      "en": "problem",
+      "picturable": true,
+      "scene": "Bean standing in front of a big tangled ball of yarn, scratching the head with a worried face."
+    },
+    {
+      "id": "v-thinking-039",
+      "en": "figure out",
+      "picturable": true,
+      "scene": "Bean fitting the last puzzle piece into a jigsaw puzzle with a triumphant aha face."
+    },
+    {
+      "id": "v-thinking-040",
+      "en": "find out",
+      "picturable": true,
+      "scene": "Bean lifting a cup upside down to discover a small toy car hidden underneath, curious face."
+    },
+    {
+      "id": "v-thinking-041",
+      "en": "believe",
+      "picturable": true,
+      "scene": "Bean with jaw dropped and hands on cheeks, staring in amazement at a huge floating soap bubble."
+    },
+    {
+      "id": "v-thinking-042",
+      "en": "notice",
+      "picturable": true,
+      "scene": "Bean stopping mid-walk and pointing down at a tiny ladybug on the floor, eyes wide."
+    },
+    {
+      "id": "v-thinking-043",
+      "en": "mistake",
+      "picturable": true,
+      "scene": "Bean looking at a cup of spilled juice with an oops face, holding a towel to clean it up."
+    },
+    {
+      "id": "v-thinking-044",
+      "en": "hint",
+      "picturable": true,
+      "scene": "Mom whispering a hint to Bean while Bean holds a puzzle piece, Bean's face brightening."
+    },
+    {
+      "id": "v-thinking-045",
+      "en": "joke",
+      "picturable": true,
+      "scene": "Bean and Dad laughing loudly together holding their bellies, tears of laughter."
+    },
+    {
+      "id": "v-thinking-046",
+      "en": "probably",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"probably\" is abstract",
+      "lettering": {
+        "text": "Probably",
+        "decoration": "a tiny smiling sun peeking from a cloud"
+      }
+    },
+    {
+      "id": "v-thinking-047",
+      "en": "if",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"if\" is a conditional word; no picture explains it",
+      "lettering": {
+        "text": "If",
+        "decoration": "a tiny forked path with a small tree"
+      }
+    },
+    {
+      "id": "v-thinking-048",
+      "en": "so",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"so\" is a connecting word; no picture explains it",
+      "lettering": {
+        "text": "So",
+        "decoration": "a tiny row of falling dominoes"
+      }
+    },
+    {
+      "id": "v-thinking-049",
+      "en": "example",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"example\" is abstract",
+      "lettering": {
+        "text": "Example",
+        "decoration": "a tiny pointing finger and a small star"
+      }
+    },
+    {
+      "id": "v-thinking-050",
+      "en": "describe",
+      "picturable": true,
+      "scene": "Bean describing a big fish with arms stretched wide apart, mouth open talking, eyes sparkling."
+    },
+    {
+      "id": "v-thinking-051",
+      "en": "compare",
+      "picturable": true,
+      "scene": "Bean holding a big apple in one hand and a tiny apple in the other, looking from one to the other."
+    },
+    {
+      "id": "v-thinking-052",
+      "en": "repeat",
+      "picturable": true,
+      "scene": "Bean copying Mom's pose, both patting their heads with matching faces, Mom showing first."
+    },
+    {
+      "id": "v-thinking-053",
+      "en": "I don't know",
+      "picturable": true,
+      "scene": "Bean shrugging with both palms up, eyebrows raised and a puzzled little smile, a small question mark above her head."
+    },
+    {
+      "id": "v-thinking-054",
+      "en": "I think so",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract opinion phrase",
+      "lettering": {
+        "text": "I think so",
+        "decoration": "a tiny light bulb with a small check mark"
+      }
+    },
+    {
+      "id": "v-thinking-055",
+      "en": "hmm",
+      "picturable": true,
+      "scene": "Bean tapping her chin with one finger, eyes looking up and to the side, lips pursed in a thinking face."
+    },
+    {
+      "id": "v-thinking-056",
+      "en": "smart",
+      "picturable": true,
+      "scene": "Bean proudly holding up a finished puzzle with a beaming smile, a small glowing light bulb above her head."
+    },
+    {
+      "id": "v-thinking-057",
+      "en": "good idea",
+      "picturable": true,
+      "scene": "Bean with one finger raised and a bright excited grin, a big glowing light bulb above her head."
+    },
+    {
+      "id": "v-thinking-058",
+      "en": "or",
+      "picturable": true,
+      "scene": "Bean with one hand holding a red apple and the other a yellow banana, looking back and forth to choose."
+    },
+    {
+      "id": "v-thinking-059",
+      "en": "and",
+      "picturable": false,
+      "scene": "",
+      "reason": "grammar word",
+      "lettering": {
+        "text": "And",
+        "decoration": "a tiny pair of holding hands"
+      }
+    },
+    {
+      "id": "v-thinking-060",
+      "en": "try again",
+      "picturable": true,
+      "scene": "Bean picking a fallen block tower back up with a determined smile, rolling up her sleeves."
+    },
+    {
+      "id": "v-thinking-061",
+      "en": "really",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adverb",
+      "lettering": {
+        "text": "Really?",
+        "decoration": "a tiny pair of wide surprised eyes"
+      }
+    },
+    {
+      "id": "v-thinking-062",
+      "en": "clue",
+      "picturable": true,
+      "scene": "Bean crouching with a magnifying glass over a trail of small muddy paw prints on the floor, eyes wide."
+    },
+    {
+      "id": "v-thinking-063",
+      "en": "mystery",
+      "picturable": true,
+      "scene": "Bean in a detective cap holding a magnifying glass, peeking curiously at a closed box with a big question mark shape made of cookie crumbs."
+    },
+    {
+      "id": "v-thinking-064",
+      "en": "memory",
+      "picturable": true,
+      "scene": "Bean flipping over two matching cards with a star on each in a memory card game, an excited open-mouthed smile."
+    },
+    {
+      "id": "v-thinking-065",
+      "en": "correct",
+      "picturable": true,
+      "scene": "A big green check mark next to Bean giving a happy thumbs-up with a proud smile."
+    },
+    {
+      "id": "v-thinking-066",
+      "en": "riddle",
+      "picturable": true,
+      "scene": "Bean whispering into Grandpa's ear with a sneaky grin while Grandpa scratches his head, puzzled."
+    },
+    {
+      "id": "v-thinking-067",
+      "en": "let me see",
+      "picturable": false,
+      "scene": "",
+      "reason": "conversational phrase",
+      "lettering": {
+        "text": "Let me see",
+        "decoration": "a tiny pair of round glasses"
+      }
+    },
+    {
+      "id": "v-thinking-068",
+      "en": "what if",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract question phrase",
+      "lettering": {
+        "text": "What if?",
+        "decoration": "a tiny thought cloud with a small star"
+      }
+    },
+    {
+      "id": "v-thinking-069",
+      "en": "how come",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract question phrase",
+      "lettering": {
+        "text": "How come?",
+        "decoration": "a tiny curious face with a small question mark"
+      }
+    },
+    {
+      "id": "v-thinking-070",
+      "en": "clever",
+      "picturable": true,
+      "scene": "Bean grinning slyly as she uses a long stick to hook a ball out from under the sofa, a tiny light bulb above her."
+    },
+    {
+      "id": "v-thinking-071",
+      "en": "concentrate",
+      "picturable": true,
+      "scene": "Bean at a desk with a tightly focused face, tongue poking out, carefully fitting the last piece into a puzzle."
+    },
+    {
+      "id": "v-thinking-072",
+      "en": "fact",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract concept",
+      "lettering": {
+        "text": "Fact",
+        "decoration": "a tiny open book with a small check mark"
+      }
+    },
+    {
+      "id": "v-thinking-073",
+      "en": "change your mind",
+      "picturable": true,
+      "scene": "Bean at an ice cream counter pulling her finger back from a chocolate tub and pointing at a pink strawberry tub with a sudden happy grin."
+    },
+    {
+      "id": "v-thinking-074",
+      "en": "make sense",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract mental state",
+      "lettering": {
+        "text": "Make sense",
+        "decoration": "a tiny glowing light bulb"
+      }
+    },
+    {
+      "id": "v-thinking-075",
+      "en": "predict",
+      "picturable": true,
+      "scene": "Bean watching an ice cube on a plate with her hand on her chin and a knowing smile, a small thought bubble showing a puddle."
+    },
+    {
+      "id": "v-thinking-076",
+      "en": "realize",
+      "picturable": true,
+      "scene": "Bean stopping mid-step with a hand slapping her forehead, eyes wide in sudden understanding, a small spark of light above her."
+    },
+    {
+      "id": "v-thinking-077",
+      "en": "actually",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract discourse word",
+      "lettering": {
+        "text": "Actually",
+        "decoration": "a tiny raised pointing finger"
+      }
+    },
+    {
+      "id": "v-thinking-078",
+      "en": "instead",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract grammar word",
+      "lettering": {
+        "text": "Instead",
+        "decoration": "a tiny book next to a small TV"
+      }
+    }
+  ]
+}

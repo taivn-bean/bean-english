@@ -1,0 +1,548 @@
+{
+  "deckId": "v-technology",
+  "items": [
+    {
+      "id": "v-technology-001",
+      "en": "phone",
+      "picturable": true,
+      "scene": "A modern smartphone with a glowing screen, ringing with little vibration lines around it."
+    },
+    {
+      "id": "v-technology-002",
+      "en": "tablet",
+      "picturable": true,
+      "scene": "A tablet in a rubbery orange kid-proof case, its screen showing a colorful drawing."
+    },
+    {
+      "id": "v-technology-003",
+      "en": "TV",
+      "picturable": true,
+      "scene": "A flat-screen TV on short legs, its screen showing a bright cartoon fish."
+    },
+    {
+      "id": "v-technology-004",
+      "en": "computer",
+      "picturable": true,
+      "scene": "A desktop computer with a monitor, keyboard and mouse, the screen glowing blue."
+    },
+    {
+      "id": "v-technology-005",
+      "en": "laptop",
+      "picturable": true,
+      "scene": "An open silver laptop with a glowing screen and keyboard, three-quarter view."
+    },
+    {
+      "id": "v-technology-006",
+      "en": "screen",
+      "picturable": true,
+      "scene": "Bean touching a big glowing blank screen with one finger, little ripple sparkles where it touches."
+    },
+    {
+      "id": "v-technology-007",
+      "en": "charger",
+      "picturable": true,
+      "scene": "A white phone charger plug with a coiled cable and a small lightning bolt glow at the tip."
+    },
+    {
+      "id": "v-technology-008",
+      "en": "battery",
+      "picturable": true,
+      "scene": "A fat AA battery standing up, with a cute shine on its metal top."
+    },
+    {
+      "id": "v-technology-009",
+      "en": "video",
+      "picturable": true,
+      "scene": "Bean watching a tablet showing a playing video of a dancing cat, with a small play triangle above."
+    },
+    {
+      "id": "v-technology-010",
+      "en": "video game",
+      "picturable": true,
+      "scene": "Bean holding a game controller and leaning forward excitedly toward a TV showing a colorful game."
+    },
+    {
+      "id": "v-technology-011",
+      "en": "app",
+      "picturable": true,
+      "scene": "A tablet screen filled with a neat grid of colorful rounded square app icons."
+    },
+    {
+      "id": "v-technology-012",
+      "en": "password",
+      "picturable": false,
+      "scene": "",
+      "reason": "Needs letters or digits on screen to show a password.",
+      "lettering": {
+        "text": "Password",
+        "decoration": "a tiny golden padlock with a key"
+      }
+    },
+    {
+      "id": "v-technology-013",
+      "en": "internet",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract network; no single picture without symbols or text.",
+      "lettering": {
+        "text": "Internet",
+        "decoration": "a tiny smiling globe with sparkles"
+      }
+    },
+    {
+      "id": "v-technology-014",
+      "en": "Wi-Fi",
+      "picturable": true,
+      "scene": "A small white Wi-Fi router with two antennas and soft glowing curved signal waves above it."
+    },
+    {
+      "id": "v-technology-015",
+      "en": "keyboard",
+      "picturable": true,
+      "scene": "A colorful computer keyboard with rainbow keys, three-quarter view, blank keys."
+    },
+    {
+      "id": "v-technology-016",
+      "en": "computer mouse",
+      "picturable": true,
+      "scene": "A small white computer mouse with a scroll wheel and a curly cable tail."
+    },
+    {
+      "id": "v-technology-017",
+      "en": "headphones",
+      "picturable": true,
+      "scene": "Bean wearing big over-ear headphones, eyes closed and bobbing happily, musical notes floating."
+    },
+    {
+      "id": "v-technology-018",
+      "en": "earbuds",
+      "picturable": true,
+      "scene": "A pair of tiny white wireless earbuds next to their small open charging case."
+    },
+    {
+      "id": "v-technology-019",
+      "en": "remote",
+      "picturable": true,
+      "scene": "A black TV remote control with round colorful buttons."
+    },
+    {
+      "id": "v-technology-020",
+      "en": "email",
+      "picturable": true,
+      "scene": "An open laptop with a paper envelope flying out of the screen, little motion lines."
+    },
+    {
+      "id": "v-technology-021",
+      "en": "photo",
+      "picturable": true,
+      "scene": "Bean holding up a small printed photo of a smiling family, beaming."
+    },
+    {
+      "id": "v-technology-022",
+      "en": "selfie",
+      "picturable": true,
+      "scene": "Bean holding a phone up high at arm's length facing the camera, two fingers raised in a V and a big grin."
+    },
+    {
+      "id": "v-technology-023",
+      "en": "volume",
+      "picturable": true,
+      "scene": "Bean covering ears and wincing in front of a speaker blasting loud sound waves."
+    },
+    {
+      "id": "v-technology-024",
+      "en": "online",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract state; cannot be told apart from phone or tablet pictures.",
+      "lettering": {
+        "text": "Online",
+        "decoration": "a tiny tablet with a small green glowing dot"
+      }
+    },
+    {
+      "id": "v-technology-025",
+      "en": "offline",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract state; cannot be shown without symbols or text.",
+      "lettering": {
+        "text": "Offline",
+        "decoration": "a tiny sleeping tablet with a small moon"
+      }
+    },
+    {
+      "id": "v-technology-026",
+      "en": "screen time",
+      "picturable": true,
+      "scene": "Bean watching a glowing tablet while a small sand timer sits beside with sand running out."
+    },
+    {
+      "id": "v-technology-027",
+      "en": "website",
+      "picturable": false,
+      "scene": "",
+      "reason": "A web page needs text to be recognized; too close to screen and computer.",
+      "lettering": {
+        "text": "Website",
+        "decoration": "a tiny laptop showing a colorful square picture"
+      }
+    },
+    {
+      "id": "v-technology-028",
+      "en": "download",
+      "picturable": true,
+      "scene": "A tablet showing a big cloud with a stream of colorful dots dropping down into an open box below it."
+    },
+    {
+      "id": "v-technology-029",
+      "en": "video call",
+      "picturable": true,
+      "scene": "Bean waving happily at a tablet showing Grandma's smiling face waving back."
+    },
+    {
+      "id": "v-technology-030",
+      "en": "text message",
+      "picturable": true,
+      "scene": "A phone screen showing two colorful rounded message bubbles filled with little dots, a small ping glow."
+    },
+    {
+      "id": "v-technology-031",
+      "en": "printer",
+      "picturable": true,
+      "scene": "A white printer pushing out a sheet of paper with a colorful rainbow picture."
+    },
+    {
+      "id": "v-technology-032",
+      "en": "speaker",
+      "picturable": true,
+      "scene": "A round portable speaker with musical notes bouncing out of it."
+    },
+    {
+      "id": "v-technology-033",
+      "en": "cable",
+      "picturable": true,
+      "scene": "A coiled black cable with a plug on each end."
+    },
+    {
+      "id": "v-technology-034",
+      "en": "charge",
+      "picturable": true,
+      "scene": "A phone plugged into a charger, its screen showing a battery icon filling up with green."
+    },
+    {
+      "id": "v-technology-035",
+      "en": "click",
+      "picturable": true,
+      "scene": "Bean pressing the button of a computer mouse with one finger, tiny burst lines around the button."
+    },
+    {
+      "id": "v-technology-036",
+      "en": "type",
+      "picturable": true,
+      "scene": "Bean typing on a laptop keyboard with both hands, fingers flying, concentrating with tongue out."
+    },
+    {
+      "id": "v-technology-037",
+      "en": "search",
+      "picturable": false,
+      "scene": "",
+      "reason": "Online searching is abstract and would look like curious or computer.",
+      "lettering": {
+        "text": "Search",
+        "decoration": "a tiny magnifying glass"
+      }
+    },
+    {
+      "id": "v-technology-038",
+      "en": "delete",
+      "picturable": false,
+      "scene": "",
+      "reason": "Deleting needs on-screen text or symbols to be clear.",
+      "lettering": {
+        "text": "Delete",
+        "decoration": "a tiny trash can with a crumpled paper ball"
+      }
+    },
+    {
+      "id": "v-technology-039",
+      "en": "log in",
+      "picturable": false,
+      "scene": "",
+      "reason": "Logging in needs on-screen text or symbols to be clear.",
+      "lettering": {
+        "text": "Log in",
+        "decoration": "a tiny open door with a golden key"
+      }
+    },
+    {
+      "id": "v-technology-040",
+      "en": "controller",
+      "picturable": true,
+      "scene": "A pastel blue game controller with two joysticks and colorful round buttons."
+    },
+    {
+      "id": "v-technology-041",
+      "en": "smartwatch",
+      "picturable": true,
+      "scene": "A small smartwatch on a child's wrist, its round face glowing."
+    },
+    {
+      "id": "v-technology-042",
+      "en": "swipe",
+      "picturable": true,
+      "scene": "Bean's finger swiping sideways across a phone screen showing photos, little motion lines."
+    },
+    {
+      "id": "v-technology-043",
+      "en": "scroll",
+      "picturable": true,
+      "scene": "A finger sliding up on a tall phone screen with a stack of colorful picture cards moving upward."
+    },
+    {
+      "id": "v-technology-044",
+      "en": "pause",
+      "picturable": true,
+      "scene": "A tablet showing a big pause symbol of two thick vertical bars over a paused cartoon."
+    },
+    {
+      "id": "v-technology-045",
+      "en": "mute",
+      "picturable": true,
+      "scene": "Bean pressing a TV remote at a TV, a crossed-out speaker shape on the screen, quiet face."
+    },
+    {
+      "id": "v-technology-046",
+      "en": "unplug",
+      "picturable": true,
+      "scene": "Bean pulling a plug out of a wall outlet by the plug body, cable trailing."
+    },
+    {
+      "id": "v-technology-047",
+      "en": "emoji",
+      "picturable": true,
+      "scene": "A big round yellow smiley face with a wide grin and rosy cheeks, glossy and cute."
+    },
+    {
+      "id": "v-technology-048",
+      "en": "TV show",
+      "picturable": true,
+      "scene": "Bean sitting on a rug watching a cartoon show on a TV, laughing."
+    },
+    {
+      "id": "v-technology-049",
+      "en": "coding",
+      "picturable": false,
+      "scene": "",
+      "reason": "Coding is abstract and hard to show without symbols or text.",
+      "lettering": {
+        "text": "Coding",
+        "decoration": "a tiny cute robot beside a laptop"
+      }
+    },
+    {
+      "id": "v-technology-050",
+      "en": "update",
+      "picturable": false,
+      "scene": "",
+      "reason": "Software updates are abstract; need text or symbols on screen.",
+      "lettering": {
+        "text": "Update",
+        "decoration": "a tiny tablet with a small circular refresh swirl"
+      }
+    },
+    {
+      "id": "v-technology-051",
+      "en": "loading",
+      "picturable": true,
+      "scene": "A tablet screen showing a ring of colored dots in a circle, half of them faded, spinning."
+    },
+    {
+      "id": "v-technology-052",
+      "en": "power button",
+      "picturable": true,
+      "scene": "A round power button with the classic circle-and-line icon, glowing green."
+    },
+    {
+      "id": "v-technology-053",
+      "en": "cartoon",
+      "picturable": true,
+      "scene": "Bean sitting cross-legged in front of a small TV, laughing at a simple cartoon bunny on the screen."
+    },
+    {
+      "id": "v-technology-054",
+      "en": "drone",
+      "picturable": true,
+      "scene": "A small white quadcopter drone with four spinning propellers hovering in the air, tiny motion lines around the blades."
+    },
+    {
+      "id": "v-technology-055",
+      "en": "dead battery",
+      "picturable": true,
+      "scene": "A sad-looking toy robot slumped over with a small red empty battery icon floating above its head."
+    },
+    {
+      "id": "v-technology-056",
+      "en": "video camera",
+      "picturable": true,
+      "scene": "A compact black handheld video camera with a big round lens and a small flip-out screen."
+    },
+    {
+      "id": "v-technology-057",
+      "en": "touch screen",
+      "picturable": true,
+      "scene": "Bean pressing one finger on a glowing tablet touch screen, a tiny ripple circle where her finger taps."
+    },
+    {
+      "id": "v-technology-058",
+      "en": "ringtone",
+      "picturable": true,
+      "scene": "A smartphone with little musical notes and curved sound lines bouncing out from it."
+    },
+    {
+      "id": "v-technology-059",
+      "en": "robot vacuum",
+      "picturable": true,
+      "scene": "A round flat gray robot vacuum gliding across a wooden floor, a tiny trail of clean shine behind it."
+    },
+    {
+      "id": "v-technology-060",
+      "en": "zoom in",
+      "picturable": true,
+      "scene": "Bean spreading two fingers on a tablet screen that shows a huge close-up ladybug, eyes wide with wonder."
+    },
+    {
+      "id": "v-technology-061",
+      "en": "playlist",
+      "picturable": true,
+      "scene": "A tablet screen showing a short vertical list of tiny colorful album squares with musical notes floating beside it."
+    },
+    {
+      "id": "v-technology-062",
+      "en": "channel",
+      "picturable": true,
+      "scene": "Bean pointing a TV remote at a TV showing a cute cartoon fish, small sparkle where the picture just changed."
+    },
+    {
+      "id": "v-technology-063",
+      "en": "screenshot",
+      "picturable": true,
+      "scene": "A smartphone with a white camera-flash sparkle across its screen, showing a tiny picture of a smiling sun."
+    },
+    {
+      "id": "v-technology-064",
+      "en": "notification",
+      "picturable": true,
+      "scene": "A smartphone with a small red dot badge in the corner and a little golden bell ringing above it."
+    },
+    {
+      "id": "v-technology-065",
+      "en": "e-book",
+      "picturable": true,
+      "scene": "A slim e-reader tablet showing a page of a picture book with a tiny tree illustration."
+    },
+    {
+      "id": "v-technology-066",
+      "en": "QR code",
+      "picturable": true,
+      "scene": "A smartphone held over a small square card printed with a black and white checkered QR pattern."
+    },
+    {
+      "id": "v-technology-067",
+      "en": "voice message",
+      "picturable": true,
+      "scene": "Bean holding a smartphone close to her mouth and talking happily into it, little sound waves coming out."
+    },
+    {
+      "id": "v-technology-068",
+      "en": "restart",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract computer action",
+      "lettering": {
+        "text": "Restart",
+        "decoration": "a tiny round power button"
+      }
+    },
+    {
+      "id": "v-technology-069",
+      "en": "webcam",
+      "picturable": true,
+      "scene": "A small round webcam clipped on top of a laptop screen, with a tiny glowing green light beside its lens."
+    },
+    {
+      "id": "v-technology-070",
+      "en": "plug in",
+      "picturable": true,
+      "scene": "A white electrical plug on a cord being pushed into a wall outlet, a tiny spark of light showing it connects."
+    },
+    {
+      "id": "v-technology-071",
+      "en": "power bank",
+      "picturable": true,
+      "scene": "A small rectangular power bank connected by a short cable to a smartphone, little lightning sparkles above."
+    },
+    {
+      "id": "v-technology-072",
+      "en": "log out",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract computer action",
+      "lettering": {
+        "text": "Log out",
+        "decoration": "a tiny open door"
+      }
+    },
+    {
+      "id": "v-technology-073",
+      "en": "account",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract online concept",
+      "lettering": {
+        "text": "Account",
+        "decoration": "a tiny round profile badge with a smiling face"
+      }
+    },
+    {
+      "id": "v-technology-074",
+      "en": "username",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract online concept",
+      "lettering": {
+        "text": "Username",
+        "decoration": "a tiny name tag with a smiling face"
+      }
+    },
+    {
+      "id": "v-technology-075",
+      "en": "upload",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract computer action, arrows not allowed",
+      "lettering": {
+        "text": "Upload",
+        "decoration": "a tiny fluffy cloud"
+      }
+    },
+    {
+      "id": "v-technology-076",
+      "en": "online safety",
+      "picturable": true,
+      "scene": "Bean using a tablet next to Mom, who points at the screen kindly, a small glowing green shield floating above it."
+    },
+    {
+      "id": "v-technology-077",
+      "en": "device",
+      "picturable": true,
+      "scene": "A smartphone, a tablet and a small laptop standing together side by side, all with glowing screens."
+    },
+    {
+      "id": "v-technology-078",
+      "en": "glitch",
+      "picturable": true,
+      "scene": "A tablet screen broken up by jagged colorful pixel blocks and zigzag lines, a tiny puzzled frown face in the corner."
+    }
+  ]
+}

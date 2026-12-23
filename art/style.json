@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "model": "z-image-turbo-mflux-4bit",
+  "size": 768,
+  "steps": 8,
+  "background": "Plain flat light gray background",
+  "style": "A detailed hand-painted watercolor sticker illustration in the style of a classic children's picture book. Fine dark brown ink linework with many small realistic details, rich layered watercolor washes with soft gradients and gentle color bleeding, clean smooth paint without speckles, warm natural colors, true-to-life colors and proportions for real objects. Three-quarter view with depth and perspective. People are charming storybook characters with cute friendly faces.",
+  "composition": "One subject centered and fully visible, nothing cropped, filling about 80% of the frame, resting on a small loose watercolor patch of its natural ground (water, grass, rail track, floor or table) that fades out softly at the edges. No full scenery, no horizon, no sky. A wordless illustration with no letters, numbers or signs. No sparkles, no stars, no watermark, no drop shadow, no frame.",
+  "cast": {
+    "Bean": "Bean, a 3-year-old Vietnamese toddler girl with a round face, rosy cheeks, short black bob haircut with straight bangs and a small yellow star hair clip, big dark eyes, wearing a sunny yellow t-shirt and blue shorts",
+    "Bin": "Bin, Bean's best friend, a 3-year-old Vietnamese boy with a round face, short spiky black hair, big bright eyes, wearing a grass green t-shirt and gray shorts",
+    "Mom": "Mom, a young Vietnamese woman with shoulder-length black hair, a soft smile, wearing a coral pink blouse",
+    "Dad": "Dad, a young Vietnamese man with short black hair and a friendly smile, wearing a teal polo shirt",
+    "Grandma": "Grandma, a kind elderly Vietnamese woman with gray hair in a bun and round glasses, wearing a lavender top",
+    "Grandpa": "Grandpa, a cheerful elderly Vietnamese man with short white hair and a white mustache, wearing a light brown cardigan",
+    "Baby": "Baby, a chubby Vietnamese baby in a mint green onesie",
+    "Mochi": "Mochi, a chubby orange-and-white corgi puppy with big ears and a heart-shaped butt"
+  },
+  "template": "{style} {sceneWithCast} {composition} {background}.",
+  "lettering": {
+    "template": "A die-cut lettering sticker of the exact text \"{text}\", spelled exactly as written, one line. Chubby rounded hand-drawn bubble letters, hand-painted classic children's picture book style, rich layered watercolor washes with soft gradients, clean smooth paint without speckles, warm natural colors, slightly uneven dark brown ink outline around each letter. Beside the text, a small detailed watercolor illustration of {decoration} Letters large, evenly spaced, highly legible, correct letter shapes, the decoration is small and never covers the letters. Centered, fully visible, nothing cropped, no drop shadow, no glow. No other text. {background}.",
+    "maxChars": 14
+  }
+}

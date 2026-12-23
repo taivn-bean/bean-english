@@ -1,0 +1,473 @@
+{
+  "deckId": "v-outdoor",
+  "items": [
+    {
+      "id": "v-outdoor-001",
+      "en": "park",
+      "picturable": true,
+      "scene": "A small green park with a leafy tree, a wooden bench and a little path, compact round vignette."
+    },
+    {
+      "id": "v-outdoor-002",
+      "en": "playground",
+      "picturable": true,
+      "scene": "A colorful playground set with a red slide, a small ladder and a yellow roof, compact view."
+    },
+    {
+      "id": "v-outdoor-003",
+      "en": "slide",
+      "picturable": true,
+      "scene": "Bean sliding down a yellow slide with arms up and mouth open in delight, small motion lines."
+    },
+    {
+      "id": "v-outdoor-004",
+      "en": "swing",
+      "picturable": true,
+      "scene": "Bean on a swing flying high forward, legs out, holding the ropes, hair blowing, motion lines."
+    },
+    {
+      "id": "v-outdoor-005",
+      "en": "sandbox",
+      "picturable": true,
+      "scene": "Bean sitting in a small wooden sandbox scooping sand with a little shovel, sand piled up."
+    },
+    {
+      "id": "v-outdoor-006",
+      "en": "seesaw",
+      "picturable": true,
+      "scene": "Bean and Mochi on opposite ends of a red seesaw, Bean up in the air laughing, Mochi down."
+    },
+    {
+      "id": "v-outdoor-007",
+      "en": "monkey bars",
+      "picturable": true,
+      "scene": "Bean hanging from blue monkey bars by both hands, legs swinging, determined happy face."
+    },
+    {
+      "id": "v-outdoor-008",
+      "en": "jungle gym",
+      "picturable": true,
+      "scene": "A colorful jungle gym of climbing bars in red, blue and yellow, Bean climbing on top."
+    },
+    {
+      "id": "v-outdoor-009",
+      "en": "merry-go-round",
+      "picturable": true,
+      "scene": "A small merry-go-round with painted wooden horses and a striped canopy, Bean riding one horse."
+    },
+    {
+      "id": "v-outdoor-010",
+      "en": "zip line",
+      "picturable": true,
+      "scene": "Bean gliding along a zip line holding the handle with both hands, legs dangling, thrilled face, motion lines."
+    },
+    {
+      "id": "v-outdoor-011",
+      "en": "trampoline",
+      "picturable": true,
+      "scene": "Bean jumping high above a round black trampoline with a blue rim, arms up, joyful face."
+    },
+    {
+      "id": "v-outdoor-012",
+      "en": "bounce house",
+      "picturable": true,
+      "scene": "A puffy inflatable bounce house shaped like a castle in bright colors, Bean bouncing inside the open front."
+    },
+    {
+      "id": "v-outdoor-013",
+      "en": "climbing wall",
+      "picturable": true,
+      "scene": "Bean climbing a small wall with colorful handholds, one hand reaching up, helmet on, focused face."
+    },
+    {
+      "id": "v-outdoor-014",
+      "en": "bench",
+      "picturable": true,
+      "scene": "A wooden park bench with green iron legs, Grandpa sitting and resting on it with a smile."
+    },
+    {
+      "id": "v-outdoor-015",
+      "en": "trail",
+      "picturable": true,
+      "scene": "A narrow dirt path winding between two small bushes and a tree, leading into the distance."
+    },
+    {
+      "id": "v-outdoor-016",
+      "en": "picnic basket",
+      "picturable": true,
+      "scene": "A woven wicker picnic basket with a red checkered cloth peeking out and a baguette sticking out."
+    },
+    {
+      "id": "v-outdoor-017",
+      "en": "tire swing",
+      "picturable": true,
+      "scene": "Bean sitting in a black tire swing hanging from a rope, swinging with legs out, laughing."
+    },
+    {
+      "id": "v-outdoor-018",
+      "en": "stepping stones",
+      "picturable": true,
+      "scene": "Bean stepping across a row of round flat stones over a small stream, arms out for balance."
+    },
+    {
+      "id": "v-outdoor-019",
+      "en": "backyard",
+      "picturable": true,
+      "scene": "Bean playing on green grass behind a small house with a wooden fence, kicking a ball."
+    },
+    {
+      "id": "v-outdoor-020",
+      "en": "treehouse",
+      "picturable": true,
+      "scene": "A small wooden treehouse built in the branches of a leafy tree, a little rope ladder hanging down."
+    },
+    {
+      "id": "v-outdoor-021",
+      "en": "hammock",
+      "picturable": true,
+      "scene": "Bean lying relaxed in a striped hammock strung between two short posts, arms behind her head."
+    },
+    {
+      "id": "v-outdoor-022",
+      "en": "picnic",
+      "picturable": true,
+      "scene": "Bean and Mom sitting on a red checkered blanket eating sandwiches, a basket beside them."
+    },
+    {
+      "id": "v-outdoor-023",
+      "en": "picnic blanket",
+      "picturable": true,
+      "scene": "A red and white checkered picnic blanket spread flat with a corner folded, a sandwich on it."
+    },
+    {
+      "id": "v-outdoor-024",
+      "en": "tent",
+      "picturable": true,
+      "scene": "A small triangle orange camping tent with the front flap open, a stake rope on each side."
+    },
+    {
+      "id": "v-outdoor-025",
+      "en": "campfire",
+      "picturable": true,
+      "scene": "A small crackling campfire with logs and orange flames, a marshmallow on a stick roasting over it."
+    },
+    {
+      "id": "v-outdoor-026",
+      "en": "camping",
+      "picturable": true,
+      "scene": "Bean and Dad sitting by a small tent at night with a lantern, stars above, happy cozy faces."
+    },
+    {
+      "id": "v-outdoor-027",
+      "en": "sleeping bag",
+      "picturable": true,
+      "scene": "Bean snuggled inside a blue sleeping bag with only her face peeking out, sleepy smile."
+    },
+    {
+      "id": "v-outdoor-028",
+      "en": "flashlight",
+      "picturable": true,
+      "scene": "Bean holding a yellow flashlight with a bright cone of light beaming forward, curious face."
+    },
+    {
+      "id": "v-outdoor-029",
+      "en": "binoculars",
+      "picturable": true,
+      "scene": "Bean holding a pair of black binoculars up to her eyes, looking far, mouth open in wonder."
+    },
+    {
+      "id": "v-outdoor-030",
+      "en": "hike",
+      "picturable": true,
+      "scene": "Bean in a little backpack and sun hat walking uphill with a walking stick, determined smile."
+    },
+    {
+      "id": "v-outdoor-031",
+      "en": "nature walk",
+      "picturable": true,
+      "scene": "Bean walking with a magnifying glass looking at a leaf, a small flower and a butterfly nearby."
+    },
+    {
+      "id": "v-outdoor-032",
+      "en": "fishing",
+      "picturable": true,
+      "scene": "Bean sitting holding a small fishing rod with a line in the water, a fish tugging, excited face."
+    },
+    {
+      "id": "v-outdoor-033",
+      "en": "bucket",
+      "picturable": true,
+      "scene": "A red plastic sand bucket with a handle, half full of sand."
+    },
+    {
+      "id": "v-outdoor-034",
+      "en": "shovel",
+      "picturable": true,
+      "scene": "A small blue plastic shovel with a yellow handle scooping some sand."
+    },
+    {
+      "id": "v-outdoor-035",
+      "en": "sandcastle",
+      "picturable": true,
+      "scene": "A big sandcastle with towers and a little flag on top, a shell decoration at the door."
+    },
+    {
+      "id": "v-outdoor-036",
+      "en": "sidewalk chalk",
+      "picturable": true,
+      "scene": "Bean kneeling and drawing a big colorful sun on the ground with a thick piece of chalk, chalk sticks beside."
+    },
+    {
+      "id": "v-outdoor-037",
+      "en": "sprinkler",
+      "picturable": true,
+      "scene": "A garden sprinkler spraying arcs of water, Bean running through the spray laughing."
+    },
+    {
+      "id": "v-outdoor-038",
+      "en": "hose",
+      "picturable": true,
+      "scene": "A green garden hose coiled up with water spraying out of the nozzle."
+    },
+    {
+      "id": "v-outdoor-039",
+      "en": "splash pad",
+      "picturable": true,
+      "scene": "Bean standing on a splash pad as small fountains of water shoot up from the ground around her, giggling."
+    },
+    {
+      "id": "v-outdoor-040",
+      "en": "kiddie pool",
+      "picturable": true,
+      "scene": "Bean sitting in a small round inflatable blue pool splashing water with both hands."
+    },
+    {
+      "id": "v-outdoor-041",
+      "en": "water balloon",
+      "picturable": true,
+      "scene": "A round blue water balloon bursting with a big splash of water drops."
+    },
+    {
+      "id": "v-outdoor-042",
+      "en": "frisbee",
+      "picturable": true,
+      "scene": "Bean leaping to catch a flying red frisbee with one hand, motion lines behind the disc."
+    },
+    {
+      "id": "v-outdoor-043",
+      "en": "bug spray",
+      "picturable": true,
+      "scene": "Mom spraying a small mist from a spray bottle on Bean's arm, Bean squinting her eyes closed."
+    },
+    {
+      "id": "v-outdoor-044",
+      "en": "sunscreen",
+      "picturable": true,
+      "scene": "Mom dabbing white sunscreen on Bean's nose and cheeks, Bean scrunching her face with a smile."
+    },
+    {
+      "id": "v-outdoor-045",
+      "en": "outdoors",
+      "picturable": true,
+      "scene": "Bean standing with arms wide breathing in fresh air, a bright sun and a tree behind her."
+    },
+    {
+      "id": "v-outdoor-046",
+      "en": "playdate",
+      "picturable": true,
+      "scene": "Bean and Bin playing with toy cars on a rug, laughing together."
+    },
+    {
+      "id": "v-outdoor-047",
+      "en": "scavenger hunt",
+      "picturable": true,
+      "scene": "Bean holding a magnifying glass and a small basket with a pinecone and a leaf inside, searching eagerly."
+    },
+    {
+      "id": "v-outdoor-048",
+      "en": "obstacle course",
+      "picturable": true,
+      "scene": "Bean crawling under a low rope and jumping over a small cone in a mini obstacle course, focused face."
+    },
+    {
+      "id": "v-outdoor-049",
+      "en": "lemonade stand",
+      "picturable": true,
+      "scene": "A small wooden stand with a pitcher of yellow lemonade and cups, a lemon on the counter."
+    },
+    {
+      "id": "v-outdoor-050",
+      "en": "mud pie",
+      "picturable": true,
+      "scene": "Bean proudly holding a muddy pie made of mud decorated with leaves and a flower, muddy hands."
+    },
+    {
+      "id": "v-outdoor-051",
+      "en": "bird feeder",
+      "picturable": true,
+      "scene": "A small wooden bird feeder hanging from a branch with seeds, a little sparrow eating from it."
+    },
+    {
+      "id": "v-outdoor-052",
+      "en": "campsite",
+      "picturable": true,
+      "scene": "A small clearing with a tent, a campfire with logs and a tree, compact round vignette."
+    },
+    {
+      "id": "v-outdoor-053",
+      "en": "beach ball",
+      "picturable": true,
+      "scene": "A big inflatable beach ball with bright red, yellow, blue and white panels, slightly squished, a small shine on top."
+    },
+    {
+      "id": "v-outdoor-054",
+      "en": "water slide",
+      "picturable": true,
+      "scene": "Bean sliding down a short curvy blue water slide with arms up, water splashing around her, huge joyful scream face."
+    },
+    {
+      "id": "v-outdoor-055",
+      "en": "rope swing",
+      "picturable": true,
+      "scene": "Bean holding a thick rope with both hands and swinging on a round wooden seat hanging from a tree branch, legs kicked out, laughing."
+    },
+    {
+      "id": "v-outdoor-056",
+      "en": "wagon",
+      "picturable": true,
+      "scene": "Bean pulling a little red wagon by its long handle, Mochi sitting happily inside the wagon."
+    },
+    {
+      "id": "v-outdoor-057",
+      "en": "lawn",
+      "picturable": true,
+      "scene": "A neat rounded patch of bright green grass lawn with a few tiny daisies, cut short and even."
+    },
+    {
+      "id": "v-outdoor-058",
+      "en": "tide pool",
+      "picturable": true,
+      "scene": "Bean crouching beside a small rocky tide pool, peering in at a tiny orange starfish and a little crab in the clear water."
+    },
+    {
+      "id": "v-outdoor-059",
+      "en": "canteen",
+      "picturable": true,
+      "scene": "A round green metal hiking canteen with a cloth cover, a screw cap on a little chain and a long shoulder strap."
+    },
+    {
+      "id": "v-outdoor-060",
+      "en": "leaf pile",
+      "picturable": true,
+      "scene": "Bean leaping into a big pile of orange, red and yellow autumn leaves, leaves flying up around her, delighted face."
+    },
+    {
+      "id": "v-outdoor-061",
+      "en": "bike path",
+      "picturable": true,
+      "scene": "Bean riding a small red bicycle with a helmet along a curving paved path lined with green grass, happy face."
+    },
+    {
+      "id": "v-outdoor-062",
+      "en": "s'mores",
+      "picturable": true,
+      "scene": "A gooey stack of two square graham crackers with melted chocolate and a toasted marshmallow oozing out the sides."
+    },
+    {
+      "id": "v-outdoor-063",
+      "en": "compass",
+      "picturable": true,
+      "scene": "A round brass hiking compass with a glass face and a red and white needle, a small loop on top."
+    },
+    {
+      "id": "v-outdoor-064",
+      "en": "cooler",
+      "picturable": true,
+      "scene": "A blue and white picnic cooler box with a white lid slightly open, showing ice and two juice bottles inside."
+    },
+    {
+      "id": "v-outdoor-065",
+      "en": "camp chair",
+      "picturable": true,
+      "scene": "A small green folding camp chair with fabric seat and a cup holder in the armrest, standing open."
+    },
+    {
+      "id": "v-outdoor-066",
+      "en": "fire pit",
+      "picturable": true,
+      "scene": "A round stone fire pit ring with small cozy orange flames and a few logs crossed inside."
+    },
+    {
+      "id": "v-outdoor-067",
+      "en": "barbecue",
+      "picturable": true,
+      "scene": "Dad wearing an apron and grilling skewers of corn and meat on a small round barbecue grill, little puffs of smoke rising."
+    },
+    {
+      "id": "v-outdoor-068",
+      "en": "water fight",
+      "picturable": true,
+      "scene": "Bean and Bin laughing and splashing each other with water from small buckets, water drops flying between them."
+    },
+    {
+      "id": "v-outdoor-069",
+      "en": "canoe",
+      "picturable": true,
+      "scene": "Bean and Dad paddling a long red canoe on a small patch of blue water, both wearing orange life vests."
+    },
+    {
+      "id": "v-outdoor-070",
+      "en": "life jacket",
+      "picturable": true,
+      "scene": "Bean wearing a puffy bright orange life jacket with buckles, giving a thumbs-up and smiling proudly."
+    },
+    {
+      "id": "v-outdoor-071",
+      "en": "picnic table",
+      "picturable": true,
+      "scene": "A wooden picnic table with attached benches, a red checkered cloth and a small basket on top."
+    },
+    {
+      "id": "v-outdoor-072",
+      "en": "bubble wand",
+      "picturable": true,
+      "scene": "Bean waving a large bubble wand with a round loop, a stream of shiny rainbow bubbles floating out, delighted face."
+    },
+    {
+      "id": "v-outdoor-073",
+      "en": "bug net",
+      "picturable": true,
+      "scene": "Bean swinging a small green bug net on a long handle toward a pastel butterfly, tongue out in concentration."
+    },
+    {
+      "id": "v-outdoor-074",
+      "en": "bug jar",
+      "picturable": true,
+      "scene": "A clear plastic jar with a green lid full of tiny air holes, a ladybug sitting on a green leaf inside."
+    },
+    {
+      "id": "v-outdoor-075",
+      "en": "bird bath",
+      "picturable": true,
+      "scene": "A stone bird bath on a short pedestal, filled with water, one small blue bird splashing in it with droplets."
+    },
+    {
+      "id": "v-outdoor-076",
+      "en": "climb a tree",
+      "picturable": true,
+      "scene": "Bean climbing a sturdy tree trunk, one foot on a low branch and both hands gripping a branch above, determined smile."
+    },
+    {
+      "id": "v-outdoor-077",
+      "en": "cabin",
+      "picturable": true,
+      "scene": "A small cozy log cabin with a pointed roof, a stone chimney puffing smoke and a warm lit window."
+    },
+    {
+      "id": "v-outdoor-078",
+      "en": "fishing rod",
+      "picturable": true,
+      "scene": "Bean holding a bent fishing rod with both hands, a small silver fish dangling on the line, surprised excited face."
+    }
+  ]
+}

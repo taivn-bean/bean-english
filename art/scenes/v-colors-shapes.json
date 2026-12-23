@@ -1,0 +1,478 @@
+{
+  "deckId": "v-colors-shapes",
+  "items": [
+    {
+      "id": "v-colors-shapes-001",
+      "en": "red",
+      "picturable": true,
+      "scene": "A shiny bright red apple next to a red ladybug, both clearly vivid red."
+    },
+    {
+      "id": "v-colors-shapes-002",
+      "en": "blue",
+      "picturable": true,
+      "scene": "A big round blue ball with a smaller blue cup beside it, both clear bright blue."
+    },
+    {
+      "id": "v-colors-shapes-003",
+      "en": "yellow",
+      "picturable": true,
+      "scene": "A bright yellow banana next to a yellow rubber duck, both sunny yellow."
+    },
+    {
+      "id": "v-colors-shapes-004",
+      "en": "green",
+      "picturable": true,
+      "scene": "A bright green frog sitting on a green leaf, both vivid green."
+    },
+    {
+      "id": "v-colors-shapes-005",
+      "en": "orange",
+      "picturable": true,
+      "scene": "A round orange fruit with a green leaf beside an orange crayon."
+    },
+    {
+      "id": "v-colors-shapes-006",
+      "en": "purple",
+      "picturable": true,
+      "scene": "A bunch of purple grapes next to a purple crayon, both rich purple."
+    },
+    {
+      "id": "v-colors-shapes-007",
+      "en": "pink",
+      "picturable": true,
+      "scene": "A pink balloon on a string next to a pink flower, both soft bright pink."
+    },
+    {
+      "id": "v-colors-shapes-008",
+      "en": "brown",
+      "picturable": true,
+      "scene": "A brown teddy bear holding a brown chocolate cookie, both warm brown."
+    },
+    {
+      "id": "v-colors-shapes-009",
+      "en": "black",
+      "picturable": true,
+      "scene": "A sitting black cat with yellow eyes next to a pair of small black shoes."
+    },
+    {
+      "id": "v-colors-shapes-010",
+      "en": "white",
+      "picturable": true,
+      "scene": "A fluffy white cloud above a white sheep, both soft pure white with light outlines."
+    },
+    {
+      "id": "v-colors-shapes-011",
+      "en": "gray",
+      "picturable": true,
+      "scene": "A gray elephant standing next to a smooth gray stone, both clear gray."
+    },
+    {
+      "id": "v-colors-shapes-012",
+      "en": "gold",
+      "picturable": true,
+      "scene": "A shiny gold coin and a gold star sticker glinting with little sparkles."
+    },
+    {
+      "id": "v-colors-shapes-013",
+      "en": "silver",
+      "picturable": true,
+      "scene": "A shiny silver spoon and a silver bell gleaming with metallic highlights."
+    },
+    {
+      "id": "v-colors-shapes-014",
+      "en": "light blue",
+      "picturable": true,
+      "scene": "A light blue bird perched on a light blue paper cup, both pale sky blue."
+    },
+    {
+      "id": "v-colors-shapes-015",
+      "en": "dark green",
+      "picturable": true,
+      "scene": "A cluster of dark green leaves on a small branch, deep rich green."
+    },
+    {
+      "id": "v-colors-shapes-016",
+      "en": "black and white",
+      "picturable": true,
+      "scene": "A black and white cow standing, big patches clearly black and white."
+    },
+    {
+      "id": "v-colors-shapes-017",
+      "en": "color",
+      "picturable": true,
+      "scene": "A paint palette with blobs of red, yellow, blue, green and purple paint and a small brush."
+    },
+    {
+      "id": "v-colors-shapes-018",
+      "en": "shape",
+      "picturable": true,
+      "scene": "A neat group of colorful wooden blocks: a red circle, a blue square, a yellow triangle and a green star."
+    },
+    {
+      "id": "v-colors-shapes-019",
+      "en": "circle",
+      "picturable": true,
+      "scene": "A big flat red circle block, perfectly round and simple."
+    },
+    {
+      "id": "v-colors-shapes-020",
+      "en": "square",
+      "picturable": true,
+      "scene": "A big flat blue square block with four equal sides."
+    },
+    {
+      "id": "v-colors-shapes-021",
+      "en": "triangle",
+      "picturable": true,
+      "scene": "A big flat yellow triangle block with three straight sides."
+    },
+    {
+      "id": "v-colors-shapes-022",
+      "en": "rectangle",
+      "picturable": true,
+      "scene": "A big flat green rectangle block, long and flat like a door."
+    },
+    {
+      "id": "v-colors-shapes-023",
+      "en": "oval",
+      "picturable": true,
+      "scene": "A big flat orange oval block shaped like an egg, next to a small white egg."
+    },
+    {
+      "id": "v-colors-shapes-024",
+      "en": "heart",
+      "picturable": true,
+      "scene": "A big plump red heart shape, smooth and glossy."
+    },
+    {
+      "id": "v-colors-shapes-025",
+      "en": "diamond",
+      "picturable": true,
+      "scene": "A big flat purple diamond shape standing on one point, like a kite."
+    },
+    {
+      "id": "v-colors-shapes-026",
+      "en": "half circle",
+      "picturable": true,
+      "scene": "A big flat pink half circle block with a straight bottom edge, like a rainbow shape."
+    },
+    {
+      "id": "v-colors-shapes-027",
+      "en": "crescent",
+      "picturable": true,
+      "scene": "A glowing pale yellow crescent moon with soft sparkles around it."
+    },
+    {
+      "id": "v-colors-shapes-028",
+      "en": "hexagon",
+      "picturable": true,
+      "scene": "A big flat golden hexagon block with six equal sides, like a honeycomb cell."
+    },
+    {
+      "id": "v-colors-shapes-029",
+      "en": "pentagon",
+      "picturable": true,
+      "scene": "A big flat teal pentagon block with five equal sides."
+    },
+    {
+      "id": "v-colors-shapes-030",
+      "en": "octagon",
+      "picturable": true,
+      "scene": "A big flat red octagon block with eight equal sides, completely blank."
+    },
+    {
+      "id": "v-colors-shapes-031",
+      "en": "trapezoid",
+      "picturable": true,
+      "scene": "A big flat orange trapezoid block, wide at the bottom and narrow at the top."
+    },
+    {
+      "id": "v-colors-shapes-032",
+      "en": "dot",
+      "picturable": true,
+      "scene": "One tiny round black dot in the middle of a small white paper card."
+    },
+    {
+      "id": "v-colors-shapes-033",
+      "en": "cube",
+      "picturable": true,
+      "scene": "A big blue wooden cube block shown in three-quarter view with three faces visible."
+    },
+    {
+      "id": "v-colors-shapes-034",
+      "en": "sphere",
+      "picturable": true,
+      "scene": "A big shiny red ball shown as a perfect round sphere with a soft highlight."
+    },
+    {
+      "id": "v-colors-shapes-035",
+      "en": "cylinder",
+      "picturable": true,
+      "scene": "A tall green cylinder shaped like a can, round top visible in three-quarter view."
+    },
+    {
+      "id": "v-colors-shapes-036",
+      "en": "cone",
+      "picturable": true,
+      "scene": "A striped pink and yellow party hat shaped like a pointy cone."
+    },
+    {
+      "id": "v-colors-shapes-037",
+      "en": "pyramid",
+      "picturable": true,
+      "scene": "A small stack of paper cups built into a pyramid, three on the bottom, two, then one on top."
+    },
+    {
+      "id": "v-colors-shapes-038",
+      "en": "arrow",
+      "picturable": false,
+      "scene": "",
+      "reason": "The scene checker bans arrow imagery and an arrow shape would be confused with direction.",
+      "lettering": {
+        "text": "Arrow",
+        "decoration": "a small cute wooden toy arrow with a red feather tail"
+      }
+    },
+    {
+      "id": "v-colors-shapes-039",
+      "en": "line",
+      "picturable": true,
+      "scene": "A crayon drawing one long straight blue line across a small white paper."
+    },
+    {
+      "id": "v-colors-shapes-040",
+      "en": "zigzag",
+      "picturable": true,
+      "scene": "A small white paper with one bold red zigzag line drawn on it with a crayon."
+    },
+    {
+      "id": "v-colors-shapes-041",
+      "en": "spiral",
+      "picturable": true,
+      "scene": "A snail with a big swirly spiral shell, the spiral clearly visible."
+    },
+    {
+      "id": "v-colors-shapes-042",
+      "en": "corner",
+      "picturable": true,
+      "scene": "The sharp corner of a wooden table with a soft foam corner guard on it."
+    },
+    {
+      "id": "v-colors-shapes-043",
+      "en": "dark blue",
+      "picturable": true,
+      "scene": "A small dark blue toy car with a deep navy body."
+    },
+    {
+      "id": "v-colors-shapes-044",
+      "en": "pattern",
+      "picturable": true,
+      "scene": "A long ribbon with a repeating pattern of red heart, blue star, red heart, blue star."
+    },
+    {
+      "id": "v-colors-shapes-045",
+      "en": "stripes",
+      "picturable": true,
+      "scene": "A cute standing zebra with bold black and white stripes."
+    },
+    {
+      "id": "v-colors-shapes-046",
+      "en": "polka dots",
+      "picturable": true,
+      "scene": "A small dress covered in white polka dots on red fabric."
+    },
+    {
+      "id": "v-colors-shapes-047",
+      "en": "spotty",
+      "picturable": true,
+      "scene": "A cute puppy covered in black spots on white fur, like a dalmatian."
+    },
+    {
+      "id": "v-colors-shapes-048",
+      "en": "checkered",
+      "picturable": true,
+      "scene": "A small checkered flag with black and white squares, waving on a short pole."
+    },
+    {
+      "id": "v-colors-shapes-049",
+      "en": "plain",
+      "picturable": true,
+      "scene": "A plain white t-shirt with no pattern at all, laid flat."
+    },
+    {
+      "id": "v-colors-shapes-050",
+      "en": "wavy",
+      "picturable": true,
+      "scene": "A small white paper with three blue wavy lines like gentle water waves."
+    },
+    {
+      "id": "v-colors-shapes-051",
+      "en": "squiggly",
+      "picturable": true,
+      "scene": "A small pink worm wiggling in a squiggly curvy shape, smiling."
+    },
+    {
+      "id": "v-colors-shapes-052",
+      "en": "dotted line",
+      "picturable": true,
+      "scene": "A small white paper with a dotted line shaped like a star and a crayon tracing along it."
+    },
+    {
+      "id": "v-colors-shapes-053",
+      "en": "light pink",
+      "picturable": true,
+      "scene": "A light pink cupcake with pale pink frosting next to a light pink flower, both soft light pink."
+    },
+    {
+      "id": "v-colors-shapes-054",
+      "en": "light green",
+      "picturable": true,
+      "scene": "A light green young leaf next to a light green round cup, both soft pale green."
+    },
+    {
+      "id": "v-colors-shapes-055",
+      "en": "dark red",
+      "picturable": true,
+      "scene": "Two shiny dark red cherries on a stem beside a dark red ribbon bow, both deep dark red."
+    },
+    {
+      "id": "v-colors-shapes-056",
+      "en": "sky blue",
+      "picturable": true,
+      "scene": "A round sky blue balloon on a string next to a sky blue paper kite, both clear light sky blue."
+    },
+    {
+      "id": "v-colors-shapes-057",
+      "en": "navy blue",
+      "picturable": true,
+      "scene": "A navy blue T-shirt folded neatly beside a navy blue cap, both deep dark navy blue."
+    },
+    {
+      "id": "v-colors-shapes-058",
+      "en": "turquoise",
+      "picturable": true,
+      "scene": "A turquoise beach bucket next to a turquoise seashell, both bright blue-green turquoise."
+    },
+    {
+      "id": "v-colors-shapes-059",
+      "en": "violet",
+      "picturable": true,
+      "scene": "A small bunch of violet flowers next to a violet gemstone, both rich blue-purple violet."
+    },
+    {
+      "id": "v-colors-shapes-060",
+      "en": "beige",
+      "picturable": true,
+      "scene": "A soft beige knitted sweater beside a beige teddy bear, both light sandy beige."
+    },
+    {
+      "id": "v-colors-shapes-061",
+      "en": "lavender",
+      "picturable": true,
+      "scene": "A sprig of lavender flowers next to a lavender ribbon, both soft light purple."
+    },
+    {
+      "id": "v-colors-shapes-062",
+      "en": "pale",
+      "picturable": true,
+      "scene": "Three paint blobs in a row of the same blue getting paler and paler, the last one very pale blue."
+    },
+    {
+      "id": "v-colors-shapes-063",
+      "en": "darker",
+      "picturable": true,
+      "scene": "Two green crayon stripes side by side, one light green and one much darker green."
+    },
+    {
+      "id": "v-colors-shapes-064",
+      "en": "teal",
+      "picturable": true,
+      "scene": "A teal backpack next to a teal water bottle, both deep blue-green teal."
+    },
+    {
+      "id": "v-colors-shapes-065",
+      "en": "magenta",
+      "picturable": true,
+      "scene": "A magenta flower with bright petals beside a magenta marker, both vivid purplish-pink magenta."
+    },
+    {
+      "id": "v-colors-shapes-066",
+      "en": "maroon",
+      "picturable": true,
+      "scene": "A maroon knitted scarf next to a maroon mug, both deep brownish-red maroon."
+    },
+    {
+      "id": "v-colors-shapes-067",
+      "en": "neon",
+      "picturable": true,
+      "scene": "A pair of super bright neon green and neon orange highlighter markers, glowing vivid colors."
+    },
+    {
+      "id": "v-colors-shapes-068",
+      "en": "cross",
+      "picturable": true,
+      "scene": "Two wooden craft sticks laid across each other in the middle forming an X-shaped cross."
+    },
+    {
+      "id": "v-colors-shapes-069",
+      "en": "hot pink",
+      "picturable": true,
+      "scene": "A hot pink heart-shaped balloon next to a hot pink hair bow, both vivid bright pink."
+    },
+    {
+      "id": "v-colors-shapes-070",
+      "en": "curvy",
+      "picturable": true,
+      "scene": "A thick bright purple ribbon lying in a soft curvy S-shape with smooth rounded bends."
+    },
+    {
+      "id": "v-colors-shapes-071",
+      "en": "curve",
+      "picturable": true,
+      "scene": "One thick smooth green curved line bending in a gentle arc like a rainbow."
+    },
+    {
+      "id": "v-colors-shapes-072",
+      "en": "rounded",
+      "picturable": true,
+      "scene": "A yellow square block with soft rounded corners instead of sharp ones."
+    },
+    {
+      "id": "v-colors-shapes-073",
+      "en": "outline",
+      "picturable": true,
+      "scene": "A sheet of paper with the empty black outline of a star, not colored in, a crayon beside it."
+    },
+    {
+      "id": "v-colors-shapes-074",
+      "en": "angle",
+      "picturable": true,
+      "scene": "Two straight wooden sticks joined at one end, opening like a V with a small arc between them."
+    },
+    {
+      "id": "v-colors-shapes-075",
+      "en": "symmetry",
+      "picturable": true,
+      "scene": "A colorful butterfly with wings spread flat, left and right wings exactly matching in pattern."
+    },
+    {
+      "id": "v-colors-shapes-076",
+      "en": "parallelogram",
+      "picturable": true,
+      "scene": "A big flat blue parallelogram block, a slanted four-sided shape leaning to the right."
+    },
+    {
+      "id": "v-colors-shapes-077",
+      "en": "prism",
+      "picturable": true,
+      "scene": "A clear glass triangular prism with a small rainbow of colors coming out of one side."
+    },
+    {
+      "id": "v-colors-shapes-078",
+      "en": "3D shape",
+      "picturable": true,
+      "scene": "A small group of colorful wooden solid shapes: a red cube, a blue sphere and a yellow cone."
+    }
+  ]
+}

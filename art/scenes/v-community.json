@@ -1,0 +1,513 @@
+{
+  "deckId": "v-community",
+  "items": [
+    {
+      "id": "v-community-001",
+      "en": "library",
+      "picturable": true,
+      "scene": "A friendly library building with tall bookshelves visible through big windows and a giant open book carved above the door."
+    },
+    {
+      "id": "v-community-002",
+      "en": "post office",
+      "picturable": true,
+      "scene": "A small post office building with a bright red mailbox in front and a stack of envelopes and parcels by the door."
+    },
+    {
+      "id": "v-community-003",
+      "en": "police station",
+      "picturable": true,
+      "scene": "A small police station building with a blue roof, a blue rooftop light and a parked police car in front."
+    },
+    {
+      "id": "v-community-004",
+      "en": "fire station",
+      "picturable": true,
+      "scene": "A fire station building with big red garage doors open, a shiny red fire truck parked inside."
+    },
+    {
+      "id": "v-community-005",
+      "en": "bank",
+      "picturable": true,
+      "scene": "A small bank building with white columns and a big gold coin emblem above the door."
+    },
+    {
+      "id": "v-community-006",
+      "en": "street",
+      "picturable": true,
+      "scene": "A short busy city street seen in 3/4 view with a car, a motorbike and a yellow center line."
+    },
+    {
+      "id": "v-community-007",
+      "en": "sidewalk",
+      "picturable": true,
+      "scene": "Bean walking safely on a gray paved sidewalk holding Mom's hand, a curb edge beside them."
+    },
+    {
+      "id": "v-community-008",
+      "en": "crosswalk",
+      "picturable": true,
+      "scene": "A zebra crosswalk with bold white stripes across a gray road, seen from above at an angle."
+    },
+    {
+      "id": "v-community-009",
+      "en": "bridge",
+      "picturable": true,
+      "scene": "A long arched red bridge stretching over a small blue river."
+    },
+    {
+      "id": "v-community-010",
+      "en": "building",
+      "picturable": true,
+      "scene": "A tall modern apartment building with many windows and a flat roof, seen in 3/4 view."
+    },
+    {
+      "id": "v-community-011",
+      "en": "package",
+      "picturable": true,
+      "scene": "A brown cardboard package box wrapped with tape and string, a delivery tag tied on."
+    },
+    {
+      "id": "v-community-012",
+      "en": "city",
+      "picturable": true,
+      "scene": "A cluster of tall city buildings with lit windows at dusk, compact like a little island."
+    },
+    {
+      "id": "v-community-013",
+      "en": "village",
+      "picturable": true,
+      "scene": "A tiny Vietnamese village of three thatched-roof houses beside a palm tree and a small river."
+    },
+    {
+      "id": "v-community-014",
+      "en": "country",
+      "picturable": true,
+      "scene": "A green map shape of Vietnam with a small Vietnamese red flag planted on it."
+    },
+    {
+      "id": "v-community-015",
+      "en": "map",
+      "picturable": true,
+      "scene": "An unfolded paper map with green parks, blue river and a red pin marker, slightly creased."
+    },
+    {
+      "id": "v-community-016",
+      "en": "sign",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"sign\" needs text to read; a blank board is ambiguous with other objects",
+      "lettering": {
+        "text": "Sign",
+        "decoration": "a tiny blank round yellow road post on a stick"
+      }
+    },
+    {
+      "id": "v-community-017",
+      "en": "lighthouse",
+      "picturable": true,
+      "scene": "A white and red striped lighthouse on a small rock with a bright beam of light shining out."
+    },
+    {
+      "id": "v-community-018",
+      "en": "intersection",
+      "picturable": true,
+      "scene": "A crossroads where two roads meet in a plus shape, with traffic lights and a few small cars."
+    },
+    {
+      "id": "v-community-019",
+      "en": "recycle",
+      "picturable": true,
+      "scene": "Bean dropping an empty plastic bottle into a green recycling bin, with a circular loop of three bent chevrons on it."
+    },
+    {
+      "id": "v-community-020",
+      "en": "trash can",
+      "picturable": true,
+      "scene": "A gray metal trash can with a lid, slightly open, a crumpled paper peeking out."
+    },
+    {
+      "id": "v-community-021",
+      "en": "community",
+      "picturable": true,
+      "scene": "A diverse group of neighbors of all ages planting a tree together and smiling, holding shovels and a watering can."
+    },
+    {
+      "id": "v-community-022",
+      "en": "town",
+      "picturable": true,
+      "scene": "A small cozy town of a few colorful houses, a little clock tower and trees, compact cluster."
+    },
+    {
+      "id": "v-community-023",
+      "en": "neighborhood",
+      "picturable": true,
+      "scene": "A row of four colorful neighboring houses side by side with little gardens and lights glowing in the windows."
+    },
+    {
+      "id": "v-community-024",
+      "en": "crowd",
+      "picturable": true,
+      "scene": "A big crowd of many small happy people packed close together, cheering with raised hands."
+    },
+    {
+      "id": "v-community-025",
+      "en": "mailbox",
+      "picturable": true,
+      "scene": "A blue home mailbox on a post with the little red flag raised, envelopes peeking out."
+    },
+    {
+      "id": "v-community-026",
+      "en": "mail",
+      "picturable": true,
+      "scene": "A small stack of colorful envelopes and postcards tied with a string."
+    },
+    {
+      "id": "v-community-027",
+      "en": "stamp",
+      "picturable": true,
+      "scene": "One postage stamp with a wavy perforated edge showing a little blue bird picture."
+    },
+    {
+      "id": "v-community-028",
+      "en": "address",
+      "picturable": true,
+      "scene": "An envelope with a house drawing in the corner and a small red map pin on top, wavy lines for an address."
+    },
+    {
+      "id": "v-community-029",
+      "en": "fountain",
+      "picturable": true,
+      "scene": "A round stone fountain spraying sparkling water up from the center into a basin."
+    },
+    {
+      "id": "v-community-030",
+      "en": "statue",
+      "picturable": true,
+      "scene": "A large gray stone statue of a person standing on a pedestal, one arm raised."
+    },
+    {
+      "id": "v-community-031",
+      "en": "flag",
+      "picturable": true,
+      "scene": "A bright red flag with a yellow star waving on a pole, rippling in the wind."
+    },
+    {
+      "id": "v-community-032",
+      "en": "roundabout",
+      "picturable": true,
+      "scene": "A round traffic circle with a green island in the middle and many little motorbikes going around it."
+    },
+    {
+      "id": "v-community-033",
+      "en": "skyscraper",
+      "picturable": true,
+      "scene": "A super tall glass skyscraper reaching up into fluffy clouds, seen from below."
+    },
+    {
+      "id": "v-community-034",
+      "en": "street light",
+      "picturable": true,
+      "scene": "A tall street lamp post glowing warm yellow light at night with a tiny moth nearby."
+    },
+    {
+      "id": "v-community-035",
+      "en": "city hall",
+      "picturable": true,
+      "scene": "A grand old yellow colonial building with a clock tower and a flag on top."
+    },
+    {
+      "id": "v-community-036",
+      "en": "law",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"law\" is abstract; no single picture explains it",
+      "lettering": {
+        "text": "Law",
+        "decoration": "a tiny golden balance scale with two even pans"
+      }
+    },
+    {
+      "id": "v-community-037",
+      "en": "safety",
+      "picturable": true,
+      "scene": "Bean wearing a bike helmet and knee pads, giving a thumbs-up."
+    },
+    {
+      "id": "v-community-038",
+      "en": "donate",
+      "picturable": true,
+      "scene": "Bean placing a teddy bear into a big donation box full of toys and clothes, smiling kindly."
+    },
+    {
+      "id": "v-community-039",
+      "en": "litter",
+      "picturable": true,
+      "scene": "A crumpled wrapper, a dented can and a banana peel scattered on green grass, a small trash can standing empty nearby."
+    },
+    {
+      "id": "v-community-040",
+      "en": "recycling bin",
+      "picturable": true,
+      "scene": "A bright blue recycling bin with a loop of three bent chevrons, plastic bottles and cans inside."
+    },
+    {
+      "id": "v-community-041",
+      "en": "alley",
+      "picturable": true,
+      "scene": "A narrow Vietnamese alley between two tall thin houses with potted plants and a motorbike parked."
+    },
+    {
+      "id": "v-community-042",
+      "en": "street vendor",
+      "picturable": true,
+      "scene": "A Vietnamese street vendor in a conical hat carrying two baskets of fruit on a bamboo shoulder pole."
+    },
+    {
+      "id": "v-community-043",
+      "en": "emergency",
+      "picturable": true,
+      "scene": "An ambulance with flashing red lights rushing with motion lines."
+    },
+    {
+      "id": "v-community-044",
+      "en": "Vietnam",
+      "picturable": true,
+      "scene": "A Vietnamese conical hat beside a red flag with a yellow star and a bowl of pho."
+    },
+    {
+      "id": "v-community-045",
+      "en": "capital",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"capital\" needs a named city on a map; not clear without text",
+      "lettering": {
+        "text": "Capital",
+        "decoration": "a tiny red star with a small yellow sparkle"
+      }
+    },
+    {
+      "id": "v-community-046",
+      "en": "construction site",
+      "picturable": true,
+      "scene": "A construction site with a yellow crane, a half-built brick wall and an orange traffic cone."
+    },
+    {
+      "id": "v-community-047",
+      "en": "countryside",
+      "picturable": true,
+      "scene": "Green rice paddies with a water buffalo and a farmer in a conical hat, small compact scene."
+    },
+    {
+      "id": "v-community-048",
+      "en": "fire hydrant",
+      "picturable": true,
+      "scene": "A short red fire hydrant with silver caps on the sides."
+    },
+    {
+      "id": "v-community-049",
+      "en": "pedestrian",
+      "picturable": true,
+      "scene": "Bean holding Mom's hand walking across a zebra crosswalk, looking both ways."
+    },
+    {
+      "id": "v-community-050",
+      "en": "stop sign",
+      "picturable": true,
+      "scene": "A red octagon traffic board on a pole, completely blank with a white border."
+    },
+    {
+      "id": "v-community-051",
+      "en": "downtown",
+      "picturable": true,
+      "scene": "A cluster of tall glowing downtown buildings with bright lit windows at night and a few cars below."
+    },
+    {
+      "id": "v-community-052",
+      "en": "public",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"public\" is abstract; no single picture shows it",
+      "lettering": {
+        "text": "Public",
+        "decoration": "a tiny green park bench and a small round tree"
+      }
+    },
+    {
+      "id": "v-community-053",
+      "en": "trash",
+      "picturable": true,
+      "scene": "Bean dropping a crumpled paper and a juice box into a green trash bin with a proud smile."
+    },
+    {
+      "id": "v-community-054",
+      "en": "across the street",
+      "picturable": true,
+      "scene": "Bean holding Mom's hand on a striped crosswalk, both looking toward a little shop on the other side."
+    },
+    {
+      "id": "v-community-055",
+      "en": "around the corner",
+      "picturable": true,
+      "scene": "Bean peeking curiously around the corner of a brick building wall, one hand on the edge, eyes wide."
+    },
+    {
+      "id": "v-community-056",
+      "en": "poster",
+      "picturable": true,
+      "scene": "Bean proudly holding up a large colorful hand-painted poster showing a big sun and flowers."
+    },
+    {
+      "id": "v-community-057",
+      "en": "look both ways",
+      "picturable": true,
+      "scene": "Bean standing at the edge of a sidewalk with her head turned to one side, hand shading her eyes, checking for cars."
+    },
+    {
+      "id": "v-community-058",
+      "en": "hold hands",
+      "picturable": true,
+      "scene": "Bean and Dad walking side by side on a sidewalk holding hands, both smiling."
+    },
+    {
+      "id": "v-community-059",
+      "en": "speed bump",
+      "picturable": true,
+      "scene": "A small yellow-and-black striped speed bump across a gray road, with a little toy-like car slowing down before it."
+    },
+    {
+      "id": "v-community-060",
+      "en": "noise",
+      "picturable": true,
+      "scene": "Bean covering her ears with both hands, eyes squeezed shut, jagged loud sound lines around her."
+    },
+    {
+      "id": "v-community-061",
+      "en": "busy street",
+      "picturable": true,
+      "scene": "A short city street packed with colorful motorbikes and a small bus, seen from the sidewalk."
+    },
+    {
+      "id": "v-community-062",
+      "en": "volunteer",
+      "picturable": true,
+      "scene": "Bean in gloves and a bright vest picking up litter with a grabber tool, smiling, a trash bag beside her."
+    },
+    {
+      "id": "v-community-063",
+      "en": "visitor",
+      "picturable": true,
+      "scene": "A smiling tourist with a backpack, a camera around the neck and a folded map, looking around curiously."
+    },
+    {
+      "id": "v-community-064",
+      "en": "town square",
+      "picturable": true,
+      "scene": "A small round paved town square with a fountain in the middle, a few trees and pigeons around it."
+    },
+    {
+      "id": "v-community-065",
+      "en": "community center",
+      "picturable": true,
+      "scene": "A friendly low building with big windows, a wide open door and colorful bunting, kids' drawings visible in the windows."
+    },
+    {
+      "id": "v-community-066",
+      "en": "pothole",
+      "picturable": true,
+      "scene": "A round broken hole in a gray asphalt road filled with a little rainwater, cracks around the edges."
+    },
+    {
+      "id": "v-community-067",
+      "en": "power line",
+      "picturable": true,
+      "scene": "A wooden utility pole with black power lines stretching away, three little sparrows perched in a row on one wire."
+    },
+    {
+      "id": "v-community-068",
+      "en": "water tower",
+      "picturable": true,
+      "scene": "A tall round metal water tower standing on long legs, painted light blue, with a small ladder up the side."
+    },
+    {
+      "id": "v-community-069",
+      "en": "billboard",
+      "picturable": true,
+      "scene": "A tall roadside billboard on two posts showing a giant picture of a smiling ice cream cone."
+    },
+    {
+      "id": "v-community-070",
+      "en": "bike lane",
+      "picturable": true,
+      "scene": "Bean in a helmet riding a small bicycle along a green painted lane with a white bicycle shape on the road."
+    },
+    {
+      "id": "v-community-071",
+      "en": "citizen",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract civic concept",
+      "lettering": {
+        "text": "Citizen",
+        "decoration": "a tiny waving flag next to a small heart"
+      }
+    },
+    {
+      "id": "v-community-072",
+      "en": "resident",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract role, hard to picture",
+      "lettering": {
+        "text": "Resident",
+        "decoration": "a tiny house with a small door key"
+      }
+    },
+    {
+      "id": "v-community-073",
+      "en": "mayor",
+      "picturable": true,
+      "scene": "A friendly mayor in a suit wearing a golden chain medallion, cutting a big red ribbon with oversized scissors and smiling."
+    },
+    {
+      "id": "v-community-074",
+      "en": "vote",
+      "picturable": true,
+      "scene": "Bean dropping a folded paper ballot into a clear box with a slot, a proud serious little smile."
+    },
+    {
+      "id": "v-community-075",
+      "en": "election",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract civic event",
+      "lettering": {
+        "text": "Election",
+        "decoration": "a tiny ballot box with a folded paper"
+      }
+    },
+    {
+      "id": "v-community-076",
+      "en": "polluted",
+      "picturable": true,
+      "scene": "A sad little fish in murky gray-green water with a floating plastic bottle and a can nearby."
+    },
+    {
+      "id": "v-community-077",
+      "en": "local",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adjective",
+      "lettering": {
+        "text": "Local",
+        "decoration": "a tiny house with a small map pin"
+      }
+    },
+    {
+      "id": "v-community-078",
+      "en": "graffiti",
+      "picturable": true,
+      "scene": "A short brick wall covered in bright painted swirls, flowers and a big smiling sun, a few paint cans below."
+    }
+  ]
+}

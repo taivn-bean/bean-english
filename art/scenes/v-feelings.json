@@ -1,0 +1,483 @@
+{
+  "deckId": "v-feelings",
+  "items": [
+    {
+      "id": "v-feelings-001",
+      "en": "happy",
+      "picturable": true,
+      "scene": "Bean beaming with a huge open-mouthed smile, eyes curved happily, arms thrown up in joy, little sparkles around."
+    },
+    {
+      "id": "v-feelings-002",
+      "en": "sad",
+      "picturable": true,
+      "scene": "Bean with a sad droopy face, downturned mouth, one tear rolling down the cheek, shoulders slumped."
+    },
+    {
+      "id": "v-feelings-003",
+      "en": "mad",
+      "picturable": true,
+      "scene": "Bean stomping one foot with fists clenched, cheeks puffed and red, eyebrows pulled down hard."
+    },
+    {
+      "id": "v-feelings-004",
+      "en": "angry",
+      "picturable": true,
+      "scene": "Bean furious with a bright red face, gritted teeth, fists balled, a small puff of steam above the head."
+    },
+    {
+      "id": "v-feelings-005",
+      "en": "scared",
+      "picturable": true,
+      "scene": "Bean trembling and hugging a teddy bear tightly, eyes wide with fear, small shake lines around."
+    },
+    {
+      "id": "v-feelings-006",
+      "en": "afraid",
+      "picturable": true,
+      "scene": "Bean hiding behind Mom's leg peeking out with worried wide eyes, holding on tightly."
+    },
+    {
+      "id": "v-feelings-007",
+      "en": "hungry",
+      "picturable": true,
+      "scene": "Bean holding a tummy with both hands, staring longingly at an empty bowl, mouth watering."
+    },
+    {
+      "id": "v-feelings-008",
+      "en": "thirsty",
+      "picturable": true,
+      "scene": "Bean gulping a big glass of water with eyes closed, a few sweat drops, very thirsty."
+    },
+    {
+      "id": "v-feelings-009",
+      "en": "calm down",
+      "picturable": true,
+      "scene": "Bean sitting cross-legged with eyes closed, taking a slow deep breath, hands resting on the knees, peaceful."
+    },
+    {
+      "id": "v-feelings-010",
+      "en": "excited",
+      "picturable": true,
+      "scene": "Bean jumping up and down with sparkling wide eyes and a huge open smile, fists clenched with glee."
+    },
+    {
+      "id": "v-feelings-011",
+      "en": "hurt",
+      "picturable": true,
+      "scene": "Bean sitting and holding a scraped knee with a small bandage, wincing, a tear in one eye."
+    },
+    {
+      "id": "v-feelings-012",
+      "en": "grumpy",
+      "picturable": true,
+      "scene": "Bean with crossed arms and a grumpy scowl, messy bed hair, mouth twisted into a pout."
+    },
+    {
+      "id": "v-feelings-013",
+      "en": "cranky",
+      "picturable": true,
+      "scene": "Bean slumped with a cranky scrunched face and narrowed eyes, dragging a school bag on the floor."
+    },
+    {
+      "id": "v-feelings-014",
+      "en": "shy",
+      "picturable": true,
+      "scene": "Bean peeking shyly from behind both hands, pink blushing cheeks, small bashful smile, shoulders hunched."
+    },
+    {
+      "id": "v-feelings-015",
+      "en": "surprised",
+      "picturable": true,
+      "scene": "Bean with eyebrows shooting up, eyes huge, mouth in a big round O, hands on the cheeks."
+    },
+    {
+      "id": "v-feelings-016",
+      "en": "bored",
+      "picturable": true,
+      "scene": "Bean slumped with chin resting on one hand, half-lidded eyes, flat mouth, looking very bored."
+    },
+    {
+      "id": "v-feelings-017",
+      "en": "upset",
+      "picturable": true,
+      "scene": "Bean sitting hugging the knees with a hurt upset frown and glassy eyes, turned slightly away."
+    },
+    {
+      "id": "v-feelings-018",
+      "en": "unhappy",
+      "picturable": true,
+      "scene": "Bean standing with a small downturned frown and droopy eyes, kicking a toe at the floor."
+    },
+    {
+      "id": "v-feelings-019",
+      "en": "glad",
+      "picturable": true,
+      "scene": "Bean warmly hugging Grandma at the door with a relieved happy smile, eyes closed."
+    },
+    {
+      "id": "v-feelings-020",
+      "en": "okay",
+      "picturable": true,
+      "scene": "Bean standing up after a little tumble, giving a thumbs-up with a reassuring smile."
+    },
+    {
+      "id": "v-feelings-021",
+      "en": "love",
+      "picturable": true,
+      "scene": "Bean hugging Mom tightly with eyes closed, a big red heart floating above them."
+    },
+    {
+      "id": "v-feelings-022",
+      "en": "like",
+      "picturable": true,
+      "scene": "Bean giving a thumbs-up and smiling at a colorful crayon drawing held up in the other hand."
+    },
+    {
+      "id": "v-feelings-023",
+      "en": "smile",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with a big bright warm smile, rosy cheeks and sparkling eyes."
+    },
+    {
+      "id": "v-feelings-024",
+      "en": "frown",
+      "picturable": true,
+      "scene": "Close-up of Bean's face frowning hard, eyebrows knitted together, mouth turned down."
+    },
+    {
+      "id": "v-feelings-025",
+      "en": "giggle",
+      "picturable": true,
+      "scene": "Bean covering the mouth with both hands giggling, eyes squeezed shut, little musical laugh marks around."
+    },
+    {
+      "id": "v-feelings-026",
+      "en": "tears",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with big shiny tears streaming down both cheeks, lips wobbling."
+    },
+    {
+      "id": "v-feelings-027",
+      "en": "feel",
+      "picturable": true,
+      "scene": "Bean pressing both hands over the heart, eyes closed, gently smiling, a small warm glow around the chest."
+    },
+    {
+      "id": "v-feelings-028",
+      "en": "feelings",
+      "picturable": true,
+      "scene": "Bean surrounded by four small floating faces showing happy, sad, angry and scared expressions."
+    },
+    {
+      "id": "v-feelings-029",
+      "en": "mood",
+      "picturable": true,
+      "scene": "Bean dancing and humming with eyes closed, a little sun shining above the head, in a great mood."
+    },
+    {
+      "id": "v-feelings-030",
+      "en": "tantrum",
+      "picturable": true,
+      "scene": "Bean lying on the floor kicking legs and flailing arms, screaming with a red face, tears flying."
+    },
+    {
+      "id": "v-feelings-031",
+      "en": "teary",
+      "picturable": true,
+      "scene": "Bean's big eyes welling up with tears that have not fallen yet, lower lip trembling."
+    },
+    {
+      "id": "v-feelings-032",
+      "en": "ouch",
+      "picturable": true,
+      "scene": "Bean pulling a hand back quickly from a hot steaming mug, face wincing, small star sparks near the fingers."
+    },
+    {
+      "id": "v-feelings-033",
+      "en": "fun",
+      "picturable": true,
+      "scene": "Bean laughing gleefully while sliding down a bright playground slide, arms up in the air."
+    },
+    {
+      "id": "v-feelings-034",
+      "en": "cheer up",
+      "picturable": true,
+      "scene": "Mom gently lifting Bean's chin with a smile as Bean's sad face starts to brighten into a smile."
+    },
+    {
+      "id": "v-feelings-035",
+      "en": "scream",
+      "picturable": true,
+      "scene": "Bean screaming with mouth wide open, eyes squeezed shut, hands in fists, jagged loud sound lines around."
+    },
+    {
+      "id": "v-feelings-036",
+      "en": "yell",
+      "picturable": true,
+      "scene": "Bean yelling with cupped hands around the mouth, leaning forward, sound lines bursting out."
+    },
+    {
+      "id": "v-feelings-037",
+      "en": "whine",
+      "picturable": true,
+      "scene": "Bean tugging Mom's sleeve with a whiny scrunched face, mouth open in a long whimper."
+    },
+    {
+      "id": "v-feelings-038",
+      "en": "pout",
+      "picturable": true,
+      "scene": "Bean with the bottom lip pushed way out in a big pout, arms crossed, eyes looking down."
+    },
+    {
+      "id": "v-feelings-039",
+      "en": "bad day",
+      "picturable": true,
+      "scene": "Bean sitting under a small gray rain cloud, slumped, with a dropped ice cream cone on the floor."
+    },
+    {
+      "id": "v-feelings-040",
+      "en": "ticklish",
+      "picturable": true,
+      "scene": "Bean laughing hysterically and squirming while Dad tickles the tummy, legs kicking."
+    },
+    {
+      "id": "v-feelings-041",
+      "en": "wiggly",
+      "picturable": true,
+      "scene": "Bean wriggling and squirming on a chair, unable to sit still, wavy motion lines around the body."
+    },
+    {
+      "id": "v-feelings-042",
+      "en": "fussy",
+      "picturable": true,
+      "scene": "Baby crying and squirming in Mom's arms with a red scrunched face, tiny fists waving."
+    },
+    {
+      "id": "v-feelings-043",
+      "en": "not fair",
+      "picturable": true,
+      "scene": "Bean holding a tiny cookie and pointing crossly at a much bigger cookie in Mochi's bowl, protesting with a frown."
+    },
+    {
+      "id": "v-feelings-044",
+      "en": "hooray",
+      "picturable": true,
+      "scene": "Bean leaping in the air with both arms raised in victory, mouth open cheering, confetti around."
+    },
+    {
+      "id": "v-feelings-045",
+      "en": "grin",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with a very wide toothy cheeky grin, eyes twinkling."
+    },
+    {
+      "id": "v-feelings-046",
+      "en": "uh-oh",
+      "picturable": true,
+      "scene": "Bean looking at a spilled glass of milk on the floor with a worried face, hands on the cheeks."
+    },
+    {
+      "id": "v-feelings-047",
+      "en": "oops",
+      "picturable": true,
+      "scene": "Bean dropping a cookie, frozen mid-catch with an embarrassed little face, the cookie falling."
+    },
+    {
+      "id": "v-feelings-048",
+      "en": "wow",
+      "picturable": true,
+      "scene": "Bean staring up in total amazement with mouth open wide and eyes sparkling, at a big rainbow."
+    },
+    {
+      "id": "v-feelings-049",
+      "en": "sigh",
+      "picturable": true,
+      "scene": "Bean letting out a long sigh, shoulders dropping, eyes half closed, a soft breath puff from the mouth."
+    },
+    {
+      "id": "v-feelings-050",
+      "en": "gross",
+      "picturable": true,
+      "scene": "Bean pinching the nose with a disgusted face and tongue out, next to a smelly old sock with stink lines."
+    },
+    {
+      "id": "v-feelings-051",
+      "en": "sulk",
+      "picturable": true,
+      "scene": "Bean sitting in a corner with knees up, arms crossed, back turned, sulky face peeking over the shoulder."
+    },
+    {
+      "id": "v-feelings-052",
+      "en": "don't worry",
+      "picturable": true,
+      "scene": "Dad kneeling to hug a worried Bean, patting the back with a calm reassuring smile."
+    },
+    {
+      "id": "v-feelings-053",
+      "en": "smiley",
+      "picturable": true,
+      "scene": "Bean beaming with the biggest bright smile, rosy cheeks round and eyes curved like little moons."
+    },
+    {
+      "id": "v-feelings-054",
+      "en": "giggly",
+      "picturable": true,
+      "scene": "Bean covering her mouth with both hands, shoulders scrunched up, laughing with squeezed-shut eyes."
+    },
+    {
+      "id": "v-feelings-055",
+      "en": "crabby",
+      "picturable": true,
+      "scene": "Bean with arms crossed, puffed cheeks and a deep scowl, a small dark scribble cloud above her head."
+    },
+    {
+      "id": "v-feelings-056",
+      "en": "it's okay",
+      "picturable": true,
+      "scene": "Mom kneeling down and gently holding teary Bean's hands, both smiling softly, a small heart between them."
+    },
+    {
+      "id": "v-feelings-057",
+      "en": "feel safe",
+      "picturable": true,
+      "scene": "Bean snuggled calmly inside Dad's big hug, relaxed smiling face resting on his shoulder."
+    },
+    {
+      "id": "v-feelings-058",
+      "en": "care",
+      "picturable": true,
+      "scene": "Bean gently putting a small bandage on her teddy bear's arm with a caring concerned face."
+    },
+    {
+      "id": "v-feelings-059",
+      "en": "worry",
+      "picturable": true,
+      "scene": "Bean biting her lip with her hands clasped together, eyebrows tilted up anxiously, a tiny squiggle above her head."
+    },
+    {
+      "id": "v-feelings-060",
+      "en": "sob",
+      "picturable": true,
+      "scene": "Bean crying hard with streams of big tears, mouth open, shoulders shaking, rubbing her eyes with her fists."
+    },
+    {
+      "id": "v-feelings-061",
+      "en": "chuckle",
+      "picturable": true,
+      "scene": "Grandpa with a hand on his belly, eyes crinkled, chuckling warmly with a gentle closed-mouth smile."
+    },
+    {
+      "id": "v-feelings-062",
+      "en": "lucky",
+      "picturable": true,
+      "scene": "Bean jumping for joy holding up a four-leaf clover, sparkles around her."
+    },
+    {
+      "id": "v-feelings-063",
+      "en": "pleased",
+      "picturable": true,
+      "scene": "Bean with her chin up and a satisfied closed-eye smile, hands on her hips, next to a neat block tower."
+    },
+    {
+      "id": "v-feelings-064",
+      "en": "terrified",
+      "picturable": true,
+      "scene": "Bean with a frozen wide-eyed face, hands on her cheeks and hair standing up, a tiny harmless spider dangling in front of her."
+    },
+    {
+      "id": "v-feelings-065",
+      "en": "happiness",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract noun",
+      "lettering": {
+        "text": "Happiness",
+        "decoration": "a tiny smiling sun with a little heart"
+      }
+    },
+    {
+      "id": "v-feelings-066",
+      "en": "feel good",
+      "picturable": true,
+      "scene": "Bean stretching both arms up high with eyes closed and a big relaxed happy smile, little sparkles around her."
+    },
+    {
+      "id": "v-feelings-067",
+      "en": "feel bad",
+      "picturable": true,
+      "scene": "Bean looking down with a small frown, hands clasped in front, next to a tipped-over cup with a little spill."
+    },
+    {
+      "id": "v-feelings-068",
+      "en": "happy face",
+      "picturable": true,
+      "scene": "Bean holding up a paper plate with a big smiling face drawn on it, grinning just like the drawing."
+    },
+    {
+      "id": "v-feelings-069",
+      "en": "sad face",
+      "picturable": true,
+      "scene": "Bean with a droopy frown, eyebrows tilted down and one small tear on her cheek, holding her teddy bear."
+    },
+    {
+      "id": "v-feelings-070",
+      "en": "sniffle",
+      "picturable": true,
+      "scene": "Bean with teary red eyes and a pink nose, holding a tissue near her face, lips trembling a little."
+    },
+    {
+      "id": "v-feelings-071",
+      "en": "whimper",
+      "picturable": true,
+      "scene": "Mochi the corgi sitting by a door with sad droopy ears and big pleading eyes, a tiny sound squiggle by her mouth."
+    },
+    {
+      "id": "v-feelings-072",
+      "en": "frightened",
+      "picturable": true,
+      "scene": "Bean peeking out from behind a pillow with wide frightened eyes and trembling hands, a small lightning zigzag at the window."
+    },
+    {
+      "id": "v-feelings-073",
+      "en": "hug it out",
+      "picturable": true,
+      "scene": "Bean and Bin hugging each other tightly with relieved smiles, a small heart floating above them."
+    },
+    {
+      "id": "v-feelings-074",
+      "en": "glum",
+      "picturable": true,
+      "scene": "Bean sitting with her chin in her hands, mouth turned down, staring sadly at nothing."
+    },
+    {
+      "id": "v-feelings-075",
+      "en": "joyful",
+      "picturable": true,
+      "scene": "Bean leaping in the air with arms wide and a radiant open smile, colorful confetti around her."
+    },
+    {
+      "id": "v-feelings-076",
+      "en": "good mood",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract state",
+      "lettering": {
+        "text": "Good mood",
+        "decoration": "a tiny smiling sun next to a small heart"
+      }
+    },
+    {
+      "id": "v-feelings-077",
+      "en": "teased",
+      "picturable": true,
+      "scene": "Bean standing alone looking hurt with eyes lowered and arms wrapped around herself, a small gray cloud beside her."
+    },
+    {
+      "id": "v-feelings-078",
+      "en": "caring",
+      "picturable": true,
+      "scene": "Bean gently tucking a blanket around Baby, with a soft kind smile and a tiny heart above."
+    }
+  ]
+}

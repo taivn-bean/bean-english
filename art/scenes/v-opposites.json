@@ -1,0 +1,528 @@
+{
+  "deckId": "v-opposites",
+  "items": [
+    {
+      "id": "v-opposites-001",
+      "en": "big",
+      "picturable": true,
+      "scene": "A huge red toy truck towering over a tiny toy car next to it, Bean gazing up at the truck in awe."
+    },
+    {
+      "id": "v-opposites-002",
+      "en": "small",
+      "picturable": true,
+      "scene": "Bean gently holding a small fluffy puppy in two cupped hands, the puppy fits easily, sweet face."
+    },
+    {
+      "id": "v-opposites-003",
+      "en": "tiny",
+      "picturable": true,
+      "scene": "Bean crouching low and peering closely at a tiny ant on a fingertip, eyes wide with wonder."
+    },
+    {
+      "id": "v-opposites-004",
+      "en": "huge",
+      "picturable": true,
+      "scene": "Bean standing beside a huge soap bubble that is bigger than Bean, arms wide open in amazement."
+    },
+    {
+      "id": "v-opposites-005",
+      "en": "hot",
+      "picturable": true,
+      "scene": "Bean blowing on a steaming hot bowl of soup, red cheeks, puffs of steam rising high."
+    },
+    {
+      "id": "v-opposites-006",
+      "en": "cold",
+      "picturable": true,
+      "scene": "Bean shivering in a thick scarf and hat, teeth chattering, little snowflakes and a blue nose."
+    },
+    {
+      "id": "v-opposites-007",
+      "en": "full",
+      "picturable": true,
+      "scene": "A woven basket overflowing to the top with red apples, Bean holding it with a proud face."
+    },
+    {
+      "id": "v-opposites-008",
+      "en": "empty",
+      "picturable": true,
+      "scene": "Bean peeking into an empty open cardboard box with nothing inside, surprised disappointed face."
+    },
+    {
+      "id": "v-opposites-009",
+      "en": "fast",
+      "picturable": true,
+      "scene": "Bean running very fast with legs stretched wide mid-stride, hair blown back, many motion lines behind."
+    },
+    {
+      "id": "v-opposites-010",
+      "en": "slow",
+      "picturable": true,
+      "scene": "A happy green turtle crawling very slowly with a sleepy calm face, a tiny snail beside it."
+    },
+    {
+      "id": "v-opposites-011",
+      "en": "wet",
+      "picturable": true,
+      "scene": "Bean soaked and dripping wet with water drops falling from hair and clothes, a puddle below, surprised face."
+    },
+    {
+      "id": "v-opposites-012",
+      "en": "dry",
+      "picturable": true,
+      "scene": "Bean wrapped in a fluffy towel with neat fluffy dry hair, warm cozy smile, a few sparkles."
+    },
+    {
+      "id": "v-opposites-013",
+      "en": "clean",
+      "picturable": true,
+      "scene": "Bean holding up two sparkling clean hands after washing, soap bubbles and shine marks, proud smile."
+    },
+    {
+      "id": "v-opposites-014",
+      "en": "dirty",
+      "picturable": true,
+      "scene": "Bean with muddy brown splotches on the face, shirt and shoes, sheepish grin."
+    },
+    {
+      "id": "v-opposites-015",
+      "en": "loud",
+      "picturable": true,
+      "scene": "Bean covering both ears and squeezing eyes shut as a toy drum booms beside, big sound burst lines."
+    },
+    {
+      "id": "v-opposites-016",
+      "en": "quiet",
+      "picturable": true,
+      "scene": "Bean with one finger to the lips making a shush gesture, tiptoeing softly, gentle face."
+    },
+    {
+      "id": "v-opposites-017",
+      "en": "old",
+      "picturable": true,
+      "scene": "An old rusty faded blue toy car with a cracked window and a bent bumper."
+    },
+    {
+      "id": "v-opposites-018",
+      "en": "new",
+      "picturable": true,
+      "scene": "A pair of shiny new red sneakers with bright white soles and sparkles around them, Bean gazing at them happily."
+    },
+    {
+      "id": "v-opposites-019",
+      "en": "long",
+      "picturable": true,
+      "scene": "A long toy train with many colorful cars in a stretched line, Bean at one end smiling."
+    },
+    {
+      "id": "v-opposites-020",
+      "en": "short",
+      "picturable": true,
+      "scene": "Mochi showing off a very short stubby fluffy tail, looking back at it happily."
+    },
+    {
+      "id": "v-opposites-021",
+      "en": "high",
+      "picturable": true,
+      "scene": "Bean jumping very high in the air with arms up and knees tucked, joyful face, motion lines below."
+    },
+    {
+      "id": "v-opposites-022",
+      "en": "low",
+      "picturable": true,
+      "scene": "Bean crawling under a low branch on all fours, the branch just above the back."
+    },
+    {
+      "id": "v-opposites-023",
+      "en": "soft",
+      "picturable": true,
+      "scene": "Bean hugging a big soft fluffy pillow with cheek pressed against it, blissful face."
+    },
+    {
+      "id": "v-opposites-024",
+      "en": "hard",
+      "picturable": true,
+      "scene": "Bean knocking on a hard gray stone block with a knuckle, ouch face, little knock marks."
+    },
+    {
+      "id": "v-opposites-025",
+      "en": "same",
+      "picturable": true,
+      "scene": "Bean and Mochi wearing the exact same yellow cap, side by side, both grinning."
+    },
+    {
+      "id": "v-opposites-026",
+      "en": "different",
+      "picturable": true,
+      "scene": "A row of four red apples with one green pear among them, Bean pointing at the pear."
+    },
+    {
+      "id": "v-opposites-027",
+      "en": "thick",
+      "picturable": true,
+      "scene": "A very thick fat book with many pages stacked, Bean holding it with effort."
+    },
+    {
+      "id": "v-opposites-028",
+      "en": "thin",
+      "picturable": true,
+      "scene": "Bean holding up one very thin sheet of paper so light shines through it, curious face."
+    },
+    {
+      "id": "v-opposites-029",
+      "en": "wide",
+      "picturable": true,
+      "scene": "A very wide blue river with Bean standing on the near bank, arms stretched wide to show how wide it is."
+    },
+    {
+      "id": "v-opposites-030",
+      "en": "narrow",
+      "picturable": true,
+      "scene": "Bean squeezing sideways through a narrow gap between two tall boxes, cheeks squished."
+    },
+    {
+      "id": "v-opposites-031",
+      "en": "deep",
+      "picturable": true,
+      "scene": "Bean peering down into a deep hole in the sand with a shovel, the bottom far away."
+    },
+    {
+      "id": "v-opposites-032",
+      "en": "shallow",
+      "picturable": true,
+      "scene": "Bean standing in ankle-high shallow water splashing happily, feet clearly visible through the water."
+    },
+    {
+      "id": "v-opposites-033",
+      "en": "bright",
+      "picturable": true,
+      "scene": "A big bright yellow sun with strong shining rays, Bean squinting and shading the eyes."
+    },
+    {
+      "id": "v-opposites-034",
+      "en": "dark",
+      "picturable": true,
+      "scene": "Bean in pajamas holding a small flashlight in a dark room, only the beam lighting things."
+    },
+    {
+      "id": "v-opposites-035",
+      "en": "tight",
+      "picturable": true,
+      "scene": "Bean struggling to pull on a too-tight small shirt stuck over the head, arms trapped."
+    },
+    {
+      "id": "v-opposites-036",
+      "en": "loose",
+      "picturable": true,
+      "scene": "Bean's sneaker with an untied loose shoelace flopping on the ground, Bean pointing at it."
+    },
+    {
+      "id": "v-opposites-037",
+      "en": "sharp",
+      "picturable": true,
+      "scene": "A very sharp pointy pencil tip next to an orange carrot cut to a sharp point."
+    },
+    {
+      "id": "v-opposites-038",
+      "en": "dull",
+      "picturable": true,
+      "scene": "A dull rounded pencil with a flat worn-down tip, Bean looking at it with a puzzled frown."
+    },
+    {
+      "id": "v-opposites-039",
+      "en": "safe",
+      "picturable": true,
+      "scene": "Bean safely buckled into a cozy car seat with the seatbelt snug across the chest, calm happy smile."
+    },
+    {
+      "id": "v-opposites-040",
+      "en": "dangerous",
+      "picturable": true,
+      "scene": "Bean stopping at the edge of a hot stove with a hand held back, worried face, a red flame."
+    },
+    {
+      "id": "v-opposites-041",
+      "en": "easy",
+      "picturable": true,
+      "scene": "Bean happily placing the last big piece into a simple four-piece puzzle with one hand, relaxed smile."
+    },
+    {
+      "id": "v-opposites-042",
+      "en": "difficult",
+      "picturable": true,
+      "scene": "Bean frowning in concentration at a big puzzle with many tiny pieces, scratching the head."
+    },
+    {
+      "id": "v-opposites-043",
+      "en": "good",
+      "picturable": true,
+      "scene": "Bean giving a big thumbs up with a bright smile and a shining gold star beside."
+    },
+    {
+      "id": "v-opposites-044",
+      "en": "bad",
+      "picturable": true,
+      "scene": "A carton of spoiled milk with a sour stinky green cloud, Bean holding the nose with a yuck face."
+    },
+    {
+      "id": "v-opposites-045",
+      "en": "strong",
+      "picturable": true,
+      "scene": "Bean lifting a big heavy barbell made of toy blocks over the head, strong proud face."
+    },
+    {
+      "id": "v-opposites-046",
+      "en": "weak",
+      "picturable": true,
+      "scene": "A tired weak flashlight giving only a dim faint flicker of light, Bean shaking it with a puzzled face."
+    },
+    {
+      "id": "v-opposites-047",
+      "en": "smooth",
+      "picturable": true,
+      "scene": "Bean gently stroking a smooth round shiny pebble with a calm happy face."
+    },
+    {
+      "id": "v-opposites-048",
+      "en": "rough",
+      "picturable": true,
+      "scene": "Bean touching a rough bumpy tree bark with a fingertip, wincing a little."
+    },
+    {
+      "id": "v-opposites-049",
+      "en": "real",
+      "picturable": true,
+      "scene": "Bean pointing in amazement at a big real red fire truck beside a toy fire truck."
+    },
+    {
+      "id": "v-opposites-050",
+      "en": "fake",
+      "picturable": true,
+      "scene": "Bean sniffing a stiff shiny plastic flower in a pot, with a puzzled face because it has no smell."
+    },
+    {
+      "id": "v-opposites-051",
+      "en": "broken",
+      "picturable": true,
+      "scene": "A toy robot lying with one arm snapped off, Bean holding the broken arm with a sad face."
+    },
+    {
+      "id": "v-opposites-052",
+      "en": "fixed",
+      "picturable": true,
+      "scene": "Bean proudly holding up a toy robot with its arm reattached by a small bandage, big smile."
+    },
+    {
+      "id": "v-opposites-053",
+      "en": "tall",
+      "picturable": true,
+      "scene": "Bean standing very straight on tiptoe next to a tiny potted plant, reaching one hand way up high, proud face."
+    },
+    {
+      "id": "v-opposites-054",
+      "en": "young",
+      "picturable": true,
+      "scene": "Grandma gently holding a tiny round baby chick in her palms, the fluffy little chick peeping up at her, warm smile."
+    },
+    {
+      "id": "v-opposites-055",
+      "en": "lost",
+      "picturable": true,
+      "scene": "A small puppy sitting alone looking left and right with a worried face, drooping ears and tail, one paw raised."
+    },
+    {
+      "id": "v-opposites-056",
+      "en": "wrong",
+      "picturable": true,
+      "scene": "Bean looking down puzzled at her feet with her left shoe on the right foot and right shoe on the left, toes pointing outward."
+    },
+    {
+      "id": "v-opposites-057",
+      "en": "unzip",
+      "picturable": true,
+      "scene": "Bean pulling the zipper of her puffy jacket down with one hand, jacket opening up, relieved smile."
+    },
+    {
+      "id": "v-opposites-058",
+      "en": "mine",
+      "picturable": false,
+      "scene": "",
+      "reason": "possession cannot be shown without confusion",
+      "lettering": {
+        "text": "Mine",
+        "decoration": "a tiny teddy bear hugged by two small hands"
+      }
+    },
+    {
+      "id": "v-opposites-059",
+      "en": "whole",
+      "picturable": true,
+      "scene": "A round uncut pizza with all its toppings next to a single small slice, the complete pizza much bigger and centered."
+    },
+    {
+      "id": "v-opposites-060",
+      "en": "nothing",
+      "picturable": true,
+      "scene": "Bean holding open an empty box upside down and peering into it, shrugging with surprised face, nothing falling out."
+    },
+    {
+      "id": "v-opposites-061",
+      "en": "everything",
+      "picturable": false,
+      "scene": "",
+      "reason": "too broad to show in one picture",
+      "lettering": {
+        "text": "Everything",
+        "decoration": "a tiny overflowing toy box"
+      }
+    },
+    {
+      "id": "v-opposites-062",
+      "en": "nobody",
+      "picturable": false,
+      "scene": "",
+      "reason": "absence of people is hard to show clearly",
+      "lettering": {
+        "text": "Nobody",
+        "decoration": "a tiny empty swing"
+      }
+    },
+    {
+      "id": "v-opposites-063",
+      "en": "unlock",
+      "picturable": true,
+      "scene": "Bean turning a big golden key in a padlock with the shackle popping open, excited face, a tiny click spark."
+    },
+    {
+      "id": "v-opposites-064",
+      "en": "unfold",
+      "picturable": true,
+      "scene": "Bean holding a large paper map in both hands as it spreads wide open, creases still visible, curious face."
+    },
+    {
+      "id": "v-opposites-065",
+      "en": "quick",
+      "picturable": true,
+      "scene": "A little brown rabbit dashing forward with ears flat back and legs stretched, a turtle far behind, speed lines."
+    },
+    {
+      "id": "v-opposites-066",
+      "en": "begin",
+      "picturable": false,
+      "scene": "",
+      "reason": "starting is abstract without text",
+      "lettering": {
+        "text": "Begin",
+        "decoration": "a tiny green flag waving"
+      }
+    },
+    {
+      "id": "v-opposites-067",
+      "en": "better",
+      "picturable": false,
+      "scene": "",
+      "reason": "comparison needs two things and is easy to misread",
+      "lettering": {
+        "text": "Better",
+        "decoration": "a tiny upward sprout with a sparkle"
+      }
+    },
+    {
+      "id": "v-opposites-068",
+      "en": "worse",
+      "picturable": false,
+      "scene": "",
+      "reason": "comparison word with no single clear picture",
+      "lettering": {
+        "text": "Worse",
+        "decoration": "a tiny gray rain cloud"
+      }
+    },
+    {
+      "id": "v-opposites-069",
+      "en": "best",
+      "picturable": true,
+      "scene": "Bean holding up a big shiny gold trophy over her head with both hands, beaming, little stars around it."
+    },
+    {
+      "id": "v-opposites-070",
+      "en": "worst",
+      "picturable": false,
+      "scene": "",
+      "reason": "superlative with no clear single picture",
+      "lettering": {
+        "text": "Worst",
+        "decoration": "a tiny wilted flower"
+      }
+    },
+    {
+      "id": "v-opposites-071",
+      "en": "false",
+      "picturable": false,
+      "scene": "",
+      "reason": "true or false cannot be shown without text",
+      "lettering": {
+        "text": "False",
+        "decoration": "a tiny red cross mark"
+      }
+    },
+    {
+      "id": "v-opposites-072",
+      "en": "private",
+      "picturable": false,
+      "scene": "",
+      "reason": "privacy is abstract and hard to picture",
+      "lettering": {
+        "text": "Private",
+        "decoration": "a tiny closed padlock on a small diary"
+      }
+    },
+    {
+      "id": "v-opposites-073",
+      "en": "interesting",
+      "picturable": true,
+      "scene": "Bean peering closely through a magnifying glass at a colorful beetle on a leaf, eyes wide with fascination."
+    },
+    {
+      "id": "v-opposites-074",
+      "en": "stale",
+      "picturable": true,
+      "scene": "A slice of hard dried bread with curled edges and a few crumbs, beside an open bread bag, with Bean wrinkling her nose at it."
+    },
+    {
+      "id": "v-opposites-075",
+      "en": "tame",
+      "picturable": true,
+      "scene": "A gentle brown horse lowering its head to nuzzle Bean's open hand with a carrot, both calm and happy."
+    },
+    {
+      "id": "v-opposites-076",
+      "en": "uncover",
+      "picturable": true,
+      "scene": "Bean lifting a cloth off a covered tray to reveal a small cake underneath, eyes wide, delighted gasp."
+    },
+    {
+      "id": "v-opposites-077",
+      "en": "impossible",
+      "picturable": false,
+      "scene": "",
+      "reason": "impossibility is abstract",
+      "lettering": {
+        "text": "Impossible",
+        "decoration": "a tiny pig with little wings"
+      }
+    },
+    {
+      "id": "v-opposites-078",
+      "en": "visible",
+      "picturable": false,
+      "scene": "",
+      "reason": "seeing vs not seeing is hard to show in one image",
+      "lettering": {
+        "text": "Visible",
+        "decoration": "a tiny open eye with a sparkle"
+      }
+    }
+  ]
+}

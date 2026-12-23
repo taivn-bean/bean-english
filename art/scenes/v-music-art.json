@@ -1,0 +1,493 @@
+{
+  "deckId": "v-music-art",
+  "items": [
+    {
+      "id": "v-music-art-001",
+      "en": "music",
+      "picturable": true,
+      "scene": "Bean listening to a small round speaker with a delighted face, colorful music notes floating out of it."
+    },
+    {
+      "id": "v-music-art-002",
+      "en": "song",
+      "picturable": true,
+      "scene": "A cheerful retro radio with a long flowing ribbon of colorful music notes streaming out."
+    },
+    {
+      "id": "v-music-art-003",
+      "en": "sing",
+      "picturable": true,
+      "scene": "Bean singing loudly into a cupped hand, eyes closed, music notes floating from the mouth."
+    },
+    {
+      "id": "v-music-art-004",
+      "en": "dance",
+      "picturable": true,
+      "scene": "Bean dancing with one leg kicked up and arms waving overhead, motion lines around."
+    },
+    {
+      "id": "v-music-art-005",
+      "en": "drum",
+      "picturable": true,
+      "scene": "A big red drum with white top and two wooden drumsticks crossed on top."
+    },
+    {
+      "id": "v-music-art-006",
+      "en": "piano",
+      "picturable": true,
+      "scene": "Bean sitting on a small bench pressing piano keys with both hands, a small upright piano."
+    },
+    {
+      "id": "v-music-art-007",
+      "en": "guitar",
+      "picturable": true,
+      "scene": "An acoustic wooden guitar with six strings and a round sound hole, standing diagonally."
+    },
+    {
+      "id": "v-music-art-008",
+      "en": "violin",
+      "picturable": true,
+      "scene": "A wooden violin with a bow lying across it."
+    },
+    {
+      "id": "v-music-art-009",
+      "en": "trumpet",
+      "picturable": true,
+      "scene": "A shiny golden trumpet in side view with a wide flared bell and three valves."
+    },
+    {
+      "id": "v-music-art-010",
+      "en": "flute",
+      "picturable": true,
+      "scene": "Bean blowing a long silver flute held sideways, cheeks puffed, one music note floating."
+    },
+    {
+      "id": "v-music-art-011",
+      "en": "xylophone",
+      "picturable": true,
+      "scene": "A colorful rainbow xylophone with two wooden mallets resting on its bars."
+    },
+    {
+      "id": "v-music-art-012",
+      "en": "tambourine",
+      "picturable": true,
+      "scene": "A round wooden tambourine with shiny metal jingles, motion lines showing a shake."
+    },
+    {
+      "id": "v-music-art-013",
+      "en": "maracas",
+      "picturable": true,
+      "scene": "A pair of colorful maracas with polka-dot heads, crossed, small shake lines."
+    },
+    {
+      "id": "v-music-art-014",
+      "en": "microphone",
+      "picturable": true,
+      "scene": "A silver handheld microphone with a round mesh top, shown large and diagonal."
+    },
+    {
+      "id": "v-music-art-015",
+      "en": "band",
+      "picturable": true,
+      "scene": "A tiny group of three musicians: a drummer, a guitar player and a singer with a microphone, playing together."
+    },
+    {
+      "id": "v-music-art-016",
+      "en": "concert",
+      "picturable": true,
+      "scene": "Bean performing on a small stage with a spotlight while three small audience heads clap below."
+    },
+    {
+      "id": "v-music-art-017",
+      "en": "bell",
+      "picturable": true,
+      "scene": "A shiny golden bell with a little clapper, tilted as if ringing, small ring lines."
+    },
+    {
+      "id": "v-music-art-018",
+      "en": "recorder",
+      "picturable": true,
+      "scene": "A light brown plastic recorder flute with finger holes, shown large and diagonal."
+    },
+    {
+      "id": "v-music-art-019",
+      "en": "ukulele",
+      "picturable": true,
+      "scene": "A small four-string ukulele in light wood with a round sound hole, standing diagonally."
+    },
+    {
+      "id": "v-music-art-020",
+      "en": "instrument",
+      "picturable": true,
+      "scene": "A small cluster of instruments: a guitar, a drum, a trumpet and maracas grouped together."
+    },
+    {
+      "id": "v-music-art-021",
+      "en": "lullaby",
+      "picturable": true,
+      "scene": "Mom rocking a sleepy Baby in her arms, softly singing, a crescent moon and soft music notes above."
+    },
+    {
+      "id": "v-music-art-022",
+      "en": "nursery rhyme",
+      "picturable": true,
+      "scene": "Bean bouncing on a knee and clapping hands to a rhyme, Grandma clapping along, two music notes."
+    },
+    {
+      "id": "v-music-art-023",
+      "en": "sing-along",
+      "picturable": true,
+      "scene": "Mom and Bean singing together side by side, both swaying with mouths open, music notes floating."
+    },
+    {
+      "id": "v-music-art-024",
+      "en": "karaoke",
+      "picturable": true,
+      "scene": "Dad singing into a karaoke microphone with eyes closed while Bean cheers next to him."
+    },
+    {
+      "id": "v-music-art-025",
+      "en": "dance party",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad dancing wildly together with arms up, music notes and small confetti around."
+    },
+    {
+      "id": "v-music-art-026",
+      "en": "ballet",
+      "picturable": true,
+      "scene": "Bean in a pink tutu and ballet slippers twirling on tiptoe with arms curved overhead."
+    },
+    {
+      "id": "v-music-art-027",
+      "en": "stage",
+      "picturable": true,
+      "scene": "An empty wooden stage with red curtains pulled open on both sides and a spotlight beam."
+    },
+    {
+      "id": "v-music-art-028",
+      "en": "audience",
+      "picturable": true,
+      "scene": "A small row of seated people seen from behind, clapping happily toward a spotlight."
+    },
+    {
+      "id": "v-music-art-029",
+      "en": "talent show",
+      "picturable": true,
+      "scene": "Bean bowing proudly on a small stage holding a microphone while Mom and Dad clap."
+    },
+    {
+      "id": "v-music-art-030",
+      "en": "beat",
+      "picturable": true,
+      "scene": "Bean tapping a small drum with sticks while nodding the head, little bouncing rhythm lines."
+    },
+    {
+      "id": "v-music-art-031",
+      "en": "music box",
+      "picturable": true,
+      "scene": "An open wooden music box with a tiny twirling ballerina, two music notes floating out."
+    },
+    {
+      "id": "v-music-art-032",
+      "en": "art",
+      "picturable": true,
+      "scene": "Bean at a small easel holding a paintbrush, wearing a smock with paint splatters, proud smile."
+    },
+    {
+      "id": "v-music-art-033",
+      "en": "paint",
+      "picturable": true,
+      "scene": "Several small open paint pots in red, yellow and blue with paint drips on the sides."
+    },
+    {
+      "id": "v-music-art-034",
+      "en": "paintbrush",
+      "picturable": true,
+      "scene": "A wooden paintbrush with a red paint-dipped tip, shown large and diagonal."
+    },
+    {
+      "id": "v-music-art-035",
+      "en": "crayon",
+      "picturable": true,
+      "scene": "A colorful pile of wax crayons spilling from an open box."
+    },
+    {
+      "id": "v-music-art-036",
+      "en": "colored pencil",
+      "picturable": true,
+      "scene": "A fanned-out row of colored pencils in rainbow order with sharpened tips."
+    },
+    {
+      "id": "v-music-art-037",
+      "en": "sculpture",
+      "picturable": true,
+      "scene": "A big abstract stone sculpture of a smiling round figure on a small pedestal."
+    },
+    {
+      "id": "v-music-art-038",
+      "en": "drawing",
+      "picturable": true,
+      "scene": "Bean holding up a crayon drawing of a house, sun and flower, proud big smile."
+    },
+    {
+      "id": "v-music-art-039",
+      "en": "painting",
+      "picturable": true,
+      "scene": "A painting in a wooden frame showing a colorful flower vase."
+    },
+    {
+      "id": "v-music-art-040",
+      "en": "clay",
+      "picturable": true,
+      "scene": "Bean squishing and rolling a ball of soft colorful modeling clay, a clay snail beside it."
+    },
+    {
+      "id": "v-music-art-041",
+      "en": "glitter",
+      "picturable": true,
+      "scene": "A sprinkle of sparkly gold and pink glitter shaking out of a small tube."
+    },
+    {
+      "id": "v-music-art-042",
+      "en": "easel",
+      "picturable": true,
+      "scene": "A wooden painting easel with a blank white canvas on it."
+    },
+    {
+      "id": "v-music-art-043",
+      "en": "stamps",
+      "picturable": true,
+      "scene": "Bean pressing a rubber star stamp onto paper with an ink pad beside it."
+    },
+    {
+      "id": "v-music-art-044",
+      "en": "coloring book",
+      "picturable": true,
+      "scene": "An open coloring book showing a half-colored butterfly outline next to two crayons."
+    },
+    {
+      "id": "v-music-art-045",
+      "en": "collage",
+      "picturable": true,
+      "scene": "A cut-and-paste picture of a tree made of torn colored paper pieces, scissors and glue stick beside it."
+    },
+    {
+      "id": "v-music-art-046",
+      "en": "crafts",
+      "picturable": true,
+      "scene": "Bean gluing pom-poms and googly eyes onto a paper plate animal mask with a glue stick."
+    },
+    {
+      "id": "v-music-art-047",
+      "en": "finger paint",
+      "picturable": true,
+      "scene": "Bean pressing both hands covered in colorful paint onto paper, leaving handprints, delighted."
+    },
+    {
+      "id": "v-music-art-048",
+      "en": "watercolor",
+      "picturable": true,
+      "scene": "A watercolor paint palette with round pans of colors and a wet brush blending blue into yellow."
+    },
+    {
+      "id": "v-music-art-049",
+      "en": "masterpiece",
+      "picturable": true,
+      "scene": "Bean proudly holding up a big colorful painting with both arms, beaming with pride."
+    },
+    {
+      "id": "v-music-art-050",
+      "en": "origami",
+      "picturable": true,
+      "scene": "A red folded paper origami crane shown large in 3/4 view."
+    },
+    {
+      "id": "v-music-art-051",
+      "en": "beads",
+      "picturable": true,
+      "scene": "A colorful heap of round wooden beads with a half-strung bead necklace on a string."
+    },
+    {
+      "id": "v-music-art-052",
+      "en": "doodle",
+      "picturable": true,
+      "scene": "Bean scribbling a messy swirly crayon doodle on paper, giggling."
+    },
+    {
+      "id": "v-music-art-053",
+      "en": "cymbals",
+      "picturable": true,
+      "scene": "Bean clashing two big shiny golden cymbals together with arms wide, eyes squeezed shut, small sound lines bursting out."
+    },
+    {
+      "id": "v-music-art-054",
+      "en": "harmonica",
+      "picturable": true,
+      "scene": "Grandpa happily playing a small silver harmonica held with both hands at his mouth, eyes closed, little music notes floating."
+    },
+    {
+      "id": "v-music-art-055",
+      "en": "drumsticks",
+      "picturable": true,
+      "scene": "A pair of light wooden drumsticks crossed in an X shape with rounded tips."
+    },
+    {
+      "id": "v-music-art-056",
+      "en": "harp",
+      "picturable": true,
+      "scene": "A tall golden wooden harp with a curved neck and many thin strings, standing upright in 3/4 view."
+    },
+    {
+      "id": "v-music-art-057",
+      "en": "saxophone",
+      "picturable": true,
+      "scene": "A shiny golden saxophone with a curved bell and many keys, shown in 3/4 view."
+    },
+    {
+      "id": "v-music-art-058",
+      "en": "cello",
+      "picturable": true,
+      "scene": "A large warm-brown wooden cello standing upright on its spike with a bow leaning beside it."
+    },
+    {
+      "id": "v-music-art-059",
+      "en": "choir",
+      "picturable": true,
+      "scene": "Bean, Bin and two other smiling children in matching blue robes singing together with mouths open, music notes floating above."
+    },
+    {
+      "id": "v-music-art-060",
+      "en": "orchestra",
+      "picturable": false,
+      "scene": "",
+      "reason": "A whole orchestra is too busy to read at small size",
+      "lettering": {
+        "text": "Orchestra",
+        "decoration": "a tiny violin next to a small music note shape"
+      }
+    },
+    {
+      "id": "v-music-art-061",
+      "en": "tune",
+      "picturable": true,
+      "scene": "Bean happily whistling while skipping, a short trail of colorful music notes floating from her lips."
+    },
+    {
+      "id": "v-music-art-062",
+      "en": "rhythm",
+      "picturable": true,
+      "scene": "Bean clapping her hands in time while tapping one foot, small motion lines around her hands, a few music notes."
+    },
+    {
+      "id": "v-music-art-063",
+      "en": "melody",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract sound idea",
+      "lettering": {
+        "text": "Melody",
+        "decoration": "a few tiny floating music notes"
+      }
+    },
+    {
+      "id": "v-music-art-064",
+      "en": "lyrics",
+      "picturable": false,
+      "scene": "",
+      "reason": "Song words need text",
+      "lettering": {
+        "text": "Lyrics",
+        "decoration": "a tiny microphone with a small music note"
+      }
+    },
+    {
+      "id": "v-music-art-065",
+      "en": "perform",
+      "picturable": true,
+      "scene": "Bean on a small stage taking a happy bow with arms spread wide, a spotlight on her and tiny stars around."
+    },
+    {
+      "id": "v-music-art-066",
+      "en": "rehearsal",
+      "picturable": false,
+      "scene": "",
+      "reason": "Practice for a show looks the same as performing",
+      "lettering": {
+        "text": "Rehearsal",
+        "decoration": "a tiny curtain with a small star"
+      }
+    },
+    {
+      "id": "v-music-art-067",
+      "en": "draw",
+      "picturable": true,
+      "scene": "Bean lying on her tummy drawing a big smiling sun on paper with a crayon, tongue out in concentration."
+    },
+    {
+      "id": "v-music-art-068",
+      "en": "glue stick",
+      "picturable": true,
+      "scene": "A chunky purple glue stick with its cap off, the twist-up glue showing at the top."
+    },
+    {
+      "id": "v-music-art-069",
+      "en": "sketchbook",
+      "picturable": true,
+      "scene": "An open spiral sketchbook showing a simple pencil drawing of a cat, a pencil lying across the page."
+    },
+    {
+      "id": "v-music-art-070",
+      "en": "canvas",
+      "picturable": true,
+      "scene": "A blank white stretched canvas leaning on a small wooden easel, with a paintbrush resting on the ledge."
+    },
+    {
+      "id": "v-music-art-071",
+      "en": "palette",
+      "picturable": true,
+      "scene": "A wooden artist's palette with a thumb hole and bright blobs of red, yellow, blue, green and white paint."
+    },
+    {
+      "id": "v-music-art-072",
+      "en": "tape",
+      "picturable": true,
+      "scene": "A roll of clear sticky tape on a small red dispenser with a short strip pulled out."
+    },
+    {
+      "id": "v-music-art-073",
+      "en": "pipe cleaners",
+      "picturable": true,
+      "scene": "A small bundle of fuzzy bendy craft sticks in rainbow colors, one twisted into a little spiral."
+    },
+    {
+      "id": "v-music-art-074",
+      "en": "googly eyes",
+      "picturable": true,
+      "scene": "A smooth gray pebble with two big wobbly plastic craft eyes stuck on it, looking funny and cute."
+    },
+    {
+      "id": "v-music-art-075",
+      "en": "stencil",
+      "picturable": true,
+      "scene": "A flat green plastic sheet with a star-shaped cutout, a crayon beside it and a colored star shape showing through."
+    },
+    {
+      "id": "v-music-art-076",
+      "en": "cut out",
+      "picturable": true,
+      "scene": "Bean carefully cutting a red paper heart with child-safe round-tip scissors, tongue out, little paper scraps around."
+    },
+    {
+      "id": "v-music-art-077",
+      "en": "portrait",
+      "picturable": true,
+      "scene": "A framed painting of Grandma's smiling face and shoulders, in a simple golden wooden frame."
+    },
+    {
+      "id": "v-music-art-078",
+      "en": "gallery",
+      "picturable": true,
+      "scene": "Bean standing with hands behind her back looking up at three framed colorful paintings hanging on a wall."
+    }
+  ]
+}

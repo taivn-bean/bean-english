@@ -1,0 +1,478 @@
+{
+  "deckId": "v-bathroom",
+  "items": [
+    {
+      "id": "v-bathroom-001",
+      "en": "bathroom",
+      "picturable": true,
+      "scene": "A small cozy bathroom corner with a white toilet, a little sink with a mirror and a towel hanging on a hook beside them."
+    },
+    {
+      "id": "v-bathroom-002",
+      "en": "bath",
+      "picturable": true,
+      "scene": "Bean sitting happily in a small white tub full of warm water, splashing with both hands, droplets flying."
+    },
+    {
+      "id": "v-bathroom-003",
+      "en": "bathtub",
+      "picturable": true,
+      "scene": "An empty white clawfoot bathtub with a chrome faucet, half filled with clear blue water."
+    },
+    {
+      "id": "v-bathroom-004",
+      "en": "bath time",
+      "picturable": true,
+      "scene": "Bean in a bathtub full of bubbles, holding a yellow rubber duck high and grinning with excitement."
+    },
+    {
+      "id": "v-bathroom-005",
+      "en": "shower",
+      "picturable": true,
+      "scene": "Bean standing under a round showerhead with streams of water pouring down, eyes squeezed shut, smiling."
+    },
+    {
+      "id": "v-bathroom-006",
+      "en": "soap",
+      "picturable": true,
+      "scene": "A pink bar of soap on a small dish with a few shiny soap bubbles floating above it."
+    },
+    {
+      "id": "v-bathroom-007",
+      "en": "towel",
+      "picturable": true,
+      "scene": "A big fluffy folded bath towel in pale blue with a soft fringed edge."
+    },
+    {
+      "id": "v-bathroom-008",
+      "en": "washcloth",
+      "picturable": true,
+      "scene": "Bean peeking out from behind a small square washcloth held over the face, playing peekaboo, one eye showing."
+    },
+    {
+      "id": "v-bathroom-009",
+      "en": "toothbrush",
+      "picturable": true,
+      "scene": "A child's toothbrush with a green handle and white bristles, a small blob of toothpaste on top."
+    },
+    {
+      "id": "v-bathroom-010",
+      "en": "toothpaste",
+      "picturable": true,
+      "scene": "A squeezed tube of toothpaste with a striped blob of paste coming out of the open cap."
+    },
+    {
+      "id": "v-bathroom-011",
+      "en": "brush your teeth",
+      "picturable": true,
+      "scene": "Bean brushing teeth with a toothbrush, mouth foamy with white bubbles, big eyes looking up."
+    },
+    {
+      "id": "v-bathroom-012",
+      "en": "floss",
+      "picturable": true,
+      "scene": "Bean holding a short piece of dental floss between two fingers, sliding it between front teeth, mouth wide open."
+    },
+    {
+      "id": "v-bathroom-013",
+      "en": "toilet",
+      "picturable": true,
+      "scene": "A white porcelain toilet with the lid up, shown in three-quarter view."
+    },
+    {
+      "id": "v-bathroom-014",
+      "en": "potty",
+      "picturable": true,
+      "scene": "A small plastic child potty in light green with a curved back."
+    },
+    {
+      "id": "v-bathroom-015",
+      "en": "diaper",
+      "picturable": true,
+      "scene": "A white baby diaper with soft fastening tabs, neatly unfolded."
+    },
+    {
+      "id": "v-bathroom-016",
+      "en": "toilet paper",
+      "picturable": true,
+      "scene": "A roll of white toilet paper with a little sheet hanging down."
+    },
+    {
+      "id": "v-bathroom-017",
+      "en": "flush",
+      "picturable": true,
+      "scene": "Bean pressing the flush lever on a white toilet, swirling water inside, cheerful wave goodbye."
+    },
+    {
+      "id": "v-bathroom-018",
+      "en": "pee",
+      "picturable": true,
+      "scene": "Bean in a hurry, legs crossed tightly and hands pressed together in front, urgent face, standing outside a small toilet."
+    },
+    {
+      "id": "v-bathroom-019",
+      "en": "poop",
+      "picturable": true,
+      "scene": "Bean sitting proudly on a small green potty, pants down at the ankles, giving a big thumbs up with a happy face."
+    },
+    {
+      "id": "v-bathroom-020",
+      "en": "accident",
+      "picturable": true,
+      "scene": "Bean standing with a small wet puddle beside the feet and wet shorts, looking surprised but okay."
+    },
+    {
+      "id": "v-bathroom-021",
+      "en": "wipes",
+      "picturable": true,
+      "scene": "A soft pack of baby wet wipes with one damp wipe pulled halfway out."
+    },
+    {
+      "id": "v-bathroom-022",
+      "en": "shampoo",
+      "picturable": true,
+      "scene": "A tall bottle of shampoo with a pump top and a puff of foam beside it."
+    },
+    {
+      "id": "v-bathroom-023",
+      "en": "comb",
+      "picturable": true,
+      "scene": "A small pink plastic comb with fine even teeth."
+    },
+    {
+      "id": "v-bathroom-024",
+      "en": "hairbrush",
+      "picturable": true,
+      "scene": "A round hairbrush with a wooden handle and soft bristles."
+    },
+    {
+      "id": "v-bathroom-025",
+      "en": "hair dryer",
+      "picturable": true,
+      "scene": "A pastel blue hair dryer blowing a gentle stream of warm air, little curvy air lines from the nozzle."
+    },
+    {
+      "id": "v-bathroom-026",
+      "en": "wash",
+      "picturable": true,
+      "scene": "Bean washing a muddy foot in a small basin of soapy water, bubbles everywhere."
+    },
+    {
+      "id": "v-bathroom-027",
+      "en": "wash your hands",
+      "picturable": true,
+      "scene": "Bean rubbing soapy hands together under a running faucet, lots of bubbles on the fingers."
+    },
+    {
+      "id": "v-bathroom-028",
+      "en": "wash your face",
+      "picturable": true,
+      "scene": "Bean splashing water onto the face over a sink, eyes closed, water droplets flying."
+    },
+    {
+      "id": "v-bathroom-029",
+      "en": "sink",
+      "picturable": true,
+      "scene": "A white bathroom sink with a silver faucet, a cup with a toothbrush on the edge."
+    },
+    {
+      "id": "v-bathroom-030",
+      "en": "faucet",
+      "picturable": true,
+      "scene": "A shiny silver faucet with one round drop of water falling from the spout."
+    },
+    {
+      "id": "v-bathroom-031",
+      "en": "drain",
+      "picturable": true,
+      "scene": "A round metal sink drain with water swirling down into it in a small whirlpool."
+    },
+    {
+      "id": "v-bathroom-032",
+      "en": "rinse",
+      "picturable": true,
+      "scene": "Bean rinsing a mouth with a cup of water, cheeks puffed full, little bubbles around the lips."
+    },
+    {
+      "id": "v-bathroom-033",
+      "en": "scrub",
+      "picturable": true,
+      "scene": "Bean scrubbing a knee with a soft sponge, foam bubbles all around, tongue out in concentration."
+    },
+    {
+      "id": "v-bathroom-034",
+      "en": "spit",
+      "picturable": true,
+      "scene": "Bean leaning over a sink spitting out a small splash of foamy toothpaste water."
+    },
+    {
+      "id": "v-bathroom-035",
+      "en": "splash",
+      "picturable": true,
+      "scene": "Bean in a tub slapping the water with both hands, a big splash of water flying up, laughing."
+    },
+    {
+      "id": "v-bathroom-036",
+      "en": "dry off",
+      "picturable": true,
+      "scene": "Bean wrapped in a big fluffy towel, rubbing wet hair dry, a few drops flying off."
+    },
+    {
+      "id": "v-bathroom-037",
+      "en": "lotion",
+      "picturable": true,
+      "scene": "Bean squeezing a dab of white lotion from a pump bottle onto an outstretched arm."
+    },
+    {
+      "id": "v-bathroom-038",
+      "en": "nail clippers",
+      "picturable": true,
+      "scene": "A small pair of silver nail clippers, lever lifted, with tiny clipped nail slivers beside it."
+    },
+    {
+      "id": "v-bathroom-039",
+      "en": "tissue",
+      "picturable": true,
+      "scene": "Bean holding a white tissue up to a small runny nose, cheeks pink."
+    },
+    {
+      "id": "v-bathroom-040",
+      "en": "blow your nose",
+      "picturable": true,
+      "scene": "Bean blowing nose hard into a tissue, eyes squeezed shut, cheeks puffed."
+    },
+    {
+      "id": "v-bathroom-041",
+      "en": "hand sanitizer",
+      "picturable": true,
+      "scene": "Bean squeezing a clear gel blob from a small pump bottle of hand sanitizer onto a palm."
+    },
+    {
+      "id": "v-bathroom-042",
+      "en": "bathrobe",
+      "picturable": true,
+      "scene": "Bean wearing a fluffy white hooded bathrobe tied with a belt, cozy smile."
+    },
+    {
+      "id": "v-bathroom-043",
+      "en": "bath mat",
+      "picturable": true,
+      "scene": "A soft rectangular bath mat in pale green, with two small wet footprints on it."
+    },
+    {
+      "id": "v-bathroom-044",
+      "en": "shower cap",
+      "picturable": true,
+      "scene": "Bean wearing a puffy pink shower cap with elastic ruffle edges, grinning."
+    },
+    {
+      "id": "v-bathroom-045",
+      "en": "bubble bath",
+      "picturable": true,
+      "scene": "A bathtub overflowing with a huge mountain of white foamy bubbles, a few bubbles floating up."
+    },
+    {
+      "id": "v-bathroom-046",
+      "en": "squeaky clean",
+      "picturable": true,
+      "scene": "Bean holding up two shiny clean hands with little sparkles around them, proud smile."
+    },
+    {
+      "id": "v-bathroom-047",
+      "en": "privacy",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract idea; a closed bathroom door does not clearly mean privacy.",
+      "lettering": {
+        "text": "Privacy",
+        "decoration": "a tiny closed pink bathroom door with a small heart on it"
+      }
+    },
+    {
+      "id": "v-bathroom-048",
+      "en": "deodorant",
+      "picturable": true,
+      "scene": "A white roll-on deodorant stick with a light blue cap beside it."
+    },
+    {
+      "id": "v-bathroom-049",
+      "en": "shave",
+      "picturable": true,
+      "scene": "Dad shaving his chin with a razor, white shaving foam covering his cheeks, looking in a hand mirror."
+    },
+    {
+      "id": "v-bathroom-050",
+      "en": "tangles",
+      "picturable": true,
+      "scene": "Bean with long messy tangled hair sticking out in a big knot, a comb stuck in it, frowning."
+    },
+    {
+      "id": "v-bathroom-051",
+      "en": "sweaty",
+      "picturable": true,
+      "scene": "Bean red-faced and dripping with big sweat drops on the forehead and arms, panting, shirt damp."
+    },
+    {
+      "id": "v-bathroom-052",
+      "en": "rubber duck",
+      "picturable": true,
+      "scene": "A yellow rubber duck with an orange beak floating on a small ripple of water."
+    },
+    {
+      "id": "v-bathroom-053",
+      "en": "soapy",
+      "picturable": true,
+      "scene": "Bean giggling and holding up both hands covered in thick white soap suds, a few bubbles floating up."
+    },
+    {
+      "id": "v-bathroom-054",
+      "en": "hand towel",
+      "picturable": true,
+      "scene": "A small fluffy mint-green hand towel hanging neatly on a round silver towel ring."
+    },
+    {
+      "id": "v-bathroom-055",
+      "en": "bath toys",
+      "picturable": true,
+      "scene": "A small pile of colorful bath toys: a yellow rubber duck, a blue toy boat and an orange plastic fish."
+    },
+    {
+      "id": "v-bathroom-056",
+      "en": "shower curtain",
+      "picturable": true,
+      "scene": "A light blue shower curtain with tiny fish prints hanging from a silver rod by small rings, half pulled open."
+    },
+    {
+      "id": "v-bathroom-057",
+      "en": "shower head",
+      "picturable": true,
+      "scene": "A round silver shower head spraying many thin streams of water downward with small droplets."
+    },
+    {
+      "id": "v-bathroom-058",
+      "en": "toilet seat",
+      "picturable": true,
+      "scene": "A white toilet with a small soft yellow child toilet seat fitted on top of the big seat."
+    },
+    {
+      "id": "v-bathroom-059",
+      "en": "toilet lid",
+      "picturable": true,
+      "scene": "Bean gently pressing the white toilet lid closed with one hand, smiling proudly."
+    },
+    {
+      "id": "v-bathroom-060",
+      "en": "toilet brush",
+      "picturable": true,
+      "scene": "A white toilet brush with a round bristle head standing in its small gray holder."
+    },
+    {
+      "id": "v-bathroom-061",
+      "en": "step stool",
+      "picturable": true,
+      "scene": "Bean standing on a small sturdy blue plastic step stool, reaching up happily toward a sink."
+    },
+    {
+      "id": "v-bathroom-062",
+      "en": "hamper",
+      "picturable": true,
+      "scene": "A woven laundry hamper with a few colorful clothes peeking out from under its lid."
+    },
+    {
+      "id": "v-bathroom-063",
+      "en": "cotton swab",
+      "picturable": true,
+      "scene": "One white cotton swab with fluffy tips on both ends lying beside a small open box of swabs."
+    },
+    {
+      "id": "v-bathroom-064",
+      "en": "mouthwash",
+      "picturable": true,
+      "scene": "A small bottle of light green mouthwash next to a little measuring cup filled with it."
+    },
+    {
+      "id": "v-bathroom-065",
+      "en": "conditioner",
+      "picturable": true,
+      "scene": "A pink squeeze bottle of hair conditioner with a dollop of white creamy conditioner on top."
+    },
+    {
+      "id": "v-bathroom-066",
+      "en": "hair tie",
+      "picturable": true,
+      "scene": "Three soft stretchy hair ties in purple, pink and yellow lying in a small loose pile."
+    },
+    {
+      "id": "v-bathroom-067",
+      "en": "warm water",
+      "picturable": true,
+      "scene": "Bean happily dipping her hands into a small basin of steaming warm water, gentle wavy steam lines rising."
+    },
+    {
+      "id": "v-bathroom-068",
+      "en": "towel rack",
+      "picturable": true,
+      "scene": "A silver wall towel rack with a folded blue bath towel draped neatly over its bar."
+    },
+    {
+      "id": "v-bathroom-069",
+      "en": "soak",
+      "picturable": true,
+      "scene": "Bean relaxing in a bathtub up to her shoulders in water, eyes closed with a calm smile."
+    },
+    {
+      "id": "v-bathroom-070",
+      "en": "take a bath",
+      "picturable": true,
+      "scene": "Bean sitting happily in a bubble-filled bathtub, splashing with both hands."
+    },
+    {
+      "id": "v-bathroom-071",
+      "en": "brush your hair",
+      "picturable": true,
+      "scene": "Bean brushing her own hair with a pink hairbrush, looking pleased."
+    },
+    {
+      "id": "v-bathroom-072",
+      "en": "smelly",
+      "picturable": true,
+      "scene": "Bean holding her nose and squinting at a pair of socks with small wavy green smell lines rising from them."
+    },
+    {
+      "id": "v-bathroom-073",
+      "en": "hand soap",
+      "picturable": true,
+      "scene": "A pump bottle of pink hand soap with a little blob of soap coming out of the nozzle."
+    },
+    {
+      "id": "v-bathroom-074",
+      "en": "foam",
+      "picturable": true,
+      "scene": "Bean in the bathtub giggling with a big fluffy white foam beard on her chin."
+    },
+    {
+      "id": "v-bathroom-075",
+      "en": "potty training",
+      "picturable": true,
+      "scene": "Baby sitting proudly on a small green potty with a big smile and arms raised in celebration."
+    },
+    {
+      "id": "v-bathroom-076",
+      "en": "wet hair",
+      "picturable": true,
+      "scene": "Bean with dripping wet hair stuck flat to her head, small water drops falling, a towel around her shoulders."
+    },
+    {
+      "id": "v-bathroom-077",
+      "en": "body wash",
+      "picturable": true,
+      "scene": "A tall bottle of orange body wash with a round bath sponge beside it."
+    },
+    {
+      "id": "v-bathroom-078",
+      "en": "plunger",
+      "picturable": true,
+      "scene": "A red rubber plunger with a long wooden handle standing upright."
+    }
+  ]
+}

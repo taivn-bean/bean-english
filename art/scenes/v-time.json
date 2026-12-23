@@ -1,0 +1,855 @@
+{
+  "deckId": "v-time",
+  "items": [
+    {
+      "id": "v-time-001",
+      "en": "time",
+      "picturable": true,
+      "scene": "A bright red alarm clock with two bells on top and round face with hands, ringing with little shake lines."
+    },
+    {
+      "id": "v-time-002",
+      "en": "today",
+      "picturable": false,
+      "scene": "",
+      "reason": "deictic word, no single picture means today rather than a day.",
+      "lettering": {
+        "text": "Today",
+        "decoration": "a tiny smiling sun"
+      }
+    },
+    {
+      "id": "v-time-003",
+      "en": "tomorrow",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract relative day, cannot be shown without text or confusion.",
+      "lettering": {
+        "text": "Tomorrow",
+        "decoration": "a tiny sunrise over a small hill"
+      }
+    },
+    {
+      "id": "v-time-004",
+      "en": "yesterday",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract relative day, cannot be shown without text or confusion.",
+      "lettering": {
+        "text": "Yesterday",
+        "decoration": "a tiny sun setting behind a small hill"
+      }
+    },
+    {
+      "id": "v-time-005",
+      "en": "morning",
+      "picturable": true,
+      "scene": "Bean stretching and yawning in bed by a window as a soft orange sun rises, sleepy happy face."
+    },
+    {
+      "id": "v-time-006",
+      "en": "afternoon",
+      "picturable": true,
+      "scene": "Bean playing with blocks on the floor in warm golden afternoon light, a sun lower in the sky beside."
+    },
+    {
+      "id": "v-time-007",
+      "en": "evening",
+      "picturable": true,
+      "scene": "Bean and Mom at a dinner table at dusk, a soft orange-purple sunset glow in the window."
+    },
+    {
+      "id": "v-time-008",
+      "en": "night",
+      "picturable": true,
+      "scene": "Bean sleeping peacefully in bed hugging a teddy bear, a crescent moon and stars above."
+    },
+    {
+      "id": "v-time-009",
+      "en": "tonight",
+      "picturable": false,
+      "scene": "",
+      "reason": "deictic time word, looks the same as night or evening.",
+      "lettering": {
+        "text": "Tonight",
+        "decoration": "a tiny crescent moon and stars"
+      }
+    },
+    {
+      "id": "v-time-010",
+      "en": "day",
+      "picturable": true,
+      "scene": "A big bright smiling sun in a clear blue patch of sky with a small white cloud beside it."
+    },
+    {
+      "id": "v-time-011",
+      "en": "week",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract span of seven days, needs text or numbers to show.",
+      "lettering": {
+        "text": "Week",
+        "decoration": "seven tiny pastel dots in a row"
+      }
+    },
+    {
+      "id": "v-time-012",
+      "en": "weekend",
+      "picturable": true,
+      "scene": "Bean and Dad relaxing on a picnic blanket with a kite and sandwiches, Bean laughing in casual play clothes."
+    },
+    {
+      "id": "v-time-013",
+      "en": "Monday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Monday",
+        "decoration": "a tiny school bag"
+      }
+    },
+    {
+      "id": "v-time-014",
+      "en": "Tuesday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Tuesday",
+        "decoration": "a tiny pastel flower"
+      }
+    },
+    {
+      "id": "v-time-015",
+      "en": "Wednesday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Wednesday",
+        "decoration": "a tiny pastel rainbow with clouds"
+      }
+    },
+    {
+      "id": "v-time-016",
+      "en": "Thursday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Thursday",
+        "decoration": "a tiny paper kite"
+      }
+    },
+    {
+      "id": "v-time-017",
+      "en": "Friday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Friday",
+        "decoration": "a tiny party hat"
+      }
+    },
+    {
+      "id": "v-time-018",
+      "en": "Saturday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Saturday",
+        "decoration": "a tiny park swing"
+      }
+    },
+    {
+      "id": "v-time-019",
+      "en": "Sunday",
+      "picturable": false,
+      "scene": "",
+      "reason": "weekday name, no picture distinguishes it without text.",
+      "lettering": {
+        "text": "Sunday",
+        "decoration": "a tiny picnic basket"
+      }
+    },
+    {
+      "id": "v-time-020",
+      "en": "month",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract span of time, needs numbers or text to show.",
+      "lettering": {
+        "text": "Month",
+        "decoration": "a tiny moon going from crescent to full"
+      }
+    },
+    {
+      "id": "v-time-021",
+      "en": "year",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract span of time; fireworks would be read as New Year or party.",
+      "lettering": {
+        "text": "Year",
+        "decoration": "a tiny birthday cake with one candle"
+      }
+    },
+    {
+      "id": "v-time-022",
+      "en": "calendar",
+      "picturable": true,
+      "scene": "A wall calendar with a spiral binding on top and a grid of blank squares, one square circled in red."
+    },
+    {
+      "id": "v-time-023",
+      "en": "clock",
+      "picturable": true,
+      "scene": "A round wooden wall clock with a white face, black hour and minute hands, and small dot marks instead of numbers."
+    },
+    {
+      "id": "v-time-024",
+      "en": "o'clock",
+      "picturable": true,
+      "scene": "A round wall clock with dot marks and no numbers, the long minute hand pointing straight up at the top and the short hand pointing to the side."
+    },
+    {
+      "id": "v-time-025",
+      "en": "half past",
+      "picturable": true,
+      "scene": "A round wall clock with dot marks and no numbers, the long minute hand pointing straight down and the short hand between two marks."
+    },
+    {
+      "id": "v-time-026",
+      "en": "hour",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract duration; a clock would be read as clock.",
+      "lettering": {
+        "text": "Hour",
+        "decoration": "a tiny round wall clock"
+      }
+    },
+    {
+      "id": "v-time-027",
+      "en": "minute",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract duration; a clock would be read as clock.",
+      "lettering": {
+        "text": "Minute",
+        "decoration": "a tiny round ticking stopwatch"
+      }
+    },
+    {
+      "id": "v-time-028",
+      "en": "second",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract duration; a clock would be read as clock.",
+      "lettering": {
+        "text": "Second",
+        "decoration": "a tiny stopwatch with a sparkle"
+      }
+    },
+    {
+      "id": "v-time-029",
+      "en": "timer",
+      "picturable": true,
+      "scene": "A round red kitchen timer shaped like a tomato, ringing with little shake lines, Bean covering ears happily."
+    },
+    {
+      "id": "v-time-030",
+      "en": "noon",
+      "picturable": true,
+      "scene": "A bright sun high overhead at the top of the sky while Bean eats lunch from a rice bowl."
+    },
+    {
+      "id": "v-time-031",
+      "en": "midnight",
+      "picturable": true,
+      "scene": "A dark night sky with a big glowing full moon and stars, a round clock below with both hands pointing straight up."
+    },
+    {
+      "id": "v-time-032",
+      "en": "early",
+      "picturable": true,
+      "scene": "Bean already dressed and wide awake at a window as a tiny sun just starts to peek over the edge, everyone else asleep."
+    },
+    {
+      "id": "v-time-033",
+      "en": "late",
+      "picturable": true,
+      "scene": "Bean running in a rush with a backpack, worried face, an alarm clock flying beside, sweat drops and motion lines."
+    },
+    {
+      "id": "v-time-034",
+      "en": "on time",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract punctuality, a picture would be read as clock or late.",
+      "lettering": {
+        "text": "On time",
+        "decoration": "a tiny alarm clock with a happy face and a thumbs-up"
+      }
+    },
+    {
+      "id": "v-time-035",
+      "en": "soon",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adverb of time, no single picture.",
+      "lettering": {
+        "text": "Soon",
+        "decoration": "a tiny hourglass almost empty"
+      }
+    },
+    {
+      "id": "v-time-036",
+      "en": "now",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adverb of time, no single picture.",
+      "lettering": {
+        "text": "Now",
+        "decoration": "a tiny ringing alarm clock with a happy face"
+      }
+    },
+    {
+      "id": "v-time-037",
+      "en": "later",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adverb of time, no single picture.",
+      "lettering": {
+        "text": "Later",
+        "decoration": "a tiny sleepy snail"
+      }
+    },
+    {
+      "id": "v-time-038",
+      "en": "already",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract adverb, no single picture.",
+      "lettering": {
+        "text": "Already",
+        "decoration": "a tiny green check-mark-shaped leaf with a small sparkle"
+      }
+    },
+    {
+      "id": "v-time-039",
+      "en": "always",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract frequency adverb, no single picture.",
+      "lettering": {
+        "text": "Always",
+        "decoration": "a tiny infinity-shaped ribbon in pink"
+      }
+    },
+    {
+      "id": "v-time-040",
+      "en": "never",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract frequency adverb, no single picture.",
+      "lettering": {
+        "text": "Never",
+        "decoration": "a tiny pouting cloud with arms crossed"
+      }
+    },
+    {
+      "id": "v-time-041",
+      "en": "sometimes",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract frequency adverb, no single picture.",
+      "lettering": {
+        "text": "Sometimes",
+        "decoration": "a tiny sun half behind a cloud"
+      }
+    },
+    {
+      "id": "v-time-042",
+      "en": "usually",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract frequency adverb, no single picture.",
+      "lettering": {
+        "text": "Usually",
+        "decoration": "a tiny toothbrush and a small cup"
+      }
+    },
+    {
+      "id": "v-time-043",
+      "en": "every day",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract frequency, needs a repeated sequence to show.",
+      "lettering": {
+        "text": "Every day",
+        "decoration": "a tiny sun with a little circular swirl"
+      }
+    },
+    {
+      "id": "v-time-044",
+      "en": "all day",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract duration, no single picture.",
+      "lettering": {
+        "text": "All day",
+        "decoration": "a tiny sun and a tiny moon side by side"
+      }
+    },
+    {
+      "id": "v-time-045",
+      "en": "last night",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative time, no picture distinguishes it from night.",
+      "lettering": {
+        "text": "Last night",
+        "decoration": "a tiny sleeping moon with closed eyes"
+      }
+    },
+    {
+      "id": "v-time-046",
+      "en": "next week",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative time, needs text to show.",
+      "lettering": {
+        "text": "Next week",
+        "decoration": "a tiny paper airplane flying forward"
+      }
+    },
+    {
+      "id": "v-time-047",
+      "en": "years old",
+      "picturable": true,
+      "scene": "Bean in a party hat beside a birthday cake with three lit candles, clapping with a huge smile."
+    },
+    {
+      "id": "v-time-048",
+      "en": "schedule",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract plan, needs text or icons that would be read as calendar.",
+      "lettering": {
+        "text": "Schedule",
+        "decoration": "a tiny clipboard and a small clock"
+      }
+    },
+    {
+      "id": "v-time-049",
+      "en": "not yet",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract negation of time, no single picture.",
+      "lettering": {
+        "text": "Not yet",
+        "decoration": "a tiny egg about to hatch with a small crack"
+      }
+    },
+    {
+      "id": "v-time-050",
+      "en": "once",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract count of times, cannot be shown without numbers.",
+      "lettering": {
+        "text": "Once",
+        "decoration": "a tiny single gold star"
+      }
+    },
+    {
+      "id": "v-time-051",
+      "en": "free time",
+      "picturable": true,
+      "scene": "Bean lying happily on a beanbag reading a picture book, toys around, relaxed carefree smile."
+    },
+    {
+      "id": "v-time-052",
+      "en": "future",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract time concept; a robot would be read as robot.",
+      "lettering": {
+        "text": "Future",
+        "decoration": "a tiny rocket with sparkles"
+      }
+    },
+    {
+      "id": "v-time-053",
+      "en": "before",
+      "picturable": false,
+      "scene": "",
+      "reason": "sequence word, needs two moments to show",
+      "lettering": {
+        "text": "Before",
+        "decoration": "a tiny hourglass with sand on top"
+      }
+    },
+    {
+      "id": "v-time-054",
+      "en": "after",
+      "picturable": false,
+      "scene": "",
+      "reason": "sequence word, needs two moments to show",
+      "lettering": {
+        "text": "After",
+        "decoration": "a tiny hourglass with sand at the bottom"
+      }
+    },
+    {
+      "id": "v-time-055",
+      "en": "daytime",
+      "picturable": true,
+      "scene": "A big smiling round sun with warm rays in a clear blue sky with one fluffy white cloud."
+    },
+    {
+      "id": "v-time-056",
+      "en": "this morning",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative time, no single picture means this morning",
+      "lettering": {
+        "text": "This morning",
+        "decoration": "a tiny rising sun with a coffee cup"
+      }
+    },
+    {
+      "id": "v-time-057",
+      "en": "dinnertime",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad sitting around a small round table with steaming bowls of rice and soup, warm lamp glow, happy faces."
+    },
+    {
+      "id": "v-time-058",
+      "en": "in a minute",
+      "picturable": false,
+      "scene": "",
+      "reason": "short wait cannot be pictured clearly",
+      "lettering": {
+        "text": "In a minute",
+        "decoration": "a tiny alarm clock with one sparkle"
+      }
+    },
+    {
+      "id": "v-time-059",
+      "en": "right now",
+      "picturable": false,
+      "scene": "",
+      "reason": "immediacy is abstract",
+      "lettering": {
+        "text": "Right now",
+        "decoration": "a tiny lightning bolt"
+      }
+    },
+    {
+      "id": "v-time-060",
+      "en": "time's up",
+      "picturable": true,
+      "scene": "A cute round kitchen timer ringing and wobbling with little ring lines around it, its pointer at the top."
+    },
+    {
+      "id": "v-time-061",
+      "en": "every night",
+      "picturable": false,
+      "scene": "",
+      "reason": "repetition over time is hard to show",
+      "lettering": {
+        "text": "Every night",
+        "decoration": "a tiny crescent moon with a star"
+      }
+    },
+    {
+      "id": "v-time-062",
+      "en": "date",
+      "picturable": true,
+      "scene": "A small cute desk calendar page with one day circled by a red ring and a tiny heart sticker beside it, no numbers."
+    },
+    {
+      "id": "v-time-063",
+      "en": "weekday",
+      "picturable": false,
+      "scene": "",
+      "reason": "calendar category, abstract without text",
+      "lettering": {
+        "text": "Weekday",
+        "decoration": "a tiny school backpack"
+      }
+    },
+    {
+      "id": "v-time-064",
+      "en": "last week",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative time, no picture without text",
+      "lettering": {
+        "text": "Last week",
+        "decoration": "a tiny calendar page turning back"
+      }
+    },
+    {
+      "id": "v-time-065",
+      "en": "next year",
+      "picturable": false,
+      "scene": "",
+      "reason": "future time, abstract",
+      "lettering": {
+        "text": "Next year",
+        "decoration": "a tiny calendar with a little sparkle"
+      }
+    },
+    {
+      "id": "v-time-066",
+      "en": "last year",
+      "picturable": false,
+      "scene": "",
+      "reason": "past time, abstract",
+      "lettering": {
+        "text": "Last year",
+        "decoration": "a tiny old photo with a curled corner"
+      }
+    },
+    {
+      "id": "v-time-067",
+      "en": "hour hand",
+      "picturable": true,
+      "scene": "A round wall clock with a thick short golden hand glowing and a thin long gray hand, plain dots instead of numbers."
+    },
+    {
+      "id": "v-time-068",
+      "en": "hourglass",
+      "picturable": true,
+      "scene": "A wooden-framed glass timer with pink sand trickling from the top bulb into a little pile in the bottom bulb."
+    },
+    {
+      "id": "v-time-069",
+      "en": "all night",
+      "picturable": true,
+      "scene": "Bean sound asleep hugging a teddy under a cozy blanket, a crescent moon and stars in the window turning to dawn light at one edge."
+    },
+    {
+      "id": "v-time-070",
+      "en": "quarter past",
+      "picturable": true,
+      "scene": "A round clock with the long hand pointing straight to the right side and a quarter of the face shaded soft orange, plain dots instead of numbers."
+    },
+    {
+      "id": "v-time-071",
+      "en": "ago",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative time word with no single picture",
+      "lettering": {
+        "text": "Ago",
+        "decoration": "a tiny dinosaur footprint"
+      }
+    },
+    {
+      "id": "v-time-072",
+      "en": "decade",
+      "picturable": false,
+      "scene": "",
+      "reason": "long time span, abstract",
+      "lettering": {
+        "text": "Decade",
+        "decoration": "a tiny stack of calendars"
+      }
+    },
+    {
+      "id": "v-time-073",
+      "en": "century",
+      "picturable": false,
+      "scene": "",
+      "reason": "very long time span, abstract",
+      "lettering": {
+        "text": "Century",
+        "decoration": "a tiny old pocket watch"
+      }
+    },
+    {
+      "id": "v-time-074",
+      "en": "finally",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract time adverb",
+      "lettering": {
+        "text": "Finally",
+        "decoration": "a tiny flag at the top of a small hill"
+      }
+    },
+    {
+      "id": "v-time-075",
+      "en": "stopwatch",
+      "picturable": true,
+      "scene": "A round silver handheld timer with a button on top and a single red hand, held in Bin's hand as he grins."
+    },
+    {
+      "id": "v-time-076",
+      "en": "leap year",
+      "picturable": false,
+      "scene": "",
+      "reason": "calendar concept, cannot be pictured without numbers",
+      "lettering": {
+        "text": "Leap year",
+        "decoration": "a tiny frog mid-jump"
+      }
+    },
+    {
+      "id": "v-time-077",
+      "en": "until",
+      "picturable": false,
+      "scene": "",
+      "reason": "connecting word, abstract",
+      "lettering": {
+        "text": "Until",
+        "decoration": "a tiny traffic light"
+      }
+    },
+    {
+      "id": "v-time-078",
+      "en": "sundial",
+      "picturable": true,
+      "scene": "A round stone garden dial with a raised triangular fin casting a long shadow across its face under a smiling sun, no numbers."
+    },
+    {
+      "id": "v-time-079",
+      "en": "January",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "January",
+        "decoration": "a tiny red envelope with a small golden flower"
+      }
+    },
+    {
+      "id": "v-time-080",
+      "en": "February",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "February",
+        "decoration": "a tiny yellow apricot blossom branch"
+      }
+    },
+    {
+      "id": "v-time-081",
+      "en": "March",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "March",
+        "decoration": "a tiny pink flower bud on a small green stem"
+      }
+    },
+    {
+      "id": "v-time-082",
+      "en": "April",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "April",
+        "decoration": "a tiny pink umbrella with a few raindrops"
+      }
+    },
+    {
+      "id": "v-time-083",
+      "en": "May",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "May",
+        "decoration": "a tiny red flame tree flower"
+      }
+    },
+    {
+      "id": "v-time-084",
+      "en": "June",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "June",
+        "decoration": "a tiny colorful balloon with a curly ribbon"
+      }
+    },
+    {
+      "id": "v-time-085",
+      "en": "July",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "July",
+        "decoration": "a tiny sun with a small ice cream cone"
+      }
+    },
+    {
+      "id": "v-time-086",
+      "en": "August",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "August",
+        "decoration": "a tiny sand bucket with a small seashell"
+      }
+    },
+    {
+      "id": "v-time-087",
+      "en": "September",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "September",
+        "decoration": "a tiny glowing star lantern"
+      }
+    },
+    {
+      "id": "v-time-088",
+      "en": "October",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "October",
+        "decoration": "a tiny bouquet of pink roses tied with a ribbon"
+      }
+    },
+    {
+      "id": "v-time-089",
+      "en": "November",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "November",
+        "decoration": "a tiny bouquet of flowers tied with a ribbon"
+      }
+    },
+    {
+      "id": "v-time-090",
+      "en": "December",
+      "picturable": false,
+      "scene": "",
+      "reason": "month name has no single clear picture",
+      "lettering": {
+        "text": "December",
+        "decoration": "a tiny green Christmas tree with a star"
+      }
+    }
+  ]
+}

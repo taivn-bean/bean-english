@@ -1,0 +1,507 @@
+{
+  "deckId": "v-manners",
+  "items": [
+    {
+      "id": "v-manners-001",
+      "en": "friend",
+      "picturable": true,
+      "scene": "Bean and Bin standing side by side with arms around each other's shoulders, both grinning."
+    },
+    {
+      "id": "v-manners-002",
+      "en": "best friend",
+      "picturable": true,
+      "scene": "Bean and Bin sharing a big heart shape held between them, cheek to cheek, huge happy smiles."
+    },
+    {
+      "id": "v-manners-003",
+      "en": "buddy",
+      "picturable": true,
+      "scene": "Bean giving Mochi a friendly fist bump, paw to fist, both looking at each other with cheerful faces."
+    },
+    {
+      "id": "v-manners-004",
+      "en": "hello",
+      "picturable": true,
+      "scene": "Bean waving hello with one hand raised high, big open-mouth smile, eyebrows up, friendly greeting."
+    },
+    {
+      "id": "v-manners-005",
+      "en": "goodbye",
+      "picturable": true,
+      "scene": "Bean walking away while looking back over her shoulder and waving goodbye, small motion lines by the hand."
+    },
+    {
+      "id": "v-manners-006",
+      "en": "please",
+      "picturable": true,
+      "scene": "Bean with hands pressed together under her chin, pleading big sparkly eyes, sweet asking face."
+    },
+    {
+      "id": "v-manners-007",
+      "en": "thank you",
+      "picturable": true,
+      "scene": "Bean receiving a small wrapped gift from Grandma and bowing her head politely with a grateful smile."
+    },
+    {
+      "id": "v-manners-008",
+      "en": "no thank you",
+      "picturable": true,
+      "scene": "Bean politely holding up one palm to decline a plate of broccoli offered by Mom, gentle smile and small head shake."
+    },
+    {
+      "id": "v-manners-009",
+      "en": "you're welcome",
+      "picturable": true,
+      "scene": "Bean handing a cup to Grandpa, Grandpa thanking her, Bean beaming with a modest happy nod."
+    },
+    {
+      "id": "v-manners-010",
+      "en": "sorry",
+      "picturable": true,
+      "scene": "Bean looking down with sad apologetic eyes, holding a broken toy out to Bin, hand on her chest."
+    },
+    {
+      "id": "v-manners-011",
+      "en": "excuse me",
+      "picturable": true,
+      "scene": "Bean gently squeezing past Grandma in a narrow space, one hand raised politely, a small apologetic smile."
+    },
+    {
+      "id": "v-manners-012",
+      "en": "bless you",
+      "picturable": true,
+      "scene": "Bean sneezing into a tissue with a small spray, Mom beside her smiling and offering another tissue."
+    },
+    {
+      "id": "v-manners-013",
+      "en": "may I",
+      "picturable": true,
+      "scene": "Bean raising her hand politely with a hopeful questioning face, looking up at Mom holding a cookie jar."
+    },
+    {
+      "id": "v-manners-014",
+      "en": "share",
+      "picturable": true,
+      "scene": "Bean breaking a cookie in half and handing one half to Bin, both smiling."
+    },
+    {
+      "id": "v-manners-015",
+      "en": "take turns",
+      "picturable": true,
+      "scene": "Bean and Bin taking turns on a toy rocking horse, one riding while the other waits smiling."
+    },
+    {
+      "id": "v-manners-016",
+      "en": "kind",
+      "picturable": true,
+      "scene": "Bean gently giving her umbrella to a small crying kitten in the rain, caring soft smile."
+    },
+    {
+      "id": "v-manners-017",
+      "en": "unkind",
+      "picturable": true,
+      "scene": "Bean snatching a toy away from Bin who looks sad, Bean frowning, a mild unkind moment."
+    },
+    {
+      "id": "v-manners-018",
+      "en": "polite",
+      "picturable": true,
+      "scene": "Bean bowing politely with arms crossed over her chest in the Vietnamese way to Grandpa, who smiles warmly."
+    },
+    {
+      "id": "v-manners-019",
+      "en": "rude",
+      "picturable": true,
+      "scene": "Bean sticking her tongue out and turning her back to Grandma, who looks surprised and a bit hurt."
+    },
+    {
+      "id": "v-manners-020",
+      "en": "friendly",
+      "picturable": true,
+      "scene": "Bean smiling warmly and offering her open hand to a shy little girl, welcoming friendly face."
+    },
+    {
+      "id": "v-manners-021",
+      "en": "fair",
+      "picturable": true,
+      "scene": "Bean cutting a small cake into two equal halves, one half on each of two identical plates, satisfied face."
+    },
+    {
+      "id": "v-manners-022",
+      "en": "honest",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract virtue; no single picture shows honesty without confusion",
+      "lettering": {
+        "text": "Honest",
+        "decoration": "a tiny shining heart with a small smile and sparkles"
+      }
+    },
+    {
+      "id": "v-manners-023",
+      "en": "tell the truth",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; telling the truth cannot be pictured without text or confusion",
+      "lettering": {
+        "text": "Tell the truth",
+        "decoration": "a tiny smiling mouth with a shining heart"
+      }
+    },
+    {
+      "id": "v-manners-024",
+      "en": "manners",
+      "picturable": true,
+      "scene": "Bean sitting at a small table with a napkin tucked in, saying please with hands together, perfect posture."
+    },
+    {
+      "id": "v-manners-025",
+      "en": "respect",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract concept; no clear single picture for respect",
+      "lettering": {
+        "text": "Respect",
+        "decoration": "two tiny hands gently touching with a small heart between"
+      }
+    },
+    {
+      "id": "v-manners-026",
+      "en": "include",
+      "picturable": true,
+      "scene": "Bean waving Bin over to join her circle of toy blocks, making space beside her, welcoming face."
+    },
+    {
+      "id": "v-manners-027",
+      "en": "join",
+      "picturable": true,
+      "scene": "Bin running to join Bean and Mochi playing ball together, all with happy excited faces."
+    },
+    {
+      "id": "v-manners-028",
+      "en": "invite",
+      "picturable": true,
+      "scene": "Bean holding out a colorful party invitation card with balloons drawn on it, excited face."
+    },
+    {
+      "id": "v-manners-030",
+      "en": "sleepover",
+      "picturable": true,
+      "scene": "Bean in pajamas with a little sleeping bag and a pillow, waving at a friend's house door at night, excited."
+    },
+    {
+      "id": "v-manners-031",
+      "en": "thank-you card",
+      "picturable": true,
+      "scene": "Bean holding up a handmade card decorated with a big heart and a flower, proud grateful smile."
+    },
+    {
+      "id": "v-manners-032",
+      "en": "apologize",
+      "picturable": true,
+      "scene": "Bean with head bowed and hands together, saying sorry to Mom with sincere sad eyes."
+    },
+    {
+      "id": "v-manners-033",
+      "en": "forgive",
+      "picturable": true,
+      "scene": "Mom hugging a teary Bean warmly, stroking her hair, kind forgiving smile."
+    },
+    {
+      "id": "v-manners-034",
+      "en": "make up",
+      "picturable": true,
+      "scene": "Bean and Bin hugging after a quarrel, small tears drying, a little heart floating between them."
+    },
+    {
+      "id": "v-manners-035",
+      "en": "promise",
+      "picturable": true,
+      "scene": "Bean and Mom linking pinky fingers together in a pinky promise, both smiling."
+    },
+    {
+      "id": "v-manners-036",
+      "en": "secret",
+      "picturable": true,
+      "scene": "Bean whispering into Mom's ear with one hand cupped around her mouth, Mom's eyes wide with delight."
+    },
+    {
+      "id": "v-manners-037",
+      "en": "tease",
+      "picturable": true,
+      "scene": "Bean making a silly face with fingers in ears at Bin, who pouts with crossed arms."
+    },
+    {
+      "id": "v-manners-038",
+      "en": "bully",
+      "picturable": false,
+      "scene": "",
+      "reason": "sensitive topic; picturing bullying could feel scary or hurtful for a toddler",
+      "lettering": {
+        "text": "Bully",
+        "decoration": "a tiny broken heart with a small bandage on it"
+      }
+    },
+    {
+      "id": "v-manners-039",
+      "en": "argue",
+      "picturable": true,
+      "scene": "Bean and Bin facing each other with frowning faces and arms crossed, small zigzag lines between them."
+    },
+    {
+      "id": "v-manners-040",
+      "en": "patient",
+      "picturable": true,
+      "scene": "Bean sitting calmly on a bench with hands in her lap, waiting with a peaceful smile, a cookie baking timer beside her."
+    },
+    {
+      "id": "v-manners-041",
+      "en": "interrupt",
+      "picturable": true,
+      "scene": "Bean jumping in with her hand up and mouth wide open while Mom is talking, Mom looking surprised."
+    },
+    {
+      "id": "v-manners-042",
+      "en": "inside voice",
+      "picturable": true,
+      "scene": "Bean with one finger on her lips, speaking softly with a gentle shh face, quiet calm look."
+    },
+    {
+      "id": "v-manners-043",
+      "en": "personal space",
+      "picturable": true,
+      "scene": "Bean standing an arm's length from Bin, both smiling, a gentle bit of space between them."
+    },
+    {
+      "id": "v-manners-044",
+      "en": "ask nicely",
+      "picturable": true,
+      "scene": "Bean asking Dad with palms together and a sweet smile, Dad bending down to listen kindly."
+    },
+    {
+      "id": "v-manners-045",
+      "en": "shake hands",
+      "picturable": true,
+      "scene": "Bean shaking hands with Grandpa, both smiling, hands clasped in a friendly handshake."
+    },
+    {
+      "id": "v-manners-046",
+      "en": "high five",
+      "picturable": true,
+      "scene": "Bean jumping up to give Dad a high five, palms smacking together, small burst lines at the hands."
+    },
+    {
+      "id": "v-manners-047",
+      "en": "compliment",
+      "picturable": true,
+      "scene": "Bean smiling as Mom points to her drawing with a proud delighted face, Bean blushing with pink cheeks."
+    },
+    {
+      "id": "v-manners-048",
+      "en": "make friends",
+      "picturable": true,
+      "scene": "Bean meeting a new little girl at the playground, both waving shyly and smiling at each other."
+    },
+    {
+      "id": "v-manners-049",
+      "en": "play together",
+      "picturable": true,
+      "scene": "Bean and Bin building one tall block tower together, each adding a block, laughing."
+    },
+    {
+      "id": "v-manners-050",
+      "en": "cover your mouth",
+      "picturable": true,
+      "scene": "Bean coughing into the crook of her elbow, covering her mouth, eyes closed."
+    },
+    {
+      "id": "v-manners-051",
+      "en": "hold the door",
+      "picturable": true,
+      "scene": "Bean holding a door open with one hand for Grandma, who walks through smiling."
+    },
+    {
+      "id": "v-manners-052",
+      "en": "trust",
+      "picturable": true,
+      "scene": "Dad letting go of Bean as Bean balances on a small bike, Dad's hands ready, confident smiles."
+    },
+    {
+      "id": "v-manners-053",
+      "en": "good morning",
+      "picturable": true,
+      "scene": "Bean in pajamas stretching beside her bed and waving cheerfully with a big sleepy smile, a small sun peeking behind her."
+    },
+    {
+      "id": "v-manners-054",
+      "en": "see you later",
+      "picturable": true,
+      "scene": "Bean waving with one hand high and a backpack on, walking away while looking back over her shoulder with a warm smile."
+    },
+    {
+      "id": "v-manners-055",
+      "en": "welcome",
+      "picturable": true,
+      "scene": "Mom standing in an open front doorway with arms spread wide and a warm smile as Bean runs toward her with a backpack."
+    },
+    {
+      "id": "v-manners-056",
+      "en": "pardon",
+      "picturable": false,
+      "scene": "",
+      "reason": "polite expression with no single image",
+      "lettering": {
+        "text": "Pardon?",
+        "decoration": "a small cupped hand next to a tiny ear"
+      }
+    },
+    {
+      "id": "v-manners-057",
+      "en": "wait your turn",
+      "picturable": true,
+      "scene": "Bean standing patiently in line behind Bin at the bottom of a small slide ladder, hands clasped, calm smile."
+    },
+    {
+      "id": "v-manners-058",
+      "en": "gentle hands",
+      "picturable": true,
+      "scene": "Bean softly stroking Baby's head with one open hand, Baby smiling, Bean's face calm and careful."
+    },
+    {
+      "id": "v-manners-059",
+      "en": "say sorry",
+      "picturable": true,
+      "scene": "Bean holding out a toy truck to Bin with a sorry face and head tilted, Bin starting to smile back."
+    },
+    {
+      "id": "v-manners-060",
+      "en": "help out",
+      "picturable": true,
+      "scene": "Bean proudly carrying a small grocery bag beside Grandma, who carries a bigger one, both smiling at each other as they walk."
+    },
+    {
+      "id": "v-manners-061",
+      "en": "are you okay",
+      "picturable": true,
+      "scene": "Bean kneeling beside Bin who sat down after a fall, her hand on his shoulder, worried caring face."
+    },
+    {
+      "id": "v-manners-062",
+      "en": "good job",
+      "picturable": true,
+      "scene": "Mom giving Bean a big thumbs-up with a proud smile while Bean beams, holding a finished block tower."
+    },
+    {
+      "id": "v-manners-063",
+      "en": "well done",
+      "picturable": true,
+      "scene": "Dad clapping his hands proudly while Bean holds up a drawing she finished, both smiling widely."
+    },
+    {
+      "id": "v-manners-064",
+      "en": "after you",
+      "picturable": true,
+      "scene": "Bean holding a door open with one arm, the other hand gesturing politely for Grandma to walk through, warm smile."
+    },
+    {
+      "id": "v-manners-065",
+      "en": "no problem",
+      "picturable": false,
+      "scene": "",
+      "reason": "polite reply with no single image",
+      "lettering": {
+        "text": "No problem",
+        "decoration": "a tiny smiling thumbs-up hand"
+      }
+    },
+    {
+      "id": "v-manners-066",
+      "en": "generous",
+      "picturable": true,
+      "scene": "Bean happily handing a big slice of her cake to Bin while keeping a small slice for herself, both smiling."
+    },
+    {
+      "id": "v-manners-067",
+      "en": "greet",
+      "picturable": true,
+      "scene": "Bean at the front door waving hello and bowing her head slightly to Grandpa, who is arriving with a big smile and a raised hand."
+    },
+    {
+      "id": "v-manners-068",
+      "en": "thoughtful",
+      "picturable": true,
+      "scene": "Bean presenting a handmade card with a drawn flower to Dad, who looks touched with his hand on his heart."
+    },
+    {
+      "id": "v-manners-069",
+      "en": "considerate",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract trait, hard to picture alone",
+      "lettering": {
+        "text": "Considerate",
+        "decoration": "a tiny pair of hands holding a small heart"
+      }
+    },
+    {
+      "id": "v-manners-070",
+      "en": "kindness",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract noun",
+      "lettering": {
+        "text": "Kindness",
+        "decoration": "a tiny glowing heart with two little hands"
+      }
+    },
+    {
+      "id": "v-manners-071",
+      "en": "cooperate",
+      "picturable": true,
+      "scene": "Bean and Bin carrying one long cardboard box together, one at each end, smiling at each other and stepping in rhythm."
+    },
+    {
+      "id": "v-manners-072",
+      "en": "teamwork",
+      "picturable": true,
+      "scene": "Bean and Bin stacking the top block on a tall block tower together, both hands on the block, delighted faces."
+    },
+    {
+      "id": "v-manners-073",
+      "en": "encourage",
+      "picturable": true,
+      "scene": "Bean cheering with both fists raised and a big encouraging grin as Bin gets ready to jump off a low step."
+    },
+    {
+      "id": "v-manners-074",
+      "en": "introduce",
+      "picturable": true,
+      "scene": "Bean standing between Bin and Grandma, gesturing with an open hand toward Bin while Grandma smiles and waves at him."
+    },
+    {
+      "id": "v-manners-075",
+      "en": "brag",
+      "picturable": true,
+      "scene": "Bin with chin up and arms crossed proudly holding a shiny gold trophy, nose in the air, while Bean watches unimpressed."
+    },
+    {
+      "id": "v-manners-076",
+      "en": "cheat",
+      "picturable": true,
+      "scene": "Bin peeking through his fingers during hide-and-seek with a sneaky grin while Bean points and laughs."
+    },
+    {
+      "id": "v-manners-077",
+      "en": "pinky promise",
+      "picturable": true,
+      "scene": "Close-up of Bean's and Bin's small hands hooking pinky fingers together, a tiny sparkle at the joined fingers."
+    },
+    {
+      "id": "v-manners-078",
+      "en": "congratulations",
+      "picturable": true,
+      "scene": "Bean throwing colorful confetti in the air with both hands and a huge cheering smile."
+    }
+  ]
+}

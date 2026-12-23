@@ -1,0 +1,473 @@
+{
+  "deckId": "v-bugs-ocean",
+  "items": [
+    {
+      "id": "v-bugs-ocean-001",
+      "en": "bug",
+      "picturable": true,
+      "scene": "A small round generic green bug with six tiny legs, two short antennae and a friendly little face, 3/4 view."
+    },
+    {
+      "id": "v-bugs-ocean-002",
+      "en": "ant",
+      "picturable": true,
+      "scene": "A small group of three shiny black ants marching in a line, one carrying a tiny crumb on its back."
+    },
+    {
+      "id": "v-bugs-ocean-003",
+      "en": "bee",
+      "picturable": true,
+      "scene": "A round fuzzy honeybee with yellow and black stripes, small clear wings and a stinger, hovering with tiny motion lines."
+    },
+    {
+      "id": "v-bugs-ocean-004",
+      "en": "butterfly",
+      "picturable": true,
+      "scene": "A colorful butterfly with wide open orange and black patterned wings, seen from above, slender body and curled antennae."
+    },
+    {
+      "id": "v-bugs-ocean-005",
+      "en": "spider",
+      "picturable": true,
+      "scene": "A small round black spider with eight long thin legs spread out, hanging from a single silk thread, friendly eyes."
+    },
+    {
+      "id": "v-bugs-ocean-006",
+      "en": "ladybug",
+      "picturable": true,
+      "scene": "A round red ladybug with black spots on its shell, small black head and short antennae, seen from above."
+    },
+    {
+      "id": "v-bugs-ocean-007",
+      "en": "mosquito",
+      "picturable": true,
+      "scene": "A thin gray mosquito with long dangly legs, narrow clear wings and a long pointy nose, hovering."
+    },
+    {
+      "id": "v-bugs-ocean-008",
+      "en": "caterpillar",
+      "picturable": true,
+      "scene": "A plump green caterpillar with soft fuzzy segments and tiny feet, inching along a single green leaf."
+    },
+    {
+      "id": "v-bugs-ocean-009",
+      "en": "worm",
+      "picturable": true,
+      "scene": "A long pink wiggly earthworm curved in an S shape, poking up from a small clump of brown soil."
+    },
+    {
+      "id": "v-bugs-ocean-010",
+      "en": "cockroach",
+      "picturable": true,
+      "scene": "A brown cockroach seen from above with a shiny oval body, six spiky legs and two long antennae."
+    },
+    {
+      "id": "v-bugs-ocean-011",
+      "en": "beetle",
+      "picturable": true,
+      "scene": "A shiny dark green beetle with a glossy round shell, six short legs and small antennae, 3/4 view."
+    },
+    {
+      "id": "v-bugs-ocean-012",
+      "en": "grasshopper",
+      "picturable": true,
+      "scene": "A bright green grasshopper in side view with long folded back legs, ready to jump, long antennae."
+    },
+    {
+      "id": "v-bugs-ocean-013",
+      "en": "dragonfly",
+      "picturable": true,
+      "scene": "A dragonfly seen from above with a long slender blue body and four long transparent wings spread straight out."
+    },
+    {
+      "id": "v-bugs-ocean-014",
+      "en": "firefly",
+      "picturable": true,
+      "scene": "A small firefly with a glowing yellow light at the end of its tail, soft glow around it, hovering."
+    },
+    {
+      "id": "v-bugs-ocean-015",
+      "en": "snail",
+      "picturable": true,
+      "scene": "A garden snail with a swirly brown spiral shell, soft tan body and two eye stalks, gliding slowly."
+    },
+    {
+      "id": "v-bugs-ocean-016",
+      "en": "spider web",
+      "picturable": true,
+      "scene": "A round spider web with neat silver threads spiraling out from the center, a tiny black spider in the middle."
+    },
+    {
+      "id": "v-bugs-ocean-017",
+      "en": "moth",
+      "picturable": true,
+      "scene": "A fuzzy brown-gray moth with wide rounded dusty wings and feathery antennae, seen from above."
+    },
+    {
+      "id": "v-bugs-ocean-018",
+      "en": "cricket",
+      "picturable": true,
+      "scene": "A brown cricket in side view with long antennae and strong back legs, rubbing its wings to chirp."
+    },
+    {
+      "id": "v-bugs-ocean-019",
+      "en": "wasp",
+      "picturable": true,
+      "scene": "A slim yellow and black striped wasp with a narrow waist, pointed stinger and thin wings, 3/4 view."
+    },
+    {
+      "id": "v-bugs-ocean-020",
+      "en": "beehive",
+      "picturable": true,
+      "scene": "A golden papery beehive hanging from a short tree branch, with two little bees flying around it."
+    },
+    {
+      "id": "v-bugs-ocean-021",
+      "en": "insect",
+      "picturable": true,
+      "scene": "A small group of three different insects together: a ladybug, an ant and a butterfly, arranged side by side."
+    },
+    {
+      "id": "v-bugs-ocean-022",
+      "en": "fish",
+      "picturable": true,
+      "scene": "A friendly orange fish swimming in side view, round body, big eye, flowing tail and fins."
+    },
+    {
+      "id": "v-bugs-ocean-023",
+      "en": "goldfish",
+      "picturable": true,
+      "scene": "A shiny orange goldfish with a fancy flowing double tail, swimming in side view with a few tiny bubbles."
+    },
+    {
+      "id": "v-bugs-ocean-024",
+      "en": "shark",
+      "picturable": true,
+      "scene": "A gray shark in side view with a pointed triangle back fin, white belly and a friendly closed-mouth smile."
+    },
+    {
+      "id": "v-bugs-ocean-025",
+      "en": "whale",
+      "picturable": true,
+      "scene": "A huge blue whale in side view with a big rounded head and a water spout shooting up from its blowhole."
+    },
+    {
+      "id": "v-bugs-ocean-026",
+      "en": "dolphin",
+      "picturable": true,
+      "scene": "A gray dolphin leaping in an arc out of a small splash of water, smiling snout, curved body."
+    },
+    {
+      "id": "v-bugs-ocean-027",
+      "en": "octopus",
+      "picturable": true,
+      "scene": "A round purple octopus with eight curly tentacles spread around it, big friendly eyes."
+    },
+    {
+      "id": "v-bugs-ocean-028",
+      "en": "crab",
+      "picturable": true,
+      "scene": "A small red crab in front view with two raised claws, eyes on stalks and sideways legs."
+    },
+    {
+      "id": "v-bugs-ocean-029",
+      "en": "shrimp",
+      "picturable": true,
+      "scene": "A small pink-orange shrimp in side view with a curled segmented body, long feelers and tiny legs."
+    },
+    {
+      "id": "v-bugs-ocean-030",
+      "en": "lobster",
+      "picturable": true,
+      "scene": "A big red lobster in front view with two large raised claws, long antennae and a fan tail."
+    },
+    {
+      "id": "v-bugs-ocean-031",
+      "en": "squid",
+      "picturable": true,
+      "scene": "A white-pink squid with a pointed triangle-tipped head, big eyes and ten trailing tentacles, swimming upward."
+    },
+    {
+      "id": "v-bugs-ocean-032",
+      "en": "jellyfish",
+      "picturable": true,
+      "scene": "A translucent pink jellyfish with a dome-shaped bell and long flowing wavy tentacles, floating."
+    },
+    {
+      "id": "v-bugs-ocean-033",
+      "en": "starfish",
+      "picturable": true,
+      "scene": "An orange five-armed starfish with a bumpy texture, seen from above."
+    },
+    {
+      "id": "v-bugs-ocean-034",
+      "en": "seahorse",
+      "picturable": true,
+      "scene": "A small yellow seahorse in side view with a curled tail, horse-like snout and a little back fin."
+    },
+    {
+      "id": "v-bugs-ocean-035",
+      "en": "sea turtle",
+      "picturable": true,
+      "scene": "A green sea turtle swimming with its flippers spread wide, patterned shell, seen from above at 3/4."
+    },
+    {
+      "id": "v-bugs-ocean-036",
+      "en": "seal",
+      "picturable": true,
+      "scene": "A gray seal lying on its belly with flippers out, whiskers, big dark eyes and a happy face."
+    },
+    {
+      "id": "v-bugs-ocean-037",
+      "en": "seashell",
+      "picturable": true,
+      "scene": "A pink-and-cream scallop seashell with fan-shaped ridges, lying on a tiny patch of sand."
+    },
+    {
+      "id": "v-bugs-ocean-038",
+      "en": "coral",
+      "picturable": true,
+      "scene": "A branching cluster of colorful coral in pink, orange and purple shapes, with one small fish beside it."
+    },
+    {
+      "id": "v-bugs-ocean-039",
+      "en": "seaweed",
+      "picturable": true,
+      "scene": "Long wavy strands of green seaweed swaying upward from a small rock, a few bubbles rising."
+    },
+    {
+      "id": "v-bugs-ocean-040",
+      "en": "clam",
+      "picturable": true,
+      "scene": "A gray-white clam with its two shells slightly open, a tiny peek of soft inside, resting on sand."
+    },
+    {
+      "id": "v-bugs-ocean-041",
+      "en": "stingray",
+      "picturable": true,
+      "scene": "A flat gray stingray gliding seen from above, wide diamond-shaped wings and a long thin tail."
+    },
+    {
+      "id": "v-bugs-ocean-042",
+      "en": "eel",
+      "picturable": true,
+      "scene": "A long greenish eel with a curvy body peeking its head out of a rock hole, small mouth open."
+    },
+    {
+      "id": "v-bugs-ocean-043",
+      "en": "tadpole",
+      "picturable": true,
+      "scene": "Three small black tadpoles with round heads and wiggly tails swimming among a few bubbles."
+    },
+    {
+      "id": "v-bugs-ocean-044",
+      "en": "pufferfish",
+      "picturable": true,
+      "scene": "A round puffed-up yellow pufferfish covered in little spikes, cheeks blown out, surprised face."
+    },
+    {
+      "id": "v-bugs-ocean-045",
+      "en": "otter",
+      "picturable": true,
+      "scene": "A brown otter floating on its back in a small patch of water, holding a shell on its tummy."
+    },
+    {
+      "id": "v-bugs-ocean-046",
+      "en": "fin",
+      "picturable": true,
+      "scene": "A blue fish in side view with its fins drawn big and bright, back fin, side fin and tail fan clearly spread."
+    },
+    {
+      "id": "v-bugs-ocean-047",
+      "en": "tentacle",
+      "picturable": true,
+      "scene": "One long purple octopus tentacle curling up into the frame with round suction cups clearly visible, the octopus head just behind it."
+    },
+    {
+      "id": "v-bugs-ocean-048",
+      "en": "claw",
+      "picturable": true,
+      "scene": "A red crab holding up one very big oversized claw, open and snapping, the claw filling most of the picture."
+    },
+    {
+      "id": "v-bugs-ocean-049",
+      "en": "buzz",
+      "picturable": true,
+      "scene": "A round fuzzy honeybee flying with wings blurred from fast flapping, wavy little sound lines around it."
+    },
+    {
+      "id": "v-bugs-ocean-050",
+      "en": "sting",
+      "picturable": true,
+      "scene": "Bean holding her arm with a small red bump on it, a little bee flying away, Bean with a pouty ouch face."
+    },
+    {
+      "id": "v-bugs-ocean-051",
+      "en": "fishbowl",
+      "picturable": true,
+      "scene": "A clear round glass fishbowl filled with water, one orange goldfish, a pebble bottom and a few bubbles."
+    },
+    {
+      "id": "v-bugs-ocean-052",
+      "en": "underwater",
+      "picturable": true,
+      "scene": "Bean in a snorkel mask swimming underwater with cheeks puffed, bubbles rising, a small fish beside her."
+    },
+    {
+      "id": "v-bugs-ocean-053",
+      "en": "fly",
+      "picturable": true,
+      "scene": "A small cartoon housefly with big red eyes, clear veined wings and a dark gray body, hovering with tiny buzz lines."
+    },
+    {
+      "id": "v-bugs-ocean-054",
+      "en": "flea",
+      "picturable": true,
+      "scene": "A tiny brown flea with long bent back legs leaping high in a curved arc, small motion lines behind it."
+    },
+    {
+      "id": "v-bugs-ocean-055",
+      "en": "centipede",
+      "picturable": true,
+      "scene": "A long reddish-brown centipede curving across the frame with many tiny legs, cute round head with small antennae."
+    },
+    {
+      "id": "v-bugs-ocean-056",
+      "en": "termite",
+      "picturable": true,
+      "scene": "A small pale cream termite with a round amber head nibbling on the edge of a wooden stick, tiny wood crumbs."
+    },
+    {
+      "id": "v-bugs-ocean-057",
+      "en": "cicada",
+      "picturable": true,
+      "scene": "A green-and-brown cicada with big clear veined wings clinging to a short tree branch, small curved sound marks nearby."
+    },
+    {
+      "id": "v-bugs-ocean-058",
+      "en": "stick insect",
+      "picturable": true,
+      "scene": "A long thin brown stick insect with skinny bent legs resting on a small green twig, looking just like a twig itself."
+    },
+    {
+      "id": "v-bugs-ocean-059",
+      "en": "ant hill",
+      "picturable": true,
+      "scene": "A small mound of sandy brown dirt with a hole on top and a few tiny black ants marching in and out."
+    },
+    {
+      "id": "v-bugs-ocean-060",
+      "en": "cocoon",
+      "picturable": true,
+      "scene": "A pale green cocoon hanging from a small twig with one leaf, a tiny butterfly wing just peeking out of a crack."
+    },
+    {
+      "id": "v-bugs-ocean-061",
+      "en": "antenna",
+      "picturable": true,
+      "scene": "Close-up of a friendly ant's head with two long bent antennae raised high and curious big eyes."
+    },
+    {
+      "id": "v-bugs-ocean-062",
+      "en": "slug",
+      "picturable": true,
+      "scene": "A plump shiny yellow-brown slug with two eye stalks sliding slowly on a green leaf, a faint glossy trail behind it."
+    },
+    {
+      "id": "v-bugs-ocean-063",
+      "en": "earthworm",
+      "picturable": true,
+      "scene": "A pink earthworm wiggling out of a small mound of dark soil, curved body, cute tiny smile."
+    },
+    {
+      "id": "v-bugs-ocean-064",
+      "en": "swarm",
+      "picturable": true,
+      "scene": "A loose cloud of many tiny cute yellow-and-black bees flying together in one cluster, little motion lines."
+    },
+    {
+      "id": "v-bugs-ocean-065",
+      "en": "flutter",
+      "picturable": true,
+      "scene": "A pastel orange butterfly fluttering mid-air with wings blurred at the tips and small curved motion lines on both sides."
+    },
+    {
+      "id": "v-bugs-ocean-066",
+      "en": "clownfish",
+      "picturable": true,
+      "scene": "A bright orange clownfish with three white stripes edged in black, swimming in 3/4 view with a happy face."
+    },
+    {
+      "id": "v-bugs-ocean-067",
+      "en": "hermit crab",
+      "picturable": true,
+      "scene": "A small red-orange hermit crab peeking out of a spiral beige seashell, two little claws and eye stalks out."
+    },
+    {
+      "id": "v-bugs-ocean-068",
+      "en": "sea urchin",
+      "picturable": true,
+      "scene": "A round dark purple sea urchin covered in long thin spines, sitting on a small beige rock."
+    },
+    {
+      "id": "v-bugs-ocean-069",
+      "en": "sea lion",
+      "picturable": true,
+      "scene": "A sleek brown sea lion balancing upright on its flippers, head raised, whiskers out, cheerful face."
+    },
+    {
+      "id": "v-bugs-ocean-070",
+      "en": "walrus",
+      "picturable": true,
+      "scene": "A chubby brown walrus with two long white tusks and bushy whiskers, lying on a small slab of ice, sleepy smile."
+    },
+    {
+      "id": "v-bugs-ocean-071",
+      "en": "manatee",
+      "picturable": true,
+      "scene": "A plump gray manatee floating underwater with small flippers and a rounded paddle tail, munching a strand of sea grass."
+    },
+    {
+      "id": "v-bugs-ocean-072",
+      "en": "oyster",
+      "picturable": true,
+      "scene": "An open gray oyster shell with a rough bumpy outside and a shiny pearly inside holding one small white pearl."
+    },
+    {
+      "id": "v-bugs-ocean-073",
+      "en": "sand dollar",
+      "picturable": true,
+      "scene": "A flat round pale cream sand dollar with a five-petal flower pattern on top, resting on a little patch of sand."
+    },
+    {
+      "id": "v-bugs-ocean-074",
+      "en": "narwhal",
+      "picturable": true,
+      "scene": "A speckled gray narwhal whale swimming with a long spiral white tusk pointing forward, gentle smiling face."
+    },
+    {
+      "id": "v-bugs-ocean-075",
+      "en": "swordfish",
+      "picturable": true,
+      "scene": "A sleek blue-gray swordfish swimming in side view with a long flat pointed bill and a tall curved fin, motion lines behind."
+    },
+    {
+      "id": "v-bugs-ocean-076",
+      "en": "coral reef",
+      "picturable": true,
+      "scene": "A small rounded cluster of pink, orange and purple corals with two tiny colorful fish swimming around it."
+    },
+    {
+      "id": "v-bugs-ocean-077",
+      "en": "school of fish",
+      "picturable": true,
+      "scene": "A tight group of many small silver-blue fish all swimming in the same direction, forming one curved oval shape."
+    },
+    {
+      "id": "v-bugs-ocean-078",
+      "en": "gills",
+      "picturable": true,
+      "scene": "A friendly orange fish in side view with its red gill slits clearly open behind the head, tiny bubbles rising."
+    }
+  ]
+}

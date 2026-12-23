@@ -1,0 +1,473 @@
+{
+  "deckId": "v-actions",
+  "items": [
+    {
+      "id": "v-actions-001",
+      "en": "eat",
+      "picturable": true,
+      "scene": "Bean sitting and happily eating a spoonful of rice from a small bowl, cheeks puffed and chewing, a few grains on the spoon."
+    },
+    {
+      "id": "v-actions-002",
+      "en": "drink",
+      "picturable": true,
+      "scene": "Bean drinking from a clear glass of water with both hands, head tilted back slightly, eyes closed contentedly."
+    },
+    {
+      "id": "v-actions-003",
+      "en": "sleep",
+      "picturable": true,
+      "scene": "Bean sleeping curled up on a small pillow under a blue blanket, eyes closed, mouth slightly open, peaceful smile."
+    },
+    {
+      "id": "v-actions-004",
+      "en": "run",
+      "picturable": true,
+      "scene": "Bean running fast with arms pumping and legs stretched wide mid-stride, hair bouncing, two small motion lines behind."
+    },
+    {
+      "id": "v-actions-005",
+      "en": "jump",
+      "picturable": true,
+      "scene": "Bean jumping high in the air with both feet off the ground, arms raised, knees tucked, big excited open-mouth smile."
+    },
+    {
+      "id": "v-actions-006",
+      "en": "walk",
+      "picturable": true,
+      "scene": "Bean walking calmly forward in side view, one foot stepping ahead, arms swinging gently, relaxed happy face."
+    },
+    {
+      "id": "v-actions-007",
+      "en": "sit",
+      "picturable": true,
+      "scene": "Bean sitting upright on a small wooden stool, hands resting on knees, feet dangling, calm smile."
+    },
+    {
+      "id": "v-actions-008",
+      "en": "stand",
+      "picturable": true,
+      "scene": "Bean standing straight and tall with feet together and arms at sides, chin up, proud smile, full body front view."
+    },
+    {
+      "id": "v-actions-009",
+      "en": "give",
+      "picturable": true,
+      "scene": "Bean holding out a red apple with both arms extended toward Mom's open hand, generous smile."
+    },
+    {
+      "id": "v-actions-010",
+      "en": "take",
+      "picturable": true,
+      "scene": "Bean reaching up and taking a cookie from a small plate held out by Mom, eager happy face."
+    },
+    {
+      "id": "v-actions-011",
+      "en": "open",
+      "picturable": true,
+      "scene": "Bean pulling open the lid of a big cardboard box with both hands, surprised delighted face peeking inside."
+    },
+    {
+      "id": "v-actions-012",
+      "en": "close",
+      "picturable": true,
+      "scene": "Bean pushing a small wooden door shut with both hands, the door almost closed, focused face."
+    },
+    {
+      "id": "v-actions-013",
+      "en": "push",
+      "picturable": true,
+      "scene": "Bean leaning forward pushing a big toy wheelbarrow with both arms straight, legs braced, determined face."
+    },
+    {
+      "id": "v-actions-014",
+      "en": "pull",
+      "picturable": true,
+      "scene": "Bean leaning back pulling a red toy wagon by its handle with both hands, feet braced, straining face."
+    },
+    {
+      "id": "v-actions-015",
+      "en": "throw",
+      "picturable": true,
+      "scene": "Bean throwing a red ball overhand, one arm swung forward, the ball flying away with small motion lines."
+    },
+    {
+      "id": "v-actions-016",
+      "en": "catch",
+      "picturable": true,
+      "scene": "Bean catching a red ball in both outstretched hands, eyes wide, excited mouth open."
+    },
+    {
+      "id": "v-actions-017",
+      "en": "kick",
+      "picturable": true,
+      "scene": "Bean kicking a soccer ball with one leg swung forward, the ball flying off with motion lines, arms out for balance."
+    },
+    {
+      "id": "v-actions-018",
+      "en": "climb",
+      "picturable": true,
+      "scene": "Bean climbing a small wooden ladder, one hand and one foot on higher rungs, looking up determined."
+    },
+    {
+      "id": "v-actions-019",
+      "en": "hug",
+      "picturable": true,
+      "scene": "Bean giving Mom a big warm hug, arms wrapped around her, both with eyes closed and happy smiles."
+    },
+    {
+      "id": "v-actions-020",
+      "en": "kiss",
+      "picturable": true,
+      "scene": "Bean giving Mom a kiss on the cheek, lips puckered, small pink heart floating above."
+    },
+    {
+      "id": "v-actions-021",
+      "en": "look",
+      "picturable": true,
+      "scene": "Bean shading eyes with one hand and looking far ahead with wide curious eyes, leaning forward."
+    },
+    {
+      "id": "v-actions-022",
+      "en": "listen",
+      "picturable": true,
+      "scene": "Bean cupping one hand behind an ear, eyes looking sideways, listening carefully with a curious face."
+    },
+    {
+      "id": "v-actions-023",
+      "en": "help",
+      "picturable": true,
+      "scene": "Bean helping Grandma carry a basket of oranges, both holding the handle together, smiling at each other."
+    },
+    {
+      "id": "v-actions-024",
+      "en": "wait",
+      "picturable": true,
+      "scene": "Bean standing patiently with hands clasped behind back, tapping one foot, looking at a small clock in front of her."
+    },
+    {
+      "id": "v-actions-025",
+      "en": "stop",
+      "picturable": true,
+      "scene": "Bean standing with one palm held straight out in front in a stop gesture, firm serious face, feet planted."
+    },
+    {
+      "id": "v-actions-026",
+      "en": "go",
+      "picturable": true,
+      "scene": "Bean striding forward eagerly with one arm pointing ahead, backpack on, excited face, small motion lines behind."
+    },
+    {
+      "id": "v-actions-027",
+      "en": "come",
+      "picturable": true,
+      "scene": "Mom kneeling with arms open wide, waving Bean toward her as Bean runs happily into her arms."
+    },
+    {
+      "id": "v-actions-028",
+      "en": "carry",
+      "picturable": true,
+      "scene": "Dad carrying Bean in his arms against his chest, Bean resting her head on Dad's shoulder, both smiling."
+    },
+    {
+      "id": "v-actions-029",
+      "en": "hold",
+      "picturable": true,
+      "scene": "Bean holding Mom's hand tightly while walking beside her, looking up at her with a sweet smile."
+    },
+    {
+      "id": "v-actions-030",
+      "en": "fall",
+      "picturable": true,
+      "scene": "Bean tumbling forward mid-fall with arms flung out, feet up, surprised round mouth, small motion lines."
+    },
+    {
+      "id": "v-actions-031",
+      "en": "cry",
+      "picturable": true,
+      "scene": "Bean crying with big tears streaming down rosy cheeks, mouth wide open, fists by eyes."
+    },
+    {
+      "id": "v-actions-032",
+      "en": "laugh",
+      "picturable": true,
+      "scene": "Bean laughing hard with eyes squeezed shut, mouth wide open, holding tummy, leaning back."
+    },
+    {
+      "id": "v-actions-033",
+      "en": "play",
+      "picturable": true,
+      "scene": "Bean sitting on the floor happily playing with colorful building blocks, stacking one block on top."
+    },
+    {
+      "id": "v-actions-034",
+      "en": "clap",
+      "picturable": true,
+      "scene": "Bean clapping hands together in front of chest with a big joyful smile, small motion lines around the hands."
+    },
+    {
+      "id": "v-actions-035",
+      "en": "crawl",
+      "picturable": true,
+      "scene": "Bean crawling on hands and knees in side view, looking up with a playful grin."
+    },
+    {
+      "id": "v-actions-036",
+      "en": "hop",
+      "picturable": true,
+      "scene": "Bean hopping on one foot with the other leg bent up behind, arms out for balance, giggling."
+    },
+    {
+      "id": "v-actions-037",
+      "en": "roll",
+      "picturable": true,
+      "scene": "Bean on the floor rolling a big red ball forward with both hands, the ball moving with small motion lines."
+    },
+    {
+      "id": "v-actions-038",
+      "en": "spin",
+      "picturable": true,
+      "scene": "Bean spinning around on tiptoes with arms stretched wide, shirt flaring, curved motion lines around her, dizzy happy face."
+    },
+    {
+      "id": "v-actions-039",
+      "en": "wave",
+      "picturable": true,
+      "scene": "Bean waving bye-bye with one hand raised high, palm open, big friendly smile, small motion lines by the hand."
+    },
+    {
+      "id": "v-actions-040",
+      "en": "point",
+      "picturable": true,
+      "scene": "Bean pointing with one finger at Mochi sitting nearby, looking back with an excited face."
+    },
+    {
+      "id": "v-actions-041",
+      "en": "touch",
+      "picturable": true,
+      "scene": "Bean bending forward touching her toes with both fingertips, legs straight, playful focused face."
+    },
+    {
+      "id": "v-actions-042",
+      "en": "shake",
+      "picturable": true,
+      "scene": "Bean shaking a small maraca rattle in each hand above her head, motion lines around the rattles, gleeful face."
+    },
+    {
+      "id": "v-actions-043",
+      "en": "blow",
+      "picturable": true,
+      "scene": "Bean blowing out a single candle on a small cake, cheeks puffed, wisps of breath toward the flame."
+    },
+    {
+      "id": "v-actions-044",
+      "en": "bite",
+      "picturable": true,
+      "scene": "Bean taking a big bite out of a slice of watermelon, teeth sinking in, eyes wide with delight."
+    },
+    {
+      "id": "v-actions-045",
+      "en": "put",
+      "picturable": true,
+      "scene": "Bean carefully putting a red block into an open toy box, bending forward, focused face."
+    },
+    {
+      "id": "v-actions-046",
+      "en": "get",
+      "picturable": true,
+      "scene": "Bean reaching down to pick up her small red shoes from the floor, looking pleased."
+    },
+    {
+      "id": "v-actions-047",
+      "en": "see",
+      "picturable": true,
+      "scene": "Bean peeking out from behind her fingers with one eye open wide, surprised happy smile."
+    },
+    {
+      "id": "v-actions-048",
+      "en": "talk",
+      "picturable": true,
+      "scene": "Bean and Mom sitting face to face talking, Mom listening and Bean gesturing with open hands, both smiling."
+    },
+    {
+      "id": "v-actions-049",
+      "en": "bring",
+      "picturable": true,
+      "scene": "Bean walking toward Dad holding a book out in both hands, Dad's hands reaching out to receive it."
+    },
+    {
+      "id": "v-actions-050",
+      "en": "show",
+      "picturable": true,
+      "scene": "Bean proudly holding up a crayon drawing toward Mom, Mom looking at it with a delighted face."
+    },
+    {
+      "id": "v-actions-051",
+      "en": "want",
+      "picturable": true,
+      "scene": "Bean reaching both arms longingly toward a big lollipop just out of reach, pleading wide eyes."
+    },
+    {
+      "id": "v-actions-052",
+      "en": "tickle",
+      "picturable": true,
+      "scene": "Mom tickling Bean's tummy as Bean giggles wildly, squirming with eyes squeezed shut."
+    },
+    {
+      "id": "v-actions-053",
+      "en": "dig",
+      "picturable": true,
+      "scene": "Bean kneeling and digging in a small pile of brown dirt with a little red shovel, dirt flying up, focused happy face."
+    },
+    {
+      "id": "v-actions-054",
+      "en": "knock",
+      "picturable": true,
+      "scene": "Bean standing at a closed wooden door, knocking with a small fist raised, curious face, two tiny curved sound marks near her hand."
+    },
+    {
+      "id": "v-actions-055",
+      "en": "tiptoe",
+      "picturable": true,
+      "scene": "Bean tiptoeing on the very tips of her toes in side view, one finger on her lips, shoulders raised, eyes wide and sneaky."
+    },
+    {
+      "id": "v-actions-056",
+      "en": "march",
+      "picturable": true,
+      "scene": "Bean marching proudly with one knee lifted high, arms swinging, chin up, holding a small toy drum at her side."
+    },
+    {
+      "id": "v-actions-057",
+      "en": "skip",
+      "picturable": true,
+      "scene": "Bean skipping happily in side view, one knee up and the other foot hopping, arms swinging, hair bouncing, two small motion lines."
+    },
+    {
+      "id": "v-actions-058",
+      "en": "stretch",
+      "picturable": true,
+      "scene": "Bean doing a big morning stretch with both arms reaching high above her head, up on her toes, eyes closed, sleepy happy smile."
+    },
+    {
+      "id": "v-actions-059",
+      "en": "pat",
+      "picturable": true,
+      "scene": "Bean gently patting Mochi on the head with one open hand, Mochi's eyes closed happily, Bean smiling softly."
+    },
+    {
+      "id": "v-actions-060",
+      "en": "nod",
+      "picturable": true,
+      "scene": "Bean nodding her head yes with a big friendly smile, chin dipped down, two tiny curved motion marks above her head."
+    },
+    {
+      "id": "v-actions-061",
+      "en": "lick",
+      "picturable": true,
+      "scene": "Bean licking a pink ice cream cone with her tongue out, eyes closed in delight, holding the cone with both hands."
+    },
+    {
+      "id": "v-actions-062",
+      "en": "wiggle",
+      "picturable": true,
+      "scene": "Bean wiggling her whole body side to side with hips swaying and arms loose, giggling, small curvy motion lines on both sides."
+    },
+    {
+      "id": "v-actions-063",
+      "en": "stomp",
+      "picturable": true,
+      "scene": "Bean stomping one foot down hard with knees bent and fists clenched, playful growling face, small impact lines at her foot."
+    },
+    {
+      "id": "v-actions-064",
+      "en": "blink",
+      "picturable": true,
+      "scene": "Close-up of Bean's face with one eye open and one eye shut mid-blink, long lashes, playful surprised expression."
+    },
+    {
+      "id": "v-actions-065",
+      "en": "pinch",
+      "picturable": true,
+      "scene": "Grandma lovingly pinching Bean's chubby cheek with two fingers, both smiling, Bean's cheek a little rosy."
+    },
+    {
+      "id": "v-actions-066",
+      "en": "poke",
+      "picturable": true,
+      "scene": "Bean poking a big floating soap bubble with one finger, eyes crossed in concentration, the bubble just popping with tiny sparkle drops."
+    },
+    {
+      "id": "v-actions-067",
+      "en": "rub",
+      "picturable": true,
+      "scene": "Bean rubbing her two hands together quickly with a cozy smile, tiny warm swirl lines between her palms."
+    },
+    {
+      "id": "v-actions-068",
+      "en": "sneak",
+      "picturable": true,
+      "scene": "Bean sneaking forward in a crouch with big careful steps, hands raised like paws, mischievous grin, eyes looking sideways."
+    },
+    {
+      "id": "v-actions-069",
+      "en": "drag",
+      "picturable": true,
+      "scene": "Bean leaning forward and dragging a big cardboard box across the floor by one flap, feet braced, cheeks puffed with effort."
+    },
+    {
+      "id": "v-actions-070",
+      "en": "tug",
+      "picturable": true,
+      "scene": "Mochi playfully tugging one end of a knotted rope toy with his teeth, Bean pulling the other end, both leaning back laughing."
+    },
+    {
+      "id": "v-actions-071",
+      "en": "bounce",
+      "picturable": true,
+      "scene": "Bean bouncing a red ball with one hand, the ball mid-air above the floor with small curved bounce lines, delighted face."
+    },
+    {
+      "id": "v-actions-072",
+      "en": "kneel",
+      "picturable": true,
+      "scene": "Bean kneeling on both knees on a small round mat, back straight, hands resting on her lap, calm attentive smile."
+    },
+    {
+      "id": "v-actions-073",
+      "en": "sniff",
+      "picturable": true,
+      "scene": "Mochi sniffing a small yellow flower with his nose pressed close, eyes half closed, tiny curly scent lines rising."
+    },
+    {
+      "id": "v-actions-074",
+      "en": "gallop",
+      "picturable": true,
+      "scene": "Bean galloping like a pony with one leg forward and one back, arms holding pretend reins, ponytail flying, big laughing face."
+    },
+    {
+      "id": "v-actions-075",
+      "en": "twirl",
+      "picturable": true,
+      "scene": "Bean twirling on one foot with arms spread out, her skirt flaring wide, eyes closed in joy, curved swirl lines around her."
+    },
+    {
+      "id": "v-actions-076",
+      "en": "toss",
+      "picturable": true,
+      "scene": "Bean gently tossing a small beanbag upward with one open hand, watching it float above her, relaxed playful smile."
+    },
+    {
+      "id": "v-actions-077",
+      "en": "shrug",
+      "picturable": true,
+      "scene": "Bean shrugging with both shoulders raised high, palms turned up at her sides, eyebrows lifted, puzzled little smile."
+    },
+    {
+      "id": "v-actions-078",
+      "en": "wink",
+      "picturable": true,
+      "scene": "Close-up of Bean winking with one eye closed and a big cheeky grin, giving a thumbs-up, one tiny sparkle near the closed eye."
+    }
+  ]
+}

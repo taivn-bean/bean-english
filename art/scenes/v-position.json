@@ -1,0 +1,543 @@
+{
+  "deckId": "v-position",
+  "items": [
+    {
+      "id": "v-position-001",
+      "en": "in",
+      "picturable": true,
+      "scene": "A red ball sitting in an open cardboard box, clearly inside it."
+    },
+    {
+      "id": "v-position-002",
+      "en": "on",
+      "picturable": true,
+      "scene": "A red ball sitting on top of a small wooden chair seat."
+    },
+    {
+      "id": "v-position-003",
+      "en": "under",
+      "picturable": true,
+      "scene": "A red ball under a small wooden chair, on the floor between the chair legs."
+    },
+    {
+      "id": "v-position-004",
+      "en": "behind",
+      "picturable": true,
+      "scene": "Mochi peeking out from behind a big tree trunk, only head and tail showing."
+    },
+    {
+      "id": "v-position-005",
+      "en": "in front of",
+      "picturable": true,
+      "scene": "Bean standing in front of a big box, the box partly hidden behind Bean."
+    },
+    {
+      "id": "v-position-006",
+      "en": "next to",
+      "picturable": true,
+      "scene": "Bean standing right next to Mochi, side by side, both smiling."
+    },
+    {
+      "id": "v-position-007",
+      "en": "between",
+      "picturable": true,
+      "scene": "Bean standing between Mom and Dad, holding both their hands."
+    },
+    {
+      "id": "v-position-008",
+      "en": "inside",
+      "picturable": true,
+      "scene": "A small chick peeking out from inside a cracked open egg shell."
+    },
+    {
+      "id": "v-position-009",
+      "en": "outside",
+      "picturable": true,
+      "scene": "A small house with Bean playing outside in front of the door with a ball."
+    },
+    {
+      "id": "v-position-010",
+      "en": "up",
+      "picturable": true,
+      "scene": "Bean pointing straight up toward a floating balloon high above, head tilted back."
+    },
+    {
+      "id": "v-position-011",
+      "en": "down",
+      "picturable": true,
+      "scene": "Bean sliding down a short playground slide, arms up, little motion lines."
+    },
+    {
+      "id": "v-position-012",
+      "en": "left",
+      "picturable": false,
+      "scene": "",
+      "reason": "Left versus right depends on viewpoint and the image may be mirrored; arrows are not allowed.",
+      "lettering": {
+        "text": "Left",
+        "decoration": "a tiny left hand mitten in red"
+      }
+    },
+    {
+      "id": "v-position-013",
+      "en": "right",
+      "picturable": false,
+      "scene": "",
+      "reason": "Left versus right depends on viewpoint and the image may be mirrored; arrows are not allowed.",
+      "lettering": {
+        "text": "Right",
+        "decoration": "a tiny right hand mitten in blue"
+      }
+    },
+    {
+      "id": "v-position-014",
+      "en": "top",
+      "picturable": true,
+      "scene": "Bean standing proudly at the top of a small stack of big blocks, arms raised high."
+    },
+    {
+      "id": "v-position-015",
+      "en": "bottom",
+      "picturable": true,
+      "scene": "A small ball resting at the bottom of a tall clear glass jar."
+    },
+    {
+      "id": "v-position-016",
+      "en": "middle",
+      "picturable": true,
+      "scene": "Three blocks in a row, the middle one bright red and the two outside ones plain white."
+    },
+    {
+      "id": "v-position-017",
+      "en": "near",
+      "picturable": true,
+      "scene": "Bean standing very close to Mochi, almost touching noses."
+    },
+    {
+      "id": "v-position-018",
+      "en": "far",
+      "picturable": true,
+      "scene": "Bean shading eyes with a hand, looking at a tiny little house far away on a distant hill."
+    },
+    {
+      "id": "v-position-019",
+      "en": "here",
+      "picturable": false,
+      "scene": "",
+      "reason": "Here is a deictic word; a picture of pointing cannot show it clearly.",
+      "lettering": {
+        "text": "Here",
+        "decoration": "a tiny red map pin with a small heart"
+      }
+    },
+    {
+      "id": "v-position-020",
+      "en": "there",
+      "picturable": false,
+      "scene": "",
+      "reason": "There is a deictic word; a pointing picture cannot be told apart from look.",
+      "lettering": {
+        "text": "There",
+        "decoration": "a tiny pointing hand toward a small faraway tree"
+      }
+    },
+    {
+      "id": "v-position-021",
+      "en": "around",
+      "picturable": true,
+      "scene": "Bean running around a small tree in a circle, dotted footprints looping around the trunk."
+    },
+    {
+      "id": "v-position-022",
+      "en": "through",
+      "picturable": true,
+      "scene": "A toy train coming through a short tunnel, half in and half out."
+    },
+    {
+      "id": "v-position-023",
+      "en": "over",
+      "picturable": true,
+      "scene": "Bean jumping high over a small puddle, legs tucked up, mid-air."
+    },
+    {
+      "id": "v-position-024",
+      "en": "across",
+      "picturable": true,
+      "scene": "Bean walking across a striped crosswalk from one side to the other."
+    },
+    {
+      "id": "v-position-025",
+      "en": "toward",
+      "picturable": true,
+      "scene": "Two little ducks waddling toward Bean, who crouches with open arms."
+    },
+    {
+      "id": "v-position-026",
+      "en": "straight",
+      "picturable": true,
+      "scene": "A long straight road going straight ahead into the distance, no turns."
+    },
+    {
+      "id": "v-position-027",
+      "en": "backward",
+      "picturable": true,
+      "scene": "Bean walking backward with a playful look over the shoulder, footprints in front."
+    },
+    {
+      "id": "v-position-028",
+      "en": "forward",
+      "picturable": true,
+      "scene": "Bean taking a big step forward, one leg stretched out front, arms swinging."
+    },
+    {
+      "id": "v-position-029",
+      "en": "beside",
+      "picturable": true,
+      "scene": "A green frog sitting beside a small round pond."
+    },
+    {
+      "id": "v-position-030",
+      "en": "end",
+      "picturable": true,
+      "scene": "A short line of three ducklings walking, the last tiny duckling at the end is highlighted with a little sparkle."
+    },
+    {
+      "id": "v-position-031",
+      "en": "above",
+      "picturable": true,
+      "scene": "A small rainbow arching above two little trees."
+    },
+    {
+      "id": "v-position-032",
+      "en": "below",
+      "picturable": true,
+      "scene": "Bean on a bridge looking down at little boats below on the water."
+    },
+    {
+      "id": "v-position-033",
+      "en": "along",
+      "picturable": true,
+      "scene": "Bean walking along a straight balance beam, arms out for balance, small footprints behind."
+    },
+    {
+      "id": "v-position-034",
+      "en": "into",
+      "picturable": true,
+      "scene": "Bean jumping into a small swimming pool with a big splash, mid-air."
+    },
+    {
+      "id": "v-position-035",
+      "en": "out of",
+      "picturable": true,
+      "scene": "Bean climbing out of a bathtub, one leg over the edge, wrapped in a towel."
+    },
+    {
+      "id": "v-position-036",
+      "en": "off",
+      "picturable": true,
+      "scene": "A cup falling off the edge of a table, tipping in mid-air with a few drops."
+    },
+    {
+      "id": "v-position-037",
+      "en": "onto",
+      "picturable": true,
+      "scene": "Bean climbing onto a big bed, one knee up on the mattress, reaching for a pillow."
+    },
+    {
+      "id": "v-position-038",
+      "en": "on top of",
+      "picturable": true,
+      "scene": "A red cherry on top of a frosted cake."
+    },
+    {
+      "id": "v-position-039",
+      "en": "side",
+      "picturable": true,
+      "scene": "A cardboard box with a small round door cut out on its side panel."
+    },
+    {
+      "id": "v-position-040",
+      "en": "edge",
+      "picturable": true,
+      "scene": "A cup sitting right at the edge of a table, wobbling and about to tip."
+    },
+    {
+      "id": "v-position-041",
+      "en": "front",
+      "picturable": true,
+      "scene": "Bean standing at the front of a line of three kids, leading with a big smile."
+    },
+    {
+      "id": "v-position-042",
+      "en": "away",
+      "picturable": true,
+      "scene": "A red balloon floating away high into the sky, Bean below reaching up with a surprised face."
+    },
+    {
+      "id": "v-position-043",
+      "en": "everywhere",
+      "picturable": true,
+      "scene": "Colorful toys scattered all over a playroom floor, everywhere in a big mess."
+    },
+    {
+      "id": "v-position-044",
+      "en": "somewhere",
+      "picturable": false,
+      "scene": "",
+      "reason": "Vague location word; no single picture explains somewhere.",
+      "lettering": {
+        "text": "Somewhere",
+        "decoration": "a tiny curious magnifying glass with a small question cloud"
+      }
+    },
+    {
+      "id": "v-position-045",
+      "en": "past",
+      "picturable": true,
+      "scene": "A red fire truck zooming past Bean on the sidewalk, motion lines behind it."
+    },
+    {
+      "id": "v-position-046",
+      "en": "north",
+      "picturable": false,
+      "scene": "",
+      "reason": "Compass direction; cannot be shown without letters or arrows.",
+      "lettering": {
+        "text": "North",
+        "decoration": "a tiny compass with a red needle pointing up"
+      }
+    },
+    {
+      "id": "v-position-047",
+      "en": "south",
+      "picturable": false,
+      "scene": "",
+      "reason": "Compass direction; cannot be shown without letters or arrows.",
+      "lettering": {
+        "text": "South",
+        "decoration": "a tiny compass with the needle pointing down"
+      }
+    },
+    {
+      "id": "v-position-048",
+      "en": "east",
+      "picturable": false,
+      "scene": "",
+      "reason": "Compass direction; cannot be shown without letters or arrows.",
+      "lettering": {
+        "text": "East",
+        "decoration": "a tiny compass beside a small rising sun"
+      }
+    },
+    {
+      "id": "v-position-049",
+      "en": "west",
+      "picturable": false,
+      "scene": "",
+      "reason": "Compass direction; cannot be shown without letters or arrows.",
+      "lettering": {
+        "text": "West",
+        "decoration": "a tiny compass beside a small setting sun"
+      }
+    },
+    {
+      "id": "v-position-050",
+      "en": "direction",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract concept; showing direction would need arrows or text.",
+      "lettering": {
+        "text": "Direction",
+        "decoration": "a tiny round compass with a red needle"
+      }
+    },
+    {
+      "id": "v-position-051",
+      "en": "upside down",
+      "picturable": true,
+      "scene": "Bean hanging upside down from a monkey bar by the knees, hair flopping down, grinning."
+    },
+    {
+      "id": "v-position-052",
+      "en": "sideways",
+      "picturable": true,
+      "scene": "A red crab walking sideways with little legs scuttling and tiny motion lines."
+    },
+    {
+      "id": "v-position-053",
+      "en": "over here",
+      "picturable": true,
+      "scene": "Bean waving one arm high and pointing down at the spot right next to her feet, calling with a big smile."
+    },
+    {
+      "id": "v-position-054",
+      "en": "over there",
+      "picturable": true,
+      "scene": "Bean standing on one side pointing far across to a small red ball sitting in the distance on the other side."
+    },
+    {
+      "id": "v-position-055",
+      "en": "round and round",
+      "picturable": true,
+      "scene": "A colorful little merry-go-round with two wooden horses spinning, curved swirl lines around it."
+    },
+    {
+      "id": "v-position-056",
+      "en": "back and forth",
+      "picturable": true,
+      "scene": "Bean on a playground swing shown mid-swing, with curved motion lines on both sides showing it moving both ways."
+    },
+    {
+      "id": "v-position-057",
+      "en": "underneath",
+      "picturable": true,
+      "scene": "Mochi lying flat and peeking out from underneath a low wooden bed, only head and paws visible."
+    },
+    {
+      "id": "v-position-058",
+      "en": "turn around",
+      "picturable": true,
+      "scene": "Bean twisting around mid-turn, looking back over her shoulder with a surprised smile, small curved motion lines at her feet."
+    },
+    {
+      "id": "v-position-059",
+      "en": "row",
+      "picturable": true,
+      "scene": "Five yellow rubber ducks lined up neatly one behind another in a straight row, all facing the same way."
+    },
+    {
+      "id": "v-position-060",
+      "en": "close to",
+      "picturable": true,
+      "scene": "Bean and Mochi sitting snuggled very close to each other on a small rug, Mochi leaning on Bean's side."
+    },
+    {
+      "id": "v-position-061",
+      "en": "center",
+      "picturable": true,
+      "scene": "A round white plate with one bright red cherry sitting exactly in the center."
+    },
+    {
+      "id": "v-position-062",
+      "en": "nearby",
+      "picturable": false,
+      "scene": "",
+      "reason": "relative distance word",
+      "lettering": {
+        "text": "Nearby",
+        "decoration": "a tiny house with a little tree right beside it"
+      }
+    },
+    {
+      "id": "v-position-063",
+      "en": "which way",
+      "picturable": true,
+      "scene": "Bean standing where a dirt path splits into two, scratching her head with a puzzled look, glancing both ways."
+    },
+    {
+      "id": "v-position-064",
+      "en": "turn left",
+      "picturable": false,
+      "scene": "",
+      "reason": "direction depends on viewpoint, arrows not allowed",
+      "lettering": {
+        "text": "Turn left",
+        "decoration": "a tiny red toy car with its wheels turned"
+      }
+    },
+    {
+      "id": "v-position-065",
+      "en": "turn right",
+      "picturable": false,
+      "scene": "",
+      "reason": "direction depends on viewpoint, arrows not allowed",
+      "lettering": {
+        "text": "Turn right",
+        "decoration": "a tiny blue toy car with its wheels turned"
+      }
+    },
+    {
+      "id": "v-position-066",
+      "en": "straight ahead",
+      "picturable": true,
+      "scene": "A long straight road stretching forward into the distance between two rows of small round trees."
+    },
+    {
+      "id": "v-position-067",
+      "en": "face down",
+      "picturable": true,
+      "scene": "Two picture cards side by side, one lying face down showing only its plain blue patterned back, the other face up showing a red heart."
+    },
+    {
+      "id": "v-position-068",
+      "en": "uphill",
+      "picturable": true,
+      "scene": "Bean pushing her bike up a steep grassy slope, leaning forward with effort, little sweat drops."
+    },
+    {
+      "id": "v-position-069",
+      "en": "downhill",
+      "picturable": true,
+      "scene": "Bean zooming down a grassy slope on a small sled, hair flying back and arms up, motion lines behind."
+    },
+    {
+      "id": "v-position-070",
+      "en": "ahead",
+      "picturable": true,
+      "scene": "Bin running in front with a happy grin while Bean runs a few steps behind him in a friendly race."
+    },
+    {
+      "id": "v-position-071",
+      "en": "halfway",
+      "picturable": true,
+      "scene": "Bean climbing a short ladder, stopping exactly halfway up with three rungs below her and three above."
+    },
+    {
+      "id": "v-position-072",
+      "en": "opposite",
+      "picturable": true,
+      "scene": "Bean and Bin sitting at opposite ends of a small round table, facing each other with bowls in front of them."
+    },
+    {
+      "id": "v-position-073",
+      "en": "beneath",
+      "picturable": true,
+      "scene": "A small orange fish swimming in clear water beneath a big floating green lily pad."
+    },
+    {
+      "id": "v-position-074",
+      "en": "clockwise",
+      "picturable": false,
+      "scene": "",
+      "reason": "rotation direction needs arrows",
+      "lettering": {
+        "text": "Clockwise",
+        "decoration": "a tiny round alarm clock"
+      }
+    },
+    {
+      "id": "v-position-075",
+      "en": "diagonal",
+      "picturable": true,
+      "scene": "A square sandwich cut neatly from one corner to the opposite corner into two triangles."
+    },
+    {
+      "id": "v-position-076",
+      "en": "among",
+      "picturable": true,
+      "scene": "One shiny red apple sitting in the middle of a pile of many green apples."
+    },
+    {
+      "id": "v-position-077",
+      "en": "against",
+      "picturable": true,
+      "scene": "A wooden broom leaning at a slant against a plain light wall."
+    },
+    {
+      "id": "v-position-078",
+      "en": "apart",
+      "picturable": true,
+      "scene": "Bean and Bin standing far apart at opposite edges, each waving at the other across the empty space."
+    }
+  ]
+}

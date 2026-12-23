@@ -1,0 +1,483 @@
+{
+  "deckId": "v-science",
+  "items": [
+    {
+      "id": "v-science-001",
+      "en": "science",
+      "picturable": true,
+      "scene": "Bean in safety goggles happily pouring a fizzy colorful liquid between two flasks, little bubbles rising."
+    },
+    {
+      "id": "v-science-002",
+      "en": "scientist",
+      "picturable": true,
+      "scene": "Bean wearing a white lab coat and safety goggles, holding a bubbling flask, proud curious face."
+    },
+    {
+      "id": "v-science-003",
+      "en": "experiment",
+      "picturable": true,
+      "scene": "Bean in goggles watching a baking soda volcano fizz and overflow with foam, amazed face."
+    },
+    {
+      "id": "v-science-004",
+      "en": "sun",
+      "picturable": true,
+      "scene": "A big bright smiling yellow sun with soft round rays all around it."
+    },
+    {
+      "id": "v-science-005",
+      "en": "moon",
+      "picturable": true,
+      "scene": "A glowing pale yellow crescent moon with a sleepy smile and two tiny stars nearby."
+    },
+    {
+      "id": "v-science-006",
+      "en": "star",
+      "picturable": true,
+      "scene": "A big bright golden five-pointed star shining with sparkles, two smaller stars beside it."
+    },
+    {
+      "id": "v-science-007",
+      "en": "planet",
+      "picturable": true,
+      "scene": "A colorful round planet with swirly stripes and a tilted ring, floating with tiny stars around it."
+    },
+    {
+      "id": "v-science-008",
+      "en": "Earth",
+      "picturable": true,
+      "scene": "Our planet Earth seen from space, blue oceans and green continents, with a few white clouds."
+    },
+    {
+      "id": "v-science-009",
+      "en": "Mars",
+      "picturable": true,
+      "scene": "A round rusty red planet with dark patches and craters, floating among tiny stars."
+    },
+    {
+      "id": "v-science-010",
+      "en": "space",
+      "picturable": true,
+      "scene": "Dark blue outer space with a few planets, stars and a swirling galaxy, peaceful and vast."
+    },
+    {
+      "id": "v-science-011",
+      "en": "rocket",
+      "picturable": true,
+      "scene": "A red-and-white rocket blasting upward with fiery orange flames and puffy smoke clouds at the bottom."
+    },
+    {
+      "id": "v-science-012",
+      "en": "astronaut",
+      "picturable": true,
+      "scene": "Bean in a white astronaut suit and round helmet floating weightlessly, waving happily, a few stars around."
+    },
+    {
+      "id": "v-science-013",
+      "en": "spaceship",
+      "picturable": true,
+      "scene": "A round silver flying-saucer style spaceship with glowing colored windows hovering among stars."
+    },
+    {
+      "id": "v-science-014",
+      "en": "telescope",
+      "picturable": true,
+      "scene": "Bean looking through a telescope on a tripod pointed up at the sky, one eye closed."
+    },
+    {
+      "id": "v-science-015",
+      "en": "gravity",
+      "picturable": true,
+      "scene": "An apple falling down from a branch toward Bean's open hands below, small motion lines above the apple."
+    },
+    {
+      "id": "v-science-016",
+      "en": "orbit",
+      "picturable": true,
+      "scene": "A small moon circling around Earth on a dotted circular path in space."
+    },
+    {
+      "id": "v-science-017",
+      "en": "comet",
+      "picturable": true,
+      "scene": "A bright comet with a glowing icy head and a long sparkly blue tail streaking across dark space."
+    },
+    {
+      "id": "v-science-018",
+      "en": "shooting star",
+      "picturable": true,
+      "scene": "A golden shooting star streaking across a dark blue night sky with a long sparkling trail."
+    },
+    {
+      "id": "v-science-019",
+      "en": "solar system",
+      "picturable": true,
+      "scene": "A bright sun in the middle with colorful planets on circular rings around it in dark space."
+    },
+    {
+      "id": "v-science-020",
+      "en": "crater",
+      "picturable": true,
+      "scene": "A close-up gray moon surface with a big round crater, Bean peeking over its rim in a space suit."
+    },
+    {
+      "id": "v-science-021",
+      "en": "microscope",
+      "picturable": true,
+      "scene": "Bean peering into a white microscope with one eye, the other eye closed, curious face."
+    },
+    {
+      "id": "v-science-022",
+      "en": "magnifying glass",
+      "picturable": true,
+      "scene": "Bean holding a big magnifying glass up to one eye, the eye hugely magnified, playful face."
+    },
+    {
+      "id": "v-science-023",
+      "en": "lab coat",
+      "picturable": true,
+      "scene": "Bean wearing a white lab coat that is a little too long, with rolled-up sleeves and a proud pose."
+    },
+    {
+      "id": "v-science-024",
+      "en": "magnet",
+      "picturable": true,
+      "scene": "A red-and-silver horseshoe magnet pulling a few paper clips toward it, small attraction lines."
+    },
+    {
+      "id": "v-science-025",
+      "en": "sunlight",
+      "picturable": true,
+      "scene": "Warm golden sunlight streaming through a window onto the floor, Bean sitting in the bright patch smiling."
+    },
+    {
+      "id": "v-science-026",
+      "en": "shadow",
+      "picturable": true,
+      "scene": "Bean standing in the sun waving at a long dark shadow on the ground that copies the pose."
+    },
+    {
+      "id": "v-science-027",
+      "en": "water",
+      "picturable": true,
+      "scene": "A big clear blue water splash with round droplets flying up from a puddle."
+    },
+    {
+      "id": "v-science-028",
+      "en": "Jupiter",
+      "picturable": true,
+      "scene": "A huge striped orange-and-cream planet with a big red spot, floating in dark space."
+    },
+    {
+      "id": "v-science-029",
+      "en": "space station",
+      "picturable": true,
+      "scene": "A large space station with silver modules and wide blue solar panels floating above Earth."
+    },
+    {
+      "id": "v-science-030",
+      "en": "freeze",
+      "picturable": true,
+      "scene": "A tray of water frozen into solid ice cubes with frosty mist and little ice crystals."
+    },
+    {
+      "id": "v-science-031",
+      "en": "steam",
+      "picturable": true,
+      "scene": "A kettle spout puffing big white clouds of steam into the air."
+    },
+    {
+      "id": "v-science-032",
+      "en": "float",
+      "picturable": true,
+      "scene": "A yellow rubber duck and a leaf floating on top of water in a clear tub, a heavy rock sunk at the bottom."
+    },
+    {
+      "id": "v-science-033",
+      "en": "solid",
+      "picturable": true,
+      "scene": "A hard square ice cube and a wooden block sitting firmly on a table, Bean knocking on them."
+    },
+    {
+      "id": "v-science-034",
+      "en": "liquid",
+      "picturable": true,
+      "scene": "Milk being poured from a jug into a glass, flowing and splashing as a liquid."
+    },
+    {
+      "id": "v-science-035",
+      "en": "dissolve",
+      "picturable": true,
+      "scene": "A spoon stirring sugar into a clear glass of water as the sugar grains disappear in swirls."
+    },
+    {
+      "id": "v-science-036",
+      "en": "evaporate",
+      "picturable": true,
+      "scene": "A small puddle on the ground shrinking under a hot sun with wavy lines of vapor rising."
+    },
+    {
+      "id": "v-science-037",
+      "en": "air",
+      "picturable": true,
+      "scene": "Bean blowing a pinwheel that spins in the breeze, wavy wind lines around it."
+    },
+    {
+      "id": "v-science-038",
+      "en": "energy",
+      "picturable": true,
+      "scene": "Bean bouncing and jumping with arms up full of energy, a glowing lightning bolt aura."
+    },
+    {
+      "id": "v-science-039",
+      "en": "electricity",
+      "picturable": true,
+      "scene": "A glowing light bulb connected to a battery by wires, with small zigzag sparks of light."
+    },
+    {
+      "id": "v-science-040",
+      "en": "dinosaur",
+      "picturable": true,
+      "scene": "A friendly green long-necked dinosaur standing on four legs with a big smile."
+    },
+    {
+      "id": "v-science-041",
+      "en": "fossil",
+      "picturable": true,
+      "scene": "A gray stone with a spiral ammonite shell fossil pressed into it, Bean brushing it with a small brush."
+    },
+    {
+      "id": "v-science-042",
+      "en": "lava",
+      "picturable": true,
+      "scene": "A small cone volcano with bright orange glowing lava flowing down its sides."
+    },
+    {
+      "id": "v-science-043",
+      "en": "grow",
+      "picturable": true,
+      "scene": "A tiny green sprout growing from a pot, with a bigger seedling and a small plant beside it in a growing row."
+    },
+    {
+      "id": "v-science-044",
+      "en": "Saturn",
+      "picturable": true,
+      "scene": "A golden planet with wide flat rings around it, tilted, floating in dark space."
+    },
+    {
+      "id": "v-science-045",
+      "en": "crystal",
+      "picturable": true,
+      "scene": "A cluster of sparkly purple crystals with pointed tips and shining facets."
+    },
+    {
+      "id": "v-science-046",
+      "en": "invisible",
+      "picturable": true,
+      "scene": "An empty pair of shoes and floating yellow t-shirt and shorts with no body inside, as if someone invisible is wearing them."
+    },
+    {
+      "id": "v-science-047",
+      "en": "test tube",
+      "picturable": true,
+      "scene": "A clear glass test tube with blue bubbling liquid in a small wooden stand."
+    },
+    {
+      "id": "v-science-048",
+      "en": "echo",
+      "picturable": true,
+      "scene": "Bean cupping hands around the mouth and shouting toward a cave entrance, faint repeating sound wave lines coming back."
+    },
+    {
+      "id": "v-science-049",
+      "en": "discover",
+      "picturable": true,
+      "scene": "Bean pulling back leaves to uncover a shiny treasure stone under a bush, delighted surprised face."
+    },
+    {
+      "id": "v-science-050",
+      "en": "observe",
+      "picturable": true,
+      "scene": "Bean crouching and watching a ladybug on a leaf very closely with a notebook and pencil."
+    },
+    {
+      "id": "v-science-051",
+      "en": "invention",
+      "picturable": true,
+      "scene": "Bean in goggles proudly showing a homemade cardboard robot with bottle-cap buttons and a light bulb."
+    },
+    {
+      "id": "v-science-052",
+      "en": "oxygen",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract invisible gas, a picture of a plant or bubbles would be read as plant or bubbles.",
+      "lettering": {
+        "text": "Oxygen",
+        "decoration": "three tiny round blue air bubbles and a small leaf"
+      }
+    },
+    {
+      "id": "v-science-053",
+      "en": "alien",
+      "picturable": true,
+      "scene": "A cute round green little space creature with big friendly eyes and two bobbly antennae, waving one hand, beside a tiny flying saucer."
+    },
+    {
+      "id": "v-science-054",
+      "en": "space suit",
+      "picturable": true,
+      "scene": "Bean wearing a puffy white astronaut outfit with a round clear helmet, giving a thumbs-up, small stars around her."
+    },
+    {
+      "id": "v-science-055",
+      "en": "blast off",
+      "picturable": true,
+      "scene": "A cute rocket shooting straight up with a big puffy cloud of smoke and orange flames at its base, motion lines."
+    },
+    {
+      "id": "v-science-056",
+      "en": "full moon",
+      "picturable": true,
+      "scene": "A huge glowing round pale yellow moon with soft craters and a gentle smile, surrounded by a few tiny stars."
+    },
+    {
+      "id": "v-science-057",
+      "en": "light bulb",
+      "picturable": true,
+      "scene": "A classic round glass lamp bulb with a glowing yellow filament inside and soft light rays around it."
+    },
+    {
+      "id": "v-science-058",
+      "en": "Venus",
+      "picturable": true,
+      "scene": "A glowing pale yellow-orange planet with swirly creamy cloud bands floating among a few tiny stars."
+    },
+    {
+      "id": "v-science-059",
+      "en": "Neptune",
+      "picturable": true,
+      "scene": "A deep bright blue planet with soft white wispy streaks and one dark oval spot, floating in space with tiny stars."
+    },
+    {
+      "id": "v-science-060",
+      "en": "Pluto",
+      "picturable": true,
+      "scene": "A small round icy beige-and-brown dwarf world with a pale heart-shaped patch on its surface, floating among tiny stars."
+    },
+    {
+      "id": "v-science-061",
+      "en": "asteroid",
+      "picturable": true,
+      "scene": "A lumpy potato-shaped gray rock covered in little craters drifting through dark space with tiny stars around."
+    },
+    {
+      "id": "v-science-062",
+      "en": "meteor",
+      "picturable": true,
+      "scene": "A glowing orange rock streaking diagonally across a dark sky with a long fiery tail behind it."
+    },
+    {
+      "id": "v-science-063",
+      "en": "launch",
+      "picturable": true,
+      "scene": "Bean stomping on an air pump that sends a small paper rocket shooting up into the sky, cheering, motion lines."
+    },
+    {
+      "id": "v-science-064",
+      "en": "dropper",
+      "picturable": true,
+      "scene": "A clear glass tube with a red rubber bulb on top releasing one blue drop into a small tray of water."
+    },
+    {
+      "id": "v-science-065",
+      "en": "erupt",
+      "picturable": true,
+      "scene": "A small toy clay volcano bubbling over with bright red and orange foam spilling down its sides on a tray."
+    },
+    {
+      "id": "v-science-066",
+      "en": "galaxy",
+      "picturable": true,
+      "scene": "A big glowing purple-and-blue spiral swirl of countless tiny sparkling stars against dark space."
+    },
+    {
+      "id": "v-science-067",
+      "en": "Milky Way",
+      "picturable": true,
+      "scene": "A soft glowing band of milky white and purple starlight stretching across a dark night sky full of tiny stars."
+    },
+    {
+      "id": "v-science-068",
+      "en": "black hole",
+      "picturable": true,
+      "scene": "A dark round void in space ringed by a glowing swirling orange-and-gold disk of light, tiny stars bending around it."
+    },
+    {
+      "id": "v-science-069",
+      "en": "satellite",
+      "picturable": true,
+      "scene": "A small boxy metal spacecraft with two big blue solar panel wings and a dish antenna floating above a curve of blue Earth."
+    },
+    {
+      "id": "v-science-070",
+      "en": "constellation",
+      "picturable": true,
+      "scene": "A cluster of bright golden stars joined by thin glowing lines forming the shape of a ladle in a dark blue night sky."
+    },
+    {
+      "id": "v-science-071",
+      "en": "eclipse",
+      "picturable": true,
+      "scene": "A dark round moon covering most of a bright sun, leaving a thin glowing golden ring with soft rays around it."
+    },
+    {
+      "id": "v-science-072",
+      "en": "beaker",
+      "picturable": true,
+      "scene": "A clear glass lab cup with a pouring spout and measurement marks, filled with bubbling bright purple liquid."
+    },
+    {
+      "id": "v-science-073",
+      "en": "circuit",
+      "picturable": true,
+      "scene": "A simple loop of red and black wires connecting a battery to a small glowing bulb on a wooden board."
+    },
+    {
+      "id": "v-science-074",
+      "en": "friction",
+      "picturable": true,
+      "scene": "Bean rubbing her palms together very fast with tiny warm glow lines and little sparkles between her hands, surprised face."
+    },
+    {
+      "id": "v-science-075",
+      "en": "water cycle",
+      "picturable": false,
+      "scene": "",
+      "reason": "the cycle needs arrows and several stages",
+      "lettering": {
+        "text": "Water cycle",
+        "decoration": "a tiny cloud with three raindrops"
+      }
+    },
+    {
+      "id": "v-science-076",
+      "en": "sink or float",
+      "picturable": true,
+      "scene": "A clear tub of water with a rubber duck and a leaf on top and a small stone resting on the bottom, Bean peering in curiously."
+    },
+    {
+      "id": "v-science-077",
+      "en": "spacewalk",
+      "picturable": true,
+      "scene": "Bean in a puffy white astronaut outfit floating outside a small space station, tethered by a thin cord, waving happily."
+    },
+    {
+      "id": "v-science-078",
+      "en": "lab",
+      "picturable": true,
+      "scene": "A small tidy science table with bubbling flasks, test tubes in a rack and a microscope, Bean in goggles standing proudly beside it."
+    }
+  ]
+}

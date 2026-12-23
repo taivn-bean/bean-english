@@ -1,0 +1,467 @@
+{
+  "deckId": "v-kitchen",
+  "items": [
+    {
+      "id": "v-kitchen-001",
+      "en": "kitchen",
+      "picturable": true,
+      "scene": "A cozy little home kitchen corner with a stove, a pot, a sink and a hanging pan, warm and tidy."
+    },
+    {
+      "id": "v-kitchen-002",
+      "en": "spoon",
+      "picturable": true,
+      "scene": "A shiny silver spoon with a round bowl and a smooth handle, shown at a slight angle."
+    },
+    {
+      "id": "v-kitchen-003",
+      "en": "fork",
+      "picturable": true,
+      "scene": "A shiny silver fork with four prongs and a smooth handle, shown at a slight angle."
+    },
+    {
+      "id": "v-kitchen-004",
+      "en": "knife",
+      "picturable": true,
+      "scene": "A kitchen knife with a silver blade and a wooden handle lying flat on a small cutting board."
+    },
+    {
+      "id": "v-kitchen-005",
+      "en": "bowl",
+      "picturable": true,
+      "scene": "A small round Vietnamese rice bowl, white porcelain with a blue pattern, empty and seen from a 3/4 view."
+    },
+    {
+      "id": "v-kitchen-006",
+      "en": "plate",
+      "picturable": true,
+      "scene": "An empty round white dinner plate with a thin blue rim, shown from a 3/4 view."
+    },
+    {
+      "id": "v-kitchen-007",
+      "en": "cup",
+      "picturable": true,
+      "scene": "A small plastic cup in bright red, simple and empty, shown from a 3/4 view."
+    },
+    {
+      "id": "v-kitchen-008",
+      "en": "mug",
+      "picturable": true,
+      "scene": "A big cozy ceramic mug with a curved handle and warm coffee steam rising from the top."
+    },
+    {
+      "id": "v-kitchen-009",
+      "en": "glass",
+      "picturable": true,
+      "scene": "A clear drinking glass half filled with water, shiny glass highlights on its side."
+    },
+    {
+      "id": "v-kitchen-010",
+      "en": "container",
+      "picturable": true,
+      "scene": "A clear plastic food container with a blue snap lid half open, apple slices and crackers inside."
+    },
+    {
+      "id": "v-kitchen-011",
+      "en": "straw",
+      "picturable": true,
+      "scene": "A tall clear glass of orange juice with a striped bendy straw sticking out of it."
+    },
+    {
+      "id": "v-kitchen-012",
+      "en": "napkin",
+      "picturable": true,
+      "scene": "A folded white paper napkin with a soft crumpled corner, next to a small fork."
+    },
+    {
+      "id": "v-kitchen-013",
+      "en": "chopsticks",
+      "picturable": true,
+      "scene": "A pair of wooden chopsticks lying side by side, with a few grains of rice near the tips."
+    },
+    {
+      "id": "v-kitchen-015",
+      "en": "fridge",
+      "picturable": true,
+      "scene": "An open white refrigerator full of colorful fruit, vegetables and a milk bottle on the shelves."
+    },
+    {
+      "id": "v-kitchen-016",
+      "en": "freezer",
+      "picturable": true,
+      "scene": "An open freezer drawer full of frosty ice cube trays and ice cream, with cold mist floating out."
+    },
+    {
+      "id": "v-kitchen-017",
+      "en": "stove",
+      "picturable": true,
+      "scene": "A small kitchen gas stove with two burners, one burner glowing with a blue flame."
+    },
+    {
+      "id": "v-kitchen-018",
+      "en": "oven",
+      "picturable": true,
+      "scene": "A small oven with its door glass glowing warmly, a tray of cookies visible inside."
+    },
+    {
+      "id": "v-kitchen-019",
+      "en": "microwave",
+      "picturable": true,
+      "scene": "A white microwave oven with its door open and a bowl of soup on the glass plate inside."
+    },
+    {
+      "id": "v-kitchen-020",
+      "en": "tongs",
+      "picturable": true,
+      "scene": "A pair of silver kitchen tongs gripping a golden piece of fried chicken."
+    },
+    {
+      "id": "v-kitchen-021",
+      "en": "pot",
+      "picturable": true,
+      "scene": "A big silver cooking pot with two handles and a lid slightly lifted by rising steam."
+    },
+    {
+      "id": "v-kitchen-022",
+      "en": "pan",
+      "picturable": true,
+      "scene": "A black frying pan with a long handle and a fried egg sizzling inside."
+    },
+    {
+      "id": "v-kitchen-023",
+      "en": "kettle",
+      "picturable": true,
+      "scene": "A shiny silver kettle on a stove with steam puffing from its spout."
+    },
+    {
+      "id": "v-kitchen-024",
+      "en": "rice cooker",
+      "picturable": true,
+      "scene": "A white electric rice cooker with its lid open showing fluffy white rice and steam rising."
+    },
+    {
+      "id": "v-kitchen-025",
+      "en": "cutting board",
+      "picturable": true,
+      "scene": "A wooden cutting board with a few carrot slices and a cucumber on it."
+    },
+    {
+      "id": "v-kitchen-026",
+      "en": "apron",
+      "picturable": true,
+      "scene": "Bean wearing a small red apron with a pocket, proudly holding out the apron edges with both hands."
+    },
+    {
+      "id": "v-kitchen-027",
+      "en": "high chair",
+      "picturable": true,
+      "scene": "Baby sitting in a wooden high chair with a little tray in front, holding a spoon and smiling."
+    },
+    {
+      "id": "v-kitchen-028",
+      "en": "tray",
+      "picturable": true,
+      "scene": "A wooden serving tray carrying a cup of milk, a small bowl of fruit and some cookies."
+    },
+    {
+      "id": "v-kitchen-029",
+      "en": "lid",
+      "picturable": true,
+      "scene": "A round pot lid with a knob on top lifted up off a steaming pot, small motion lines."
+    },
+    {
+      "id": "v-kitchen-030",
+      "en": "jar",
+      "picturable": true,
+      "scene": "A clear glass jar with a metal lid filled to the top with round cookies."
+    },
+    {
+      "id": "v-kitchen-031",
+      "en": "sponge",
+      "picturable": true,
+      "scene": "A yellow kitchen sponge with a green scrubbing side and a few soap bubbles on top."
+    },
+    {
+      "id": "v-kitchen-032",
+      "en": "dish soap",
+      "picturable": true,
+      "scene": "A green bottle of dish soap with a pump, a small pile of bubbles at the nozzle."
+    },
+    {
+      "id": "v-kitchen-033",
+      "en": "dishes",
+      "picturable": true,
+      "scene": "A tall stack of dirty plates, bowls and cups in a kitchen sink with soap bubbles."
+    },
+    {
+      "id": "v-kitchen-034",
+      "en": "cupboard",
+      "picturable": true,
+      "scene": "A wooden kitchen cupboard with both doors open showing neat rows of plates, bowls and cups."
+    },
+    {
+      "id": "v-kitchen-035",
+      "en": "toaster",
+      "picturable": true,
+      "scene": "A silver toaster with two golden slices of toast popping out of the top, small motion lines."
+    },
+    {
+      "id": "v-kitchen-036",
+      "en": "blender",
+      "picturable": true,
+      "scene": "A blender jar filled with spinning strawberry smoothie on its base, swirl lines inside."
+    },
+    {
+      "id": "v-kitchen-037",
+      "en": "ladle",
+      "picturable": true,
+      "scene": "A big silver soup ladle scooping orange soup out of a pot with a little drip falling."
+    },
+    {
+      "id": "v-kitchen-038",
+      "en": "spatula",
+      "picturable": true,
+      "scene": "A wooden spatula flipping a golden pancake in mid-air above a frying pan."
+    },
+    {
+      "id": "v-kitchen-039",
+      "en": "whisk",
+      "picturable": true,
+      "scene": "A silver balloon-shaped wire whisk standing in a bowl of frothy egg mixture."
+    },
+    {
+      "id": "v-kitchen-040",
+      "en": "placemat",
+      "picturable": true,
+      "scene": "A colorful round woven placemat on a table with a plate, spoon and cup placed on it."
+    },
+    {
+      "id": "v-kitchen-041",
+      "en": "bib",
+      "picturable": true,
+      "scene": "Baby wearing a white bib decorated with little yellow ducks, a bit of food on it, smiling."
+    },
+    {
+      "id": "v-kitchen-042",
+      "en": "sippy cup",
+      "picturable": true,
+      "scene": "A bright blue plastic sippy cup with two side handles and a spout lid."
+    },
+    {
+      "id": "v-kitchen-043",
+      "en": "teapot",
+      "picturable": true,
+      "scene": "A round white ceramic teapot with a blue flower pattern and a curved spout, a little steam."
+    },
+    {
+      "id": "v-kitchen-044",
+      "en": "dish towel",
+      "picturable": true,
+      "scene": "A striped blue-and-white dish towel hanging over an oven door handle, a dry plate beside it."
+    },
+    {
+      "id": "v-kitchen-045",
+      "en": "paper towel",
+      "picturable": true,
+      "scene": "A roll of white paper towels on a holder with one sheet torn off and wiping a small spill."
+    },
+    {
+      "id": "v-kitchen-046",
+      "en": "rolling pin",
+      "picturable": true,
+      "scene": "A smooth wooden rolling pin with two handles rolling flat a round sheet of dough."
+    },
+    {
+      "id": "v-kitchen-047",
+      "en": "tablecloth",
+      "picturable": true,
+      "scene": "A dining table covered by a red-and-white checkered tablecloth hanging down at the sides."
+    },
+    {
+      "id": "v-kitchen-048",
+      "en": "toothpick",
+      "picturable": true,
+      "scene": "A small wooden holder filled with thin wooden toothpicks, a few toothpicks lying beside it."
+    },
+    {
+      "id": "v-kitchen-049",
+      "en": "ice cubes",
+      "picturable": true,
+      "scene": "A clear glass of water with several shiny square ice cubes floating, and two ice cubes beside it."
+    },
+    {
+      "id": "v-kitchen-050",
+      "en": "dishwasher",
+      "picturable": true,
+      "scene": "An open dishwasher with clean plates and cups lined up on its racks, a few sparkles."
+    },
+    {
+      "id": "v-kitchen-051",
+      "en": "water bottle",
+      "picturable": true,
+      "scene": "A colorful kid's water bottle with a flip-up straw lid, clear water visible inside."
+    },
+    {
+      "id": "v-kitchen-052",
+      "en": "measuring cup",
+      "picturable": true,
+      "scene": "A clear measuring cup with a pour spout and a handle, half filled with milk, with tick marks."
+    },
+    {
+      "id": "v-kitchen-053",
+      "en": "oven mitt",
+      "picturable": true,
+      "scene": "A thick padded red-and-white checkered kitchen glove shaped like a big mitten, hanging from a small hook."
+    },
+    {
+      "id": "v-kitchen-054",
+      "en": "cookie cutter",
+      "picturable": true,
+      "scene": "A shiny metal star-shaped mold pressed into rolled-out cookie dough, with two star-shaped dough pieces beside it."
+    },
+    {
+      "id": "v-kitchen-055",
+      "en": "cookie jar",
+      "picturable": true,
+      "scene": "A round glass jar with a lid shaped like a bear head, filled with golden chocolate chip cookies."
+    },
+    {
+      "id": "v-kitchen-056",
+      "en": "baby bottle",
+      "picturable": true,
+      "scene": "A small clear feeding bottle full of white milk with a soft rubber nipple and a pastel blue cap."
+    },
+    {
+      "id": "v-kitchen-057",
+      "en": "fruit bowl",
+      "picturable": true,
+      "scene": "A wide wooden bowl heaped with bananas, red apples, oranges and a bunch of grapes."
+    },
+    {
+      "id": "v-kitchen-058",
+      "en": "salt shaker",
+      "picturable": true,
+      "scene": "A small glass shaker with a silver top full of tiny holes, a few white grains sprinkling out."
+    },
+    {
+      "id": "v-kitchen-059",
+      "en": "counter",
+      "picturable": true,
+      "scene": "Bean standing on a small stool at a long kitchen countertop, wiping its flat surface with a cloth, a fruit bowl at one end."
+    },
+    {
+      "id": "v-kitchen-060",
+      "en": "peeler",
+      "picturable": true,
+      "scene": "A small vegetable scraping tool with a green handle removing a long curly orange strip from a carrot."
+    },
+    {
+      "id": "v-kitchen-061",
+      "en": "grater",
+      "picturable": true,
+      "scene": "A four-sided metal box tool with many little sharp holes, with a small pile of shredded yellow cheese at its base."
+    },
+    {
+      "id": "v-kitchen-062",
+      "en": "pitcher",
+      "picturable": true,
+      "scene": "A clear glass jug with a handle and spout full of yellow lemonade with lemon slices and ice."
+    },
+    {
+      "id": "v-kitchen-063",
+      "en": "teaspoon",
+      "picturable": true,
+      "scene": "A small shiny silver spoon holding a tiny heap of white sugar next to a little cup."
+    },
+    {
+      "id": "v-kitchen-064",
+      "en": "baking tray",
+      "picturable": true,
+      "scene": "A flat metal sheet pan lined with paper holding neat rows of round golden cookies."
+    },
+    {
+      "id": "v-kitchen-065",
+      "en": "egg carton",
+      "picturable": true,
+      "scene": "An open gray cardboard box with rounded cups holding six white and brown eggs."
+    },
+    {
+      "id": "v-kitchen-066",
+      "en": "dish rack",
+      "picturable": true,
+      "scene": "A wire drying rack next to a sink holding upright wet plates, bowls and cups with little water drops."
+    },
+    {
+      "id": "v-kitchen-067",
+      "en": "wok",
+      "picturable": true,
+      "scene": "A deep round black metal pan with a long handle on a flame, vegetables and noodles flying up in a toss."
+    },
+    {
+      "id": "v-kitchen-068",
+      "en": "ice cube tray",
+      "picturable": true,
+      "scene": "A blue plastic tray with a grid of little square pockets, some filled with clear frozen cubes."
+    },
+    {
+      "id": "v-kitchen-069",
+      "en": "air fryer",
+      "picturable": true,
+      "scene": "A chubby round black countertop appliance with a pull-out basket showing golden crispy fries inside."
+    },
+    {
+      "id": "v-kitchen-070",
+      "en": "strainer",
+      "picturable": true,
+      "scene": "A round metal bowl with many tiny holes and a handle holding washed red berries with water dripping through."
+    },
+    {
+      "id": "v-kitchen-071",
+      "en": "can opener",
+      "picturable": true,
+      "scene": "A handheld metal tool with two handles and a turning knob clamped on the rim of a food tin."
+    },
+    {
+      "id": "v-kitchen-072",
+      "en": "foil",
+      "picturable": true,
+      "scene": "A roll of shiny silver kitchen sheet partly unrolled, with a small crinkled shiny ball beside it."
+    },
+    {
+      "id": "v-kitchen-073",
+      "en": "plastic wrap",
+      "picturable": true,
+      "scene": "A bowl of salad covered with thin clear stretchy film, a box roll of the film beside it."
+    },
+    {
+      "id": "v-kitchen-074",
+      "en": "pantry",
+      "picturable": true,
+      "scene": "A tall open cupboard with shelves of jars, cans, cereal boxes and a sack of rice, neatly arranged."
+    },
+    {
+      "id": "v-kitchen-075",
+      "en": "tablespoon",
+      "picturable": true,
+      "scene": "A large silver measuring spoon heaped with white flour above a mixing bowl, a smaller spoon beside it for size."
+    },
+    {
+      "id": "v-kitchen-076",
+      "en": "kitchen scale",
+      "picturable": true,
+      "scene": "A small flat white digital weighing pad with a blank glowing screen and a red apple sitting on top."
+    },
+    {
+      "id": "v-kitchen-077",
+      "en": "thermos",
+      "picturable": true,
+      "scene": "A tall cylindrical pastel green insulated flask with its cup lid off and a little steam rising."
+    },
+    {
+      "id": "v-kitchen-078",
+      "en": "mortar and pestle",
+      "picturable": true,
+      "scene": "A heavy gray stone bowl with a short stone club inside crushing garlic cloves and red chilies."
+    }
+  ]
+}

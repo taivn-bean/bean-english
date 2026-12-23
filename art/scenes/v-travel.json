@@ -1,0 +1,508 @@
+{
+  "deckId": "v-travel",
+  "items": [
+    {
+      "id": "v-travel-001",
+      "en": "trip",
+      "picturable": true,
+      "scene": "Bean pulling a small rolling suitcase while wearing a sun hat and backpack, walking happily."
+    },
+    {
+      "id": "v-travel-002",
+      "en": "vacation",
+      "picturable": true,
+      "scene": "Bean relaxing on a beach towel in sunglasses with a sun hat, a palm tree and beach ball beside."
+    },
+    {
+      "id": "v-travel-003",
+      "en": "suitcase",
+      "picturable": true,
+      "scene": "A big blue hard-shell rolling suitcase with a handle and wheels, a few travel stickers on it."
+    },
+    {
+      "id": "v-travel-004",
+      "en": "passport",
+      "picturable": true,
+      "scene": "A small navy blue passport booklet with a gold emblem on the cover, held open slightly."
+    },
+    {
+      "id": "v-travel-005",
+      "en": "ticket",
+      "picturable": true,
+      "scene": "A small paper admission ticket with a torn perforated edge, colored orange."
+    },
+    {
+      "id": "v-travel-006",
+      "en": "airport",
+      "picturable": true,
+      "scene": "A passenger airplane taking off from a small airport terminal with a control tower."
+    },
+    {
+      "id": "v-travel-007",
+      "en": "hotel",
+      "picturable": true,
+      "scene": "A tall hotel building with many windows, a revolving door and a doorman with a luggage cart."
+    },
+    {
+      "id": "v-travel-008",
+      "en": "camera",
+      "picturable": true,
+      "scene": "A classic black camera with a big round lens and a flash, shown in 3/4 view."
+    },
+    {
+      "id": "v-travel-009",
+      "en": "souvenir",
+      "picturable": true,
+      "scene": "A small snow globe, a mini keychain and a tiny model tower grouped together as souvenirs."
+    },
+    {
+      "id": "v-travel-010",
+      "en": "birthday",
+      "picturable": true,
+      "scene": "Bean blowing out candles on a round birthday cake, wearing a paper party hat, cheeks puffed."
+    },
+    {
+      "id": "v-travel-011",
+      "en": "party",
+      "picturable": true,
+      "scene": "Bean wearing a party hat and blowing a party horn among colorful balloons and confetti."
+    },
+    {
+      "id": "v-travel-012",
+      "en": "present",
+      "picturable": true,
+      "scene": "A wrapped gift box in blue paper with a big red ribbon bow on top."
+    },
+    {
+      "id": "v-travel-013",
+      "en": "Tet",
+      "picturable": true,
+      "scene": "Bean in a red ao dai holding a red envelope, beside a small pot of yellow apricot blossoms."
+    },
+    {
+      "id": "v-travel-014",
+      "en": "lucky money",
+      "picturable": true,
+      "scene": "A red envelope with gold patterns with the edges of crisp new banknotes peeking out."
+    },
+    {
+      "id": "v-travel-015",
+      "en": "Christmas",
+      "picturable": true,
+      "scene": "A decorated Christmas tree with a gold star on top and wrapped presents underneath."
+    },
+    {
+      "id": "v-travel-016",
+      "en": "Halloween",
+      "picturable": true,
+      "scene": "Bean in a cute pumpkin costume holding a smiling carved jack-o'-lantern candy bucket."
+    },
+    {
+      "id": "v-travel-017",
+      "en": "Mid-Autumn Festival",
+      "picturable": true,
+      "scene": "Bean holding a glowing star-shaped paper lantern under a big round full moon."
+    },
+    {
+      "id": "v-travel-018",
+      "en": "lantern",
+      "picturable": true,
+      "scene": "A red star-shaped Vietnamese paper lantern with a glowing candle inside and tassels."
+    },
+    {
+      "id": "v-travel-019",
+      "en": "fireworks",
+      "picturable": true,
+      "scene": "Big bright colorful fireworks bursting in the dark sky in red, gold and green."
+    },
+    {
+      "id": "v-travel-020",
+      "en": "visit",
+      "picturable": true,
+      "scene": "Bean knocking on Grandma's door while Grandma opens it with arms wide in welcome."
+    },
+    {
+      "id": "v-travel-021",
+      "en": "holiday",
+      "picturable": false,
+      "scene": "",
+      "reason": "Holiday is too general; specific holidays have their own cards",
+      "lettering": {
+        "text": "Holiday",
+        "decoration": "a tiny suitcase and a small beach ball"
+      }
+    },
+    {
+      "id": "v-travel-022",
+      "en": "train station",
+      "picturable": true,
+      "scene": "A train station platform with a red train arriving and a big round station clock."
+    },
+    {
+      "id": "v-travel-023",
+      "en": "resort",
+      "picturable": true,
+      "scene": "A tropical resort pool lined with palm trees, a lounge chair and a thatched umbrella."
+    },
+    {
+      "id": "v-travel-024",
+      "en": "road trip",
+      "picturable": true,
+      "scene": "A family car packed with luggage on the roof rack driving along, Bean waving out the window."
+    },
+    {
+      "id": "v-travel-025",
+      "en": "flight",
+      "picturable": true,
+      "scene": "A passenger airplane flying high among fluffy clouds, contrail behind it."
+    },
+    {
+      "id": "v-travel-026",
+      "en": "hometown",
+      "picturable": true,
+      "scene": "A Vietnamese countryside house with a tiled roof, banana trees and a small rice field in front."
+    },
+    {
+      "id": "v-travel-027",
+      "en": "postcard",
+      "picturable": true,
+      "scene": "A picture postcard showing a beach with a postage stamp in the corner."
+    },
+    {
+      "id": "v-travel-028",
+      "en": "candle",
+      "picturable": true,
+      "scene": "One tall lit candle with a small flickering flame on a slice of cake."
+    },
+    {
+      "id": "v-travel-029",
+      "en": "make a wish",
+      "picturable": true,
+      "scene": "Bean with eyes closed and hands clasped together, making a wish over a birthday cake."
+    },
+    {
+      "id": "v-travel-030",
+      "en": "invitation",
+      "picturable": true,
+      "scene": "A cute folded party invitation card decorated with balloons and confetti, in an envelope."
+    },
+    {
+      "id": "v-travel-031",
+      "en": "decorate",
+      "picturable": true,
+      "scene": "Bean hanging colorful paper streamers and stars on a wall, standing on tiptoe."
+    },
+    {
+      "id": "v-travel-032",
+      "en": "costume",
+      "picturable": true,
+      "scene": "Bean wearing a superhero costume with a red cape and a mask, striking a heroic pose."
+    },
+    {
+      "id": "v-travel-033",
+      "en": "trick or treat",
+      "picturable": true,
+      "scene": "Bean in a cute round orange pumpkin Halloween costume with a little green stem hat, holding out a candy bucket, big happy smile."
+    },
+    {
+      "id": "v-travel-034",
+      "en": "Santa",
+      "picturable": true,
+      "scene": "A jolly Santa Claus with a white beard, red suit and a big sack of presents over his shoulder."
+    },
+    {
+      "id": "v-travel-035",
+      "en": "Christmas tree",
+      "picturable": true,
+      "scene": "A tall green Christmas tree decorated with ornaments, lights and a gold star on top."
+    },
+    {
+      "id": "v-travel-036",
+      "en": "Children's Day",
+      "picturable": true,
+      "scene": "Bean and two other kids holding colorful balloons and jumping with joy."
+    },
+    {
+      "id": "v-travel-037",
+      "en": "Mother's Day",
+      "picturable": true,
+      "scene": "Bean giving Mom a bouquet of flowers and a hug, Mom beaming."
+    },
+    {
+      "id": "v-travel-038",
+      "en": "moon cake",
+      "picturable": true,
+      "scene": "A round golden Vietnamese moon cake with a pressed flower pattern on top, one slice cut."
+    },
+    {
+      "id": "v-travel-039",
+      "en": "lion dance",
+      "picturable": true,
+      "scene": "A colorful red-and-gold Vietnamese lion dance costume head with big eyes and a fluffy mane, mid-jump."
+    },
+    {
+      "id": "v-travel-040",
+      "en": "New Year",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad cheering with party hats and noisemakers as golden fireworks burst above."
+    },
+    {
+      "id": "v-travel-041",
+      "en": "celebrate",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad clinking cups and cheering with confetti falling around them."
+    },
+    {
+      "id": "v-travel-042",
+      "en": "Teachers' Day",
+      "picturable": true,
+      "scene": "Bean giving a bouquet of flowers to a smiling female teacher with glasses."
+    },
+    {
+      "id": "v-travel-043",
+      "en": "festival",
+      "picturable": true,
+      "scene": "A row of glowing colorful lanterns and flags over a festive crowd with a small stage."
+    },
+    {
+      "id": "v-travel-044",
+      "en": "parade",
+      "picturable": true,
+      "scene": "A marching band with a drum and trumpets and colorful balloons passing by."
+    },
+    {
+      "id": "v-travel-045",
+      "en": "window seat",
+      "picturable": true,
+      "scene": "Bean looking out an airplane window at clouds with hands pressed to the glass, amazed."
+    },
+    {
+      "id": "v-travel-046",
+      "en": "tourist",
+      "picturable": true,
+      "scene": "A tourist in a sun hat with a camera around the neck and a map, smiling."
+    },
+    {
+      "id": "v-travel-047",
+      "en": "sightseeing",
+      "picturable": true,
+      "scene": "Bean and Dad with binoculars pointing at a famous landmark tower in the distance."
+    },
+    {
+      "id": "v-travel-048",
+      "en": "travel",
+      "picturable": true,
+      "scene": "Bean wearing a backpack waving from a train window, a suitcase beside."
+    },
+    {
+      "id": "v-travel-049",
+      "en": "countdown",
+      "picturable": false,
+      "scene": "",
+      "reason": "Countdown needs numbers or time passing, which cannot be pictured without digits",
+      "lettering": {
+        "text": "Countdown",
+        "decoration": "a tiny rocket ready to launch with a small puff"
+      }
+    },
+    {
+      "id": "v-travel-050",
+      "en": "wrapping paper",
+      "picturable": true,
+      "scene": "A roll of shiny red wrapping paper with a gold star pattern, partly unrolled."
+    },
+    {
+      "id": "v-travel-051",
+      "en": "wedding",
+      "picturable": true,
+      "scene": "A Vietnamese bride in a red ao dai and a groom side by side, smiling, holding hands."
+    },
+    {
+      "id": "v-travel-052",
+      "en": "boarding pass",
+      "picturable": true,
+      "scene": "A paper boarding pass with a barcode, held next to a passport."
+    },
+    {
+      "id": "v-travel-053",
+      "en": "luggage",
+      "picturable": true,
+      "scene": "Bean happily pulling a small rolling suitcase with one hand while hugging a little travel bag with the other."
+    },
+    {
+      "id": "v-travel-054",
+      "en": "carry-on",
+      "picturable": true,
+      "scene": "A small bright blue backpack-style travel bag with a pulled-up handle, a tiny teddy bear peeking from the front pocket."
+    },
+    {
+      "id": "v-travel-055",
+      "en": "check in",
+      "picturable": true,
+      "scene": "Dad at a hotel front desk receiving a key card from a smiling clerk, a suitcase beside him and Bean peeking over the counter."
+    },
+    {
+      "id": "v-travel-056",
+      "en": "Women's Day",
+      "picturable": true,
+      "scene": "Bean shyly handing a small bouquet of pink roses to Mom, who smiles with delight and puts a hand to her heart."
+    },
+    {
+      "id": "v-travel-057",
+      "en": "security check",
+      "picturable": true,
+      "scene": "Bean walking through a simple gray doorway-shaped scanner frame while her backpack rides on a short conveyor belt in a gray tray."
+    },
+    {
+      "id": "v-travel-058",
+      "en": "car sick",
+      "picturable": true,
+      "scene": "Bean in a car seat with a slightly greenish face and droopy eyes, holding her tummy, a window beside her."
+    },
+    {
+      "id": "v-travel-059",
+      "en": "backseat",
+      "picturable": true,
+      "scene": "Bean buckled into a booster seat in the back of a car, waving happily, the front seats visible from behind."
+    },
+    {
+      "id": "v-travel-060",
+      "en": "tour guide",
+      "picturable": true,
+      "scene": "A cheerful woman in a sun hat holding up a small plain yellow flag, pointing ahead, with Bean and Dad following."
+    },
+    {
+      "id": "v-travel-061",
+      "en": "guidebook",
+      "picturable": false,
+      "scene": "",
+      "reason": "A book cover needs text to show it's a travel guide",
+      "lettering": {
+        "text": "Guidebook",
+        "decoration": "a tiny open book with a small compass"
+      }
+    },
+    {
+      "id": "v-travel-062",
+      "en": "abroad",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract location idea",
+      "lettering": {
+        "text": "Abroad",
+        "decoration": "a tiny airplane next to a small globe"
+      }
+    },
+    {
+      "id": "v-travel-063",
+      "en": "time zone",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract clock idea",
+      "lettering": {
+        "text": "Time zone",
+        "decoration": "a tiny clock beside a small globe"
+      }
+    },
+    {
+      "id": "v-travel-064",
+      "en": "adventure",
+      "picturable": true,
+      "scene": "Bean in a little explorer hat and backpack holding binoculars and stepping forward boldly with a big excited grin."
+    },
+    {
+      "id": "v-travel-065",
+      "en": "landmark",
+      "picturable": true,
+      "scene": "Bean posing with two fingers up in front of a small Vietnamese one-pillar pagoda standing on a single stone column in a pond."
+    },
+    {
+      "id": "v-travel-066",
+      "en": "destination",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract travel idea",
+      "lettering": {
+        "text": "Destination",
+        "decoration": "a tiny map pin with a small heart"
+      }
+    },
+    {
+      "id": "v-travel-067",
+      "en": "cruise",
+      "picturable": true,
+      "scene": "A big white cruise ship with rows of round windows and a red funnel, sailing on small blue waves."
+    },
+    {
+      "id": "v-travel-068",
+      "en": "jet lag",
+      "picturable": true,
+      "scene": "Bean yawning hugely with droopy eyes, holding a teddy bear, a small airplane and a tiny moon floating beside her."
+    },
+    {
+      "id": "v-travel-069",
+      "en": "travel pillow",
+      "picturable": true,
+      "scene": "Bean sleeping peacefully in a seat with a soft blue U-shaped pillow around her neck, mouth slightly open."
+    },
+    {
+      "id": "v-travel-070",
+      "en": "party hat",
+      "picturable": true,
+      "scene": "A cone-shaped party hat with colorful polka dots, a fluffy pom-pom on top and a thin elastic string."
+    },
+    {
+      "id": "v-travel-071",
+      "en": "goodie bag",
+      "picturable": true,
+      "scene": "A small striped paper gift bag overflowing with a lollipop, a little toy car, stickers and a balloon tied to the handle."
+    },
+    {
+      "id": "v-travel-072",
+      "en": "birthday cake",
+      "picturable": true,
+      "scene": "A round pink frosted cake with white swirls, strawberries on top and four lit candles."
+    },
+    {
+      "id": "v-travel-073",
+      "en": "Father's Day",
+      "picturable": true,
+      "scene": "Bean giving Dad a big hug and a handmade blue tie-shaped card, Dad laughing with joy."
+    },
+    {
+      "id": "v-travel-074",
+      "en": "Valentine's Day",
+      "picturable": true,
+      "scene": "Bean holding up a big red paper heart card with lace edges, little pink hearts floating around her."
+    },
+    {
+      "id": "v-travel-075",
+      "en": "Easter egg",
+      "picturable": true,
+      "scene": "Three painted eggs in pastel pink, blue and yellow with stripes and dots, nestled in a small woven basket with grass."
+    },
+    {
+      "id": "v-travel-076",
+      "en": "peach blossom",
+      "picturable": true,
+      "scene": "A single dark twisting branch covered with soft pink five-petal peach flowers and a few small green buds."
+    },
+    {
+      "id": "v-travel-077",
+      "en": "kumquat tree",
+      "picturable": true,
+      "scene": "A small potted kumquat tree full of round glossy orange fruits and green leaves, a couple of small red envelopes hanging on it."
+    },
+    {
+      "id": "v-travel-078",
+      "en": "anniversary",
+      "picturable": false,
+      "scene": "",
+      "reason": "Abstract celebration of a date",
+      "lettering": {
+        "text": "Anniversary",
+        "decoration": "two tiny linked hearts with a small sparkle"
+      }
+    }
+  ]
+}

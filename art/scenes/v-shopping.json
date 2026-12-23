@@ -1,0 +1,563 @@
+{
+  "deckId": "v-shopping",
+  "items": [
+    {
+      "id": "v-shopping-001",
+      "en": "money",
+      "picturable": true,
+      "scene": "A small stack of green paper bills beside a little pile of golden coins, plain designs with no printing."
+    },
+    {
+      "id": "v-shopping-002",
+      "en": "coin",
+      "picturable": true,
+      "scene": "One shiny round gold coin with a smooth raised rim, a little sparkle glint on it."
+    },
+    {
+      "id": "v-shopping-003",
+      "en": "cash",
+      "picturable": true,
+      "scene": "Bean holding a fat fan of green paper bills in both hands, eyes wide with amazement."
+    },
+    {
+      "id": "v-shopping-004",
+      "en": "credit card",
+      "picturable": true,
+      "scene": "Mom handing a plain blue plastic card with a small gold chip to a shopkeeper's hand, smiling."
+    },
+    {
+      "id": "v-shopping-005",
+      "en": "price",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; a price needs written numbers to be understood",
+      "lettering": {
+        "text": "Price",
+        "decoration": "a tiny blank price tag with a string"
+      }
+    },
+    {
+      "id": "v-shopping-006",
+      "en": "price tag",
+      "picturable": true,
+      "scene": "A blank white paper tag tied with a string to a small teddy bear's arm, the tag large and clear."
+    },
+    {
+      "id": "v-shopping-007",
+      "en": "cost",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; cost needs numbers or text to be clear",
+      "lettering": {
+        "text": "Cost",
+        "decoration": "a tiny gold coin with a sparkle"
+      }
+    },
+    {
+      "id": "v-shopping-008",
+      "en": "how much",
+      "picturable": false,
+      "scene": "",
+      "reason": "a question phrase; cannot be pictured without text or numbers",
+      "lettering": {
+        "text": "How much?",
+        "decoration": "a tiny piggy bank with a small coin"
+      }
+    },
+    {
+      "id": "v-shopping-009",
+      "en": "buy",
+      "picturable": true,
+      "scene": "Bean at a bakery counter handing a coin and receiving a loaf of bread, excited happy face."
+    },
+    {
+      "id": "v-shopping-010",
+      "en": "sell",
+      "picturable": true,
+      "scene": "A smiling street vendor holding a big bunch of colorful balloons, handing one to Bean who gives a coin."
+    },
+    {
+      "id": "v-shopping-011",
+      "en": "pay",
+      "picturable": true,
+      "scene": "Bean on tiptoe handing coins across a shop counter into a cashier's open hand, proud face."
+    },
+    {
+      "id": "v-shopping-012",
+      "en": "spend",
+      "picturable": true,
+      "scene": "Bean pouring the last coins out of an upturned piggy bank onto a shop counter, now empty, surprised face."
+    },
+    {
+      "id": "v-shopping-013",
+      "en": "save",
+      "picturable": true,
+      "scene": "Bean dropping a coin into the slot of a pink piggy bank, careful focused happy face."
+    },
+    {
+      "id": "v-shopping-014",
+      "en": "earn",
+      "picturable": true,
+      "scene": "Bean holding a broom after sweeping, Dad placing a shiny coin into Bean's open hand, Bean beaming."
+    },
+    {
+      "id": "v-shopping-015",
+      "en": "cheap",
+      "picturable": false,
+      "scene": "",
+      "reason": "comparative price idea; needs numbers to tell cheap from expensive",
+      "lettering": {
+        "text": "Cheap",
+        "decoration": "one tiny gold coin and a small lollipop"
+      }
+    },
+    {
+      "id": "v-shopping-016",
+      "en": "expensive",
+      "picturable": false,
+      "scene": "",
+      "reason": "comparative price idea; needs numbers to tell expensive from cheap",
+      "lettering": {
+        "text": "Expensive",
+        "decoration": "a tiny pile of gold coins and a small sparkling diamond"
+      }
+    },
+    {
+      "id": "v-shopping-017",
+      "en": "free",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; free cannot be shown without text",
+      "lettering": {
+        "text": "Free",
+        "decoration": "a tiny open gift box with a red ribbon"
+      }
+    },
+    {
+      "id": "v-shopping-018",
+      "en": "sale",
+      "picturable": false,
+      "scene": "",
+      "reason": "usually shown with percent signs or text, which are not allowed",
+      "lettering": {
+        "text": "Sale",
+        "decoration": "a tiny shopping bag with a small red star burst"
+      }
+    },
+    {
+      "id": "v-shopping-019",
+      "en": "discount",
+      "picturable": false,
+      "scene": "",
+      "reason": "needs numbers or text to show a price reduction",
+      "lettering": {
+        "text": "Discount",
+        "decoration": "a tiny price tag with a pair of small scissors"
+      }
+    },
+    {
+      "id": "v-shopping-020",
+      "en": "coupon",
+      "picturable": true,
+      "scene": "A small paper coupon with a dotted cut line around its edges and a little picture of an apple, scissors beside it."
+    },
+    {
+      "id": "v-shopping-021",
+      "en": "cashier",
+      "picturable": true,
+      "scene": "A friendly cashier behind a checkout counter with a cash register, smiling and holding out a receipt."
+    },
+    {
+      "id": "v-shopping-022",
+      "en": "customer",
+      "picturable": true,
+      "scene": "Mom pushing a shopping cart full of groceries through a store, Bean riding in the cart seat, both cheerful."
+    },
+    {
+      "id": "v-shopping-023",
+      "en": "checkout",
+      "picturable": true,
+      "scene": "A store checkout counter with a little conveyor belt carrying a carton of milk and apples toward a register."
+    },
+    {
+      "id": "v-shopping-024",
+      "en": "cash register",
+      "picturable": true,
+      "scene": "A chunky retro cash register with a pop-out drawer full of coins and bills, plain buttons."
+    },
+    {
+      "id": "v-shopping-025",
+      "en": "shopping cart",
+      "picturable": true,
+      "scene": "A red metal shopping cart with a child seat and four wheels, empty, 3/4 view."
+    },
+    {
+      "id": "v-shopping-026",
+      "en": "basket",
+      "picturable": true,
+      "scene": "A red plastic shopping basket with two handles, holding a carton of milk and some bananas."
+    },
+    {
+      "id": "v-shopping-027",
+      "en": "shopping bag",
+      "picturable": true,
+      "scene": "Bean carrying a big paper shopping bag with handles, bread and a leek sticking out of the top, proud face."
+    },
+    {
+      "id": "v-shopping-028",
+      "en": "receipt",
+      "picturable": true,
+      "scene": "A long curly strip of white paper receipt unrolling, covered in faint wavy gray lines, a cashier hand holding one end."
+    },
+    {
+      "id": "v-shopping-029",
+      "en": "change",
+      "picturable": true,
+      "scene": "A cashier's hand dropping a few coins into Bean's small cupped hands, Bean looking pleased."
+    },
+    {
+      "id": "v-shopping-030",
+      "en": "wallet",
+      "picturable": true,
+      "scene": "A brown leather wallet opened up, showing the edges of a few green bills and a card."
+    },
+    {
+      "id": "v-shopping-031",
+      "en": "purse",
+      "picturable": true,
+      "scene": "Grandma holding her lavender handbag with a gold clasp on her arm, smiling."
+    },
+    {
+      "id": "v-shopping-032",
+      "en": "piggy bank",
+      "picturable": true,
+      "scene": "A plump pink ceramic piggy bank with a coin slot on top and a curly tail, 3/4 view."
+    },
+    {
+      "id": "v-shopping-033",
+      "en": "allowance",
+      "picturable": true,
+      "scene": "Dad placing a few coins into Bean's little coin pouch, Bean bouncing with excitement."
+    },
+    {
+      "id": "v-shopping-034",
+      "en": "shopping list",
+      "picturable": true,
+      "scene": "Bean holding a long paper list with little drawings of an apple, milk and bread, a pencil in her other hand."
+    },
+    {
+      "id": "v-shopping-035",
+      "en": "go shopping",
+      "picturable": true,
+      "scene": "Bean and Mom walking with shopping bags in their hands, cheerful and swinging the bags."
+    },
+    {
+      "id": "v-shopping-036",
+      "en": "groceries",
+      "picturable": true,
+      "scene": "A full paper grocery bag overflowing with bread, carrots, milk, apples and bananas."
+    },
+    {
+      "id": "v-shopping-037",
+      "en": "aisle",
+      "picturable": true,
+      "scene": "A narrow store aisle with tall shelves full of colorful boxes on both sides, Bean small in the middle looking up."
+    },
+    {
+      "id": "v-shopping-038",
+      "en": "sold out",
+      "picturable": true,
+      "scene": "Bean looking sadly at a completely empty store shelf, shoulders slumped."
+    },
+    {
+      "id": "v-shopping-039",
+      "en": "pick out",
+      "picturable": true,
+      "scene": "Bean standing in front of a shelf of snacks, finger on her chin, choosing one carefully."
+    },
+    {
+      "id": "v-shopping-040",
+      "en": "afford",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; affording needs numbers or context that cannot be pictured",
+      "lettering": {
+        "text": "Afford",
+        "decoration": "a tiny full piggy bank and a small toy car"
+      }
+    },
+    {
+      "id": "v-shopping-041",
+      "en": "borrow",
+      "picturable": true,
+      "scene": "Bean holding out her hand as Bin lends her a yellow pencil, both smiling."
+    },
+    {
+      "id": "v-shopping-042",
+      "en": "lend",
+      "picturable": true,
+      "scene": "Bean handing her toy car to Bin with a generous smile, Bin looking grateful."
+    },
+    {
+      "id": "v-shopping-043",
+      "en": "trade",
+      "picturable": true,
+      "scene": "Bean swapping her toy car for a little girl's teddy bear, both handing over at the same time, smiling."
+    },
+    {
+      "id": "v-shopping-044",
+      "en": "return",
+      "picturable": true,
+      "scene": "Mom and Bean handing a shoe box back across a shop counter to a smiling clerk."
+    },
+    {
+      "id": "v-shopping-045",
+      "en": "deliver",
+      "picturable": true,
+      "scene": "A delivery person handing a brown cardboard package to Bean at the front door, Bean thrilled."
+    },
+    {
+      "id": "v-shopping-046",
+      "en": "worth",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract value judgement; no clear single picture",
+      "lettering": {
+        "text": "Worth",
+        "decoration": "a tiny shining treasure chest"
+      }
+    },
+    {
+      "id": "v-shopping-047",
+      "en": "budget",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract planning concept; needs numbers to be understood",
+      "lettering": {
+        "text": "Budget",
+        "decoration": "a tiny piggy bank and a small notebook"
+      }
+    },
+    {
+      "id": "v-shopping-048",
+      "en": "good deal",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract; a good deal needs numbers to show",
+      "lettering": {
+        "text": "Good deal",
+        "decoration": "a tiny thumbs-up hand and a small shopping bag"
+      }
+    },
+    {
+      "id": "v-shopping-049",
+      "en": "store clerk",
+      "picturable": true,
+      "scene": "A friendly store clerk in an apron stacking boxes on a shelf, smiling and ready to help."
+    },
+    {
+      "id": "v-shopping-050",
+      "en": "wish list",
+      "picturable": true,
+      "scene": "Bean hugging a long paper list with small drawings of a kite, a teddy bear and a ball, dreamy eyes."
+    },
+    {
+      "id": "v-shopping-051",
+      "en": "bank account",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract banking concept; no clear picture for a toddler",
+      "lettering": {
+        "text": "Bank account",
+        "decoration": "a tiny bank building with columns and a gold coin"
+      }
+    },
+    {
+      "id": "v-shopping-052",
+      "en": "tip",
+      "picturable": true,
+      "scene": "Mom leaving a few coins on a café table beside an empty cup, a waiter smiling."
+    },
+    {
+      "id": "v-shopping-053",
+      "en": "shop",
+      "picturable": true,
+      "scene": "A small cozy shop front with a striped awning, a big window showing fruit baskets and a wooden door."
+    },
+    {
+      "id": "v-shopping-054",
+      "en": "stall",
+      "picturable": true,
+      "scene": "A small open market stall with a striped canopy and a wooden table piled with colorful fruit baskets, no people."
+    },
+    {
+      "id": "v-shopping-055",
+      "en": "wait in line",
+      "picturable": true,
+      "scene": "Bean standing in a short line behind Dad and Grandpa at a small ice cream stand, holding a coin and smiling patiently."
+    },
+    {
+      "id": "v-shopping-056",
+      "en": "fitting room",
+      "picturable": true,
+      "scene": "Bean peeking out from behind a curtained fitting room booth wearing a new yellow dress, a big mirror beside her."
+    },
+    {
+      "id": "v-shopping-057",
+      "en": "on sale",
+      "picturable": false,
+      "scene": "",
+      "reason": "price idea is hard to draw without text",
+      "lettering": {
+        "text": "On sale",
+        "decoration": "a tiny tag with a little star sticker"
+      }
+    },
+    {
+      "id": "v-shopping-058",
+      "en": "bargain",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract shopping idea",
+      "lettering": {
+        "text": "Bargain",
+        "decoration": "a tiny shopping bag with a sparkle"
+      }
+    },
+    {
+      "id": "v-shopping-059",
+      "en": "dollar",
+      "picturable": true,
+      "scene": "A single green paper banknote slightly curled, with a plain oval portrait shape and simple decorative border, no numbers."
+    },
+    {
+      "id": "v-shopping-060",
+      "en": "penny",
+      "picturable": true,
+      "scene": "A shiny round copper-colored coin standing slightly tilted, catching the light, with a plain smooth face and a raised rim."
+    },
+    {
+      "id": "v-shopping-061",
+      "en": "refund",
+      "picturable": true,
+      "scene": "A smiling cashier handing a few coins and a paper bill back across a counter to Mom, who holds a small returned box."
+    },
+    {
+      "id": "v-shopping-062",
+      "en": "exchange",
+      "picturable": false,
+      "scene": "",
+      "reason": "swapping is hard to show clearly",
+      "lettering": {
+        "text": "Exchange",
+        "decoration": "two tiny gift boxes side by side"
+      }
+    },
+    {
+      "id": "v-shopping-063",
+      "en": "reusable bag",
+      "picturable": true,
+      "scene": "A sturdy beige cloth tote bag with two handles and a printed leaf pattern, filled with a baguette and green leafy vegetables."
+    },
+    {
+      "id": "v-shopping-064",
+      "en": "shopping spree",
+      "picturable": true,
+      "scene": "Bean walking proudly with her arms full of many colorful shopping bags hanging from both elbows, a huge delighted grin."
+    },
+    {
+      "id": "v-shopping-065",
+      "en": "barcode",
+      "picturable": true,
+      "scene": "A cereal box with a small white sticker on its side showing a neat row of thin black vertical stripes of different widths."
+    },
+    {
+      "id": "v-shopping-066",
+      "en": "gift card",
+      "picturable": true,
+      "scene": "A small colorful plastic card with a ribbon-bow design tucked inside an open greeting envelope."
+    },
+    {
+      "id": "v-shopping-067",
+      "en": "sample",
+      "picturable": true,
+      "scene": "A small tray with tiny cubes of cheese and fruit on toothpicks, Bean reaching for one with a happy face."
+    },
+    {
+      "id": "v-shopping-068",
+      "en": "need",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract verb",
+      "lettering": {
+        "text": "Need",
+        "decoration": "a tiny shopping list with a check mark"
+      }
+    },
+    {
+      "id": "v-shopping-069",
+      "en": "online shopping",
+      "picturable": true,
+      "scene": "Bean sitting on Mom's lap tapping a tablet that shows pictures of shoes, with a brown delivery box beside them, curious happy faces."
+    },
+    {
+      "id": "v-shopping-070",
+      "en": "save up",
+      "picturable": true,
+      "scene": "Bean dropping a shiny coin into a pink piggy bank with a determined smile, a few coins stacked beside it."
+    },
+    {
+      "id": "v-shopping-071",
+      "en": "vendor",
+      "picturable": true,
+      "scene": "A smiling street vendor wearing a conical hat beside a small wooden cart piled with mangoes, bananas and pineapples."
+    },
+    {
+      "id": "v-shopping-072",
+      "en": "keep the change",
+      "picturable": true,
+      "scene": "Dad in the back seat handing a paper bill to a smiling taxi driver and waving his palm kindly to refuse the coins offered back."
+    },
+    {
+      "id": "v-shopping-073",
+      "en": "play money",
+      "picturable": true,
+      "scene": "Bean playing store at a little toy cash register, handing colorful pastel paper bills and plastic coins to Bin."
+    },
+    {
+      "id": "v-shopping-074",
+      "en": "coin purse",
+      "picturable": true,
+      "scene": "A small round pink zippered coin purse shaped like a cat face, slightly open with two shiny coins peeking out."
+    },
+    {
+      "id": "v-shopping-075",
+      "en": "clearance",
+      "picturable": false,
+      "scene": "",
+      "reason": "store term with no clear picture",
+      "lettering": {
+        "text": "Clearance",
+        "decoration": "a tiny hanger with a small tag"
+      }
+    },
+    {
+      "id": "v-shopping-076",
+      "en": "paper bag",
+      "picturable": true,
+      "scene": "A brown paper grocery bag standing upright with folded top edges, a baguette and a few apples peeking out."
+    },
+    {
+      "id": "v-shopping-077",
+      "en": "haggle",
+      "picturable": true,
+      "scene": "Grandma at a market stall smiling and holding up a basket of fish while the friendly vendor raises a hand, both mid-friendly bargaining."
+    },
+    {
+      "id": "v-shopping-078",
+      "en": "window shopping",
+      "picturable": true,
+      "scene": "Bean and Mom standing outside a big shop window, Bean pointing at a toy robot on display, empty-handed and smiling."
+    }
+  ]
+}

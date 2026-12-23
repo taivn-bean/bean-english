@@ -1,0 +1,478 @@
+{
+  "deckId": "v-actions-2",
+  "items": [
+    {
+      "id": "v-actions-2-001",
+      "en": "build",
+      "picturable": true,
+      "scene": "Bean proudly placing the last colorful block on top of a tall wobbly block tower, big proud smile."
+    },
+    {
+      "id": "v-actions-2-002",
+      "en": "fix",
+      "picturable": true,
+      "scene": "Bean wearing a tiny tool belt tightening a screw on a toy car's wheel with a small screwdriver, tongue out in concentration."
+    },
+    {
+      "id": "v-actions-2-003",
+      "en": "break",
+      "picturable": true,
+      "scene": "A blue toy car with one snapped-off wheel lying beside it, Bean holding the broken piece with a surprised sad face."
+    },
+    {
+      "id": "v-actions-2-004",
+      "en": "find",
+      "picturable": true,
+      "scene": "Bean holding up a lost red ball high above the head with a huge delighted grin, sparkle marks around the ball."
+    },
+    {
+      "id": "v-actions-2-005",
+      "en": "hide",
+      "picturable": true,
+      "scene": "Bean crouching behind a big round green bush with only the tuft of hair and peeking eyes showing, giggling."
+    },
+    {
+      "id": "v-actions-2-006",
+      "en": "try",
+      "picturable": true,
+      "scene": "Bean standing on tiptoes straining hard to reach a cookie jar on a high shelf, determined face, tongue out."
+    },
+    {
+      "id": "v-actions-2-007",
+      "en": "turn on",
+      "picturable": true,
+      "scene": "Bean on tiptoe flipping a wall light switch up while a hanging lamp above glows bright yellow, delighted face."
+    },
+    {
+      "id": "v-actions-2-008",
+      "en": "turn off",
+      "picturable": true,
+      "scene": "Bean pressing the power button on a TV remote while a small TV screen goes dark, calm face."
+    },
+    {
+      "id": "v-actions-2-009",
+      "en": "pick up",
+      "picturable": true,
+      "scene": "Bean bending over and picking up a fallen toy teddy bear from the floor with both hands."
+    },
+    {
+      "id": "v-actions-2-010",
+      "en": "put away",
+      "picturable": true,
+      "scene": "Bean placing toy blocks into an open toy box, toys neatly inside, cheerful face."
+    },
+    {
+      "id": "v-actions-2-011",
+      "en": "clean up",
+      "picturable": true,
+      "scene": "Bean sweeping scattered crumbs into a dustpan with a small broom, happy busy face."
+    },
+    {
+      "id": "v-actions-2-012",
+      "en": "look for",
+      "picturable": true,
+      "scene": "Bean bending down peeking under a cushion with a magnifying glass, curious searching face."
+    },
+    {
+      "id": "v-actions-2-013",
+      "en": "fill",
+      "picturable": true,
+      "scene": "Bean holding a clear glass under a kitchen tap as water fills it to the top, focused face."
+    },
+    {
+      "id": "v-actions-2-014",
+      "en": "spill",
+      "picturable": true,
+      "scene": "A glass of milk tipped over on its side with a white puddle spreading out, Bean beside it with an oops face and hands on cheeks."
+    },
+    {
+      "id": "v-actions-2-015",
+      "en": "drop",
+      "picturable": true,
+      "scene": "Bean with open empty hands and a shocked face as a red ball falls downward toward the floor, small motion lines above the ball."
+    },
+    {
+      "id": "v-actions-2-016",
+      "en": "check",
+      "picturable": true,
+      "scene": "Bean with a toy doctor kit stethoscope checking a teddy bear's tummy, serious focused face."
+    },
+    {
+      "id": "v-actions-2-017",
+      "en": "follow",
+      "picturable": true,
+      "scene": "Bean walking in a line behind Mochi, copying its steps, happy marching pose."
+    },
+    {
+      "id": "v-actions-2-018",
+      "en": "keep",
+      "picturable": true,
+      "scene": "Bean hugging a shiny smooth pebble close to the chest with both hands, happy possessive smile."
+    },
+    {
+      "id": "v-actions-2-019",
+      "en": "move",
+      "picturable": true,
+      "scene": "Bean pushing a small wooden chair across the floor with both hands, leaning forward, small motion lines."
+    },
+    {
+      "id": "v-actions-2-020",
+      "en": "pass",
+      "picturable": true,
+      "scene": "Bean passing a red ball with both hands to Dad who reaches out to catch it."
+    },
+    {
+      "id": "v-actions-2-021",
+      "en": "hang up",
+      "picturable": true,
+      "scene": "Bean on tiptoe hanging a small blue jacket on a wall hook, proud face."
+    },
+    {
+      "id": "v-actions-2-022",
+      "en": "stack",
+      "picturable": true,
+      "scene": "Bean carefully stacking colorful cups into a tall tower, tongue out in concentration."
+    },
+    {
+      "id": "v-actions-2-023",
+      "en": "lift",
+      "picturable": true,
+      "scene": "Bean lifting a big teddy bear high above the head with both arms straight up, strong proud face."
+    },
+    {
+      "id": "v-actions-2-024",
+      "en": "reach",
+      "picturable": true,
+      "scene": "Bean on tiptoes stretching one arm as high as possible toward a red apple hanging from a branch."
+    },
+    {
+      "id": "v-actions-2-025",
+      "en": "unpack",
+      "picturable": true,
+      "scene": "Bean pulling clothes and a teddy bear out of an open small suitcase, cheerful face."
+    },
+    {
+      "id": "v-actions-2-026",
+      "en": "pack",
+      "picturable": true,
+      "scene": "Bean pushing folded clothes and a teddy bear into an open small suitcase, busy happy face."
+    },
+    {
+      "id": "v-actions-2-027",
+      "en": "sort",
+      "picturable": true,
+      "scene": "Bean sorting socks into two piles, red socks on one side and blue socks on the other, thoughtful face."
+    },
+    {
+      "id": "v-actions-2-028",
+      "en": "arrive",
+      "picturable": true,
+      "scene": "Bean with a small backpack jumping happily at an open front door with arms up, celebrating arrival."
+    },
+    {
+      "id": "v-actions-2-029",
+      "en": "leave",
+      "picturable": true,
+      "scene": "Bean with a small backpack walking out an open door, turning back to wave goodbye."
+    },
+    {
+      "id": "v-actions-2-030",
+      "en": "send",
+      "picturable": true,
+      "scene": "Bean dropping a colorful envelope into a red mailbox slot, excited face."
+    },
+    {
+      "id": "v-actions-2-031",
+      "en": "hurry",
+      "picturable": true,
+      "scene": "Bean running fast with a small backpack bouncing, worried rushing face, sweat drop and motion lines behind."
+    },
+    {
+      "id": "v-actions-2-032",
+      "en": "grab",
+      "picturable": true,
+      "scene": "Bean quickly snatching a falling cookie in mid-air with one hand, wide eyes, small motion lines."
+    },
+    {
+      "id": "v-actions-2-033",
+      "en": "slip",
+      "picturable": true,
+      "scene": "Bean slipping on a banana peel, one leg kicked up high, arms flailing, surprised face."
+    },
+    {
+      "id": "v-actions-2-034",
+      "en": "squeeze",
+      "picturable": true,
+      "scene": "Bean squeezing a yellow rubber duck tightly with both hands, cheeks puffed with effort."
+    },
+    {
+      "id": "v-actions-2-035",
+      "en": "lean",
+      "picturable": true,
+      "scene": "Bean leaning sideways against Dad's big arm for support, body tilted, relaxed happy smiling face."
+    },
+    {
+      "id": "v-actions-2-036",
+      "en": "bend",
+      "picturable": true,
+      "scene": "Bean bending knees deeply in a squat with hands on knees, focused happy face."
+    },
+    {
+      "id": "v-actions-2-037",
+      "en": "cover",
+      "picturable": true,
+      "scene": "Bean covering a mouth with an elbow during a little cough, eyes squeezed."
+    },
+    {
+      "id": "v-actions-2-038",
+      "en": "start",
+      "picturable": true,
+      "scene": "Bean crouched at a starting line pose ready to race, one hand down, eager determined face."
+    },
+    {
+      "id": "v-actions-2-039",
+      "en": "finish",
+      "picturable": true,
+      "scene": "Bean bursting through a red finish ribbon with both arms up in victory, huge smile."
+    },
+    {
+      "id": "v-actions-2-040",
+      "en": "stay",
+      "picturable": true,
+      "scene": "Mochi sitting very still and obedient with ears up, Bean holding a hand out in a stop gesture."
+    },
+    {
+      "id": "v-actions-2-041",
+      "en": "let go",
+      "picturable": true,
+      "scene": "Bean opening a hand to release a red balloon that floats upward, string dangling, wonder face."
+    },
+    {
+      "id": "v-actions-2-042",
+      "en": "press",
+      "picturable": true,
+      "scene": "Bean pressing a big round red button with one finger, excited face."
+    },
+    {
+      "id": "v-actions-2-043",
+      "en": "tap",
+      "picturable": true,
+      "scene": "Bean gently tapping a small drum with one fingertip, curious face, tiny tap marks."
+    },
+    {
+      "id": "v-actions-2-044",
+      "en": "throw away",
+      "picturable": true,
+      "scene": "Bean dropping a crumpled paper into a small trash bin, satisfied face."
+    },
+    {
+      "id": "v-actions-2-045",
+      "en": "lock",
+      "picturable": true,
+      "scene": "Bean turning a small key in a padlock on a toy chest, focused face."
+    },
+    {
+      "id": "v-actions-2-046",
+      "en": "flip",
+      "picturable": true,
+      "scene": "Bean flipping a pancake in a small pan, the pancake mid-air above it, amazed face."
+    },
+    {
+      "id": "v-actions-2-047",
+      "en": "set up",
+      "picturable": true,
+      "scene": "Bean and Dad setting up a small colorful tent, Bean holding up a tent pole, cheerful faces."
+    },
+    {
+      "id": "v-actions-2-048",
+      "en": "feed",
+      "picturable": true,
+      "scene": "Bean holding out a spoon of food to Mochi, who opens its mouth happily."
+    },
+    {
+      "id": "v-actions-2-049",
+      "en": "chase",
+      "picturable": true,
+      "scene": "Bean chasing Mochi with arms reaching forward, both running and laughing, motion lines behind."
+    },
+    {
+      "id": "v-actions-2-050",
+      "en": "peek",
+      "picturable": true,
+      "scene": "Bean peeking through fingers covering the eyes, one eye visible, playful grin."
+    },
+    {
+      "id": "v-actions-2-051",
+      "en": "pop",
+      "picturable": true,
+      "scene": "Bean poking a big round soap bubble with a finger as it bursts into tiny droplets, surprised delighted face."
+    },
+    {
+      "id": "v-actions-2-052",
+      "en": "rip",
+      "picturable": true,
+      "scene": "Bean holding a piece of paper torn into two halves, startled oops face."
+    },
+    {
+      "id": "v-actions-2-053",
+      "en": "chew",
+      "picturable": true,
+      "scene": "Bean with puffed round cheeks happily munching food, a fork in hand, eyes closed, little crumbs near the mouth."
+    },
+    {
+      "id": "v-actions-2-054",
+      "en": "tumble",
+      "picturable": true,
+      "scene": "Bean rolling forward head over heels on soft green grass, legs in the air, laughing, a curved swirl line around her."
+    },
+    {
+      "id": "v-actions-2-055",
+      "en": "sweep",
+      "picturable": true,
+      "scene": "Bean pushing a small broom across the floor with both hands, a tiny pile of dust in front, proud helpful face."
+    },
+    {
+      "id": "v-actions-2-056",
+      "en": "balance",
+      "picturable": true,
+      "scene": "Bean standing on one foot on a low wooden beam with arms stretched wide, a book on her head, focused face."
+    },
+    {
+      "id": "v-actions-2-057",
+      "en": "collect",
+      "picturable": true,
+      "scene": "Bean holding a small basket full of colorful seashells and pebbles, picking up one more shell, delighted face."
+    },
+    {
+      "id": "v-actions-2-058",
+      "en": "explore",
+      "picturable": true,
+      "scene": "Bean in a little explorer hat peering through binoculars, one foot stepping forward, excited curious face."
+    },
+    {
+      "id": "v-actions-2-059",
+      "en": "protect",
+      "picturable": true,
+      "scene": "Bean holding a big umbrella over Baby to keep raindrops off, brave caring face, raindrops bouncing off the umbrella."
+    },
+    {
+      "id": "v-actions-2-060",
+      "en": "solve",
+      "picturable": true,
+      "scene": "Bean placing the last piece into a jigsaw puzzle on the floor, arms raised in triumph, a little lightbulb glowing above her head."
+    },
+    {
+      "id": "v-actions-2-061",
+      "en": "rescue",
+      "picturable": true,
+      "scene": "Bean gently lifting a small wet kitten out of a puddle with both hands, worried but brave face, water droplets falling."
+    },
+    {
+      "id": "v-actions-2-062",
+      "en": "prepare",
+      "picturable": true,
+      "scene": "Bean packing a small backpack on her bed with a water bottle, notebook and pencil case laid out neatly, organized focused face."
+    },
+    {
+      "id": "v-actions-2-063",
+      "en": "waste",
+      "picturable": true,
+      "scene": "Bean turning off a running faucet with a firm hand and a thoughtful face, a few water drops still falling into the sink."
+    },
+    {
+      "id": "v-actions-2-064",
+      "en": "wipe",
+      "picturable": true,
+      "scene": "Bean scrubbing a small table with a yellow cloth in circles, a little spill shrinking, cheerful helpful face, tiny sparkle lines."
+    },
+    {
+      "id": "v-actions-2-065",
+      "en": "unwrap",
+      "picturable": true,
+      "scene": "Bean tearing colorful paper off a gift box with a big bow, paper pieces flying, wide-eyed excited face."
+    },
+    {
+      "id": "v-actions-2-066",
+      "en": "spray",
+      "picturable": true,
+      "scene": "Bean squeezing a small spray bottle at a green potted plant, a fine mist of droplets in the air, delighted face."
+    },
+    {
+      "id": "v-actions-2-067",
+      "en": "scribble",
+      "picturable": true,
+      "scene": "Bean happily swirling a fat crayon across a big sheet of paper covered in loopy colorful lines, tongue poking out."
+    },
+    {
+      "id": "v-actions-2-068",
+      "en": "trace",
+      "picturable": true,
+      "scene": "Bean carefully drawing around her own spread hand on a sheet of paper with a pencil, concentrating face."
+    },
+    {
+      "id": "v-actions-2-069",
+      "en": "erase",
+      "picturable": true,
+      "scene": "Bean rubbing a pink rubber across a paper, little crumbs of rubber scattering, focused face."
+    },
+    {
+      "id": "v-actions-2-070",
+      "en": "copy",
+      "picturable": true,
+      "scene": "Bean and Bin side by side both raising the same arm in the same funny pose, Bin watching Bean closely, giggling."
+    },
+    {
+      "id": "v-actions-2-071",
+      "en": "bury",
+      "picturable": true,
+      "scene": "Mochi the corgi pushing sand with his paws over a half-hidden bone, tail wagging, mischievous happy face."
+    },
+    {
+      "id": "v-actions-2-072",
+      "en": "pedal",
+      "picturable": true,
+      "scene": "Bean on a small bicycle pushing hard on the pedals with her feet, leaning forward, determined grin, motion lines behind the wheels."
+    },
+    {
+      "id": "v-actions-2-073",
+      "en": "dive",
+      "picturable": true,
+      "scene": "Bean in a swimsuit and goggles plunging head first into blue water with arms stretched forward, splash droplets around."
+    },
+    {
+      "id": "v-actions-2-074",
+      "en": "somersault",
+      "picturable": true,
+      "scene": "Bean curled into a ball upside down mid-roll on a soft blue gym mat, knees tucked, hair flipping, small circular motion line."
+    },
+    {
+      "id": "v-actions-2-075",
+      "en": "juggle",
+      "picturable": true,
+      "scene": "Bin tossing three colorful balls in a high arc above his hands, eyes looking up, concentrating with tongue out."
+    },
+    {
+      "id": "v-actions-2-076",
+      "en": "remind",
+      "picturable": false,
+      "scene": "",
+      "reason": "reminding is a mental act with no clear single picture",
+      "lettering": {
+        "text": "Remind",
+        "decoration": "a tiny string tied in a bow around a finger"
+      }
+    },
+    {
+      "id": "v-actions-2-077",
+      "en": "repair",
+      "picturable": true,
+      "scene": "Grandpa and Bean kneeling beside an upside-down bicycle, Grandpa holding a wrench on the wheel while Bean hands him a screwdriver."
+    },
+    {
+      "id": "v-actions-2-078",
+      "en": "organize",
+      "picturable": true,
+      "scene": "Bean placing colored pencils into neat rainbow rows in an open box, a few pencils still in her hand, satisfied face."
+    }
+  ]
+}

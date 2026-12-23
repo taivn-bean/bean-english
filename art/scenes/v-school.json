@@ -1,0 +1,514 @@
+{
+  "deckId": "v-school",
+  "items": [
+    {
+      "id": "v-school-001",
+      "en": "school",
+      "picturable": true,
+      "scene": "A small cheerful school building with a red roof, a bell on top, a flagpole and a big front door."
+    },
+    {
+      "id": "v-school-002",
+      "en": "teacher",
+      "picturable": true,
+      "scene": "A kind young teacher holding a picture book and pointing to it with a warm smile."
+    },
+    {
+      "id": "v-school-003",
+      "en": "classroom",
+      "picturable": true,
+      "scene": "A bright classroom corner with small desks, little chairs and a whiteboard, compact and tidy."
+    },
+    {
+      "id": "v-school-004",
+      "en": "class",
+      "picturable": true,
+      "scene": "A small group of preschoolers sitting on chairs facing a teacher who is holding up a picture book."
+    },
+    {
+      "id": "v-school-005",
+      "en": "student",
+      "picturable": true,
+      "scene": "Bean wearing a school uniform and backpack, holding a book, ready for school."
+    },
+    {
+      "id": "v-school-006",
+      "en": "classmate",
+      "picturable": true,
+      "scene": "Bean and another little girl sitting side by side at school desks sharing crayons, both smiling."
+    },
+    {
+      "id": "v-school-007",
+      "en": "principal",
+      "picturable": true,
+      "scene": "A friendly middle-aged principal in a suit and glasses standing at the school gate, waving hello."
+    },
+    {
+      "id": "v-school-008",
+      "en": "desk",
+      "picturable": true,
+      "scene": "A small wooden school desk with a matching little chair, a pencil and book on top."
+    },
+    {
+      "id": "v-school-009",
+      "en": "backpack",
+      "picturable": true,
+      "scene": "A bright blue kid's backpack with two straps and a front pocket, seen in 3/4 view."
+    },
+    {
+      "id": "v-school-010",
+      "en": "pencil",
+      "picturable": true,
+      "scene": "One yellow wooden pencil with a pink eraser tip and sharpened point, lying diagonally."
+    },
+    {
+      "id": "v-school-011",
+      "en": "pen",
+      "picturable": true,
+      "scene": "One blue ballpoint pen with a clip, cap off, lying diagonally."
+    },
+    {
+      "id": "v-school-012",
+      "en": "eraser",
+      "picturable": true,
+      "scene": "A pink rubber eraser with rounded corners and a few eraser crumbs beside it."
+    },
+    {
+      "id": "v-school-013",
+      "en": "pencil case",
+      "picturable": true,
+      "scene": "A zippered fabric pencil case half open, colored pencils and a pencil peeking out."
+    },
+    {
+      "id": "v-school-014",
+      "en": "sharpener",
+      "picturable": true,
+      "scene": "A small blue pencil sharpener with a pencil inserted and a curly wood shaving coming out."
+    },
+    {
+      "id": "v-school-015",
+      "en": "ruler",
+      "picturable": true,
+      "scene": "A long wooden ruler with plain tick marks only, lying diagonally."
+    },
+    {
+      "id": "v-school-016",
+      "en": "paper",
+      "picturable": true,
+      "scene": "A small neat stack of plain white paper sheets, slightly fanned out."
+    },
+    {
+      "id": "v-school-017",
+      "en": "glue",
+      "picturable": true,
+      "scene": "A white glue bottle with an orange cap, a drop of glue squeezing out of the tip."
+    },
+    {
+      "id": "v-school-018",
+      "en": "scissors",
+      "picturable": true,
+      "scene": "A pair of kid-safe scissors with round tips and red handles, slightly open."
+    },
+    {
+      "id": "v-school-019",
+      "en": "notebook",
+      "picturable": true,
+      "scene": "A school notebook with a green cover and a spiral binding, slightly open."
+    },
+    {
+      "id": "v-school-020",
+      "en": "book",
+      "picturable": true,
+      "scene": "A thick closed hardcover book with a red cover and cream pages visible on the side."
+    },
+    {
+      "id": "v-school-021",
+      "en": "page",
+      "picturable": true,
+      "scene": "Bean's finger pointing at one open page of a picture book showing a big cat picture."
+    },
+    {
+      "id": "v-school-022",
+      "en": "folder",
+      "picturable": true,
+      "scene": "A plain blue plastic folder with a few papers sticking out of it."
+    },
+    {
+      "id": "v-school-023",
+      "en": "whiteboard",
+      "picturable": true,
+      "scene": "A large clean white whiteboard on a stand with a red marker on the tray."
+    },
+    {
+      "id": "v-school-024",
+      "en": "marker",
+      "picturable": true,
+      "scene": "One fat red felt-tip marker with the cap off."
+    },
+    {
+      "id": "v-school-025",
+      "en": "homework",
+      "picturable": true,
+      "scene": "Bean sitting at a desk at home doing homework with a pencil and workbook, lamp on, focused."
+    },
+    {
+      "id": "v-school-026",
+      "en": "worksheet",
+      "picturable": true,
+      "scene": "A single sheet of paper with simple drawings of apples, a circle and a star to color, pencil beside."
+    },
+    {
+      "id": "v-school-027",
+      "en": "recess",
+      "picturable": true,
+      "scene": "Bean on a school playground running happily toward a slide with arms out."
+    },
+    {
+      "id": "v-school-028",
+      "en": "lunchtime",
+      "picturable": true,
+      "scene": "Bean sitting at a table at school eating rice from a lunch tray with a spoon, happy."
+    },
+    {
+      "id": "v-school-029",
+      "en": "lunch box",
+      "picturable": true,
+      "scene": "An open colorful bento lunch box with rice, egg, vegetables and fruit in compartments."
+    },
+    {
+      "id": "v-school-030",
+      "en": "test",
+      "picturable": true,
+      "scene": "Bean at a desk with a pencil frowning in concentration over a paper, a small clock on the desk."
+    },
+    {
+      "id": "v-school-031",
+      "en": "spelling",
+      "picturable": false,
+      "scene": "",
+      "reason": "spelling cannot be shown without letters",
+      "lettering": {
+        "text": "Spelling",
+        "decoration": "a tiny pencil and a small gold star"
+      }
+    },
+    {
+      "id": "v-school-032",
+      "en": "reading",
+      "picturable": true,
+      "scene": "Bean sitting cross-legged holding an open picture book and reading it with great interest."
+    },
+    {
+      "id": "v-school-033",
+      "en": "writing",
+      "picturable": true,
+      "scene": "Bean holding a pencil and writing carefully on lined paper, tongue poking out in concentration."
+    },
+    {
+      "id": "v-school-034",
+      "en": "math",
+      "picturable": true,
+      "scene": "Bean counting colorful blocks and an abacus at a desk."
+    },
+    {
+      "id": "v-school-035",
+      "en": "letter",
+      "picturable": false,
+      "scene": "",
+      "reason": "alphabet letters cannot be shown without text",
+      "lettering": {
+        "text": "Letter",
+        "decoration": "a tiny alphabet toy block"
+      }
+    },
+    {
+      "id": "v-school-036",
+      "en": "word",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"word\" cannot be shown without text",
+      "lettering": {
+        "text": "Word",
+        "decoration": "a tiny open book with sparkles"
+      }
+    },
+    {
+      "id": "v-school-037",
+      "en": "sentence",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"sentence\" cannot be shown without text",
+      "lettering": {
+        "text": "Sentence",
+        "decoration": "a tiny pencil with a little dotted trail"
+      }
+    },
+    {
+      "id": "v-school-038",
+      "en": "alphabet",
+      "picturable": false,
+      "scene": "",
+      "reason": "alphabet cannot be shown without letters",
+      "lettering": {
+        "text": "ABC",
+        "decoration": "a tiny stack of three toy alphabet blocks",
+        "symbol": true
+      }
+    },
+    {
+      "id": "v-school-039",
+      "en": "lesson",
+      "picturable": true,
+      "scene": "A teacher showing a big picture of a butterfly life cycle to a small group of attentive kids."
+    },
+    {
+      "id": "v-school-040",
+      "en": "learn",
+      "picturable": true,
+      "scene": "Bean looking through a magnifying glass at a ladybug on a leaf, eyes wide with discovery."
+    },
+    {
+      "id": "v-school-041",
+      "en": "study",
+      "picturable": true,
+      "scene": "Bean studying at a desk with a stack of books and an open book, head propped on a hand."
+    },
+    {
+      "id": "v-school-042",
+      "en": "raise your hand",
+      "picturable": true,
+      "scene": "Bean sitting at a desk stretching one hand high up in the air, eager face."
+    },
+    {
+      "id": "v-school-043",
+      "en": "line up",
+      "picturable": true,
+      "scene": "A row of four preschoolers lined up one behind another, Bean in front, hands on shoulders."
+    },
+    {
+      "id": "v-school-044",
+      "en": "grade",
+      "picturable": false,
+      "scene": "",
+      "reason": "\"grade\" as school year level is abstract without numbers",
+      "lettering": {
+        "text": "Grade",
+        "decoration": "a tiny gold star sticker and a small pencil"
+      }
+    },
+    {
+      "id": "v-school-045",
+      "en": "kindergarten",
+      "picturable": true,
+      "scene": "Bean wearing a small backpack, waving at the gate of a kindergarten with colorful blocks on the wall."
+    },
+    {
+      "id": "v-school-046",
+      "en": "preschool",
+      "picturable": true,
+      "scene": "A small colorful preschool building with a rainbow-painted wall and a little slide in the yard."
+    },
+    {
+      "id": "v-school-047",
+      "en": "show and tell",
+      "picturable": true,
+      "scene": "Bean standing in front of seated classmates proudly holding up a toy dinosaur to show."
+    },
+    {
+      "id": "v-school-048",
+      "en": "field trip",
+      "picturable": true,
+      "scene": "A group of preschoolers holding hands walking behind a teacher toward a yellow school bus."
+    },
+    {
+      "id": "v-school-049",
+      "en": "project",
+      "picturable": true,
+      "scene": "Bean proudly presenting a handmade cardboard volcano model."
+    },
+    {
+      "id": "v-school-050",
+      "en": "report card",
+      "picturable": true,
+      "scene": "Bean holding up a folded paper card with gold stars, Mom smiling and clapping."
+    },
+    {
+      "id": "v-school-051",
+      "en": "circle time",
+      "picturable": true,
+      "scene": "A circle of preschoolers sitting cross-legged on a round rug around a teacher holding a picture book."
+    },
+    {
+      "id": "v-school-052",
+      "en": "name tag",
+      "picturable": true,
+      "scene": "Bean wearing a small rectangle name tag pinned to the shirt, pointing at it proudly."
+    },
+    {
+      "id": "v-school-053",
+      "en": "snack time",
+      "picturable": true,
+      "scene": "Bean sitting at a small school table happily holding a cracker and a little cup of juice."
+    },
+    {
+      "id": "v-school-054",
+      "en": "nap time",
+      "picturable": true,
+      "scene": "Bean asleep on a small school nap mat with a little pillow and blanket, a tiny sleep bubble above her."
+    },
+    {
+      "id": "v-school-055",
+      "en": "school gate",
+      "picturable": true,
+      "scene": "A small colorful school gate with an arch and open metal doors, a little flag on top and flowers on each side."
+    },
+    {
+      "id": "v-school-056",
+      "en": "gold star",
+      "picturable": true,
+      "scene": "Bean proudly pointing at a shiny gold star sticker on the back of her hand, beaming."
+    },
+    {
+      "id": "v-school-057",
+      "en": "class pet",
+      "picturable": true,
+      "scene": "A fluffy golden hamster in a small cage with a wheel and a water bottle, nibbling a seed."
+    },
+    {
+      "id": "v-school-058",
+      "en": "chalk",
+      "picturable": true,
+      "scene": "A small pile of colorful sticks of chalk, pink, blue, yellow and white, with a little chalk dust."
+    },
+    {
+      "id": "v-school-059",
+      "en": "first day",
+      "picturable": true,
+      "scene": "Bean with a big new backpack standing at a school gate, holding Mom's hand, looking excited and a little nervous."
+    },
+    {
+      "id": "v-school-060",
+      "en": "art class",
+      "picturable": true,
+      "scene": "Bean in a paint-splattered smock at a small easel painting a big colorful fish, paintbrush in hand."
+    },
+    {
+      "id": "v-school-061",
+      "en": "school bell",
+      "picturable": true,
+      "scene": "A shiny brass school bell with a wooden handle, ringing, with small sound lines around it."
+    },
+    {
+      "id": "v-school-062",
+      "en": "blackboard",
+      "picturable": true,
+      "scene": "A green-black classroom chalkboard with a wooden frame showing a simple chalk drawing of a flower and a sun, a chalk eraser on the ledge."
+    },
+    {
+      "id": "v-school-063",
+      "en": "locker",
+      "picturable": true,
+      "scene": "A single tall blue metal school locker with vents, its door slightly open showing a backpack and a few books inside."
+    },
+    {
+      "id": "v-school-064",
+      "en": "quiz",
+      "picturable": true,
+      "scene": "Bean at a desk proudly holding up a short worksheet with a big red check mark and a smiley face."
+    },
+    {
+      "id": "v-school-065",
+      "en": "music class",
+      "picturable": true,
+      "scene": "Bean happily banging a small drum with two sticks, music notes floating, a tambourine on the floor."
+    },
+    {
+      "id": "v-school-066",
+      "en": "partner",
+      "picturable": true,
+      "scene": "Bean and Bin sitting side by side working together on one puzzle, both reaching for the same piece and smiling."
+    },
+    {
+      "id": "v-school-067",
+      "en": "stapler",
+      "picturable": true,
+      "scene": "A red office stapler seen from the side at a slight angle, a few stapled sheets of paper beside it."
+    },
+    {
+      "id": "v-school-068",
+      "en": "pay attention",
+      "picturable": true,
+      "scene": "Bean sitting up straight at a small desk with wide focused eyes and her hands folded, ears perked, looking forward."
+    },
+    {
+      "id": "v-school-069",
+      "en": "summer break",
+      "picturable": true,
+      "scene": "Bean in a sun hat jumping happily on the sand with a beach bucket, a beach ball beside her."
+    },
+    {
+      "id": "v-school-070",
+      "en": "absent",
+      "picturable": true,
+      "scene": "A row of three small classroom chairs, two with backpacks hanging on them and the middle one empty, a lonely look."
+    },
+    {
+      "id": "v-school-071",
+      "en": "textbook",
+      "picturable": true,
+      "scene": "A thick hardcover school textbook with a colorful globe and plant cover, standing slightly open at a 3/4 angle."
+    },
+    {
+      "id": "v-school-072",
+      "en": "calculator",
+      "picturable": true,
+      "scene": "A gray pocket calculator with big round colorful buttons and a small blank screen, seen from the front."
+    },
+    {
+      "id": "v-school-073",
+      "en": "dictionary",
+      "picturable": true,
+      "scene": "Bean flipping through a big thick open dictionary with a magnifying glass, eyebrows raised with interest."
+    },
+    {
+      "id": "v-school-074",
+      "en": "timetable",
+      "picturable": false,
+      "scene": "",
+      "reason": "a chart that needs text to read",
+      "lettering": {
+        "text": "Timetable",
+        "decoration": "a tiny clock beside a small pencil"
+      }
+    },
+    {
+      "id": "v-school-075",
+      "en": "hand in",
+      "picturable": true,
+      "scene": "Bean holding out a neat sheet of paper with both hands toward a teacher's desk, a proud smile."
+    },
+    {
+      "id": "v-school-076",
+      "en": "school year",
+      "picturable": false,
+      "scene": "",
+      "reason": "abstract time span",
+      "lettering": {
+        "text": "School year",
+        "decoration": "a tiny backpack next to a small calendar"
+      }
+    },
+    {
+      "id": "v-school-077",
+      "en": "graduation",
+      "picturable": true,
+      "scene": "Bean in a small graduation cap and gown holding a rolled diploma tied with a red ribbon, beaming proudly."
+    },
+    {
+      "id": "v-school-078",
+      "en": "attendance",
+      "picturable": true,
+      "scene": "Bean at her desk raising her hand high with a cheerful smile, a teacher holding a clipboard in front of the class."
+    }
+  ]
+}

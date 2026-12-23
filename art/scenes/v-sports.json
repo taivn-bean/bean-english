@@ -1,0 +1,483 @@
+{
+  "deckId": "v-sports",
+  "items": [
+    {
+      "id": "v-sports-001",
+      "en": "soccer",
+      "picturable": true,
+      "scene": "Bean kicking a black-and-white soccer ball mid-swing, one leg stretched forward, motion lines behind the ball."
+    },
+    {
+      "id": "v-sports-002",
+      "en": "basketball",
+      "picturable": true,
+      "scene": "Bean jumping to throw an orange basketball toward a small hoop with a net."
+    },
+    {
+      "id": "v-sports-003",
+      "en": "baseball",
+      "picturable": true,
+      "scene": "Bean swinging a baseball bat at a white baseball flying in, wearing a baseball cap."
+    },
+    {
+      "id": "v-sports-004",
+      "en": "tennis",
+      "picturable": true,
+      "scene": "Bean swinging a tennis racket at a fuzzy yellow-green tennis ball in mid-air."
+    },
+    {
+      "id": "v-sports-005",
+      "en": "badminton",
+      "picturable": true,
+      "scene": "Bean swinging a badminton racket to hit a white feathered shuttlecock flying above."
+    },
+    {
+      "id": "v-sports-006",
+      "en": "swimming",
+      "picturable": true,
+      "scene": "Bean swimming freestyle in blue water with arms reaching forward, wearing goggles, splashes around."
+    },
+    {
+      "id": "v-sports-007",
+      "en": "volleyball",
+      "picturable": true,
+      "scene": "Bean leaping to hit a white-and-blue volleyball with both hands up high."
+    },
+    {
+      "id": "v-sports-008",
+      "en": "ping-pong",
+      "picturable": true,
+      "scene": "Bean hitting a small white ping-pong ball with a red paddle over a tiny green table net."
+    },
+    {
+      "id": "v-sports-009",
+      "en": "karate",
+      "picturable": true,
+      "scene": "Bean in a white karate uniform with a belt doing a high side kick, fierce happy face."
+    },
+    {
+      "id": "v-sports-010",
+      "en": "gymnastics",
+      "picturable": true,
+      "scene": "Bean doing a cartwheel on a mat with legs spread wide in the air, motion lines."
+    },
+    {
+      "id": "v-sports-011",
+      "en": "skating",
+      "picturable": true,
+      "scene": "Bean rolling forward on roller skates with arms out for balance and a helmet on, motion lines."
+    },
+    {
+      "id": "v-sports-012",
+      "en": "bowling",
+      "picturable": true,
+      "scene": "A big bowling ball knocking over white bowling pins that are flying in all directions."
+    },
+    {
+      "id": "v-sports-013",
+      "en": "golf",
+      "picturable": true,
+      "scene": "A small white golf ball sitting on a tee beside a golf club resting on the ground."
+    },
+    {
+      "id": "v-sports-014",
+      "en": "race",
+      "picturable": true,
+      "scene": "Bean and Mochi running side by side toward a finish ribbon, both leaning forward, motion lines."
+    },
+    {
+      "id": "v-sports-015",
+      "en": "team",
+      "picturable": true,
+      "scene": "Three kids in matching red jerseys huddled together with hands stacked in the middle, cheering."
+    },
+    {
+      "id": "v-sports-016",
+      "en": "score",
+      "picturable": true,
+      "scene": "Bean kicking a ball into a small goal net with arms up in celebration."
+    },
+    {
+      "id": "v-sports-017",
+      "en": "win",
+      "picturable": true,
+      "scene": "Bean jumping high with both fists raised in victory, holding a small gold trophy, huge grin."
+    },
+    {
+      "id": "v-sports-018",
+      "en": "lose",
+      "picturable": true,
+      "scene": "Bean sitting on the ground with a small disappointed pout while Mom gently pats Bean's shoulder."
+    },
+    {
+      "id": "v-sports-019",
+      "en": "goal",
+      "picturable": true,
+      "scene": "A soccer ball flying into the back of a white goal net, net bulging."
+    },
+    {
+      "id": "v-sports-020",
+      "en": "goalie",
+      "picturable": true,
+      "scene": "A goalkeeper in gloves diving sideways to catch a soccer ball."
+    },
+    {
+      "id": "v-sports-021",
+      "en": "referee",
+      "picturable": true,
+      "scene": "A referee in a black-and-white striped shirt blowing a whistle and holding up a yellow card."
+    },
+    {
+      "id": "v-sports-022",
+      "en": "coach",
+      "picturable": true,
+      "scene": "A friendly coach with a cap and a whistle around the neck, holding a clipboard and cheering."
+    },
+    {
+      "id": "v-sports-023",
+      "en": "player",
+      "picturable": true,
+      "scene": "A soccer player in a blue jersey and shin guards dribbling a ball, running fast."
+    },
+    {
+      "id": "v-sports-024",
+      "en": "practice",
+      "picturable": true,
+      "scene": "Bean kicking a ball again and again at a small goal with determined sweaty face, several balls around."
+    },
+    {
+      "id": "v-sports-025",
+      "en": "helmet",
+      "picturable": true,
+      "scene": "Bean putting on a bright red bike helmet and buckling the chin strap."
+    },
+    {
+      "id": "v-sports-026",
+      "en": "medal",
+      "picturable": true,
+      "scene": "A shiny gold medal with a red-and-blue ribbon, shown large."
+    },
+    {
+      "id": "v-sports-027",
+      "en": "trophy",
+      "picturable": true,
+      "scene": "A big shiny golden trophy cup with two handles on a small base."
+    },
+    {
+      "id": "v-sports-028",
+      "en": "whistle",
+      "picturable": true,
+      "scene": "A silver whistle on a red lanyard, small sound lines coming out of it."
+    },
+    {
+      "id": "v-sports-029",
+      "en": "field",
+      "picturable": true,
+      "scene": "A big green grass soccer field with white lines and a goal at each end, seen from above."
+    },
+    {
+      "id": "v-sports-030",
+      "en": "court",
+      "picturable": true,
+      "scene": "An orange basketball court with painted lines and one hoop at the end, seen from above at an angle."
+    },
+    {
+      "id": "v-sports-031",
+      "en": "net",
+      "picturable": true,
+      "scene": "A white goal net in a red frame with a ball swishing into it."
+    },
+    {
+      "id": "v-sports-032",
+      "en": "goggles",
+      "picturable": true,
+      "scene": "A pair of blue swimming goggles with a stretchy strap, shown large."
+    },
+    {
+      "id": "v-sports-033",
+      "en": "racket",
+      "picturable": true,
+      "scene": "A tennis racket with a round head and taut strings, shown large and diagonal."
+    },
+    {
+      "id": "v-sports-034",
+      "en": "finish line",
+      "picturable": true,
+      "scene": "Bean running through a red finish ribbon with arms up, the ribbon breaking."
+    },
+    {
+      "id": "v-sports-035",
+      "en": "first place",
+      "picturable": true,
+      "scene": "Bean standing on the top step of a three-step winners podium holding up a gold medal."
+    },
+    {
+      "id": "v-sports-036",
+      "en": "cheer",
+      "picturable": true,
+      "scene": "Bean jumping with arms up waving two pompoms, cheering with a huge open-mouth smile."
+    },
+    {
+      "id": "v-sports-037",
+      "en": "good sport",
+      "picturable": true,
+      "scene": "Bean shaking hands with another kid after a game, both smiling, a ball on the ground."
+    },
+    {
+      "id": "v-sports-038",
+      "en": "rules",
+      "picturable": false,
+      "scene": "",
+      "reason": "Rules are an abstract idea that one picture cannot show without words",
+      "lettering": {
+        "text": "Rules",
+        "decoration": "a tiny whistle and a small checklist clipboard"
+      }
+    },
+    {
+      "id": "v-sports-039",
+      "en": "turn",
+      "picturable": true,
+      "scene": "Bean pointing at another kid and handing over a pair of dice with a smile."
+    },
+    {
+      "id": "v-sports-040",
+      "en": "game",
+      "picturable": true,
+      "scene": "Bean, Mom and Dad sitting around a board game, laughing and playing together."
+    },
+    {
+      "id": "v-sports-041",
+      "en": "hide-and-seek",
+      "picturable": true,
+      "scene": "Bean peeking out from behind a curtain with a giggle while Mochi covers its eyes with its paws."
+    },
+    {
+      "id": "v-sports-042",
+      "en": "tag",
+      "picturable": true,
+      "scene": "Bean running and reaching out to tap another kid on the back, both laughing, motion lines."
+    },
+    {
+      "id": "v-sports-043",
+      "en": "board game",
+      "picturable": true,
+      "scene": "A colorful board game with a winding path, small game pieces and a pair of dice."
+    },
+    {
+      "id": "v-sports-044",
+      "en": "cards",
+      "picturable": true,
+      "scene": "A small fanned-out hand of playing cards showing red hearts and black spades."
+    },
+    {
+      "id": "v-sports-045",
+      "en": "dice",
+      "picturable": true,
+      "scene": "A pair of white dice with black dots tumbling in mid-air, motion lines."
+    },
+    {
+      "id": "v-sports-046",
+      "en": "tic-tac-toe",
+      "picturable": true,
+      "scene": "A tic-tac-toe grid drawn in chalk with Xs and Os, three Os in a diagonal row."
+    },
+    {
+      "id": "v-sports-047",
+      "en": "rock paper scissors",
+      "picturable": true,
+      "scene": "Three hands shown together making rock, paper and scissors shapes."
+    },
+    {
+      "id": "v-sports-048",
+      "en": "Simon says",
+      "picturable": true,
+      "scene": "Bean standing on one foot touching the nose with one finger, following a game command."
+    },
+    {
+      "id": "v-sports-049",
+      "en": "musical chairs",
+      "picturable": true,
+      "scene": "A circle of small chairs with kids dashing around them, one kid sitting down quickly."
+    },
+    {
+      "id": "v-sports-050",
+      "en": "hopscotch",
+      "picturable": true,
+      "scene": "Bean hopping on one foot across chalk-drawn hopscotch squares on the ground with a small stone."
+    },
+    {
+      "id": "v-sports-051",
+      "en": "ready, set, go",
+      "picturable": true,
+      "scene": "Bean crouching at a starting line in a runner's ready pose, about to sprint."
+    },
+    {
+      "id": "v-sports-052",
+      "en": "tug-of-war",
+      "picturable": true,
+      "scene": "Bean and Mochi pulling opposite ends of a thick rope, leaning back hard with strained happy faces."
+    },
+    {
+      "id": "v-sports-053",
+      "en": "stadium",
+      "picturable": true,
+      "scene": "A round open-air stadium seen from above at a 3/4 angle with green field, white lines and colorful seats around."
+    },
+    {
+      "id": "v-sports-054",
+      "en": "jog",
+      "picturable": true,
+      "scene": "Dad and Bean jogging side by side in sporty clothes at an easy pace, both smiling, small motion lines behind."
+    },
+    {
+      "id": "v-sports-055",
+      "en": "yoga",
+      "picturable": true,
+      "scene": "Bean on a purple mat in a tree pose, standing on one leg with hands pressed together above her head, peaceful smile."
+    },
+    {
+      "id": "v-sports-056",
+      "en": "taekwondo",
+      "picturable": true,
+      "scene": "Bean in a white martial arts uniform with a yellow belt doing a high side kick, determined smile, small motion lines."
+    },
+    {
+      "id": "v-sports-057",
+      "en": "hockey",
+      "picturable": true,
+      "scene": "An ice hockey stick and a black puck lying on a small patch of pale blue ice, with a few ice shavings."
+    },
+    {
+      "id": "v-sports-058",
+      "en": "surfing",
+      "picturable": true,
+      "scene": "Bean balancing on a bright yellow surfboard riding a small curling blue wave, arms out wide, big excited grin."
+    },
+    {
+      "id": "v-sports-059",
+      "en": "skateboard",
+      "picturable": true,
+      "scene": "A colorful skateboard with a red deck and four blue wheels, shown in 3/4 view."
+    },
+    {
+      "id": "v-sports-060",
+      "en": "ski",
+      "picturable": true,
+      "scene": "Bean in a puffy red snow jacket and goggles gliding down a small snowy slope on skis with poles, snow spray behind."
+    },
+    {
+      "id": "v-sports-061",
+      "en": "cycling",
+      "picturable": true,
+      "scene": "Dad in a helmet pedaling a road bike fast while leaning forward, legs pumping, small motion lines behind the wheels."
+    },
+    {
+      "id": "v-sports-062",
+      "en": "relay race",
+      "picturable": true,
+      "scene": "Bin reaching out to hand a red baton to Bean, who is already starting to run, both focused and smiling."
+    },
+    {
+      "id": "v-sports-063",
+      "en": "dodgeball",
+      "picturable": true,
+      "scene": "Bean jumping sideways with a funny face as a soft red rubber ball flies past her, small motion lines on the ball."
+    },
+    {
+      "id": "v-sports-064",
+      "en": "jumping jacks",
+      "picturable": true,
+      "scene": "Bin mid-jump with arms raised high and legs spread out in a star shape, cheerful face, small motion lines."
+    },
+    {
+      "id": "v-sports-065",
+      "en": "jersey",
+      "picturable": true,
+      "scene": "A bright orange sports team shirt with white stripes down the sleeves, shown flat from the back, plain without numbers."
+    },
+    {
+      "id": "v-sports-066",
+      "en": "knee pads",
+      "picturable": true,
+      "scene": "Bean kneeling and showing off two chunky blue protective pads strapped over her knees, thumbs up."
+    },
+    {
+      "id": "v-sports-067",
+      "en": "baseball bat",
+      "picturable": true,
+      "scene": "A smooth wooden baseball bat lying diagonally next to a white baseball with red stitching."
+    },
+    {
+      "id": "v-sports-068",
+      "en": "basketball hoop",
+      "picturable": true,
+      "scene": "An orange basketball hoop with a white net on a small backboard, an orange ball dropping through the net."
+    },
+    {
+      "id": "v-sports-069",
+      "en": "dribble",
+      "picturable": true,
+      "scene": "Bin bouncing an orange basketball with one hand while running, eyes forward, small bounce lines under the ball."
+    },
+    {
+      "id": "v-sports-070",
+      "en": "teammate",
+      "picturable": true,
+      "scene": "Bean and Bin in matching green sports shirts giving each other a big high five, both jumping happily."
+    },
+    {
+      "id": "v-sports-071",
+      "en": "champion",
+      "picturable": true,
+      "scene": "Bean standing on the top step of a small podium holding a big golden trophy over her head, confetti around."
+    },
+    {
+      "id": "v-sports-072",
+      "en": "tournament",
+      "picturable": false,
+      "scene": "",
+      "reason": "A competition with many games has no single picture",
+      "lettering": {
+        "text": "Tournament",
+        "decoration": "a tiny gold trophy with a small flag"
+      }
+    },
+    {
+      "id": "v-sports-073",
+      "en": "halftime",
+      "picturable": true,
+      "scene": "Bean in a soccer uniform sitting on a bench sipping from a water bottle, a sliced orange beside her and a ball at her feet."
+    },
+    {
+      "id": "v-sports-074",
+      "en": "push-up",
+      "picturable": true,
+      "scene": "Dad doing a push-up on the floor with straight arms while Bean lies on his back giggling."
+    },
+    {
+      "id": "v-sports-075",
+      "en": "cartwheel",
+      "picturable": true,
+      "scene": "Bean upside down in the middle of a sideways wheel, hands on the ground and legs spread wide in the air, hair flying."
+    },
+    {
+      "id": "v-sports-076",
+      "en": "high jump",
+      "picturable": true,
+      "scene": "Bin leaping backward over a thin horizontal bar with his body arched high, landing mat below, small motion lines."
+    },
+    {
+      "id": "v-sports-077",
+      "en": "handstand",
+      "picturable": true,
+      "scene": "Bean upside down balancing on her hands with legs straight up in the air, hair hanging down, grinning."
+    },
+    {
+      "id": "v-sports-078",
+      "en": "balance beam",
+      "picturable": true,
+      "scene": "Bean walking carefully on a low narrow wooden beam with arms stretched out to both sides, tongue out in focus."
+    }
+  ]
+}
