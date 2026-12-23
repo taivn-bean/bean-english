@@ -1,0 +1,206 @@
+{
+  "topicId": "cp-softeners",
+  "phrases": [
+    {
+      "id": "cp-softeners-001",
+      "en": "Well...",
+      "vi": "Thì...",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-softeners-002",
+      "en": "Let me see...",
+      "vi": "Để coi...",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-softeners-003",
+      "en": "Excuse me.",
+      "vi": "Xin lỗi cho hỏi.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-004",
+      "en": "Actually, I think it's Tuesday.",
+      "vi": "Thật ra mình nghĩ là thứ Ba.",
+      "cefr": "A2",
+      "register": "casual",
+      "noteVi": "Dùng để sửa nhẹ thông tin, không mang nghĩa \"thực tế là\"."
+    },
+    {
+      "id": "cp-softeners-005",
+      "en": "You know what I mean?",
+      "vi": "Bạn hiểu ý mình không?",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-softeners-006",
+      "en": "Kind of.",
+      "vi": "Kiểu kiểu vậy.",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-softeners-007",
+      "en": "Just a second.",
+      "vi": "Chờ chút xíu.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-008",
+      "en": "I mean, it's okay.",
+      "vi": "Ý mình là, cũng được.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-009",
+      "en": "I was wondering if you could help me.",
+      "vi": "Không biết bạn có thể giúp mình không.",
+      "cefr": "B1",
+      "register": "neutral",
+      "noteVi": "Lịch sự hơn nhiều so với \"Help me\"."
+    },
+    {
+      "id": "cp-softeners-010",
+      "en": "Do you think you could ___?",
+      "vi": "Bạn nghĩ bạn có thể ___ không?",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "help me",
+          "vi": "giúp mình"
+        },
+        {
+          "en": "wait a bit",
+          "vi": "chờ chút"
+        },
+        {
+          "en": "call me later",
+          "vi": "gọi lại sau"
+        },
+        {
+          "en": "check this",
+          "vi": "xem cái này"
+        }
+      ]
+    },
+    {
+      "id": "cp-softeners-011",
+      "en": "How should I put it...",
+      "vi": "Nói sao ta...",
+      "cefr": "B1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-softeners-012",
+      "en": "It's just that I'm a bit tired.",
+      "vi": "Chỉ là mình hơi mệt thôi.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-013",
+      "en": "That's a good question.",
+      "vi": "Câu hỏi hay đó.",
+      "cefr": "B1",
+      "register": "neutral",
+      "noteVi": "Hay dùng để có thêm thời gian suy nghĩ."
+    },
+    {
+      "id": "cp-softeners-014",
+      "en": "If you don't mind, I'll sit here.",
+      "vi": "Nếu bạn không phiền, mình ngồi đây nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-015",
+      "en": "I'm not sure, but maybe we could try again.",
+      "vi": "Mình không chắc, mà có lẽ mình thử lại xem.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-016",
+      "en": "It might be a good idea to ask first.",
+      "vi": "Có lẽ nên hỏi trước thì hơn.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-017",
+      "en": "Sorry to interrupt, but...",
+      "vi": "Xin lỗi ngắt lời, nhưng mà...",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-018",
+      "en": "To be fair, it wasn't easy.",
+      "vi": "Công bằng mà nói, nó không dễ đâu.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-softeners-019",
+      "en": "I'd appreciate it if you could reply soon.",
+      "vi": "Tôi sẽ rất cảm kích nếu anh/chị phản hồi sớm.",
+      "cefr": "C1",
+      "register": "formal"
+    },
+    {
+      "id": "cp-softeners-020",
+      "en": "I hope you don't mind me asking, but how old is she?",
+      "vi": "Mong bạn không phiền mình hỏi, cô ấy bao nhiêu tuổi?",
+      "cefr": "C1",
+      "register": "neutral"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-softeners-d01",
+      "titleEn": "Asking a neighbor politely",
+      "titleVi": "Nhờ hàng xóm lịch sự",
+      "cefr": "B1",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, sorry to bother you.",
+          "vi": "Xin lỗi, làm phiền bạn chút."
+        },
+        {
+          "speaker": "B",
+          "en": "No problem. What's up?",
+          "vi": "Không sao. Có gì vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "Well, I was wondering if you could turn the music down a bit.",
+          "vi": "À, không biết bạn có thể vặn nhỏ nhạc chút được không."
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, sorry! Was it too loud?",
+          "vi": "Ôi, xin lỗi! Lớn quá hả?"
+        },
+        {
+          "speaker": "A",
+          "en": "Just a little. It's just that my baby is sleeping.",
+          "vi": "Hơi hơi thôi. Chỉ là con mình đang ngủ."
+        },
+        {
+          "speaker": "B",
+          "en": "Of course. I'll turn it down right now.",
+          "vi": "Dĩ nhiên rồi. Mình vặn nhỏ liền."
+        }
+      ]
+    }
+  ]
+}

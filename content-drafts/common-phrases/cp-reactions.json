@@ -1,0 +1,214 @@
+{
+  "topicId": "cp-reactions",
+  "phrases": [
+    {
+      "id": "cp-reactions-001",
+      "en": "Wow, that's amazing!",
+      "vi": "Woa, tuyệt quá!",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-002",
+      "en": "Really?",
+      "vi": "Thật hả?",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-003",
+      "en": "No way!",
+      "vi": "Không thể nào!",
+      "cefr": "A1",
+      "register": "casual",
+      "noteVi": "Thể hiện ngạc nhiên, không phải từ chối."
+    },
+    {
+      "id": "cp-reactions-004",
+      "en": "That's great news!",
+      "vi": "Tin vui quá!",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-reactions-005",
+      "en": "Oh no, I'm sorry.",
+      "vi": "Ôi, tiếc quá.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-reactions-006",
+      "en": "Cool!",
+      "vi": "Hay đó!",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-007",
+      "en": "That makes sense.",
+      "vi": "Vậy là hợp lý.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-reactions-008",
+      "en": "Good for you!",
+      "vi": "Mừng cho bạn nha!",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-009",
+      "en": "That's so ___!",
+      "vi": "Vậy ___ thiệt!",
+      "cefr": "A2",
+      "register": "casual",
+      "slots": [
+        {
+          "en": "funny",
+          "vi": "buồn cười"
+        },
+        {
+          "en": "sweet",
+          "vi": "dễ thương"
+        },
+        {
+          "en": "weird",
+          "vi": "kỳ"
+        },
+        {
+          "en": "annoying",
+          "vi": "bực mình"
+        },
+        {
+          "en": "exciting",
+          "vi": "hào hứng"
+        }
+      ]
+    },
+    {
+      "id": "cp-reactions-010",
+      "en": "I can't believe it!",
+      "vi": "Không tin nổi!",
+      "cefr": "A2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-011",
+      "en": "Congratulations!",
+      "vi": "Chúc mừng nha!",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "Thank you!",
+        "vi": "Cảm ơn nha!"
+      }
+    },
+    {
+      "id": "cp-reactions-012",
+      "en": "You must be so excited!",
+      "vi": "Chắc bạn háo hức lắm!",
+      "cefr": "B1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-013",
+      "en": "That's a shame.",
+      "vi": "Tiếc thật.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-reactions-014",
+      "en": "Oh, I see.",
+      "vi": "À, ra vậy.",
+      "cefr": "B1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-015",
+      "en": "Tell me about it.",
+      "vi": "Ai mà chẳng biết.",
+      "cefr": "B1",
+      "register": "casual",
+      "noteVi": "Ý là \"mình cũng thấy vậy\", không phải nhờ kể."
+    },
+    {
+      "id": "cp-reactions-016",
+      "en": "What a relief!",
+      "vi": "Nhẹ cả người!",
+      "cefr": "B1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-017",
+      "en": "I'm so jealous!",
+      "vi": "Ghen tị quá đi!",
+      "cefr": "B2",
+      "register": "casual",
+      "noteVi": "Nói đùa vui, không mang nghĩa xấu."
+    },
+    {
+      "id": "cp-reactions-018",
+      "en": "That must have been tough.",
+      "vi": "Chắc vụ đó khó khăn lắm.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-reactions-019",
+      "en": "You've got to be kidding me.",
+      "vi": "Bạn giỡn hả trời.",
+      "cefr": "B2",
+      "register": "casual"
+    },
+    {
+      "id": "cp-reactions-020",
+      "en": "I'm lost for words.",
+      "vi": "Mình không biết nói gì luôn.",
+      "cefr": "C1",
+      "register": "neutral"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-reactions-d01",
+      "titleEn": "Sharing good news",
+      "titleVi": "Báo tin vui",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Guess what? I got the job!",
+          "vi": "Đoán xem? Mình được nhận việc rồi!"
+        },
+        {
+          "speaker": "B",
+          "en": "No way! Congratulations!",
+          "vi": "Không thể nào! Chúc mừng nha!"
+        },
+        {
+          "speaker": "A",
+          "en": "Thanks! I start next month.",
+          "vi": "Cảm ơn! Tháng sau mình bắt đầu."
+        },
+        {
+          "speaker": "B",
+          "en": "You must be so excited!",
+          "vi": "Chắc bạn háo hức lắm!"
+        },
+        {
+          "speaker": "A",
+          "en": "I am. And a little nervous.",
+          "vi": "Đúng vậy. Mà cũng hơi lo."
+        },
+        {
+          "speaker": "B",
+          "en": "That makes sense. You'll do great.",
+          "vi": "Vậy cũng phải. Bạn sẽ làm tốt thôi."
+        }
+      ]
+    }
+  ]
+}

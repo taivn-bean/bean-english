@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cp-greetings",
+    "order": 1,
+    "icon": "hand",
+    "titleEn": "Greetings & goodbyes",
+    "titleVi": "Chào hỏi & tạm biệt",
+    "descriptionVi": "Chào khi gặp, hỏi thăm và chào tạm biệt sao cho tự nhiên."
+  },
+  {
+    "id": "cp-small-talk",
+    "order": 2,
+    "icon": "message-circle-more",
+    "titleEn": "Small talk",
+    "titleVi": "Chuyện phiếm",
+    "descriptionVi": "Mấy câu mở lời và giữ cuộc trò chuyện ngắn khi gặp người quen hoặc người lạ."
+  },
+  {
+    "id": "cp-introductions",
+    "order": 3,
+    "icon": "users",
+    "titleEn": "Introducing yourself",
+    "titleVi": "Giới thiệu bản thân",
+    "descriptionVi": "Giới thiệu tên, công việc, quê quán và làm quen người mới."
+  },
+  {
+    "id": "cp-thanks-sorry",
+    "order": 4,
+    "icon": "hand-heart",
+    "titleEn": "Thanking & apologizing",
+    "titleVi": "Cảm ơn & xin lỗi",
+    "descriptionVi": "Cảm ơn, xin lỗi và đáp lại cho đúng mức độ."
+  },
+  {
+    "id": "cp-clarifying",
+    "order": 5,
+    "icon": "circle-question-mark",
+    "titleEn": "Asking to repeat & clarify",
+    "titleVi": "Nhờ nhắc lại & hỏi rõ",
+    "descriptionVi": "Khi nghe không kịp hoặc chưa hiểu, đừng im lặng — hỏi lại cho lịch sự."
+  },
+  {
+    "id": "cp-agree-disagree",
+    "order": 6,
+    "icon": "handshake",
+    "titleEn": "Agreeing & disagreeing",
+    "titleVi": "Đồng ý & không đồng ý",
+    "descriptionVi": "Đồng ý, phản đối nhẹ nhàng mà không làm mất lòng."
+  },
+  {
+    "id": "cp-opinions",
+    "order": 7,
+    "icon": "lightbulb",
+    "titleEn": "Giving opinions",
+    "titleVi": "Nêu ý kiến",
+    "descriptionVi": "Nói suy nghĩ của mình, hỏi ý người khác và đưa lý do."
+  },
+  {
+    "id": "cp-reactions",
+    "order": 8,
+    "icon": "message-square-quote",
+    "titleEn": "Reactions & feelings",
+    "titleVi": "Phản ứng & cảm xúc",
+    "descriptionVi": "Những câu phản ứng ngắn giúp cuộc trò chuyện tự nhiên và có cảm xúc."
+  },
+  {
+    "id": "cp-plans",
+    "order": 9,
+    "icon": "calendar-days",
+    "titleEn": "Making plans & invitations",
+    "titleVi": "Hẹn hò & mời",
+    "descriptionVi": "Rủ đi chơi, hẹn giờ, nhận lời hoặc từ chối khéo."
+  },
+  {
+    "id": "cp-requests-offers",
+    "order": 10,
+    "icon": "sparkles",
+    "titleEn": "Requests & offers",
+    "titleVi": "Nhờ vả & đề nghị giúp",
+    "descriptionVi": "Nhờ người khác làm gì đó và đề nghị giúp một cách lịch sự."
+  },
+  {
+    "id": "cp-phone-video",
+    "order": 11,
+    "icon": "tablet-smartphone",
+    "titleEn": "On the phone & video calls",
+    "titleVi": "Gọi điện & gọi video",
+    "descriptionVi": "Nhấc máy, để lại lời nhắn và xử lý trục trặc khi gọi video."
+  },
+  {
+    "id": "cp-cafe-restaurant",
+    "order": 12,
+    "icon": "utensils",
+    "titleEn": "At a café or restaurant",
+    "titleVi": "Ở quán cà phê, nhà hàng",
+    "descriptionVi": "Gọi món, hỏi thực đơn và tính tiền."
+  },
+  {
+    "id": "cp-shopping",
+    "order": 13,
+    "icon": "shopping-cart",
+    "titleEn": "Shopping & paying",
+    "titleVi": "Mua sắm & trả tiền",
+    "descriptionVi": "Hỏi giá, thử đồ, trả tiền và đổi trả hàng."
+  },
+  {
+    "id": "cp-directions",
+    "order": 14,
+    "icon": "car",
+    "titleEn": "Directions & getting around",
+    "titleVi": "Hỏi đường & đi lại",
+    "descriptionVi": "Hỏi đường, đi taxi/xe buýt và chỉ đường cho người khác."
+  },
+  {
+    "id": "cp-at-work",
+    "order": 15,
+    "icon": "notebook-pen",
+    "titleEn": "At work",
+    "titleVi": "Ở chỗ làm",
+    "descriptionVi": "Câu dùng trong họp, trao đổi công việc và nói về email, deadline."
+  },
+  {
+    "id": "cp-softeners",
+    "order": 16,
+    "icon": "sparkles",
+    "titleEn": "Polite softeners & fillers",
+    "titleVi": "Nói mềm mỏng & từ đệm",
+    "descriptionVi": "Từ đệm và cách nói nhẹ nhàng giúp bạn nghe lịch sự, tự nhiên và có thời gian suy nghĩ."
+  }
+]

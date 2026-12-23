@@ -1,0 +1,291 @@
+{
+  "topicId": "cp-cafe-restaurant",
+  "phrases": [
+    {
+      "id": "cp-cafe-restaurant-001",
+      "en": "A table for ___, please.",
+      "vi": "Cho bàn ___ người.",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "two",
+          "vi": "hai"
+        },
+        {
+          "en": "four",
+          "vi": "bốn"
+        },
+        {
+          "en": "one",
+          "vi": "một"
+        },
+        {
+          "en": "six",
+          "vi": "sáu"
+        }
+      ]
+    },
+    {
+      "id": "cp-cafe-restaurant-002",
+      "en": "Can I have the menu, please?",
+      "vi": "Cho mình xem thực đơn được không?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-003",
+      "en": "I'd like ___, please.",
+      "vi": "Cho mình ___.",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "a coffee",
+          "vi": "một ly cà phê"
+        },
+        {
+          "en": "an iced tea",
+          "vi": "một ly trà đá"
+        },
+        {
+          "en": "the chicken",
+          "vi": "món gà"
+        },
+        {
+          "en": "some water",
+          "vi": "chút nước"
+        },
+        {
+          "en": "a croissant",
+          "vi": "một cái bánh sừng bò"
+        }
+      ]
+    },
+    {
+      "id": "cp-cafe-restaurant-004",
+      "en": "Can we have the check, please?",
+      "vi": "Tính tiền giùm mình nha.",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Người Mỹ nói \"check\", người Anh nói \"bill\"."
+    },
+    {
+      "id": "cp-cafe-restaurant-005",
+      "en": "It's delicious!",
+      "vi": "Ngon quá!",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-006",
+      "en": "For here or to go?",
+      "vi": "Dùng tại chỗ hay mang đi?",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "To go, please.",
+        "vi": "Mang đi nha."
+      }
+    },
+    {
+      "id": "cp-cafe-restaurant-007",
+      "en": "What do you recommend?",
+      "vi": "Bạn gợi ý món nào?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-008",
+      "en": "Is it spicy?",
+      "vi": "Món này cay không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-009",
+      "en": "No ice, please.",
+      "vi": "Đừng bỏ đá nha.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-010",
+      "en": "Could I get it with less sugar?",
+      "vi": "Cho mình ít đường được không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-011",
+      "en": "I'm allergic to ___.",
+      "vi": "Mình bị dị ứng ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "peanuts",
+          "vi": "đậu phộng"
+        },
+        {
+          "en": "shrimp",
+          "vi": "tôm"
+        },
+        {
+          "en": "milk",
+          "vi": "sữa"
+        },
+        {
+          "en": "eggs",
+          "vi": "trứng"
+        }
+      ]
+    },
+    {
+      "id": "cp-cafe-restaurant-012",
+      "en": "Are you ready to order?",
+      "vi": "Anh chị gọi món chưa ạ?",
+      "cefr": "B1",
+      "register": "neutral",
+      "reply": {
+        "en": "Just a few more minutes, please.",
+        "vi": "Cho mình thêm vài phút nha."
+      }
+    },
+    {
+      "id": "cp-cafe-restaurant-013",
+      "en": "We're still deciding.",
+      "vi": "Tụi mình đang chọn.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-014",
+      "en": "Excuse me, this isn't what I ordered.",
+      "vi": "Xin lỗi, đây không phải món mình gọi.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-015",
+      "en": "Can we split the bill?",
+      "vi": "Mình chia tiền được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-016",
+      "en": "This one's on me.",
+      "vi": "Lần này mình bao.",
+      "cefr": "B1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-cafe-restaurant-017",
+      "en": "Could we get this to go?",
+      "vi": "Gói phần này mang về giùm được không?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-018",
+      "en": "Is service included?",
+      "vi": "Có tính phí phục vụ chưa?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-cafe-restaurant-019",
+      "en": "Could you hold the onions?",
+      "vi": "Đừng bỏ hành giùm nha.",
+      "cefr": "C1",
+      "register": "neutral",
+      "noteVi": "\"Hold\" ở đây nghĩa là bỏ ra, không cho vào."
+    },
+    {
+      "id": "cp-cafe-restaurant-020",
+      "en": "Could I see the wine list, please?",
+      "vi": "Cho tôi xem danh sách rượu vang được không?",
+      "cefr": "C1",
+      "register": "formal"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-cafe-restaurant-d01",
+      "titleEn": "Ordering coffee",
+      "titleVi": "Gọi cà phê",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi! What can I get you?",
+          "vi": "Chào! Bạn dùng gì ạ?"
+        },
+        {
+          "speaker": "B",
+          "en": "I'd like an iced latte, please. Less sugar.",
+          "vi": "Cho mình một ly latte đá. Ít đường nha."
+        },
+        {
+          "speaker": "A",
+          "en": "Sure. For here or to go?",
+          "vi": "Dạ. Dùng tại chỗ hay mang đi?"
+        },
+        {
+          "speaker": "B",
+          "en": "To go, please.",
+          "vi": "Mang đi nha."
+        },
+        {
+          "speaker": "A",
+          "en": "That's four dollars fifty.",
+          "vi": "Của bạn bốn đô năm mươi."
+        },
+        {
+          "speaker": "B",
+          "en": "Here you go. Thanks!",
+          "vi": "Đây ạ. Cảm ơn nha!"
+        }
+      ]
+    },
+    {
+      "id": "cp-cafe-restaurant-d02",
+      "titleEn": "Dinner with a friend",
+      "titleVi": "Ăn tối với bạn",
+      "cefr": "B1",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Are you ready to order?",
+          "vi": "Anh chị gọi món chưa ạ?"
+        },
+        {
+          "speaker": "B",
+          "en": "Almost. What do you recommend?",
+          "vi": "Gần xong. Bạn gợi ý món nào?"
+        },
+        {
+          "speaker": "A",
+          "en": "The grilled fish is really popular.",
+          "vi": "Cá nướng được gọi nhiều lắm ạ."
+        },
+        {
+          "speaker": "B",
+          "en": "Great, I'll have that. Is it spicy?",
+          "vi": "Hay đó, cho mình món đó. Có cay không?"
+        },
+        {
+          "speaker": "A",
+          "en": "Just a little.",
+          "vi": "Hơi hơi thôi ạ."
+        },
+        {
+          "speaker": "B",
+          "en": "Perfect. And could you hold the onions?",
+          "vi": "Tuyệt. Đừng bỏ hành giùm nha."
+        }
+      ]
+    }
+  ]
+}

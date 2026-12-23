@@ -1,0 +1,228 @@
+{
+  "topicId": "cp-clarifying",
+  "phrases": [
+    {
+      "id": "cp-clarifying-001",
+      "en": "Sorry, what was that?",
+      "vi": "Xin lỗi, gì cơ?",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Nói nhẹ, lên giọng để nhờ người ta nhắc lại."
+    },
+    {
+      "id": "cp-clarifying-002",
+      "en": "Sorry, could you say that again?",
+      "vi": "Xin lỗi, bạn nói lại được không?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-003",
+      "en": "Can you speak more slowly, please?",
+      "vi": "Bạn nói chậm hơn chút được không?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-004",
+      "en": "I don't understand.",
+      "vi": "Mình không hiểu.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-005",
+      "en": "How do you spell that?",
+      "vi": "Cái đó đánh vần sao?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-006",
+      "en": "What does ___ mean?",
+      "vi": "___ nghĩa là gì vậy?",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "this word",
+          "vi": "Từ này"
+        },
+        {
+          "en": "\"deadline\"",
+          "vi": "\"Deadline\""
+        },
+        {
+          "en": "that",
+          "vi": "Cái đó"
+        },
+        {
+          "en": "\"awkward\"",
+          "vi": "\"Awkward\""
+        }
+      ]
+    },
+    {
+      "id": "cp-clarifying-007",
+      "en": "How do you say this in English?",
+      "vi": "Cái này tiếng Anh nói sao?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-008",
+      "en": "Sorry, I didn't catch that.",
+      "vi": "Xin lỗi, mình nghe không kịp.",
+      "cefr": "A2",
+      "register": "neutral",
+      "noteVi": "Tự nhiên hơn \"I can't hear you\"."
+    },
+    {
+      "id": "cp-clarifying-009",
+      "en": "Could you write it down for me?",
+      "vi": "Bạn viết ra giúp mình được không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-010",
+      "en": "Do you mean ___?",
+      "vi": "Ý bạn là ___ hả?",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "today",
+          "vi": "hôm nay"
+        },
+        {
+          "en": "this one",
+          "vi": "cái này"
+        },
+        {
+          "en": "the red one",
+          "vi": "cái màu đỏ"
+        },
+        {
+          "en": "next Friday",
+          "vi": "thứ Sáu tuần sau"
+        }
+      ]
+    },
+    {
+      "id": "cp-clarifying-011",
+      "en": "Sorry, my English isn't very good.",
+      "vi": "Xin lỗi, tiếng Anh của mình không giỏi lắm.",
+      "cefr": "B1",
+      "register": "neutral",
+      "reply": {
+        "en": "Don't worry, it's fine!",
+        "vi": "Đừng lo, ổn mà!"
+      }
+    },
+    {
+      "id": "cp-clarifying-012",
+      "en": "What do you mean by that?",
+      "vi": "Ý bạn là sao?",
+      "cefr": "B1",
+      "register": "neutral",
+      "noteVi": "Nói nhẹ nhàng, nếu nhấn mạnh có thể nghe như đang phản bác."
+    },
+    {
+      "id": "cp-clarifying-013",
+      "en": "Let me make sure I understand.",
+      "vi": "Để mình chắc là mình hiểu đúng nha.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-014",
+      "en": "Sorry, you lost me there.",
+      "vi": "Xin lỗi, tới đó mình không theo kịp.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-015",
+      "en": "Is that right?",
+      "vi": "Vậy đúng không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-016",
+      "en": "So what you're saying is...",
+      "vi": "Vậy ý bạn là...",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-017",
+      "en": "Could you give me an example?",
+      "vi": "Bạn cho mình một ví dụ được không?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-018",
+      "en": "Sorry, the line is breaking up.",
+      "vi": "Xin lỗi, sóng bị chập chờn.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-019",
+      "en": "Could you elaborate on that a little?",
+      "vi": "Bạn nói rõ hơn chút được không?",
+      "cefr": "C1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-clarifying-020",
+      "en": "Just to clarify, are we meeting at nine?",
+      "vi": "Cho tôi hỏi lại cho rõ, mình họp lúc chín giờ phải không?",
+      "cefr": "C1",
+      "register": "formal"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-clarifying-d01",
+      "titleEn": "Not catching an address",
+      "titleVi": "Nghe không kịp địa chỉ",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "The shop is on Le Loi Street, number forty-two.",
+          "vi": "Tiệm ở đường Lê Lợi, số bốn mươi hai."
+        },
+        {
+          "speaker": "B",
+          "en": "Sorry, I didn't catch that. Could you say that again?",
+          "vi": "Xin lỗi, mình nghe không kịp. Bạn nói lại được không?"
+        },
+        {
+          "speaker": "A",
+          "en": "Number forty-two, Le Loi Street.",
+          "vi": "Số bốn mươi hai, đường Lê Lợi."
+        },
+        {
+          "speaker": "B",
+          "en": "Forty-two or fifty-two?",
+          "vi": "Bốn mươi hai hay năm mươi hai?"
+        },
+        {
+          "speaker": "A",
+          "en": "Forty-two. Here, let me write it down for you.",
+          "vi": "Bốn mươi hai. Nè, để mình viết ra cho bạn."
+        },
+        {
+          "speaker": "B",
+          "en": "Thanks, that helps a lot.",
+          "vi": "Cảm ơn, vậy dễ hơn nhiều."
+        }
+      ]
+    }
+  ]
+}

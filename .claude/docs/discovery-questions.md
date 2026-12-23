@@ -63,3 +63,29 @@ Trả lời ngay dưới mỗi câu (dòng `> A:`). Câu nào chưa nghĩ ra th�
     > A:
 20. **Mốc thời gian mong muốn** có bản dùng thử đầu tiên?
     > A:
+
+## F. Mở rộng mọi độ tuổi (D35–D37, xem roadmap-all-ages.md)
+21. **Nhóm nào được lấp nội dung trước?** Khung làm cho cả 4 nhóm, nhưng nội dung phải soạn theo đợt.
+    _Mặc định: người đi làm → sinh viên → thiếu niên._
+    > A:
+22. **Trình độ: tự chọn hay có bài test xếp lớp?** → ✅ **Đã chốt (D38: tự chọn)**
+    _Mặc định: tự chọn A1–C1 kèm mô tả + câu ví dụ; bài test để Later._
+    > A:
+23. **Trình độ cao nhất cần hỗ trợ?** C1 có cần thật không, hay dừng ở B2 cho bản đầu? → ✅ **Đã chốt (D39: A1–C1)**
+    _Mặc định: schema cho tới C1, nội dung bản đầu tới B2._
+    > A:
+24. **Role-play có cần 2 giọng (nam/nữ) để phân vai không?** Hiện chỉ dùng 1 giọng Kokoro af_heart (D25); thêm giọng thứ 2 (ví dụ am_michael) không tăng dung lượng đáng kể nhưng đổi quy ước "1 giọng". → ✅ **Đã chốt (D40: giữ 1 giọng)**
+    _Mặc định: role-play dùng 2 giọng, mẫu câu/thẻ giữ 1 giọng._
+    > A:
+25. **Bản ghi âm luyện nói có lưu lại không?**
+    _Mặc định: không lưu; tuỳ chọn giữ bản mới nhất mỗi câu, giới hạn ~50MB, không đưa vào file sao lưu._
+    > A:
+26. **Ảnh cho thẻ từ người lớn**: vẽ minh hoạ (tốn thời gian render) hay dùng thẻ chữ/icon cho từ trừu tượng? → ✅ **Đã chốt (D41: minh hoạ màu nước, không nhân vật bé)**
+    _Mặc định: minh hoạ cho từ cụ thể (đồ vật, địa điểm), thẻ chữ cho từ trừu tượng._
+    > A:
+27. **Tên app & linh vật** có giữ "Bean English" + con mèo cho người lớn không?
+    _Mặc định: giữ nguyên (D36 dùng chung giao diện)._
+    > A:
+28. **Chủ đề ngách theo nghề** (IT, y tế, khách sạn-nhà hàng, bán hàng…) có cần không, nghề nào trước?
+    _Mặc định: chỉ IT/phần mềm ở bản đầu._
+    > A:

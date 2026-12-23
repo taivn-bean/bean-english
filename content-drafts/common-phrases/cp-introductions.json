@@ -1,0 +1,315 @@
+{
+  "topicId": "cp-introductions",
+  "phrases": [
+    {
+      "id": "cp-introductions-001",
+      "en": "Hi, I'm ___.",
+      "vi": "Chào, mình là ___.",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "Lan",
+          "vi": "Lan"
+        },
+        {
+          "en": "Minh",
+          "vi": "Minh"
+        },
+        {
+          "en": "Tom",
+          "vi": "Tom"
+        },
+        {
+          "en": "Anna",
+          "vi": "Anna"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-002",
+      "en": "Nice to meet you.",
+      "vi": "Rất vui được gặp bạn.",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "Nice to meet you too.",
+        "vi": "Mình cũng rất vui được gặp bạn."
+      }
+    },
+    {
+      "id": "cp-introductions-003",
+      "en": "What's your name?",
+      "vi": "Bạn tên gì?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-004",
+      "en": "I'm from Vietnam.",
+      "vi": "Mình đến từ Việt Nam.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-005",
+      "en": "Where are you from?",
+      "vi": "Bạn đến từ đâu?",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-006",
+      "en": "I'm a ___.",
+      "vi": "Mình là ___.",
+      "cefr": "A1",
+      "register": "neutral",
+      "noteVi": "Nhớ có \"a/an\" trước nghề nghiệp; người Việt hay quên.",
+      "slots": [
+        {
+          "en": "student",
+          "vi": "sinh viên"
+        },
+        {
+          "en": "teacher",
+          "vi": "giáo viên"
+        },
+        {
+          "en": "nurse",
+          "vi": "y tá"
+        },
+        {
+          "en": "software engineer",
+          "vi": "kỹ sư phần mềm"
+        },
+        {
+          "en": "designer",
+          "vi": "nhà thiết kế"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-007",
+      "en": "What do you do?",
+      "vi": "Bạn làm nghề gì?",
+      "cefr": "A2",
+      "register": "neutral",
+      "noteVi": "Câu này hỏi nghề nghiệp, không phải \"bạn đang làm gì\".",
+      "reply": {
+        "en": "I work in marketing.",
+        "vi": "Mình làm marketing."
+      }
+    },
+    {
+      "id": "cp-introductions-008",
+      "en": "I live in ___.",
+      "vi": "Mình sống ở ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "Hanoi",
+          "vi": "Hà Nội"
+        },
+        {
+          "en": "Saigon",
+          "vi": "Sài Gòn"
+        },
+        {
+          "en": "Da Nang",
+          "vi": "Đà Nẵng"
+        },
+        {
+          "en": "the city center",
+          "vi": "trung tâm thành phố"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-009",
+      "en": "Sorry, how do you say your name?",
+      "vi": "Xin lỗi, tên bạn đọc sao vậy?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-010",
+      "en": "Just call me ___.",
+      "vi": "Cứ gọi mình là ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "Lan",
+          "vi": "Lan"
+        },
+        {
+          "en": "Tom",
+          "vi": "Tom"
+        },
+        {
+          "en": "Mike",
+          "vi": "Mike"
+        },
+        {
+          "en": "Annie",
+          "vi": "Annie"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-011",
+      "en": "I'm studying ___.",
+      "vi": "Mình đang học ___.",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "business",
+          "vi": "kinh doanh"
+        },
+        {
+          "en": "IT",
+          "vi": "công nghệ thông tin"
+        },
+        {
+          "en": "medicine",
+          "vi": "y"
+        },
+        {
+          "en": "English",
+          "vi": "tiếng Anh"
+        },
+        {
+          "en": "design",
+          "vi": "thiết kế"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-012",
+      "en": "I've been here for two years.",
+      "vi": "Mình ở đây được hai năm rồi.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-013",
+      "en": "I work for a tech company.",
+      "vi": "Mình làm cho một công ty công nghệ.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-014",
+      "en": "I'm in charge of ___.",
+      "vi": "Mình phụ trách ___.",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "sales",
+          "vi": "bán hàng"
+        },
+        {
+          "en": "the design team",
+          "vi": "nhóm thiết kế"
+        },
+        {
+          "en": "customer support",
+          "vi": "chăm sóc khách hàng"
+        },
+        {
+          "en": "training",
+          "vi": "đào tạo"
+        }
+      ]
+    },
+    {
+      "id": "cp-introductions-015",
+      "en": "I don't think we've met. I'm Lan.",
+      "vi": "Hình như mình chưa gặp nhau. Mình là Lan.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-016",
+      "en": "I've heard a lot about you.",
+      "vi": "Mình nghe nói về bạn nhiều rồi.",
+      "cefr": "B1",
+      "register": "neutral",
+      "reply": {
+        "en": "All good things, I hope!",
+        "vi": "Toàn chuyện tốt thôi hy vọng vậy!"
+      }
+    },
+    {
+      "id": "cp-introductions-017",
+      "en": "Allow me to introduce myself.",
+      "vi": "Cho phép tôi tự giới thiệu.",
+      "cefr": "B2",
+      "register": "formal"
+    },
+    {
+      "id": "cp-introductions-018",
+      "en": "I'd like you to meet my colleague.",
+      "vi": "Mình giới thiệu bạn với đồng nghiệp của mình nha.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-019",
+      "en": "I originally trained as an engineer.",
+      "vi": "Ban đầu mình học ngành kỹ sư.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-introductions-020",
+      "en": "I've recently made the switch to marketing.",
+      "vi": "Mình mới chuyển sang làm marketing gần đây.",
+      "cefr": "C1",
+      "register": "neutral"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-introductions-d01",
+      "titleEn": "First day at a new office",
+      "titleVi": "Ngày đầu ở công ty mới",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Hi, I don't think we've met. I'm Tom.",
+          "vi": "Chào, hình như mình chưa gặp nhau. Mình là Tom."
+        },
+        {
+          "speaker": "B",
+          "en": "Hi Tom, I'm Lan. Nice to meet you.",
+          "vi": "Chào Tom, mình là Lan. Rất vui được gặp bạn."
+        },
+        {
+          "speaker": "A",
+          "en": "Nice to meet you too. Are you new here?",
+          "vi": "Mình cũng vậy. Bạn mới vào hả?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, it's my first day. I'm a designer.",
+          "vi": "Ừ, hôm nay ngày đầu. Mình là nhà thiết kế."
+        },
+        {
+          "speaker": "A",
+          "en": "Great! I'm in charge of the design team.",
+          "vi": "Hay quá! Mình phụ trách nhóm thiết kế."
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, so you're my boss!",
+          "vi": "Ồ, vậy anh là sếp em rồi!"
+        }
+      ]
+    }
+  ]
+}

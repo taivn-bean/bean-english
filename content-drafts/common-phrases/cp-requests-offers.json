@@ -1,0 +1,252 @@
+{
+  "topicId": "cp-requests-offers",
+  "phrases": [
+    {
+      "id": "cp-requests-offers-001",
+      "en": "Could you help me with something?",
+      "vi": "Bạn giúp mình chút việc được không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "reply": {
+        "en": "Sure!",
+        "vi": "Được chứ!"
+      }
+    },
+    {
+      "id": "cp-requests-offers-002",
+      "en": "Can I have ___, please?",
+      "vi": "Cho mình ___ được không?",
+      "cefr": "A1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "some water",
+          "vi": "chút nước"
+        },
+        {
+          "en": "a pen",
+          "vi": "cây bút"
+        },
+        {
+          "en": "the menu",
+          "vi": "thực đơn"
+        },
+        {
+          "en": "a bag",
+          "vi": "cái túi"
+        }
+      ]
+    },
+    {
+      "id": "cp-requests-offers-003",
+      "en": "Let me help you with that.",
+      "vi": "Để mình giúp bạn nha.",
+      "cefr": "A1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-004",
+      "en": "Sure, no problem.",
+      "vi": "Được chứ, không sao.",
+      "cefr": "A1",
+      "register": "casual"
+    },
+    {
+      "id": "cp-requests-offers-005",
+      "en": "Could you pass me the salt?",
+      "vi": "Bạn đưa giùm mình lọ muối được không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-006",
+      "en": "Do you need a hand?",
+      "vi": "Bạn cần giúp không?",
+      "cefr": "A2",
+      "register": "neutral",
+      "reply": {
+        "en": "Thanks, that'd be great.",
+        "vi": "Cảm ơn, vậy thì tốt quá."
+      }
+    },
+    {
+      "id": "cp-requests-offers-007",
+      "en": "Would you like some ___?",
+      "vi": "Bạn dùng chút ___ không?",
+      "cefr": "A2",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "tea",
+          "vi": "trà"
+        },
+        {
+          "en": "water",
+          "vi": "nước"
+        },
+        {
+          "en": "cake",
+          "vi": "bánh"
+        },
+        {
+          "en": "fruit",
+          "vi": "trái cây"
+        }
+      ]
+    },
+    {
+      "id": "cp-requests-offers-008",
+      "en": "Can I borrow your charger?",
+      "vi": "Cho mình mượn sạc được không?",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-009",
+      "en": "No, thanks. I'm good.",
+      "vi": "Thôi, cảm ơn. Mình ổn.",
+      "cefr": "A2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-010",
+      "en": "Would you mind opening the window?",
+      "vi": "Bạn mở giùm cửa sổ được không?",
+      "cefr": "B1",
+      "register": "neutral",
+      "noteVi": "Đồng ý thì đáp \"Not at all\" (không phiền gì) chứ không phải \"Yes\".",
+      "reply": {
+        "en": "Not at all.",
+        "vi": "Không phiền gì đâu."
+      }
+    },
+    {
+      "id": "cp-requests-offers-011",
+      "en": "Would you like me to ___?",
+      "vi": "Bạn có muốn mình ___ không?",
+      "cefr": "B1",
+      "register": "neutral",
+      "slots": [
+        {
+          "en": "drive",
+          "vi": "chở bạn"
+        },
+        {
+          "en": "call them",
+          "vi": "gọi cho họ"
+        },
+        {
+          "en": "wait",
+          "vi": "chờ"
+        },
+        {
+          "en": "check",
+          "vi": "kiểm tra"
+        }
+      ]
+    },
+    {
+      "id": "cp-requests-offers-012",
+      "en": "I could use some help.",
+      "vi": "Mình đang cần người giúp.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-013",
+      "en": "Here, let me get that.",
+      "vi": "Nè, để mình lấy cho.",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-014",
+      "en": "Could you do me a favor?",
+      "vi": "Bạn giúp mình một việc được không?",
+      "cefr": "B1",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-015",
+      "en": "If it's not too much trouble.",
+      "vi": "Nếu không phiền quá.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-016",
+      "en": "I'd be happy to help.",
+      "vi": "Mình rất sẵn lòng giúp.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-017",
+      "en": "Thanks, but I've got it.",
+      "vi": "Cảm ơn, mình tự làm được.",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-018",
+      "en": "Is there anything I can do?",
+      "vi": "Có gì mình làm được không?",
+      "cefr": "B2",
+      "register": "neutral"
+    },
+    {
+      "id": "cp-requests-offers-019",
+      "en": "Would it be possible to send it by Friday?",
+      "vi": "Có thể gửi trước thứ Sáu được không ạ?",
+      "cefr": "C1",
+      "register": "formal"
+    },
+    {
+      "id": "cp-requests-offers-020",
+      "en": "I hate to ask, but could you cover for me?",
+      "vi": "Ngại thật, mà bạn làm thay mình được không?",
+      "cefr": "C1",
+      "register": "neutral"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "cp-requests-offers-d01",
+      "titleEn": "Carrying boxes",
+      "titleVi": "Bê đồ",
+      "cefr": "A2",
+      "lines": [
+        {
+          "speaker": "A",
+          "en": "Wow, that looks heavy. Do you need a hand?",
+          "vi": "Woa, nhìn nặng quá. Bạn cần giúp không?"
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, thanks, that'd be great.",
+          "vi": "Ồ, cảm ơn, vậy thì tốt quá."
+        },
+        {
+          "speaker": "A",
+          "en": "Here, let me get that one.",
+          "vi": "Nè, để mình lấy cái đó."
+        },
+        {
+          "speaker": "B",
+          "en": "Could you put it on the table?",
+          "vi": "Bạn để nó lên bàn giùm nha?"
+        },
+        {
+          "speaker": "A",
+          "en": "Sure, no problem.",
+          "vi": "Được chứ, không sao."
+        },
+        {
+          "speaker": "B",
+          "en": "Thanks a lot. I owe you one.",
+          "vi": "Cảm ơn nhiều. Mình nợ bạn một lần nha."
+        }
+      ]
+    }
+  ]
+}
