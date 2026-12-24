@@ -279,7 +279,9 @@
     "frontHint_learner": "Tap the picture to hear it, then say it!",
     "examples_learner": "5 example sentences",
     "doneDesc_learner": "Reviewed {{total}} words, remembered {{known}} times.",
-    "backToAvatar_learner": "Back to my page"
+    "backToAvatar_learner": "Back to my page",
+    "prevWord": "Previous",
+    "nextWord": "Next"
   },
   "today": {
     "title": "{{name}}'s day",

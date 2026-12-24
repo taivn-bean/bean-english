@@ -278,7 +278,9 @@
     "frontHint_learner": "Chạm hình để nghe, rồi nói theo nhé!",
     "examples_learner": "5 câu ví dụ",
     "doneDesc_learner": "Đã ôn {{total}} từ, nhớ được {{known}} lần.",
-    "backToAvatar_learner": "Về trang của bạn"
+    "backToAvatar_learner": "Về trang của bạn",
+    "prevWord": "Từ trước",
+    "nextWord": "Từ tiếp"
   },
   "today": {
     "title": "Hôm nay của {{name}}",
