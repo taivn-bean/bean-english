@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import clsx from 'clsx'
-import { BookOpen, CircleCheck, Layers } from 'lucide-react'
+import { CircleCheck, Layers } from 'lucide-react'
 import { m } from 'motion/react'
 import { useCardStats } from '@/features/cards/useCards'
 import { MAX_REVIEW } from '@/features/cards/cards'
@@ -16,13 +16,12 @@ import { useActiveProfile, useGroupT, useStreak, useWeekActivity } from './usePr
 const DAILY_GOAL = 5
 
 /**
- * Home: the child's day at a glance — streak, today's word-card review, and "continue" the last
- * topic (or the first suggestion for this time of day).
+ * Home: the child's day at a glance — streak, today's word-card review and, before there is anything to
+ * continue (home shows a big "continue" card then), a first topic to start with.
  */
-export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallback?: TopicSummary }) {
+export function TodayCard({ start }: { start?: TopicSummary }) {
   const { t, tg } = useGroupT()
   const lang = useSettings((s) => s.lang)
-  const lastTopicId = useSettings((s) => s.lastTopicId)
   const profile = useActiveProfile()
   const streak = useStreak()
   const cards = useCardStats()
@@ -30,9 +29,6 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
   const doneToday = week.at(-1)?.count ?? 0
   const streakShown = useCountUp(streak.current)
   const dueShown = useCountUp(Math.min(cards.due, MAX_REVIEW))
-  const last = topics.find((tp) => tp.id === lastTopicId)
-  const next = last ?? fallback
-  const title = (tp: TopicSummary) => (lang === 'vi' ? tp.titleVi : tp.titleEn)
 
   return (
     <section className="space-y-3 rounded-3xl border border-leaf-200 bg-leaf-50 p-4" aria-labelledby="today-title" data-tour="home-today">
@@ -60,11 +56,11 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
       </div>
       <div className="grid grid-cols-2 gap-2">
         {cards.due > 0 ? (
-          <Link to="/cards/study" className={tileClass(true)}>
+          <Link to="/cards/study" className={clsx(tileClass(true), !start && 'col-span-2')}>
             <Tile icon={<Layers size={22} />} label={t('today.review')} value={t('cards.count', { count: dueShown })} strong />
           </Link>
         ) : (
-          <Link to="/cards" className={tileClass()}>
+          <Link to="/cards" className={clsx(tileClass(), !start && 'col-span-2')}>
             <Tile
               icon={cards.total ? <CircleCheck size={22} /> : <Layers size={22} />}
               label={t('cards.title')}
@@ -72,13 +68,9 @@ export function TodayCard({ topics, fallback }: { topics: TopicSummary[]; fallba
             />
           </Link>
         )}
-        {next && (
-          <Link to="/topics/$topicId" params={{ topicId: next.id }} className={tileClass()}>
-            <Tile
-              icon={last ? <TopicIcon name={next.icon} size={22} /> : <BookOpen size={22} />}
-              label={last ? t('today.continue') : t('today.start')}
-              value={title(next)}
-            />
+        {start && (
+          <Link to="/topics/$topicId" params={{ topicId: start.id }} className={tileClass()}>
+            <Tile icon={<TopicIcon name={start.icon} size={22} />} label={t('today.start')} value={lang === 'vi' ? start.titleVi : start.titleEn} />
           </Link>
         )}
       </div>

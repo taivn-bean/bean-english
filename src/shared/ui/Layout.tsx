@@ -80,10 +80,12 @@ export function BottomNav({ badges = {} }: { badges?: Partial<Record<TabPath, nu
 }
 
 /** Fill slides in (transform only) when scrolled into view, then springs to new values. */
-export function ProgressBar({ value, total, color = 'bg-leaf-400' }: { value: number; total: number; color?: string }) {
+export function ProgressBar({
+  value, total, color = 'bg-leaf-400', track = 'bg-leaf-100',
+}: { value: number; total: number; color?: string; track?: string }) {
   const pct = total ? Math.round((value / total) * 100) : 0
   return (
-    <div className="h-2 overflow-hidden rounded-full bg-leaf-100" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+    <div className={`h-2 overflow-hidden rounded-full ${track}`} role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
       <m.div
         className={`h-full rounded-full ${color}`}
         initial={{ x: '-100%' }}

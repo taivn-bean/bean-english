@@ -72,6 +72,19 @@ button {
   touch-action: manipulation;
 }
 
+/* Category colour (`--tint`, hex from content) mixed with theme colours so tiles work in light and dark. */
+.tint-card {
+  background: color-mix(in oklab, var(--tint) 12%, var(--color-surface));
+  border-color: color-mix(in oklab, var(--tint) 30%, var(--color-line));
+}
+.tint-chip {
+  background: color-mix(in oklab, var(--tint) 24%, var(--color-surface));
+  color: color-mix(in oklab, var(--tint) 55%, var(--color-ink));
+}
+.tint-fill {
+  background: var(--tint);
+}
+
 .pt-safe {
   padding-top: max(env(safe-area-inset-top), 0.75rem);
 }

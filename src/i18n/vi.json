@@ -16,7 +16,6 @@
     "learned": "{{count}}/{{total}} câu",
     "suggested": "Gợi ý lúc này",
     "todayPicks": "3 câu cho {{period}}",
-    "allTopics": "Tất cả chủ đề",
     "searchPlaceholder": "Tìm câu… (vd: đói, tắm, sleep)",
     "period": {
       "morning": "buổi sáng",
@@ -25,7 +24,9 @@
       "evening": "buổi tối",
       "night": "đêm nay"
     },
-    "greeting_learner": "Chào {{name}}! Hôm nay học gì nào?"
+    "greeting_learner": "Chào {{name}}! Hôm nay học gì nào?",
+    "categories": "Khám phá theo nhóm",
+    "topicCount": "{{count}} chủ đề"
   },
   "topic": {
     "phrases": "Mẫu câu",
@@ -343,8 +344,8 @@
     "home": {
       "home-today": {
         "title": "Việc hôm nay",
-        "body": "Mỗi ngày bắt đầu ở đây: ôn thẻ từ đến hạn, học tiếp chủ đề đang dở, và xem chuỗi ngày học của bé.",
-        "body_learner": "Mục tiêu hôm nay, chuỗi ngày học, ôn thẻ từ và học tiếp chủ đề đang dở."
+        "body": "Mỗi ngày bắt đầu ở đây: mục tiêu hôm nay, ôn thẻ từ đến hạn và chuỗi ngày học của bé.",
+        "body_learner": "Mục tiêu hôm nay, chuỗi ngày học và ôn thẻ từ."
       },
       "home-search": {
         "title": "Tìm câu nhanh",
@@ -355,16 +356,21 @@
         "title": "Gợi ý theo giờ",
         "body": "App tự gợi ý chủ đề và 3 câu hợp với lúc này: sáng thức dậy, giờ ăn, đi tắm, đi ngủ…"
       },
-      "home-topic": {
-        "title": "Chủ đề",
-        "body": "Mỗi chủ đề có mẫu câu và hội thoại ngắn. Thanh xanh cho biết ba mẹ đã thuộc bao nhiêu câu.",
-        "body_learner": "Mỗi chủ đề có mẫu câu và hội thoại ngắn. Thanh xanh cho biết bạn đã hiểu bao nhiêu câu."
-      },
       "home-avatar": {
         "title": "Góc của bé",
         "body": "Chạm vào avatar để xem chuỗi ngày học, sticker, thẻ từ và đổi hình cho bé.",
         "title_learner": "Góc của bạn",
         "body_learner": "Chạm vào avatar để xem chuỗi ngày học, sticker và đổi hình đại diện."
+      },
+      "home-continue": {
+        "title": "Học tiếp",
+        "body": "Chủ đề ba mẹ đang học dở. Chạm 1 lần là vào học tiếp, thanh trắng cho biết đã thuộc bao nhiêu câu.",
+        "body_learner": "Chủ đề bạn đang học dở. Chạm 1 lần là học tiếp ngay."
+      },
+      "home-category": {
+        "title": "Khám phá theo nhóm",
+        "body": "Chủ đề được xếp vào vài nhóm lớn: sinh hoạt, cảm xúc, khám phá, đi chơi… Chạm vào nhóm để xem các chủ đề bên trong.",
+        "body_learner": "Chủ đề được xếp theo nhóm: giao tiếp cơ bản, xã giao, công việc, đi lại. Chạm vào nhóm để xem chủ đề."
       }
     },
     "topic": {
@@ -526,6 +532,16 @@
         "title": "Chưa muốn chọn?",
         "body": "Bấm Bỏ qua để dùng như cũ (hồ sơ trẻ em). Bạn có thể chọn lại sau."
       }
+    },
+    "category": {
+      "category-filters": {
+        "title": "Lọc nhanh",
+        "body": "Xem chủ đề chưa học, đang học dở, hoặc có câu yêu thích."
+      },
+      "category-topic": {
+        "title": "Chủ đề",
+        "body": "Mỗi dòng có câu mẫu đầu tiên và thanh tiến độ. Chủ đề đã thuộc hết có dấu ✓ và xếp xuống dưới."
+      }
     }
   },
   "game": {
@@ -624,5 +640,23 @@
     "mythic": "Thần thoại",
     "all": "Tất cả",
     "filter": "Lọc theo độ hiếm"
+  },
+  "category": {
+    "filterLabel": "Lọc chủ đề",
+    "filter": {
+      "all": "Tất cả",
+      "new": "Chưa học",
+      "started": "Đang học",
+      "favorites": "Yêu thích"
+    },
+    "empty": {
+      "all": "Nhóm này chưa có chủ đề.",
+      "new": "Chủ đề nào trong nhóm cũng đã bắt đầu học rồi.",
+      "started": "Chưa có chủ đề nào đang học dở — chọn \"Tất cả\" để bắt đầu.",
+      "favorites": "Chưa có câu yêu thích trong nhóm này — bấm ⭐ ở câu bất kỳ để lưu lại."
+    },
+    "otherAudience": "Dành cho bé ở độ tuổi khác",
+    "otherAudience_learner": "Trình độ hoặc nhóm khác",
+    "done": "Đã thuộc hết"
   }
 }

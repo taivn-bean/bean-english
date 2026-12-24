@@ -16,7 +16,6 @@
     "learned": "{{count}}/{{total}} phrases",
     "suggested": "Right now",
     "todayPicks": "3 phrases for this {{period}}",
-    "allTopics": "All topics",
     "searchPlaceholder": "Search phrases… (e.g. hungry, bath)",
     "period": {
       "morning": "morning",
@@ -25,7 +24,10 @@
       "evening": "evening",
       "night": "night"
     },
-    "greeting_learner": "Hi {{name}}! What shall we learn today?"
+    "greeting_learner": "Hi {{name}}! What shall we learn today?",
+    "categories": "Explore by group",
+    "topicCount_one": "{{count}} topic",
+    "topicCount_other": "{{count}} topics"
   },
   "topic": {
     "phrases": "Phrases",
@@ -343,8 +345,8 @@
     "home": {
       "home-today": {
         "title": "Today",
-        "body": "Start each day here: review the word cards due, continue the topic you were on, and see your child's streak.",
-        "body_learner": "Today's goal, your streak, card review and the topic you were on."
+        "body": "Start each day here: today's goal, the word cards due and your child's streak.",
+        "body_learner": "Today's goal, your streak and card review."
       },
       "home-search": {
         "title": "Quick search",
@@ -355,16 +357,21 @@
         "title": "Ideas for right now",
         "body": "Topics and 3 phrases picked for this time of day: waking up, meals, bath, bedtime…"
       },
-      "home-topic": {
-        "title": "Topics",
-        "body": "Each topic has phrases and short dialogues. The green bar shows how many you've learned.",
-        "body_learner": "Each topic has phrases and short dialogues. The green bar shows how many you've understood."
-      },
       "home-avatar": {
         "title": "Your child's corner",
         "body": "Tap the avatar to see the streak, stickers, word cards and to change the avatar.",
         "title_learner": "Your corner",
         "body_learner": "Tap the avatar to see your streak, stickers and change your look."
+      },
+      "home-continue": {
+        "title": "Continue",
+        "body": "The topic you were on. One tap to carry on; the white bar shows how many phrases you've learned.",
+        "body_learner": "The topic you were on. One tap to carry on."
+      },
+      "home-category": {
+        "title": "Explore by group",
+        "body": "Topics are sorted into a few big groups: routines, feelings, the world, going out… Tap a group to see its topics.",
+        "body_learner": "Topics are sorted into groups: basics, socialising, work, travel. Tap a group to see its topics."
       }
     },
     "topic": {
@@ -526,6 +533,16 @@
         "title": "Not now?",
         "body": "Tap Skip to keep using Bean as before (a kids profile). You can choose later."
       }
+    },
+    "category": {
+      "category-filters": {
+        "title": "Quick filters",
+        "body": "Show topics not started yet, in progress, or with favourite phrases."
+      },
+      "category-topic": {
+        "title": "Topics",
+        "body": "Each row shows the first phrase and your progress. Fully learned topics get a ✓ and move down."
+      }
     }
   },
   "game": {
@@ -624,5 +641,23 @@
     "mythic": "Mythic",
     "all": "All",
     "filter": "Filter by rarity"
+  },
+  "category": {
+    "filterLabel": "Filter topics",
+    "filter": {
+      "all": "All",
+      "new": "Not started",
+      "started": "In progress",
+      "favorites": "Favourites"
+    },
+    "empty": {
+      "all": "No topics in this group yet.",
+      "new": "You have started every topic in this group.",
+      "started": "Nothing in progress yet — pick \"All\" to start one.",
+      "favorites": "No favourite phrases in this group yet — tap ⭐ on any phrase to save it."
+    },
+    "otherAudience": "For children of other ages",
+    "otherAudience_learner": "Other levels or groups",
+    "done": "All learned"
   }
 }

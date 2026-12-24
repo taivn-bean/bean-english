@@ -8,7 +8,7 @@ const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, de
 // Feature tours would cover the page on first visit: mark them all as seen (before the app's first load).
 await ctx.addInitScript(() => {
   if (localStorage.getItem('bean-settings')) return
-  const toursSeen = ['home', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings', 'onboarding']
+  const toursSeen = ['home', 'category', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings', 'onboarding']
   localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen, activeProfileId: 1 }, version: 1 }))
 })
 const page = await ctx.newPage()
@@ -73,9 +73,11 @@ for (let i = 0; i < 120 && packs.have < packs.need; i++) {
 }
 check(`offline packs downloaded (user-selected) ${packs.have}/${packs.need}`, packs.have === packs.need && packs.need > 0)
 await page.goto(base)
-await page.locator('a[href^="/topics/"]').first().waitFor()
-const topicCount = await page.locator('a[href^="/topics/"]').count()
-check(`home renders online (${topicCount} topics)`, topicCount >= 10)
+await page.locator('a[href^="/category/"]').first().waitFor()
+const categoryHrefs = await page.locator('a[href^="/category/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+check(`home renders online (${categoryHrefs.length} categories)`, categoryHrefs.length === 6)
+// seeded progress on bedtime-001 → "continue" card opens bedtime
+check('home "continue" card → last studied topic', (await page.locator('[data-tour=home-continue]').getAttribute('href')) === '/topics/bedtime')
 check('existing user not sent to onboarding', !page.url().includes('/onboarding'))
 const migrated = await page.evaluate(
   () =>
@@ -98,11 +100,26 @@ check(
     migrated.profiles[1].ageBand === '5-7' &&
     migrated.progress === 2 && migrated.cards === 1 && migrated.activity === 1,
 )
-const kidsTopics = await page.locator('a[href^="/topics/cp-"]').count()
-check(`kids profile sees no common-phrases topics (${kidsTopics})`, kidsTopics === 0)
+const kidsTopics = await page.locator('a[href^="/topics/cp-"], a[href^="/category/cp-"]').count()
+check(`kids profile sees no common-phrases topics/categories (${kidsTopics})`, kidsTopics === 0)
 await page.screenshot({ path: `${outDir}/home.png` })
+// every topic is 2 taps away: home → category → topic
+await page.locator('a[href="/category/daily"]').click()
+await page.locator('[data-tour=category-topic]').waitFor()
+await page.locator('[data-tour=home-continue]').waitFor({ state: 'detached' })
+const dailyRows = await page.locator('main a[href^="/topics/"]').count()
+check(`category page lists its topics (${dailyRows})`, dailyRows === 10 && (await page.locator('main a[href^="/topics/"] [lang=en]').count()) === dailyRows)
+await page.getByRole('link', { name: 'Đang học' }).click()
+await page.waitForURL(/filter=started/)
+await page.waitForFunction(() => document.querySelectorAll('main a[href^="/topics/"]').length < 10, null, { timeout: 3000 }).catch(() => {})
+const startedRows = await page.locator('main a[href^="/topics/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+check(`category filter "Đang học" (${startedRows.join()})`, startedRows.join() === '/topics/bedtime')
 
 await ctx.setOffline(true)
+await page.goto(`${base}/category/explore`)
+await page.locator('main a[href^="/topics/"]').first().waitFor({ timeout: 5000 }).catch(() => {})
+check('category page offline', (await page.locator('main a[href^="/topics/"]').count()) === 7)
+await page.screenshot({ path: `${outDir}/category.png` })
 await page.goto(`${base}/topics/bedtime`)
 check('deep link offline', await page.getByText('Bedtime').first().isVisible())
 await page.screenshot({ path: `${outDir}/topic.png`, fullPage: false })
@@ -152,7 +169,7 @@ if (firstDeck) {
 {
   const fresh = await browser.newContext({ viewport: { width: 390, height: 844 } })
   await fresh.addInitScript(() => {
-    if (!localStorage.getItem('bean-settings')) localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen: ['home', 'onboarding'] }, version: 1 }))
+    if (!localStorage.getItem('bean-settings')) localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen: ['home', 'category', 'onboarding'] }, version: 1 }))
   })
   const p = await fresh.newPage()
   p.on('pageerror', (e) => errors.push(e.message))
@@ -163,9 +180,12 @@ if (firstDeck) {
   await p.getByRole('radio', { name: /^B1/ }).click()
   await p.getByRole('button', { name: 'Bắt đầu học' }).click()
   await p.waitForURL((u) => u.pathname === '/', { timeout: 5000 }).catch(() => {})
-  await p.locator('a[href^="/topics/"]').first().waitFor({ timeout: 5000 }).catch(() => {})
-  const hrefs = await p.locator('a[href^="/topics/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
-  check(`adult B1 home: only common phrases (${hrefs.length} links)`, hrefs.length > 0 && hrefs.every((h) => h.startsWith('/topics/cp-')))
+  await p.locator('a[href^="/category/"]').first().waitFor({ timeout: 5000 }).catch(() => {})
+  const hrefs = await p.locator('a[href^="/topics/"], a[href^="/category/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+  check(
+    `adult B1 home: only common phrases (${hrefs.length} links)`,
+    hrefs.filter((h) => h.startsWith('/category/')).length === 4 && hrefs.every((h) => h.startsWith('/topics/cp-') || h.startsWith('/category/cp-')),
+  )
   check('adult copy has no "bé" on home', !/(^|[^a-zà-ỹ])bé([^a-zà-ỹ]|$)/i.test(await p.locator('main').first().innerText()))
   await p.screenshot({ path: `${outDir}/home-adult.png` })
   await p.goto(`${base}/topics/cp-softeners`)

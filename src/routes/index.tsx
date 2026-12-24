@@ -1,22 +1,22 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { Clock, Search } from 'lucide-react'
+import { Clock, LayoutGrid, Search } from 'lucide-react'
 import { m } from 'motion/react'
 import { useMemo } from 'react'
-import { useTranslation } from 'react-i18next'
 import { Avatar } from '@/features/profile/Avatar'
-import { ProgressBar } from '@/shared/ui/Layout'
 import { staggerItem, useStagger } from '@/shared/ui/motion'
-import { OfflineSuggestion, OfflineTag } from '@/features/offline/OfflineStatus'
+import { OfflineSuggestion } from '@/features/offline/OfflineStatus'
 import { PhraseCard } from '@/features/content/PhraseCard'
 import { PhraseLegend } from '@/features/content/PhraseLegend'
 import { InstallHint } from '@/features/pwa/PwaPrompts'
 import { TopicIcon } from '@/shared/ui/TopicIcon'
 import { useTopics } from '@/features/content/useContent'
-import { useActiveProfile, useAudience, useAudienceLabel, useFavorites, useGroupT, useProgressMap } from '@/features/profile/useProfile'
-import { visiblePhraseIds } from '@/shared/learner'
+import { useTopicStats } from '@/features/content/useTopicStats'
+import { categoryStat, continueTopic, visibleCategories } from '@/features/content/categories'
+import { CategoryTile, ContinueCard } from '@/features/content/BrowseUi'
+import { useActiveProfile, useAudienceLabel, useFavorites, useGroupT } from '@/features/profile/useProfile'
 import { TodayCard } from '@/features/profile/TodayCard'
-import { contentIndexQuery, type TopicSummary } from '@/features/content/content'
+import { contentIndexQuery } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { dailyPicks, suggestNow } from '@/features/content/suggestions'
 import { FeatureTour } from '@/features/tour/FeatureTour'
@@ -26,23 +26,26 @@ export const Route = createFileRoute('/')({
   component: Home,
 })
 
+/**
+ * Home, top to bottom: search, "continue" (last unfinished topic), today, time-of-day ideas, then the
+ * categories (every topic is home → category → topic, ≤2 taps).
+ */
 function Home() {
   const { t, tg } = useGroupT()
   const suggestedList = useStagger('home-suggested')
   const picksList = useStagger('home-picks')
-  const topicsList = useStagger('home-topics')
+  const categoryList = useStagger('home-categories')
   const lang = useSettings((s) => s.lang)
+  const lastTopicId = useSettings((s) => s.lastTopicId)
   const { data } = useSuspenseQuery(contentIndexQuery)
   const profile = useActiveProfile()
-  const progress = useProgressMap()
+  const { stats, progress, aud } = useTopicStats(data.topics)
   const favIds = new Set(useFavorites().map((f) => f.phraseId))
-  const aud = useAudience()
   const { fits } = aud
   const audienceLabel = useAudienceLabel()
   const topics = data.topics.filter(fits)
-  // topics grouped by home-screen section, in topic order (main list = no section)
-  const sections = new Map<string, TopicSummary[]>()
-  for (const tp of topics) sections.set(tp.section ?? '', [...(sections.get(tp.section ?? '') ?? []), tp])
+  const categories = visibleCategories(data.categories, aud)
+  const resume = continueTopic(topics, stats, lastTopicId, progress.values())
 
   const { period, topicIds } = useMemo(() => suggestNow(), [])
   // time-of-day schedule is kids routines; other learners (or an empty slot) get their first topics
@@ -81,7 +84,8 @@ function Home() {
       </header>
 
       <main className="space-y-5 px-4 pt-2">
-        <TodayCard topics={topics} fallback={suggested[0]} />
+        {resume && <ContinueCard topic={resume} stat={stats.get(resume.id)!} />}
+        <TodayCard start={resume ? undefined : suggested[0]} />
         <InstallHint />
         <OfflineSuggestion />
 
@@ -116,46 +120,18 @@ function Home() {
           )}
         </section>
 
-        {[...sections].map(([section, list], si) => (
-          <section key={section} className="space-y-3">
-            <h2 className="text-sm font-semibold text-muted">{section ? t(`section.${section}`) : t('home.allTopics')}</h2>
-            <m.ul {...topicsList} className="grid grid-cols-2 gap-3">
-              {list.map((topic, i) => {
-                const ids = visiblePhraseIds(topic, aud)
-                return <TopicCard key={topic.id} first={si === 0 && i === 0} topic={topic} total={ids.length} learned={ids.filter((id) => progress.get(id)?.parentLearned).length} />
-              })}
-            </m.ul>
-          </section>
-        ))}
+        <section className="space-y-3" aria-labelledby="home-categories-title">
+          <h2 id="home-categories-title" className="flex items-center gap-1.5 text-sm font-semibold text-muted">
+            <LayoutGrid size={16} /> {t('home.categories')}
+          </h2>
+          <m.ul {...categoryList} className="grid grid-cols-2 gap-3">
+            {categories.map((c, i) => (
+              <CategoryTile key={c.id} category={c} stat={categoryStat(c, stats)} first={i === 0} />
+            ))}
+          </m.ul>
+        </section>
       </main>
       <FeatureTour id="home" />
     </>
-  )
-}
-
-function TopicCard({ topic, learned, total, first }: { topic: TopicSummary; learned: number; total: number; first?: boolean }) {
-  const { t } = useTranslation()
-  const lang = useSettings((s) => s.lang)
-  return (
-    <m.li variants={staggerItem} data-tour={first ? 'home-topic' : undefined}>
-      <Link
-        to="/topics/$topicId"
-        params={{ topicId: topic.id }}
-        className="flex h-full flex-col gap-2 rounded-3xl border border-line bg-surface p-4 shadow-sm"
-      >
-        <span className="grid size-12 place-items-center rounded-2xl bg-leaf-100 text-leaf-700">
-          <TopicIcon name={topic.icon} size={26} />
-        </span>
-        <span className="self-start text-base leading-tight font-bold">{lang === 'vi' ? topic.titleVi : topic.titleEn}</span>
-        <span lang={lang === 'vi' ? 'en' : 'vi'} className="-mt-1 text-xs text-muted">
-          {lang === 'vi' ? topic.titleEn : topic.titleVi}
-        </span>
-        <OfflineTag topic={topic} className="self-start" />
-        <span className="mt-auto space-y-1">
-          <ProgressBar value={learned} total={total} />
-          <span className="block text-xs text-muted">{t('home.learned', { count: learned, total })}</span>
-        </span>
-      </Link>
-    </m.li>
   )
 }
