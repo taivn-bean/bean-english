@@ -4,6 +4,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { registerAudio } from '@/features/audio/audio'
 import type { CefrLevel, LearnerGroup, Register } from '@/shared/learner'
+import type { PackIndex } from '@/shared/packs'
 
 /** kids dialogues: mom/dad/child · other groups: neutral roles A and B */
 export type Speaker = 'mom' | 'dad' | 'child' | 'A' | 'B'
@@ -50,7 +51,7 @@ export type TopicMeta = {
 /** Summary audience: groups and CEFR levels present in a topic/deck. */
 type SummaryAudience = { audience: LearnerGroup[]; cefrs: CefrLevel[] }
 /** Where a topic's clips live: pack URLs + clip key → [packIdx, byteOffset, byteLength]. */
-export type AudioIndex = { packs: string[]; index: Record<string, [number, number, number]> }
+export type AudioIndex = PackIndex
 export type TopicSummary = TopicMeta & SummaryAudience & {
   phraseIds: string[]
   /** first sentence, shown under the title in category lists */
@@ -94,6 +95,8 @@ export type Category = {
 export type ContentIndex = {
   contentVersion: string
   audioPacks: { url: string; bytes: number }[]
+  /** reward badge images: one precached pack, sticker id → range (scripts/pack-badges.mjs) */
+  badges: PackIndex
   categories: Category[]
   topics: TopicSummary[]
   decks: DeckSummary[]

@@ -95,6 +95,15 @@ audio/packs.json                        sổ cái: key → { hash (text+voice+pi
 - App: SW **không** precache gói; người dùng chọn chủ đề → `src/features/offline/offline.ts` tải các gói chủ đề cần (base + patch) vào cache `bean-audio-v1`, khi khởi động tự tải patch mới & xoá gói thừa.
 - Build copy các gói đang dùng sang `public/audio-packs/`; topic JSON có `audio: { packs: [url], index: { key: [packIdx, off, len] } }`; app cắt Blob theo range để phát.
 
+## Ảnh huy hiệu (sticker thưởng) — 1 gói, precache
+```
+art/stickers/b-<stickerId>.webp   nguồn (256px, nền trong, không commit) — 1 ảnh/huy hiệu trong art/badges.json
+badges/badges-<hash>.bin          các webp nối liền (commit) — `pnpm badges:pack`
+badges/pack.json                  { file, bytes, items: { stickerId: [off, len] } } (commit)
+```
+- Cùng định dạng gói như audio (`concatPack` trong `scripts/lib/packs.mjs`); build kiểm tra hash, copy sang `public/badges/` và ghi `badges: { packs: [url], index: { id: [0, off, len] } }` vào `index.json`.
+- **Được precache** (~350KB) → có ảnh offline ngay lần mở đầu. App (`BadgeArt` trong `src/features/rewards/Badge.tsx`) tải gói 1 lần, cắt Blob theo range (`PackStore`, `src/shared/packs.ts`, dùng chung với audio); hiện emoji khi chưa tải xong/lỗi.
+
 ## Flash-card từ vựng (D31)
 `content/vocab.json` = danh sách bộ thẻ (giống topics.json, id bắt đầu `v-`). `content/vocab/<deckId>.json`:
 ```jsonc

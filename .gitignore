@@ -30,6 +30,7 @@ src/routeTree.gen.ts
 .wrangler
 .env
 public/audio-packs
+public/badges
 audio/.staging
 
 # Worker local secrets (VAPID private key)

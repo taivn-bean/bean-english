@@ -48,9 +48,10 @@ export default defineConfig({
         // screenshots: add narrow (1080x1920) + wide shots to public/screenshots/ for the richer install UI
       },
       workbox: {
-        // Precache the app shell + all content JSON (small). Audio packs are NOT precached: the user picks
-        // which topics to keep offline and src/features/offline/offline.ts stores those packs in its own cache.
-        globPatterns: ['**/*.{js,css,html,json,svg,png,ico,woff2}'],
+        // Precache the app shell + all content JSON (small) + the reward badge pack (~350 KB, badges/*.bin).
+        // Audio packs (audio-packs/*.bin) are NOT precached: the user picks which topics to keep offline and
+        // src/features/offline/offline.ts stores those packs in its own cache.
+        globPatterns: ['**/*.{js,css,html,json,svg,png,ico,woff2}', 'badges/*.bin'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         navigateFallback: 'index.html',
         // never answer the reminder API with the SPA shell

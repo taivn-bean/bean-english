@@ -21,7 +21,7 @@ export const PIPELINE = 'v4-heaac24'
 export const clipHash = (text, config) =>
   createHash('sha1').update(`${PIPELINE}|${JSON.stringify(config)}|${text}`).digest('hex').slice(0, 12)
 
-const sha8 = (buf) => createHash('sha1').update(buf).digest('hex').slice(0, 8)
+export const sha8 = (buf) => createHash('sha1').update(buf).digest('hex').slice(0, 8)
 
 /** @returns {{ version: 1, nextPatch: number, packs: Record<string, {bytes:number, kind:'base'|'patch'}>, clips: Record<string, {hash:string, pack:string, range:[number,number]}> }} */
 export function loadLedger() {
@@ -53,17 +53,22 @@ export function readClip(ledger, key) {
   return packCache.get(clip.pack).subarray(off, off + len)
 }
 
-/** Write one immutable pack from [key, bytes, hash][] and point those clips at it. */
-function writePack(ledger, prefix, kind, entries) {
-  if (!entries.length) return null
+/** Concatenate buffers into one content-addressed pack: `<prefix>-<sha8>.bin` + [offset, length] per buffer. */
+export function concatPack(prefix, bufs) {
   let off = 0
-  const ranges = entries.map(([, buf]) => {
+  const ranges = bufs.map((buf) => {
     const r = [off, buf.length]
     off += buf.length
     return r
   })
-  const data = Buffer.concat(entries.map(([, buf]) => buf))
-  const file = `${prefix}-${sha8(data)}.bin`
+  const data = Buffer.concat(bufs)
+  return { data, ranges, file: `${prefix}-${sha8(data)}.bin` }
+}
+
+/** Write one immutable pack from [key, bytes, hash][] and point those clips at it. */
+function writePack(ledger, prefix, kind, entries) {
+  if (!entries.length) return null
+  const { data, ranges, file } = concatPack(prefix, entries.map(([, buf]) => buf))
   mkdirSync(PACK_DIR, { recursive: true })
   writeFileSync(join(PACK_DIR, file), data)
   ledger.packs[file] = { bytes: data.length, kind }

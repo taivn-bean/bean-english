@@ -1,6 +1,7 @@
 // Single shared HTMLAudioElement: most reliable on iOS (respects user-gesture rules, no Web Audio silent-switch issues).
 import { useSyncExternalStore } from 'react'
 import { readPack } from '@/features/offline/offline'
+import { PackStore, type PackIndex } from '@/shared/packs'
 
 type AudioState = {
   /** key of the clip currently playing */
@@ -39,53 +40,19 @@ function player() {
 }
 
 // ---- Clip storage: clips live inside immutable pack files (see scripts/lib/packs.mjs) ----
-const clips = new Map<string, { pack: string; start: number; end: number }>()
-const packBlobs = new Map<string, Blob>()
-const packLoads = new Map<string, Promise<Blob>>()
-const clipUrls = new Map<string, string>()
+// offline cache first (readPack), then network
+const clips = new PackStore('audio/mp4', readPack)
 
-/** Make a topic's clips playable and start loading its packs (offline cache first, then network). */
-export function registerAudio({ packs, index }: { packs: string[]; index: Record<string, [number, number, number]> }) {
-  for (const [key, [i, off, len]] of Object.entries(index)) clips.set(key, { pack: packs[i], start: off, end: off + len })
-  packs.forEach((url) => void loadPack(url).catch(() => {}))
-}
-
-function loadPack(url: string) {
-  let p = packLoads.get(url)
-  if (!p) {
-    p = readPack(url).then((blob) => (packBlobs.set(url, blob), blob))
-    p.catch(() => packLoads.delete(url)) // allow retry
-    packLoads.set(url, p)
-  }
-  return p
-}
-
-/** Object URL for a clip if its pack is already in memory (sync → keeps the iOS user-gesture chain). */
-function clipUrlNow(key: string) {
-  const cached = clipUrls.get(key)
-  if (cached) return cached
-  const c = clips.get(key)
-  const blob = c && packBlobs.get(c.pack)
-  if (!c || !blob) return null
-  const url = URL.createObjectURL(blob.slice(c.start, c.end, 'audio/mp4')) // slice = no copy
-  clipUrls.set(key, url)
-  return url
-}
-
-async function clipUrl(key: string) {
-  const c = clips.get(key)
-  if (!c) return null
-  await loadPack(c.pack)
-  return clipUrlNow(key)
-}
+/** Make a topic's clips playable and start loading its packs. */
+export const registerAudio = (audio: PackIndex) => clips.register(audio)
 
 function playClip(key: string): Promise<void> {
   const a = player()
   a.pause()
   update({ current: key })
-  const now = clipUrlNow(key)
+  const now = clips.urlNow(key)
   if (now) return playUrl(a, now)
-  return clipUrl(key).then((url) => {
+  return clips.url(key).then((url) => {
     if (state.current !== key) return // something else started meanwhile
     if (!url) return void update({ current: null })
     return playUrl(a, url)

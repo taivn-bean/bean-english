@@ -1,0 +1,146 @@
+{
+  "_doc": "Reward badge art (src/features/rewards/stickers.ts). Center art only — the tier frame is CSS. No text/numbers. Build: node scripts/art-badges.mjs",
+  "composition": "A cute still-life achievement emblem of a single inanimate object, chunky rounded shapes, simple and readable at small size, centered and fully visible, filling about 80% of the frame, isolated with nothing behind it. A wordless illustration with no letters, numbers or signs. No watermark, no drop shadow, no frame.",
+  "items": [
+    {
+      "id": "studied-1",
+      "subject": "a small white egg with a crack on top and a tiny green sprout with two leaves growing out of it"
+    },
+    {
+      "id": "studied-10",
+      "subject": "a small open storybook standing upright like a tent, showing colorful illustrated pages and a red ribbon bookmark"
+    },
+    {
+      "id": "studied-50",
+      "subject": "a pair of round tortoiseshell reading glasses resting on a closed blue book"
+    },
+    {
+      "id": "studied-100",
+      "subject": "a bright red school backpack stuffed with books and pencils peeking out"
+    },
+    {
+      "id": "studied-250",
+      "subject": "a big yellow pencil with a pink eraser lying across an open notebook"
+    },
+    {
+      "id": "studied-500",
+      "subject": "an open book lying flat with golden sparkles and soft golden light rising from its pages"
+    },
+    {
+      "id": "studied-1000",
+      "subject": "a tall tower of colorful books topped with a glowing crystal star"
+    },
+    {
+      "id": "learned-10",
+      "subject": "a chubby golden five-pointed star"
+    },
+    {
+      "id": "learned-50",
+      "subject": "three golden five-pointed stars of different sizes grouped together, glowing softly"
+    },
+    {
+      "id": "learned-200",
+      "subject": "a shiny golden trophy cup with two curved handles on a small wooden base"
+    },
+    {
+      "id": "learned-500",
+      "subject": "a large sparkling pale blue diamond gem with facets catching light, resting on a red velvet cushion"
+    },
+    {
+      "id": "streak-3",
+      "subject": "a single small orange candle flame on a short white candle"
+    },
+    {
+      "id": "streak-7",
+      "subject": "a bright rainbow arch ending in two small puffy white cotton clouds"
+    },
+    {
+      "id": "streak-14",
+      "subject": "a golden crescent moon with three small twinkling stars"
+    },
+    {
+      "id": "streak-30",
+      "subject": "a chubby red and white toy rocket blasting off with a puff of soft clouds"
+    },
+    {
+      "id": "streak-60",
+      "subject": "a single glowing golden lightning bolt shape standing upright"
+    },
+    {
+      "id": "streak-100",
+      "subject": "a round red paper lantern with golden tassels and warm light glowing inside"
+    },
+    {
+      "id": "streak-365",
+      "subject": "a radiant golden sun with warm wavy rays"
+    },
+    {
+      "id": "phrases-5",
+      "subject": "a small green hardcover book tied with a ribbon"
+    },
+    {
+      "id": "phrases-25",
+      "subject": "a neat stack of colorful books with a red apple on top"
+    },
+    {
+      "id": "phrases-100",
+      "subject": "a black graduation cap with a golden tassel resting on a rolled diploma tied with red ribbon"
+    },
+    {
+      "id": "phrases-300",
+      "subject": "a glowing light bulb with a warm golden filament"
+    },
+    {
+      "id": "said-1",
+      "subject": "a single large round white speech bubble with a small tail and three gray dots inside"
+    },
+    {
+      "id": "said-10",
+      "subject": "a red toy megaphone with a white handle"
+    },
+    {
+      "id": "said-50",
+      "subject": "a shiny silver microphone with small music notes floating around"
+    },
+    {
+      "id": "said-150",
+      "subject": "a vintage golden studio microphone on a stand, glowing with musical notes"
+    },
+    {
+      "id": "topics-1",
+      "subject": "a brass compass with a red needle"
+    },
+    {
+      "id": "topics-3",
+      "subject": "an unrolled old paper treasure map with a red dotted path and a red X, both ends curled"
+    },
+    {
+      "id": "topics-10",
+      "subject": "a tiny tropical island with one palm tree on golden sand surrounded by turquoise water"
+    },
+    {
+      "id": "topics-20",
+      "subject": "a classic desk globe with green continents and blue oceans on a wooden stand"
+    },
+    {
+      "id": "games-1",
+      "subject": "a red and white archery target with a dart in the bullseye"
+    },
+    {
+      "id": "games-5",
+      "subject": "a bunch of three shiny balloons in red, yellow and blue tied together with curly strings"
+    },
+    {
+      "id": "games-20",
+      "subject": "a shiny bronze medal hanging from a blue ribbon"
+    },
+    {
+      "id": "games-50",
+      "subject": "a shiny gold medal with a star in the middle hanging from a red ribbon"
+    },
+    {
+      "id": "games-100",
+      "subject": "a sparkling golden royal crown with red and blue jewels resting on a small purple cushion"
+    }
+  ]
+}

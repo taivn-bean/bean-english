@@ -8,7 +8,7 @@ import { highestRarity, rarityRank, type Rarity } from '@/shared/rarity'
 import { Burst } from '@/shared/ui/Burst'
 import { dur, spring } from '@/shared/ui/motion'
 import { Pressable } from '@/shared/ui/Pressable'
-import { tierClasses, TierRibbon, useStickerLabel } from './Badge'
+import { BadgeArt, tierClasses, TierRibbon, useStickerLabel } from './Badge'
 import { markStickersSeen, useStickers } from './useStickers'
 
 /** Reveal intensity by the best tier in the batch: more confetti, a bigger burst and aura — same timing. */
@@ -69,12 +69,12 @@ export function NewStickerPopup() {
                       <m.span
                         layoutId={`sticker-${s.id}`}
                         aria-hidden
-                        className="relative inline-block text-5xl leading-none"
+                        className="relative inline-block"
                         initial={{ scale: 0, rotate: -20 }}
                         animate={{ scale: 1, rotate: 0 }}
                         transition={{ ...spring.bouncy, delay: 0.12 + i * 0.06 }}
                       >
-                        {s.emoji}
+                        <BadgeArt sticker={s} className="size-16 text-5xl" />
                       </m.span>
                     </span>
                   </span>

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useGroupT } from '@/features/profile/useProfile'
 import { RARITIES, rarityRank, type Rarity } from '@/shared/rarity'
 import { spring, staggerItem, useStagger } from '@/shared/ui/motion'
-import { tierClasses, TierRibbon, useStickerHint, useStickerLabel } from './Badge'
+import { BadgeArt, tierClasses, TierRibbon, useStickerHint, useStickerLabel } from './Badge'
 import { useStickers } from './useStickers'
 
 /**
@@ -84,14 +84,12 @@ export function StickerAlbum() {
                   layoutId={`sticker-${s.id}`}
                   transition={spring.soft}
                   aria-hidden
-                  className={clsx('relative inline-block rounded-xl text-4xl leading-none', landed.includes(s.id) && 'shimmer')}
+                  className={clsx('relative inline-block rounded-xl', landed.includes(s.id) && 'shimmer')}
                 >
-                  {s.emoji}
+                  <BadgeArt sticker={s} className="size-14 text-4xl" />
                 </m.span>
               ) : (
-                <span aria-hidden className="tier-silhouette text-4xl leading-none">
-                  {s.emoji}
-                </span>
+                <BadgeArt sticker={s} locked className="relative size-14 text-4xl" />
               )}
               <span className="relative text-[11px] leading-tight font-medium">{label(s)}</span>
               {placed ? (

@@ -2,19 +2,23 @@
 // Validate content/**, add IPA + audio keys, write public/content/** for the app, copy the audio packs
 // in use to public/audio-packs/ (see scripts/lib/packs.mjs), and write scripts/.generated/utterances.json
 // for gen-audio. Each topic JSON carries `audio`: its pack URLs + key → [packIdx, offset, length].
+// Also copies the reward badge pack (badges/, made by pack-badges.mjs) to public/badges/ and puts its
+// index into index.json as `badges`.
 // Usage: node scripts/build-content.mjs [--strict]   (--strict: fail on missing audio / unknown IPA words)
 import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { AGE_BANDS, CategoryMeta, CEFR_LEVELS, DeckContent, DeckMeta, LEARNER_GROUPS, TopicContent, TopicMeta, audienceIssues, fill, levelOf } from './lib/schema.mjs'
 import { toIpa } from './lib/ipa.mjs'
-import { PACK_DIR, loadLedger } from './lib/packs.mjs'
+import { PACK_DIR, loadLedger, sha8 } from './lib/packs.mjs'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const SRC = join(ROOT, 'content')
 const OUT = join(ROOT, 'public/content')
 const GEN = join(ROOT, 'scripts/.generated')
 const PUBLIC_PACKS = join(ROOT, 'public/audio-packs')
+const BADGE_DIR = join(ROOT, 'badges')
+const PUBLIC_BADGES = join(ROOT, 'public/badges')
 const strict = process.argv.includes('--strict')
 
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'))
@@ -80,6 +84,8 @@ for (const t of topics)
 rmSync(OUT, { recursive: true, force: true })
 rmSync(PUBLIC_PACKS, { recursive: true, force: true })
 mkdirSync(PUBLIC_PACKS, { recursive: true })
+rmSync(PUBLIC_BADGES, { recursive: true, force: true })
+mkdirSync(PUBLIC_BADGES, { recursive: true })
 mkdirSync(join(OUT, 'topics'), { recursive: true })
 mkdirSync(join(OUT, 'vocab'), { recursive: true })
 mkdirSync(GEN, { recursive: true })
@@ -211,16 +217,26 @@ const categories = categoryList.map((c) => {
   return { ...c, topicIds: list.map((t) => t.id), audience: LEARNER_GROUPS.filter((g) => list.some((t) => t.audience.includes(g))) }
 })
 
+// reward badge images: one committed pack (pnpm badges:pack), same [packIdx, offset, length] index as audio
+const badgePack = readJson(join(BADGE_DIR, 'pack.json'))
+const badgeBin = readFileSync(join(BADGE_DIR, badgePack.file))
+if (badgePack.file !== `badges-${sha8(badgeBin)}.bin` || badgeBin.length !== badgePack.bytes) errors.push(`badges/${badgePack.file}: hash/size mismatch, run: pnpm badges:pack`)
+const badges = {
+  packs: [`/badges/${badgePack.file}`],
+  index: Object.fromEntries(Object.entries(badgePack.items).map(([id, [off, len]]) => [id, [0, off, len]])),
+}
+
 if (errors.length) {
   console.error('✗ content errors:\n  ' + errors.join('\n  '))
   process.exit(1)
 }
 
-const body = JSON.stringify([index, decks, categories])
+const body = JSON.stringify([index, decks, categories, badges])
 const contentVersion = versionHash.update(body).digest('hex').slice(0, 10)
 for (const file of usedPacks) copyFileSync(join(PACK_DIR, file), join(PUBLIC_PACKS, file))
 const audioPacks = [...usedPacks].map((f) => ({ url: `/audio-packs/${f}`, bytes: ledger.packs[f].bytes }))
-writeFileSync(join(OUT, 'index.json'), JSON.stringify({ contentVersion, audioPacks, categories, topics: index, decks }))
+writeFileSync(join(PUBLIC_BADGES, badgePack.file), badgeBin)
+writeFileSync(join(OUT, 'index.json'), JSON.stringify({ contentVersion, audioPacks, badges, categories, topics: index, decks }))
 writeFileSync(join(GEN, 'utterances.json'), JSON.stringify(utterances, null, 1))
 
 const missingAudio = utterances.filter((u) => !ledger.clips[u.key])

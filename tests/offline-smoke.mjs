@@ -152,6 +152,24 @@ const childStat = (await page.locator('p.text-2xl').nth(1).innerText()).replace(
 check(`progress persisted (${childStat})`, childStat.startsWith('1/'))
 await page.screenshot({ path: `${outDir}/progress.png` })
 
+// sticker album offline: badge pictures come from the precached badge pack (blob: slices), earned = <img>,
+// locked = silhouette (mask-image of the same slice)
+await page.goto(`${base}/avatar`)
+const album = page.locator('section[aria-labelledby=stickers-title]')
+await album.locator('img[src^="blob:"]').first().waitFor({ timeout: 5000 }).catch(() => {})
+const badgeArt = await album.evaluate((el) => ({
+  earned: el.querySelectorAll('img[src^="blob:"]').length,
+  locked: [...el.querySelectorAll('.badge-silhouette')].filter((s) => getComputedStyle(s).maskImage.includes('blob:')).length,
+  slots: el.querySelectorAll('li').length,
+}))
+check(`album badge pictures offline (${badgeArt.earned} earned img + ${badgeArt.locked} silhouettes / ${badgeArt.slots})`, badgeArt.earned > 0 && badgeArt.earned + badgeArt.locked === badgeArt.slots)
+await album.evaluate((el) => el.scrollIntoView())
+await page.waitForTimeout(600) // list stagger
+await page.screenshot({ path: `${outDir}/album.png` })
+await page.emulateMedia({ colorScheme: 'dark' })
+await page.screenshot({ path: `${outDir}/album-dark.png` })
+await page.emulateMedia({ colorScheme: null })
+
 // flash-cards: deck list + a study card work offline (deck JSON is precached; audio is per-deck opt-in)
 const firstDeck = await page.evaluate(async () => (await (await fetch('/content/index.json')).json()).decks?.[0]?.id)
 if (firstDeck) {

@@ -396,6 +396,17 @@ html:active-view-transition-type(tab)::view-transition-new(root) { animation: vt
 /* Locked: dashed tier outline, the sticker as a flat tier-coloured silhouette. */
 .tier-locked { border: 2px dashed color-mix(in srgb, var(--tier-border) 55%, transparent); background: var(--color-surface); }
 .tier-silhouette { color: transparent; text-shadow: 0 0 0 var(--tier-border); opacity: 0.4; }
+/* Locked badge picture: its own shape filled with the tier colour (mask-image = the badge, set inline). */
+.badge-silhouette {
+  background: var(--tier-border);
+  opacity: 0.4;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
 /* Rare+: a still diagonal sheen. */
 .tier-shine::before {
   content: '';

@@ -37,6 +37,7 @@ App học tiếng Anh cho **ba mẹ + con nhỏ (3 tuổi)**. Ba mẹ không th�
 | `pnpm dev` | build nội dung + chạy dev server |
 | `pnpm audio` | sinh audio cho câu mới/đổi (Kokoro local → HE-AAC) và gói thành **1 patch mới**; gói cũ không đổi; dừng giữa chừng chạy lại sẽ tiếp tục |
 | `pnpm audio:compact` | dựng lại 1 gói base/chủ đề, bỏ patch + byte chết (user tải lại audio 1 lần) |
+| `pnpm badges:pack` | gói ảnh huy hiệu `art/stickers/b-<stickerId>.webp` (35 ảnh, theo `art/badges.json`) thành **1 file** `badges/badges-<hash>.bin` + `badges/pack.json`; chạy lại sau khi vẽ lại huy hiệu rồi commit `badges/` |
 | `pnpm test:unit` | unit test (lọc nội dung theo người học, …) |
 | `pnpm content:check` | validate nội dung + báo thiếu audio |
 | `pnpm build` / `pnpm preview` | build production (fail nếu thiếu audio) / chạy thử bản build |
@@ -52,6 +53,7 @@ scripts/                 build-content.mjs (zod + IPA + audio keys), gen-audio.m
 public/content/          SINH TỰ ĐỘNG (gitignored) — app fetch qua TanStack Query
 audio/packs/, packs.json COMMIT — gói audio bất biến + sổ cái (xem .claude/docs/content-schema.md)
 public/audio-packs/      SINH TỰ ĐỘNG (gitignored) — copy các gói đang dùng
+badges/                  COMMIT — gói ảnh huy hiệu (1 file .bin + pack.json), build copy sang public/badges/ (gitignored) và precache
 src/routes/               trang = route file của TanStack Router; chỉ ghép UI từ features/ (routeTree.gen.ts tự sinh)
 src/features/<feature>/   mỗi tính năng 1 thư mục: logic (.ts) + hook (use*.ts) + component (.tsx) của riêng nó
   content/                types + query nội dung, PhraseCard, useTopics, suggestions (gợi ý theo giờ)
