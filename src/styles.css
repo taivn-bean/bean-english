@@ -59,7 +59,7 @@
 
 /* No page zoom in the installed app (user request: pinch/double-tap zoom kept triggering while handing the phone
    to a child). `manipulation` keeps pan + pinch-free taps and drops the double-tap zoom (and its 300ms delay).
-   Pinch is blocked by the viewport meta + the gesture guard in src/shared/noZoom.ts. Trade-off: no zoom for low
+   Pinch is blocked by the gesture guard in src/shared/noZoom.ts (iOS ignores user-scalable=no in the viewport meta). Trade-off: no zoom for low
    vision — the UI already uses large text (EN ≥22px) and respects Dynamic Type via rem units. */
 html,
 body {

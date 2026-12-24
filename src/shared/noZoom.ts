@@ -1,6 +1,8 @@
 // Blocks page zoom in the installed iPhone app (user request: pinch / double-tap kept zooming the PWA).
-// iOS Safari ignores `user-scalable=no` / `maximum-scale` in some modes, so on top of the viewport meta and
-// `touch-action: manipulation` (styles.css) we cancel WebKit's pinch gesture events and a second quick tap.
+// The viewport meta deliberately has no `maximum-scale` / `user-scalable=no`: iOS Safari ignores both since
+// iOS 10 (accessibility), and Lighthouse fails the page for them. What actually blocks zoom on iOS is this file —
+// cancelling WebKit's pinch gesture events and a second quick tap — plus `touch-action: manipulation`
+// (styles.css). Inputs stay ≥16px (text-base) so focusing a field never triggers Safari's auto-zoom.
 // Accessibility trade-off: no zoom for low vision. Acceptable here because text is already large (EN ≥22px)
 // and sized in rem, so iOS Dynamic Type / Settings → Text size still scale the app.
 
