@@ -65,7 +65,7 @@ export function BottomNav({ badges = {} }: { badges?: Partial<Record<TabPath, nu
               <span className="relative">
                 <Icon size={24} />
                 {!!badges[to] && (
-                  <span className="absolute -top-1.5 left-4 min-w-5 rounded-full bg-peach px-1 text-center text-[10px] leading-5 font-bold text-white">
+                  <span className="absolute -top-1.5 left-4 min-w-5 rounded-full bg-peach-600 px-1 text-center text-[10px] leading-5 font-bold text-white">
                     {badges[to]! > 99 ? '99+' : badges[to]}
                   </span>
                 )}
@@ -83,9 +83,17 @@ export function BottomNav({ badges = {} }: { badges?: Partial<Record<TabPath, nu
 export function ProgressBar({
   value, total, color = 'bg-leaf-400', track = 'bg-leaf-100',
 }: { value: number; total: number; color?: string; track?: string }) {
+  const { t } = useTranslation()
   const pct = total ? Math.round((value / total) * 100) : 0
   return (
-    <div className={`h-2 overflow-hidden rounded-full ${track}`} role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+    <div
+      className={`h-2 overflow-hidden rounded-full ${track}`}
+      role="progressbar"
+      aria-label={t('nav.progress')}
+      aria-valuenow={pct}
+      aria-valuemin={0}
+      aria-valuemax={100}
+    >
       <m.div
         className={`h-full rounded-full ${color}`}
         initial={{ x: '-100%' }}

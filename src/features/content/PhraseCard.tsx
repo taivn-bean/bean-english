@@ -59,23 +59,24 @@ export function PhraseCard({ phrase, topicId, progress, favorite }: Props) {
         <button
           onClick={() => audioKey && play(audioKey)}
           className={clsx('flex min-w-0 flex-1 items-start gap-3 rounded-2xl p-1 text-left', isPlaying && 'is-playing')}
-          aria-label={`${t('topic.tapToHear')}: ${slot?.fullEn ?? phrase.en}`}
           data-tour="phrase-play"
         >
+          {/* accessible name = the visible text (an aria-label must contain it: WCAG 2.5.3 label in name) */}
+          <span className="sr-only">{t('topic.tapToHear')}: </span>
           <span className={clsx('mt-0.5 grid size-11 shrink-0 place-items-center rounded-full text-white', isChild ? 'bg-peach' : 'bg-leaf-500')}>
             {isPlaying ? <SoundWave /> : <Volume2 size={22} />}
           </span>
           <span className="min-w-0 flex-1">
             {(isChild || ageChips.length > 0 || phrase.cefr || register) && (
               <span className="mb-1 flex flex-wrap gap-1">
-                {isChild && <span className="rounded-full bg-peach/20 px-2 py-0.5 text-xs font-semibold text-peach">{t('topic.childSays')}</span>}
+                {isChild && <span className="rounded-full bg-peach/20 px-2 py-0.5 text-xs font-semibold text-peach-700">{t('topic.childSays')}</span>}
                 {ageChips.map((b) => (
                   <span key={b} className="rounded-full bg-leaf-100 px-2 py-0.5 text-xs font-semibold text-leaf-700">
                     {b}
                   </span>
                 ))}
                 {phrase.cefr && <span className="rounded-full bg-leaf-100 px-2 py-0.5 text-xs font-semibold text-leaf-700">{phrase.cefr}</span>}
-                {register && <span className="rounded-full bg-peach/15 px-2 py-0.5 text-xs font-semibold text-peach">{t(`register.${register}`)}</span>}
+                {register && <span className="rounded-full bg-peach/15 px-2 py-0.5 text-xs font-semibold text-peach-700">{t(`register.${register}`)}</span>}
               </span>
             )}
             <span lang="en" className="block text-[1.4rem] leading-snug font-semibold">
@@ -179,7 +180,7 @@ function IconToggle({
         'relative grid size-10 place-items-center rounded-full transition-[color,background-color,scale]',
         !active && 'text-muted/70 active:bg-leaf-100',
         active && tone === 'leaf' && 'bg-leaf-500 text-white',
-        active && tone === 'peach' && 'bg-peach text-white',
+        active && tone === 'peach' && 'bg-peach-600 text-white',
         active && tone === 'star' && 'text-[#f5c242]',
       )}
     >

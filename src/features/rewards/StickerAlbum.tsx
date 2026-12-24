@@ -49,7 +49,7 @@ export function StickerAlbum() {
     >
       {id !== 'all' && <span aria-hidden className="size-2.5 rounded-full" style={{ background: 'var(--tier-border)' }} />}
       {text}
-      <span className="font-normal opacity-75">{count}</span>
+      <span className="font-normal">{count}</span>
     </button>
   )
 

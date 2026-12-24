@@ -17,13 +17,14 @@ export const Route = createFileRoute('/topics/$topicId/dialogues/$dialogueId')({
   component: DialoguePage,
 })
 
+// solid fills behind white initials: ≥4.5:1 in both themes
 const SPEAKER_STYLE = {
   mom: 'bg-leaf-500',
-  dad: 'bg-[#6aa9e9]',
-  child: 'bg-peach',
+  dad: 'bg-[#3672b5]',
+  child: 'bg-peach-600',
   // neutral roles (non-kids content): A left, B right like the child
   A: 'bg-leaf-500',
-  B: 'bg-peach',
+  B: 'bg-peach-600',
 } as const satisfies Record<Speaker, string>
 
 function DialoguePage() {

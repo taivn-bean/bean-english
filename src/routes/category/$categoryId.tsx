@@ -58,7 +58,7 @@ function CategoryPage() {
               to="."
               search={{ filter: key === 'all' ? undefined : key }}
               replace
-              aria-pressed={filter === key}
+              aria-current={filter === key ? 'true' : undefined}
               className={clsx(
                 'relative min-h-10 shrink-0 rounded-full border px-4 py-2 text-sm font-semibold',
                 filter === key ? 'border-transparent text-white' : 'border-line bg-surface text-muted',

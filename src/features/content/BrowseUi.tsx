@@ -81,9 +81,10 @@ export function TopicListItem({ row, color, first }: { row: TopicRow; color: str
         to="/topics/$topicId"
         params={{ topicId: topic.id }}
         style={tint(color)}
-        className={clsx('flex items-center gap-3 rounded-3xl border border-line bg-surface p-3 shadow-sm', dim && 'opacity-60')}
+        // dimmed = not for this learner: flatter card + faded icon, text keeps full contrast (no opacity on it)
+        className={clsx('flex items-center gap-3 rounded-3xl border border-line p-3', dim ? 'border-dashed' : 'bg-surface shadow-sm')}
       >
-        <span className="tint-chip relative grid size-14 shrink-0 place-items-center rounded-2xl">
+        <span className={clsx('tint-chip relative grid size-14 shrink-0 place-items-center rounded-2xl', dim && 'opacity-50')}>
           <TopicIcon name={topic.icon} size={30} />
           {done && (
             <span className="absolute -right-1 -bottom-1 grid size-6 place-items-center rounded-full bg-leaf-500 text-white ring-2 ring-surface">

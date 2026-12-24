@@ -57,7 +57,7 @@ function OfflinePage() {
             <button
               disabled={busy}
               onClick={() => confirm(t('offline.removeAllConfirm')) && removeTopics(packItems(index).map((tp) => tp.id), index)}
-              className="flex w-full min-h-11 items-center justify-center gap-2 rounded-xl text-sm font-semibold text-rose disabled:opacity-50"
+              className="flex w-full min-h-11 items-center justify-center gap-2 rounded-xl text-sm font-semibold text-rose-700 disabled:opacity-50"
             >
               <Trash2 size={16} /> {t('offline.removeAll')}
             </button>

@@ -78,7 +78,7 @@ export function DeckGrid({ decks }: { decks: DeckSummary[] }) {
             >
               <span className="flex items-start justify-between gap-1">
                 <TopicIcon name={d.icon} size={26} className="text-leaf-600" />
-                {!!s?.due && <span className="rounded-full bg-peach/20 px-2 text-xs font-semibold text-peach">{s.due}</span>}
+                {!!s?.due && <span className="rounded-full bg-peach/20 px-2 text-xs font-semibold text-peach-700">{s.due}</span>}
               </span>
               <span className="text-sm leading-tight font-semibold">{lang === 'vi' ? d.titleVi : d.titleEn}</span>
               <span className="mt-auto space-y-1">

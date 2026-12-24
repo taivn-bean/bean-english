@@ -119,7 +119,7 @@ function DeckPage() {
                     className={clsx(
                       'shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold',
                       status === 'learned' && 'bg-leaf-100 text-leaf-700',
-                      status === 'learning' && 'bg-peach/20 text-peach',
+                      status === 'learning' && 'bg-peach/20 text-peach-700',
                       status === 'new' && 'bg-ink/5 text-muted',
                     )}
                   >

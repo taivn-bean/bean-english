@@ -183,7 +183,7 @@ function StudyPage() {
               <div className="grid grid-cols-2 gap-3">
                 <Pressable
                   onClick={() => rate(false)}
-                  className="flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-peach/20 text-lg font-semibold text-peach active:bg-peach/30"
+                  className="flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-peach/20 text-lg font-semibold text-peach-700 active:bg-peach/30"
                 >
                   <RotateCcw size={20} /> {t('cards.again')}
                 </Pressable>
@@ -261,7 +261,7 @@ function Finished({ total, known, empty, deckId }: { total: number; known: numbe
         <Avatar avatar={profile?.avatar} color={profile?.color} size={112} title={profile?.name} />
         {!empty && <Mascot className="absolute -bottom-2 -left-12" />}
         {!empty && (
-          <span className="absolute -top-2 -right-16 rounded-2xl rounded-bl-sm bg-peach px-3 py-1.5 text-sm font-bold text-white shadow">{t('cards.cheer')}</span>
+          <span className="absolute -top-2 -right-16 rounded-2xl rounded-bl-sm bg-peach-600 px-3 py-1.5 text-sm font-bold text-white shadow">{t('cards.cheer')}</span>
         )}
       </div>
       <p className="text-xl font-bold">{empty ? t('cards.nothingToStudy') : t('cards.doneTitle')}</p>

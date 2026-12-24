@@ -55,14 +55,14 @@ function ProgressPage() {
 
         <WeekChart />
 
-        <nav className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-2 gap-3">
           <Link to="/avatar" className="flex min-h-12 items-center justify-center gap-2 rounded-2xl border border-line bg-surface font-semibold text-leaf-700">
             <Flame size={18} className="text-peach" /> {t('avatar.title')}
           </Link>
           <Link to="/diary" className="flex min-h-12 items-center justify-center gap-2 rounded-2xl border border-line bg-surface font-semibold text-leaf-700">
             <BookHeart size={18} /> {t('diary.title')}
           </Link>
-        </nav>
+        </div>
 
         <section className="space-y-2">
           <h2 className="text-sm font-semibold text-muted">{t('progress.byTopic')}</h2>

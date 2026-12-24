@@ -103,7 +103,7 @@ export function SwipeCard({ flipped, onFlip, onSwipe, front, back, labels }: Pro
       </m.span>
       <m.span
         aria-hidden
-        className="pointer-events-none absolute top-5 right-5 rotate-12 rounded-xl border-4 border-peach bg-surface/80 px-3 py-1 text-xl font-extrabold text-peach uppercase"
+        className="pointer-events-none absolute top-5 right-5 rotate-12 rounded-xl border-4 border-peach bg-surface/80 px-3 py-1 text-xl font-extrabold text-peach-700 uppercase"
         style={{ opacity: againHint }}
       >
         {labels.again}
