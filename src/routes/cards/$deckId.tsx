@@ -5,6 +5,7 @@ import { ChevronDown, CloudDownload, Ear, GraduationCap, Loader, Volume2 } from 
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
+import { useStickers } from '@/features/cards/stickers'
 import { WordExamples } from '@/features/cards/WordExamples'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { OfflineTag } from '@/features/offline/OfflineStatus'
@@ -36,6 +37,7 @@ function DeckPage() {
   const showIpa = useSettings((s) => s.showIpa)
   const { ageBand: band, fits } = useAudience()
   const cards = useCardMap(deckId)
+  const sticker = useStickers(deck)
   const playing = usePlaying()
   const { offline, downloading } = useTopicOffline(summary)
   const [openId, setOpenId] = useState<string | null>(null)
@@ -65,7 +67,7 @@ function DeckPage() {
           >
             <GraduationCap size={22} /> {t('cards.study')}
           </Link>
-          {canPlay(words, choicesFor(band)) && (
+          {canPlay(words, choicesFor(band), (id) => !!sticker(id)) && (
             <Link
               to="/cards/game"
               search={{ deck: deckId }}
@@ -105,8 +107,8 @@ function DeckPage() {
                   aria-expanded={open}
                   className={clsx('flex w-full items-center gap-3 rounded-2xl p-3 text-left', playing === w.audio && 'is-playing')}
                 >
-                  <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-leaf-50">
-                    <WordVisual emoji={w.emoji} icon={deck.icon} size={30} />
+                  <span className="grid size-15 shrink-0 place-items-center rounded-2xl bg-leaf-50">
+                    <WordVisual emoji={w.emoji} icon={deck.icon} size={32} image={sticker(w.id)} imageSize={56} />
                   </span>
                   <span className="min-w-0 flex-1">
                     <span lang="en" className="block text-lg leading-tight font-semibold">

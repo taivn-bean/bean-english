@@ -6,6 +6,7 @@ import { AnimatePresence } from 'motion/react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
+import { useStickers } from '@/features/cards/stickers'
 import { ErrorState, PageHeader, ProgressBar, Skeleton } from '@/shared/ui/Layout'
 import { Pressable } from '@/shared/ui/Pressable'
 import { useDecks } from '@/features/cards/useCards'
@@ -165,8 +166,8 @@ function StudyPage() {
               onFlip={() => setFlipped((f) => !f)}
               onSwipe={rate}
               labels={{ flip: t('cards.flip'), flipBack: t('cards.flipBack'), known: t('cards.known'), again: t('cards.again') }}
-              front={<Front word={current.word} icon={current.deck.icon} playing={playing === current.word.audio} />}
-              back={<Back word={current.word} icon={current.deck.icon} playing={playing} />}
+              front={<Front word={current.word} deck={current.deck} playing={playing === current.word.audio} />}
+              back={<Back word={current.word} deck={current.deck} playing={playing} />}
             />
             </AnimatePresence>
             </div>
@@ -204,12 +205,22 @@ function StudyPage() {
   )
 }
 
-/** Front: picture + "listen" — the child hears the word and guesses. */
-function Front({ word, icon, playing }: { word: Word; icon: string; playing: boolean }) {
+/** Front: big picture (tap = hear the word) + the word + "listen" — the child hears it and guesses the meaning. */
+function Front({ word, deck, playing }: { word: Word; deck: Deck; playing: boolean }) {
   const { t, tg } = useGroupT()
+  const sticker = useStickers(deck)(word.id)
+  const hear = (e: React.MouseEvent) => {
+    e.stopPropagation() // tapping the picture plays the word instead of flipping the card
+    void play(word.audio)
+  }
   return (
     <>
-      <WordVisual emoji={word.emoji} icon={icon} size={120} alive />
+      <button onClick={hear} aria-label={word.en} lang="en" className="grid place-items-center rounded-3xl">
+        <WordVisual emoji={word.emoji} icon={deck.icon} size={120} image={sticker} imageSize={216} alt={word.en} alive />
+      </button>
+      <p lang="en" className="text-4xl leading-tight font-bold">
+        {word.en}
+      </p>
       <button
         onClick={(e) => {
           e.stopPropagation()
@@ -226,8 +237,9 @@ function Front({ word, icon, playing }: { word: Word; icon: string; playing: boo
 }
 
 /** Back: the word, meaning and 5 example sentences to say together. */
-function Back({ word, icon, playing }: { word: Word; icon: string; playing: string | null }) {
+function Back({ word, deck, playing }: { word: Word; deck: Deck; playing: string | null }) {
   const showIpa = useSettings((s) => s.showIpa)
+  const sticker = useStickers(deck)(word.id)
   const stopFlip = (fn: () => void) => (e: React.MouseEvent) => {
     e.stopPropagation()
     fn()
@@ -235,7 +247,7 @@ function Back({ word, icon, playing }: { word: Word; icon: string; playing: stri
   return (
     <div className="w-full space-y-4 text-left">
       <button onClick={stopFlip(() => void play(word.audio))} className={clsx('flex w-full items-center gap-3 rounded-2xl text-left', playing === word.audio && 'is-playing')}>
-        <WordVisual emoji={word.emoji} icon={icon} size={56} />
+        <WordVisual emoji={word.emoji} icon={deck.icon} size={56} image={sticker} imageSize={72} />
         <span className="min-w-0 flex-1">
           <span lang="en" className="block text-3xl leading-tight font-bold">
             {word.en}

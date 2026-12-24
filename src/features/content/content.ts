@@ -65,6 +65,7 @@ export type TopicSummary = TopicMeta & SummaryAudience & {
 }
 export type Topic = TopicMeta & { audio: AudioIndex; phrases: Phrase[]; dialogues: Dialogue[] }
 /** Vocabulary flash-card deck (content/vocab). Same meta shape as a topic, so offline/pack UI is shared. */
+/** `packs`: everything the deck needs offline (audio packs + its picture pack). */
 export type DeckSummary = TopicMeta & SummaryAudience & { wordCount: number; ages: AgeBand[]; wordsByAge: Record<AgeBand, number>; packs: string[] }
 export type WordExample = { en: string; vi: string; ipa: string; audio: string }
 export type Word = AudienceFields & {
@@ -77,7 +78,8 @@ export type Word = AudienceFields & {
   audio: string
   examples: WordExample[]
 }
-export type Deck = TopicMeta & { audio: AudioIndex; words: Word[] }
+/** `stickers`: the deck's word pictures (scripts/pack-stickers.mjs), absent until any are rendered. */
+export type Deck = TopicMeta & { audio: AudioIndex; stickers?: PackIndex; words: Word[] }
 
 /** Home-screen group of topics (content/categories.json); `audience` = groups its topics are for. */
 export type Category = {
@@ -95,6 +97,8 @@ export type Category = {
 export type ContentIndex = {
   contentVersion: string
   audioPacks: { url: string; bytes: number }[]
+  /** per-deck word picture packs (not precached; downloaded with the deck, like audio) */
+  stickerPacks: { url: string; bytes: number }[]
   /** reward badge images: one precached pack, sticker id → range (scripts/pack-badges.mjs) */
   badges: PackIndex
   categories: Category[]

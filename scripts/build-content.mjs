@@ -3,7 +3,8 @@
 // in use to public/audio-packs/ (see scripts/lib/packs.mjs), and write scripts/.generated/utterances.json
 // for gen-audio. Each topic JSON carries `audio`: its pack URLs + key → [packIdx, offset, length].
 // Also copies the reward badge pack (badges/, made by pack-badges.mjs) to public/badges/ and puts its
-// index into index.json as `badges`.
+// index into index.json as `badges`, and the per-deck word picture packs (stickers/, made by
+// pack-stickers.mjs) to public/sticker-packs/: each deck JSON gets `stickers` (its pack URL + word id → range).
 // Usage: node scripts/build-content.mjs [--strict]   (--strict: fail on missing audio / unknown IPA words)
 import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -19,6 +20,8 @@ const GEN = join(ROOT, 'scripts/.generated')
 const PUBLIC_PACKS = join(ROOT, 'public/audio-packs')
 const BADGE_DIR = join(ROOT, 'badges')
 const PUBLIC_BADGES = join(ROOT, 'public/badges')
+const STICKER_DIR = join(ROOT, 'stickers')
+const PUBLIC_STICKERS = join(ROOT, 'public/sticker-packs')
 const strict = process.argv.includes('--strict')
 
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'))
@@ -86,6 +89,8 @@ rmSync(PUBLIC_PACKS, { recursive: true, force: true })
 mkdirSync(PUBLIC_PACKS, { recursive: true })
 rmSync(PUBLIC_BADGES, { recursive: true, force: true })
 mkdirSync(PUBLIC_BADGES, { recursive: true })
+rmSync(PUBLIC_STICKERS, { recursive: true, force: true })
+mkdirSync(PUBLIC_STICKERS, { recursive: true })
 mkdirSync(join(OUT, 'topics'), { recursive: true })
 mkdirSync(join(OUT, 'vocab'), { recursive: true })
 mkdirSync(GEN, { recursive: true })
@@ -169,6 +174,21 @@ for (const meta of topics) {
 // Clip keys: word → <wordId>, examples → <wordId>-e<1..5>. Packs are grouped per deck (topicId = deckId).
 const decks = []
 const headwords = new Map()
+// word pictures: one committed pack per deck (pnpm stickers:pack), replaced when the deck is repacked
+const stickerLedger = existsSync(join(STICKER_DIR, 'packs.json')) ? readJson(join(STICKER_DIR, 'packs.json')) : {}
+const stickerPacks = [] // { url, bytes, file } of the packs in use
+/** A deck's picture index (same shape as `audio`), or undefined if it has no pictures yet. */
+function stickerIndex(deckId, wordIds) {
+  const p = stickerLedger[deckId]
+  if (!p) return undefined
+  const bin = existsSync(join(STICKER_DIR, p.file)) ? readFileSync(join(STICKER_DIR, p.file)) : null
+  if (!bin || p.file !== `${deckId}-${sha8(bin)}.bin` || bin.length !== p.bytes) errors.push(`stickers/${p.file}: missing or hash/size mismatch, run: pnpm stickers:pack ${deckId}`)
+  const stray = Object.keys(p.items).filter((id) => !wordIds.has(id))
+  if (stray.length) errors.push(`stickers/packs.json ${deckId}: not words of the deck: ${stray.join(', ')} (run: pnpm stickers:pack ${deckId})`)
+  const url = `/sticker-packs/${p.file}`
+  stickerPacks.push({ url, bytes: p.bytes, file: p.file })
+  return { packs: [url], index: Object.fromEntries(Object.entries(p.items).map(([id, [off, len]]) => [id, [0, off, len]])) }
+}
 const deckList = existsSync(join(SRC, 'vocab.json')) ? DeckMeta.array().parse(readJson(join(SRC, 'vocab.json'))).sort((a, b) => a.order - b.order) : []
 for (const meta of deckList) {
   const file = join(SRC, 'vocab', `${meta.id}.json`)
@@ -197,7 +217,8 @@ for (const meta of deckList) {
     }
   })
   const audio = audioIndex(topicKeys)
-  const deckJson = JSON.stringify({ ...meta, audio, words })
+  const stickers = stickerIndex(meta.id, new Set(words.map((w) => w.id)))
+  const deckJson = JSON.stringify({ ...meta, audio, ...(stickers && { stickers }), words })
   versionHash.update(deckJson)
   writeFileSync(join(OUT, 'vocab', `${meta.id}.json`), deckJson)
   decks.push({
@@ -206,7 +227,8 @@ for (const meta of deckList) {
     ...summaryAudience(words),
     ages: AGE_BANDS.filter((b) => words.some((w) => w.ages.includes(b))),
     wordsByAge: Object.fromEntries(AGE_BANDS.map((b) => [b, words.filter((w) => w.ages.includes(b)).length])),
-    packs: audio.packs,
+    // everything the deck needs offline: audio + its picture pack
+    packs: [...audio.packs, ...(stickers?.packs ?? [])],
   })
 }
 
@@ -236,13 +258,17 @@ const contentVersion = versionHash.update(body).digest('hex').slice(0, 10)
 for (const file of usedPacks) copyFileSync(join(PACK_DIR, file), join(PUBLIC_PACKS, file))
 const audioPacks = [...usedPacks].map((f) => ({ url: `/audio-packs/${f}`, bytes: ledger.packs[f].bytes }))
 writeFileSync(join(PUBLIC_BADGES, badgePack.file), badgeBin)
-writeFileSync(join(OUT, 'index.json'), JSON.stringify({ contentVersion, audioPacks, badges, categories, topics: index, decks }))
+for (const { file } of stickerPacks) copyFileSync(join(STICKER_DIR, file), join(PUBLIC_STICKERS, file))
+writeFileSync(
+  join(OUT, 'index.json'),
+  JSON.stringify({ contentVersion, audioPacks, stickerPacks: stickerPacks.map(({ url, bytes }) => ({ url, bytes })), badges, categories, topics: index, decks }),
+)
 writeFileSync(join(GEN, 'utterances.json'), JSON.stringify(utterances, null, 1))
 
 const missingAudio = utterances.filter((u) => !ledger.clips[u.key])
 console.log(
   `✓ ${index.length} topics, ${index.reduce((n, t) => n + t.phraseIds.length, 0)} phrases, ` +
-    `${decks.length} decks / ${decks.reduce((n, d) => n + d.wordCount, 0)} words, ${utterances.length} audio clips (${missingAudio.length} missing) · version ${contentVersion}`,
+    `${decks.length} decks / ${decks.reduce((n, d) => n + d.wordCount, 0)} words, ${utterances.length} audio clips (${missingAudio.length} missing), ${stickerPacks.length} picture packs · version ${contentVersion}`,
 )
 if (unknownWords.size) console.warn(`⚠ IPA unknown words (add "ipa" override): ${[...unknownWords].join(', ')}`)
 if (strict && missingAudio.length) {

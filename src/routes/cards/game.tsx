@@ -6,6 +6,7 @@ import { m } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
+import { useStickers } from '@/features/cards/stickers'
 import { Confetti, Mascot } from '@/features/cards/Celebration'
 import { useCardMap } from '@/features/cards/useCards'
 import { buildRounds, canPlay, choicesFor, GAME_ROUNDS, starsFor, type Round } from '@/features/cards/game'
@@ -51,6 +52,8 @@ function GamePage() {
   const profileId = useSettings((s) => s.activeProfileId)
   const { ageBand: band, fits } = useAudience()
   const studied = useCardMap(deckId)
+  const sticker = useStickers(deck)
+  const hasImage = (id: string) => !!sticker(id)
   const playing = usePlaying()
   const [game, setGame] = useState<Game | null>(null)
 
@@ -74,13 +77,13 @@ function GamePage() {
 
   const words = deck.words.filter((w) => fits(w))
   const choices = choicesFor(band)
-  const playable = canPlay(words, choices)
+  const playable = canPlay(words, choices, hasImage)
   const deckTitle = lang === 'vi' ? deck.titleVi : deck.titleEn
 
   const start = () => {
     token.current++
     clearTimeout(timer.current)
-    const rounds = buildRounds(words, new Set(studied.keys()), choices)
+    const rounds = buildRounds(words, new Set(studied.keys()), choices, hasImage)
     if (!rounds.length) return
     setGame({ rounds, idx: 0, wrong: [], solved: false, firstTry: 0 })
     void play(rounds[0].answer.audio) // inside the tap: unlocks audio on iOS for the whole game
@@ -180,7 +183,7 @@ function GamePage() {
                     >
                       {/* hint: after each wrong tap the right picture pulses (re-keyed to replay) */}
                       <span key={isAnswer ? `hint-${game.wrong.length}` : 'pic'} className={clsx(isAnswer && game.wrong.length > 0 && !game.solved && 'animate-hint')}>
-                        <WordVisual emoji={w.emoji} icon={deck.icon} size={76} alive={!faded} />
+                        <WordVisual emoji={w.emoji} icon={deck.icon} size={76} image={sticker(w.id)} imageSize={140} alive={!faded} />
                       </span>
                     </m.button>
                     {right && <Burst count={10} distance={90} size={22}>⭐</Burst>}

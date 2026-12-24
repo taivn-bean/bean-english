@@ -245,6 +245,8 @@ html:active-view-transition-type(tab)::view-transition-new(root) { animation: vt
   50% { transform: translateY(-4%) scale(1.03); }
 }
 .animate-bob { animation: bob 2.8s ease-in-out infinite; }
+/* AI word sticker (white die-cut border): a soft shadow lifts it off the cream/dark card like a real sticker */
+.sticker-img { filter: drop-shadow(0 3px 6px rgb(60 40 20 / 0.18)); }
 @keyframes wiggle {
   20% { transform: rotate(-12deg) scale(1.08); }
   45% { transform: rotate(10deg) scale(1.08); }

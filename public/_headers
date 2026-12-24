@@ -12,5 +12,7 @@
   Cache-Control: public, max-age=31536000, immutable
 /audio-packs/*
   Cache-Control: public, max-age=31536000, immutable
+/sticker-packs/*
+  Cache-Control: public, max-age=31536000, immutable
 /push-sw.js
   Cache-Control: no-cache

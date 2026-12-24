@@ -104,6 +104,17 @@ badges/pack.json                  { file, bytes, items: { stickerId: [off, len] 
 - Cùng định dạng gói như audio (`concatPack` trong `scripts/lib/packs.mjs`); build kiểm tra hash, copy sang `public/badges/` và ghi `badges: { packs: [url], index: { id: [0, off, len] } }` vào `index.json`.
 - **Được precache** (~350KB) → có ảnh offline ngay lần mở đầu. App (`BadgeArt` trong `src/features/rewards/Badge.tsx`) tải gói 1 lần, cắt Blob theo range (`PackStore`, `src/shared/packs.ts`, dùng chung với audio); hiện emoji khi chưa tải xong/lỗi.
 
+## Ảnh từ vựng (sticker AI) — 1 gói/bộ thẻ, KHÔNG precache
+```
+art/stickers/<wordId>.webp        nguồn (256px, nền trong) — vẽ bởi scripts/art (gen_art.py), theo từng bộ
+stickers/<deckId>-<hash>.bin      các webp của bộ nối liền (commit) — `pnpm stickers:pack [deckId…]`
+stickers/packs.json               { deckId: { file, bytes, items: { wordId: [off, len] } } } (commit)
+```
+- Gói lại 1 bộ = **thay** file của bộ đó (xoá file cũ), không patch như audio: ảnh 1 bộ nhỏ (~0.7MB) và về cùng lúc, client tải lại 1 file là xong, không có byte chết/compact.
+- Từ chưa có ảnh không nằm trong gói → app hiện emoji (hoặc icon bộ). Bộ chưa có ảnh nào → không có gói.
+- Build kiểm tra hash + id từ, copy sang `public/sticker-packs/`, ghi `stickers: { packs: [url], index: { wordId: [0, off, len] } }` vào `public/content/vocab/<deckId>.json`, thêm URL gói vào `packs` của bộ trong `index.json` và `{ url, bytes }` vào `index.stickerPacks`.
+- Offline giống audio: gói ảnh nằm trong `packs` của bộ → "Tải offline" bộ thẻ tải luôn ảnh, dung lượng tính chung. Mở bộ khi online thì gói ảnh cũng được giữ trong cache (`readPack(url, true)`); `collectGarbage` giữ mọi gói ảnh đang dùng. App: `useStickers` (`src/features/cards/stickers.ts`, dùng `PackStore`).
+
 ## Flash-card từ vựng (D31)
 `content/vocab.json` = danh sách bộ thẻ (giống topics.json, id bắt đầu `v-`). `content/vocab/<deckId>.json`:
 ```jsonc

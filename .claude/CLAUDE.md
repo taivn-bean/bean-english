@@ -37,6 +37,7 @@ App học tiếng Anh cho **ba mẹ + con nhỏ (3 tuổi)**. Ba mẹ không th�
 | `pnpm dev` | build nội dung + chạy dev server |
 | `pnpm audio` | sinh audio cho câu mới/đổi (Kokoro local → HE-AAC) và gói thành **1 patch mới**; gói cũ không đổi; dừng giữa chừng chạy lại sẽ tiếp tục |
 | `pnpm audio:compact` | dựng lại 1 gói base/chủ đề, bỏ patch + byte chết (user tải lại audio 1 lần) |
+| `pnpm stickers:pack [deckId…]` | gói ảnh từ vựng `art/stickers/<wordId>.webp` thành **1 file/bộ thẻ** `stickers/<deckId>-<hash>.bin` + `stickers/packs.json` (gói lại = thay file cũ); bỏ trống = mọi bộ; từ chưa có ảnh dùng emoji. Commit `stickers/`. Vòng render gọi `scripts/.generated/after-deck.sh <deckId>` (pack → build → commit `stickers/` → push → deploy; `DRY_RUN=1` bỏ push/deploy; log `/tmp/after-deck.log`) |
 | `pnpm badges:pack` | gói ảnh huy hiệu `art/stickers/b-<stickerId>.webp` (35 ảnh, theo `art/badges.json`) thành **1 file** `badges/badges-<hash>.bin` + `badges/pack.json`; chạy lại sau khi vẽ lại huy hiệu rồi commit `badges/` |
 | `pnpm test:unit` | unit test (lọc nội dung theo người học, …) |
 | `pnpm content:check` | validate nội dung + báo thiếu audio |
@@ -54,13 +55,14 @@ public/content/          SINH TỰ ĐỘNG (gitignored) — app fetch qua TanSta
 audio/packs/, packs.json COMMIT — gói audio bất biến + sổ cái (xem .claude/docs/content-schema.md)
 public/audio-packs/      SINH TỰ ĐỘNG (gitignored) — copy các gói đang dùng
 badges/                  COMMIT — gói ảnh huy hiệu (1 file .bin + pack.json), build copy sang public/badges/ (gitignored) và precache
+stickers/                COMMIT — gói ảnh từ vựng, 1 .bin/bộ thẻ + packs.json; build copy sang public/sticker-packs/ (gitignored), KHÔNG precache: tải theo bộ thẻ như audio
 src/routes/               trang = route file của TanStack Router; chỉ ghép UI từ features/ (routeTree.gen.ts tự sinh)
 src/features/<feature>/   mỗi tính năng 1 thư mục: logic (.ts) + hook (use*.ts) + component (.tsx) của riêng nó
   content/                types + query nội dung, PhraseCard, useTopics, suggestions (gợi ý theo giờ)
   audio/                  player 1 HTMLAudioElement + playlist, PlaylistBar
   offline/                gói audio offline (Cache Storage), OfflineTag/OfflineStatus, useTopicOffline
   profile/                hồ sơ bé (ProfileManager ở Cài đặt), tiến độ, yêu thích, độ tuổi, chuỗi ngày (activity), Avatar, TodayCard (trang chủ)
-  cards/                  flash-card: lặp lại ngắt quãng (cards.ts), useCards, CardsSection, SwipeCard (lật 3D + vuốt), Celebration, WordVisual; trò "Nghe & chọn" (game.ts + routes/cards/game.tsx, chỉ dùng từ có emoji, âm thanh Web Audio ở sfx.ts); useAppBadge (số thẻ cần ôn trên icon app)
+  cards/                  flash-card: lặp lại ngắt quãng (cards.ts), useCards, CardsSection, SwipeCard (lật 3D + vuốt), Celebration, WordVisual (ảnh → emoji → icon), stickers.ts (useStickers: ảnh từ của bộ thẻ); trò "Nghe & chọn" (game.ts + routes/cards/game.tsx, chỉ dùng từ có hình: ảnh sticker (khi gói ảnh của bộ đã tải) hoặc emoji, âm thanh Web Audio ở sfx.ts); useAppBadge (số thẻ cần ôn trên icon app)
   backup/ · pwa/          sao lưu/khôi phục JSON · banner cập nhật + hướng dẫn cài
 src/shared/               dùng chung mọi feature: db.ts (Dexie schema), settings.ts (zustand), ui/ (Layout, TopicIcon)
 src/i18n/                 vi.json, en.json (en tải lười)

@@ -4,6 +4,8 @@
 // separate Cache Storage bucket managed here, so the user decides which topics to keep offline.
 // A topic is "offline" when every pack it references (its base pack + any patch packs) is cached.
 // Packs are immutable (content-hashed names), so a cached pack never goes stale.
+// Flash-card decks also list their word picture pack (sticker-packs/*.bin) in `packs`: it is downloaded,
+// sized and garbage-collected exactly like audio. A picture pack fetched while browsing is kept too (small).
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import type { ContentIndex } from '@/features/content/content'
@@ -13,6 +15,7 @@ export type PackItem = { id: string; packs: string[] }
 /** Topics + flash-card decks: everything the user can keep offline. */
 export const packItems = (index: ContentIndex): PackItem[] => [...index.topics, ...(index.decks ?? [])]
 
+/** Cache of all downloaded packs (audio + word pictures); name kept from when it held only audio. */
 const AUDIO_CACHE = 'bean-audio-v1'
 const hasCaches = () => typeof caches !== 'undefined'
 
@@ -40,15 +43,18 @@ export async function refreshCached() {
 export const isTopicOffline = (topic: Pick<PackItem, 'packs'>, cached: Set<string>) =>
   topic.packs.length > 0 && topic.packs.every((u) => cached.has(u))
 
+/** pack URL → bytes, for every downloadable pack */
+const packSizes = (index: ContentIndex) => new Map([...index.audioPacks, ...(index.stickerPacks ?? [])].map((p) => [p.url, p.bytes]))
+
 /** Bytes still to download for these topics (shared packs counted once). */
 export function pendingBytes(topics: PackItem[], index: ContentIndex, cached: Set<string>) {
-  const sizes = new Map(index.audioPacks.map((p) => [p.url, p.bytes]))
+  const sizes = packSizes(index)
   const urls = new Set(topics.flatMap((t) => t.packs).filter((u) => !cached.has(u)))
   return [...urls].reduce((n, u) => n + (sizes.get(u) ?? 0), 0)
 }
 
 export const topicBytes = (topic: PackItem, index: ContentIndex) => {
-  const sizes = new Map(index.audioPacks.map((p) => [p.url, p.bytes]))
+  const sizes = packSizes(index)
   return topic.packs.reduce((n, u) => n + (sizes.get(u) ?? 0), 0)
 }
 
@@ -97,6 +103,7 @@ export async function collectGarbage(index: ContentIndex) {
   if (!hasCaches()) return
   const { selected } = useOffline.getState()
   const keep = new Set(packItems(index).filter((t) => selected.includes(t.id)).flatMap((t) => t.packs))
+  for (const p of index.stickerPacks ?? []) keep.add(p.url) // current picture packs, kept once seen (readPack keep)
   const cache = await caches.open(AUDIO_CACHE)
   for (const req of await cache.keys()) if (!keep.has(new URL(req.url).pathname)) await cache.delete(req)
   await refreshCached()
@@ -111,18 +118,22 @@ export async function syncOffline(index: ContentIndex) {
   await collectGarbage(index)
 }
 
-/** Pack bytes for playback: from the offline cache if downloaded, otherwise from the network. */
-export async function readPack(url: string): Promise<Blob> {
-  if (hasCaches()) {
-    const hit = await (await caches.open(AUDIO_CACHE)).match(url)
-    if (hit) return hit.blob()
-  }
+/**
+ * Pack bytes: from the offline cache if downloaded, otherwise from the network.
+ * `keep`: also store a network copy in the cache (word picture packs: small, so a deck seen online keeps
+ * its pictures offline; audio is only kept when the user downloads the topic).
+ */
+export async function readPack(url: string, keep = false): Promise<Blob> {
+  const cache = hasCaches() ? await caches.open(AUDIO_CACHE) : null
+  const hit = await cache?.match(url)
+  if (hit) return hit.blob()
   const res = await fetch(url)
   if (!res.ok) throw new Error(`${url}: ${res.status}`)
+  if (keep && cache) await cache.put(url, res.clone()).then(refreshCached, () => {})
   return res.blob()
 }
 
 export function audioCacheBytes(index: ContentIndex) {
-  const sizes = new Map(index.audioPacks.map((p) => [p.url, p.bytes]))
+  const sizes = packSizes(index)
   return [...useOffline.getState().cached].reduce((n, u) => n + (sizes.get(u) ?? 0), 0)
 }

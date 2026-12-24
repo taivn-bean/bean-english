@@ -115,6 +115,74 @@ await page.waitForFunction(() => document.querySelectorAll('main a[href^="/topic
 const startedRows = await page.locator('main a[href^="/topics/"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')))
 check(`category filter "Đang học" (${startedRows.join()})`, startedRows.join() === '/topics/bedtime')
 
+// Word pictures (per-deck sticker packs, not precached): <img> on the word list, the card front and in the game.
+// A = seen online, B = downloaded for offline, C = never seen (offline → emoji fallback).
+const stickerDecks = await page.evaluate(async () => {
+  const index = await (await fetch('/content/index.json')).json()
+  const decks = await Promise.all(
+    index.decks
+      .filter((d) => d.packs.some((u) => u.startsWith('/sticker-packs/')))
+      .map(async (d) => {
+        const deck = await (await fetch(`/content/vocab/${d.id}.json`)).json()
+        const noPic = deck.words.find((w) => w.emoji && !deck.stickers.index[w.id] && w.ages.includes('3-5'))
+        return { id: d.id, pics: Object.keys(deck.stickers.index).length, packs: d.packs, sticker: deck.stickers.packs[0], noPic: noPic && { en: noPic.en, emoji: noPic.emoji } }
+      }),
+  )
+  return decks.filter((d) => d.pics >= 20).sort((a, b) => b.pics - a.pics)
+})
+// B needs a word without a picture (emoji fallback check)
+const deckB = stickerDecks.find((d) => d.noPic) ?? stickerDecks[1]
+const [deckA, deckC] = stickerDecks.filter((d) => d !== deckB)
+const blobImgs = (sel) => page.locator(`${sel} img[src^="blob:"]`)
+/** On the study page: answer cards until one with a picture is on top (the queue may start with words not rendered yet). */
+async function cardWithPicture() {
+  for (let i = 0; i < 8; i++) {
+    if (await blobImgs('[data-tour=study-card]').first().waitFor({ timeout: 2500 }).then(() => true, () => false)) break
+    await page.getByRole('button', { name: 'Lật thẻ' }).last().click({ timeout: 3000 }).catch(() => {})
+    await page.getByRole('button', { name: 'Nhớ rồi' }).click({ timeout: 3000 }).catch(() => {})
+    await page.waitForTimeout(500)
+  }
+  return blobImgs('[data-tour=study-card]').count()
+}
+async function stickerScreens(deckId, label) {
+  await page.goto(`${base}/cards/${deckId}`)
+  await blobImgs('main ul').first().waitFor({ timeout: 8000 }).catch(() => {})
+  const list = await blobImgs('main ul').count()
+  await page.waitForTimeout(800) // boot splash fade-out
+  await page.screenshot({ path: `${outDir}/stickers-list-${label}.png` })
+  await page.getByText('Học ngay').click({ timeout: 5000 }).catch(() => {})
+  const card = await cardWithPicture()
+  const alt = card ? await blobImgs('[data-tour=study-card]').first().getAttribute('alt') : ''
+  await page.waitForTimeout(400)
+  await page.screenshot({ path: `${outDir}/stickers-card-${label}.png` })
+  await page.goto(`${base}/cards/game?deck=${deckId}`)
+  await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click({ timeout: 5000 }).catch(() => {})
+  await blobImgs('main ul').first().waitFor({ timeout: 5000 }).catch(() => {})
+  const game = await blobImgs('main ul').count()
+  await page.waitForTimeout(700) // stagger
+  await page.screenshot({ path: `${outDir}/stickers-game-${label}.png` })
+  return { list, card, alt, game }
+}
+if (stickerDecks.length >= 3) {
+  const a = await stickerScreens(deckA.id, 'light')
+  check(`stickers online on ${deckA.id}: list ${a.list} img, card ${a.card} (alt "${a.alt}"), game ${a.game}`, a.list > 0 && a.card > 0 && !!a.alt && a.game > 0)
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await stickerScreens(deckA.id, 'dark')
+  await page.emulateMedia({ colorScheme: null })
+  // deck B: download for offline from its page; the sticker pack is part of the deck's packs
+  await page.goto(`${base}/cards/${deckB.id}`)
+  const size = await page.locator('[data-tour=deck-offline] button').innerText()
+  await page.locator('[data-tour=deck-offline] button').click()
+  const cachedB = () =>
+    page.evaluate(async (urls) => {
+      const keys = new Set((await (await caches.open('bean-audio-v1')).keys()).map((r) => new URL(r.url).pathname))
+      return urls.filter((u) => keys.has(u)).length
+    }, deckB.packs)
+  let have = await cachedB()
+  for (let i = 0; i < 60 && have < deckB.packs.length; i++) await page.waitForTimeout(500), (have = await cachedB())
+  check(`deck ${deckB.id} download includes its sticker pack (${have}/${deckB.packs.length} packs, button "${size.replace(/\s+/g, ' ')}")`, have === deckB.packs.length && deckB.packs.includes(deckB.sticker))
+} else check(`need 3 decks with ≥20 stickers for the sticker checks (have ${stickerDecks.length})`, false)
+
 await ctx.setOffline(true)
 await page.goto(`${base}/category/explore`)
 await page.locator('main a[href^="/topics/"]').first().waitFor({ timeout: 5000 }).catch(() => {})
@@ -182,6 +250,35 @@ if (firstDeck) {
   await page.getByRole('button', { name: 'Lật thẻ' }).last().click({ timeout: 5000 }).catch(() => {})
   check('flash-card study offline', await page.getByRole('button', { name: 'Nhớ rồi' }).isVisible())
   await page.screenshot({ path: `${outDir}/card.png` })
+  errors.splice(before, Infinity, ...errors.slice(before).filter((e) => !e.includes('ERR_INTERNET_DISCONNECTED')))
+}
+
+// word pictures offline: downloaded deck B keeps its stickers (+ emoji for words without one); deck C was
+// never seen, so it shows emoji only, without errors
+if (stickerDecks.length >= 3) {
+  const before = errors.length
+  await page.goto(`${base}/cards/${deckB.id}`)
+  await blobImgs('main ul').first().waitFor({ timeout: 8000 }).catch(() => {})
+  const listB = await blobImgs('main ul').count()
+  let fallback = 'no word without picture'
+  if (deckB.noPic) {
+    const row = page.locator('main ul > li', { has: page.locator('[lang=en]', { hasText: new RegExp(`^${deckB.noPic.en}$`) }) }).first()
+    fallback = (await row.locator('img').count()) === 0 && (await row.innerText()).includes(deckB.noPic.emoji) ? 'ok' : 'broken'
+  }
+  await page.getByText('Học ngay').click({ timeout: 5000 }).catch(() => {})
+  const cardB = await cardWithPicture()
+  await page.screenshot({ path: `${outDir}/stickers-card-offline.png` })
+  await page.goto(`${base}/cards/game?deck=${deckB.id}`)
+  await page.getByRole('button', { name: 'Bắt đầu', exact: true }).click({ timeout: 5000 }).catch(() => {})
+  await blobImgs('main ul').first().waitFor({ timeout: 5000 }).catch(() => {})
+  const gameB = await blobImgs('main ul').count()
+  check(`stickers offline on downloaded ${deckB.id}: list ${listB}, card ${cardB}, game ${gameB}, emoji fallback "${deckB.noPic?.en}" ${fallback}`, listB > 0 && cardB > 0 && gameB > 0 && fallback === 'ok')
+  await page.goto(`${base}/cards/${deckC.id}`)
+  await page.locator('main ul > li').first().waitFor({ timeout: 5000 }).catch(() => {})
+  await page.waitForTimeout(800)
+  const c = await page.locator('main ul').evaluate((ul) => ({ imgs: ul.querySelectorAll('img').length, rows: ul.children.length }))
+  check(`unseen ${deckC.id} offline: emoji only, no broken images (${c.imgs} img / ${c.rows} rows)`, c.imgs === 0 && c.rows > 0)
+  // fetching C's pack offline fails at the network: expected (the UI falls back silently)
   errors.splice(before, Infinity, ...errors.slice(before).filter((e) => !e.includes('ERR_INTERNET_DISCONNECTED')))
 }
 
