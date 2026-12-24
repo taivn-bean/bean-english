@@ -8,7 +8,7 @@ const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, de
 // Feature tours would cover the page on first visit: mark them all as seen (before the app's first load).
 await ctx.addInitScript(() => {
   if (localStorage.getItem('bean-settings')) return
-  const toursSeen = ['home', 'category', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings', 'onboarding']
+  const toursSeen = ['home-v2', 'category', 'topic', 'dialogue', 'cards', 'deck', 'study', 'progress', 'avatar', 'settings', 'onboarding']
   localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen, activeProfileId: 1 }, version: 1 }))
 })
 const page = await ctx.newPage()
@@ -169,7 +169,7 @@ if (firstDeck) {
 {
   const fresh = await browser.newContext({ viewport: { width: 390, height: 844 } })
   await fresh.addInitScript(() => {
-    if (!localStorage.getItem('bean-settings')) localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen: ['home', 'category', 'onboarding'] }, version: 1 }))
+    if (!localStorage.getItem('bean-settings')) localStorage.setItem('bean-settings', JSON.stringify({ state: { toursSeen: ['home-v2', 'category', 'onboarding'] }, version: 1 }))
   })
   const p = await fresh.newPage()
   p.on('pageerror', (e) => errors.push(e.message))

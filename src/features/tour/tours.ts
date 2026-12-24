@@ -5,7 +5,7 @@
 // Steps run in array order — keep it top-to-bottom on screen so "Next" only scrolls down.
 
 export const TOURS = {
-  home: ['home-avatar', 'home-search', 'home-continue', 'home-today', 'home-suggested', 'home-category'],
+  'home-v2': ['home-avatar', 'home-search', 'home-continue', 'home-today', 'home-suggested', 'home-category'],
   category: ['category-filters', 'category-topic'],
   topic: ['topic-tabs', 'topic-play-all', 'topic-offline', 'phrase-play', 'phrase-actions', 'phrase-slots'],
   dialogue: ['dialogue-line', 'dialogue-play'],

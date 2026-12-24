@@ -31,7 +31,7 @@ export function TodayCard({ start }: { start?: TopicSummary }) {
   const dueShown = useCountUp(Math.min(cards.due, MAX_REVIEW))
 
   return (
-    <section className="space-y-3 rounded-3xl border border-leaf-200 bg-leaf-50 p-4" aria-labelledby="today-title" data-tour="home-today">
+    <section className="space-y-2.5 rounded-3xl border border-leaf-200 bg-leaf-50 p-3" aria-labelledby="today-title" data-tour="home-today">
       <div className="flex items-center justify-between gap-2">
         <GoalRing done={doneToday} goal={DAILY_GOAL} label={t('today.goal', { done: Math.min(doneToday, DAILY_GOAL), goal: DAILY_GOAL })} />
         <h2 id="today-title" className="min-w-0 flex-1 font-bold">
@@ -98,16 +98,17 @@ function GoalRing({ done, goal, label }: { done: number; goal: number; label: st
   )
 }
 
+/** Compact row tiles (icon left) so the home category grid still starts on the first screen. */
 const tileClass = (strong = false) =>
   clsx(
-    'flex min-h-20 flex-col justify-between gap-1 rounded-2xl p-3',
+    'flex min-h-14 items-center gap-2.5 rounded-2xl px-3 py-2',
     strong ? 'bg-leaf-500 text-white shadow-sm' : 'bg-surface text-leaf-700',
   )
 
 function Tile({ icon, label, value, strong }: { icon: React.ReactNode; label: string; value: string; strong?: boolean }) {
   return (
     <>
-      {icon}
+      <span className="shrink-0">{icon}</span>
       <span className="min-w-0">
         <span className={clsx('block text-xs', strong ? 'text-white/85' : 'text-muted')}>{label}</span>
         <span className="line-clamp-2 block leading-tight font-bold">{value}</span>

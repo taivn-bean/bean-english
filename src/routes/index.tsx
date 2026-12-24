@@ -27,8 +27,8 @@ export const Route = createFileRoute('/')({
 })
 
 /**
- * Home, top to bottom: search, "continue" (last unfinished topic), today, time-of-day ideas, then the
- * categories (every topic is home → category → topic, ≤2 taps).
+ * Home, top to bottom: search, "continue" (last unfinished topic), today, time-of-day topics, the categories
+ * (every topic is home → category → topic, ≤2 taps; starts on the first screen), then today's 3 phrases.
  */
 function Home() {
   const { t, tg } = useGroupT()
@@ -107,17 +107,6 @@ function Home() {
               </m.li>
             ))}
           </m.ul>
-          {picks.length > 0 && (
-            <m.div {...picksList} className="space-y-3">
-              <h3 className="font-bold">{t('home.todayPicks', { period: t(`home.period.${period}`) })}</h3>
-              <PhraseLegend />
-              {picks.map(({ phrase, topicId }) => (
-                <m.div key={phrase.id} variants={staggerItem}>
-                  <PhraseCard phrase={phrase} topicId={topicId} progress={progress.get(phrase.id)} favorite={favIds.has(phrase.id)} />
-                </m.div>
-              ))}
-            </m.div>
-          )}
         </section>
 
         <section className="space-y-3" aria-labelledby="home-categories-title">
@@ -130,8 +119,19 @@ function Home() {
             ))}
           </m.ul>
         </section>
+        {picks.length > 0 && (
+          <m.section {...picksList} className="space-y-3">
+            <h2 className="font-bold">{t('home.todayPicks', { period: t(`home.period.${period}`) })}</h2>
+            <PhraseLegend />
+            {picks.map(({ phrase, topicId }) => (
+              <m.div key={phrase.id} variants={staggerItem}>
+                <PhraseCard phrase={phrase} topicId={topicId} progress={progress.get(phrase.id)} favorite={favIds.has(phrase.id)} />
+              </m.div>
+            ))}
+          </m.section>
+        )}
       </main>
-      <FeatureTour id="home" />
+      <FeatureTour id="home-v2" />
     </>
   )
 }
