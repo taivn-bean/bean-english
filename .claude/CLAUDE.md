@@ -44,6 +44,7 @@ App học tiếng Anh cho **ba mẹ + con nhỏ (3 tuổi)**. Ba mẹ không th�
 | `pnpm build` / `pnpm preview` | build production (fail nếu thiếu audio) / chạy thử bản build |
 | `pnpm test:offline` | Playwright: offline, deep link, audio, tiến độ (cần `pnpm preview` đang chạy) |
 | `pnpm run deploy` | build + `wrangler deploy` (hỏi user trước khi chạy) |
+| CI (`.github/workflows/deploy.yml`) | mỗi push/PR: lint + unit test + build; push lên `main` qua hết thì **tự deploy** Cloudflare (cần secret repo `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`; chưa có thì bỏ qua bước deploy). Đã có secret thì `after-deck.sh` chỉ push, không tự deploy |
 | `pnpm test:push` | kiểm tra mã hoá Web Push + chữ ký VAPID (so với http_ece / node:crypto) |
 | `pnpm worker:types` | sinh lại kiểu `Env` cho Worker sau khi sửa wrangler.jsonc |
 

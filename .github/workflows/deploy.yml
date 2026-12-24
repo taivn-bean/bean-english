@@ -1,0 +1,61 @@
+# Checks every push / PR; pushes to main that pass are deployed to Cloudflare Workers.
+# Audio, sticker and badge packs are committed, so CI only needs Node + pnpm (no Kokoro, no art).
+# Worker secrets (VAPID keys) live in Cloudflare and are untouched by `wrangler deploy`.
+# Repo secrets needed: CLOUDFLARE_API_TOKEN ("Edit Cloudflare Workers" template), CLOUDFLARE_ACCOUNT_ID.
+name: CI / Deploy
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**/*.md', '.claude/**', 'art/**', 'scripts/art/**']
+  pull_request:
+  workflow_dispatch:
+
+# one deploy at a time, in push order; a newer push does not cancel a running deploy
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'deploy-main' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # secrets can't be read in `if:`; until the token is added, deploy is skipped (not failed)
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Unit tests
+        run: pnpm test:unit
+
+      - name: Build (content check + vite + tsc)
+        run: pnpm build
+
+      - name: Deploy skipped (no CLOUDFLARE_API_TOKEN secret)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && env.HAS_CF_TOKEN != 'true'
+        run: echo "::notice::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repo secrets to deploy from CI."
+
+      - name: Deploy to Cloudflare
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && env.HAS_CF_TOKEN == 'true'
+        run: pnpm exec wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
