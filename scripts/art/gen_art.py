@@ -37,7 +37,12 @@ def sha(s: str) -> str:
 
 def match(word_id, only):
     """--only accepts a deck id (v-time) or a word id (v-time-001)."""
-    return not only or word_id == only or word_id.startswith(only + "-")
+    if not only or word_id == only:
+        return True
+    if not word_id.startswith(only + "-"):
+        return False
+    # exact deck: "v-actions" must not also match "v-actions-2-001"; non-vocab prefixes (badges "b") match all
+    return word_id[len(only) + 1:].isdigit() or not only.startswith("v-")
 
 
 def load_prompts(path, only):

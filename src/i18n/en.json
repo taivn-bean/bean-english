@@ -258,7 +258,7 @@
     "flip": "Flip card",
     "flipBack": "Flip back",
     "listen": "Hear the word",
-    "frontHint": "Listen and guess what it is!",
+    "frontHint": "Tap the picture to hear it, then say it together!",
     "examples": "5 sentences to say together",
     "playAll": "Play all",
     "again": "Not yet",
@@ -276,7 +276,7 @@
     "hearWord": "Hear the word",
     "otherDecks": "More decks",
     "noDecks": "No word decks for your group yet. Turn on “Show content for all ages” in Settings to see the existing decks.",
-    "frontHint_learner": "Listen and guess what it is!",
+    "frontHint_learner": "Tap the picture to hear it, then say it!",
     "examples_learner": "5 example sentences",
     "doneDesc_learner": "Reviewed {{total}} words, remembered {{known}} times.",
     "backToAvatar_learner": "Back to my page"

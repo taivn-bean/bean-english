@@ -257,7 +257,7 @@
     "flip": "Lật thẻ",
     "flipBack": "Lật lại",
     "listen": "Nghe từ",
-    "frontHint": "Bé nghe rồi đoán xem là gì nha!",
+    "frontHint": "Chạm hình để nghe, rồi cùng bé nói theo nha!",
     "examples": "5 câu để nói cùng bé",
     "playAll": "Nghe hết",
     "again": "Chưa nhớ",
@@ -275,7 +275,7 @@
     "hearWord": "Nghe lại từ",
     "otherDecks": "Bộ thẻ khác",
     "noDecks": "Chưa có bộ thẻ cho nhóm của bạn. Bật “Hiện nội dung mọi độ tuổi” trong Cài đặt để xem các bộ thẻ hiện có.",
-    "frontHint_learner": "Nghe rồi đoán xem là gì nhé!",
+    "frontHint_learner": "Chạm hình để nghe, rồi nói theo nhé!",
     "examples_learner": "5 câu ví dụ",
     "doneDesc_learner": "Đã ôn {{total}} từ, nhớ được {{known}} lần.",
     "backToAvatar_learner": "Về trang của bạn"

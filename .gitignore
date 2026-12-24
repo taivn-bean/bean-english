@@ -39,3 +39,6 @@ audio/.staging
 
 # Local image generation (raw renders are large; stickers/ is committed)
 art/raw
+
+# vocab sticker sources stay local; stickers/*.bin packs are committed
+art/stickers/v-*.webp
