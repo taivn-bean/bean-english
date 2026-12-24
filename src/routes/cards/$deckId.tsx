@@ -2,11 +2,11 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import clsx from 'clsx'
 import { ChevronRight, CloudDownload, Ear, GraduationCap, Loader } from 'lucide-react'
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { WordVisual } from '@/features/cards/WordVisual'
 import { useStickers } from '@/features/cards/stickers'
-import { StatusPill, WordSheet, type WordStatus } from '@/features/cards/WordSheet'
+import { StatusPill, type WordStatus } from '@/features/cards/StatusPill'
 import { PageHeader, ProgressBar } from '@/shared/ui/Layout'
 import { OfflineTag } from '@/features/offline/OfflineStatus'
 import { useCardMap } from '@/features/cards/useCards'
@@ -20,6 +20,9 @@ import { downloadTopics, topicBytes } from '@/features/offline/offline'
 import { useSettings } from '@/shared/settings'
 import { dayKey } from '@/features/profile/activity'
 import { FeatureTour } from '@/features/tour/FeatureTour'
+
+// the sheet library loads on the first tap, not with the page
+const WordSheet = lazy(() => import('@/features/cards/WordSheet').then((r) => ({ default: r.WordSheet })))
 
 export const Route = createFileRoute('/cards/$deckId')({
   loader: ({ context, params }) =>
@@ -41,6 +44,7 @@ function DeckPage() {
   const playing = usePlaying()
   const { offline, downloading } = useTopicOffline(summary)
   const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const [sheetUsed, setSheetUsed] = useState(false)
 
   const words = deck.words.filter((w) => fits(w))
   const learned = words.filter((w) => isLearned(cards.get(w.id))).length
@@ -100,7 +104,7 @@ function DeckPage() {
           {words.map((w, i) => (
             <li key={w.id} data-tour={i === 0 ? 'deck-word' : undefined} className="rounded-2xl border border-line bg-surface">
               <button
-                onClick={() => setOpenIndex(i)}
+                onClick={() => (setSheetUsed(true), setOpenIndex(i))}
                 aria-haspopup="dialog"
                 className={clsx('flex w-full items-center gap-3 rounded-2xl p-3 text-left', playing === w.audio && 'is-playing')}
               >
@@ -120,7 +124,11 @@ function DeckPage() {
             </li>
           ))}
         </ul>
-        <WordSheet words={words} index={openIndex} onIndex={setOpenIndex} icon={deck.icon} sticker={sticker} status={statusOf} />
+        {sheetUsed && (
+          <Suspense fallback={null}>
+            <WordSheet words={words} index={openIndex} onIndex={setOpenIndex} icon={deck.icon} sticker={sticker} status={statusOf} />
+          </Suspense>
+        )}
       </main>
       <FeatureTour id="deck" />
     </>

@@ -62,7 +62,7 @@ src/features/<feature>/   mỗi tính năng 1 thư mục: logic (.ts) + hook (us
   audio/                  player 1 HTMLAudioElement + playlist, PlaylistBar
   offline/                gói audio offline (Cache Storage), OfflineTag/OfflineStatus, useTopicOffline
   profile/                hồ sơ bé (ProfileManager ở Cài đặt), tiến độ, yêu thích, độ tuổi, chuỗi ngày (activity), Avatar, TodayCard (trang chủ)
-  cards/                  flash-card: lặp lại ngắt quãng (cards.ts), useCards, CardsSection, SwipeCard (lật 3D + vuốt), Celebration, WordVisual (ảnh → emoji → icon), stickers.ts (useStickers: ảnh từ của bộ thẻ); trò "Nghe & chọn" (game.ts + routes/cards/game.tsx, chỉ dùng từ có hình: ảnh sticker (khi gói ảnh của bộ đã tải) hoặc emoji, âm thanh Web Audio ở sfx.ts); useAppBadge (số thẻ cần ôn trên icon app)
+  cards/                  flash-card: lặp lại ngắt quãng (cards.ts), useCards, CardsSection, SwipeCard (lật 3D + vuốt), Celebration, WordVisual (ảnh → emoji → icon), WordSheet (bottom sheet chi tiết từ + Trước/Tiếp, dùng `react-modal-sheet`, tải lười), stickers.ts (useStickers: ảnh từ của bộ thẻ); trò "Nghe & chọn" (game.ts + routes/cards/game.tsx, chỉ dùng từ có hình: ảnh sticker (khi gói ảnh của bộ đã tải) hoặc emoji, âm thanh Web Audio ở sfx.ts); useAppBadge (số thẻ cần ôn trên icon app)
   backup/ · pwa/          sao lưu/khôi phục JSON · banner cập nhật + hướng dẫn cài
 src/shared/               dùng chung mọi feature: db.ts (Dexie schema), settings.ts (zustand), ui/ (Layout, TopicIcon)
 src/i18n/                 vi.json, en.json (en tải lười)
