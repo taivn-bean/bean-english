@@ -1,9 +1,10 @@
-import { AnimatePresence, LazyMotion, m, type PanInfo } from 'motion/react'
-import { ChevronLeft, ChevronRight, Volume2, X } from 'lucide-react'
+import { AnimatePresence, LazyMotion, m } from 'motion/react'
+import { ChevronDown, ChevronLeft, ChevronRight, Volume2, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Sheet } from 'react-modal-sheet'
 import { play } from '@/features/audio/audio'
+import { useGroupT } from '@/features/profile/useProfile'
 import type { Word } from '@/features/content/content'
 import { useSettings } from '@/shared/settings'
 import { dur } from '@/shared/ui/motion'
@@ -13,10 +14,6 @@ import { WordExamples } from './WordExamples'
 import { WordVisual } from './WordVisual'
 
 const loadFeatures = () => import('@/shared/ui/motionFeatures').then((r) => r.default)
-/** closed · half (picture, word, hear button) · full (all examples) */
-const SNAPS = [0, 0.6, 1]
-const HALF = 1
-const SWIPE = 70
 
 type Props = {
   words: Word[]
@@ -30,14 +27,17 @@ type Props = {
 
 /**
  * Word details in a draggable bottom sheet (react-modal-sheet: drag handle, swipe down to close,
- * snaps at 60% and full height, scroll-vs-drag handled for iOS). Previous/Next stay pinned to the
- * screen bottom; a horizontal swipe or ← → also steps. Plays the word on open and on every step.
+ * sized to its content, scroll-vs-drag handled for iOS). The 5 examples sit in a collapsible
+ * section with Previous/Next right below (← → also step). Plays the word on open and on every step.
  * Loaded lazily by the deck page, so the library stays out of the startup bundle.
  */
 export function WordSheet({ words, index, onIndex, icon, sticker, status }: Props) {
   const { t } = useTranslation()
+  const { tg } = useGroupT()
   const showIpa = useSettings((s) => s.showIpa)
   const [dir, setDir] = useState(0)
+  // examples open/closed sticks while stepping through words
+  const [examplesOpen, setExamplesOpen] = useState(false)
   // keep the last word while the sheet animates out
   const [shownIndex, setShownIndex] = useState(index ?? 0)
   if (index != null && index !== shownIndex) setShownIndex(index)
@@ -50,10 +50,6 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
     if (next < 0 || next >= words.length) return
     setDir(step)
     onIndex(next)
-  }
-  const onPanEnd = (_: unknown, info: PanInfo) => {
-    const { x, y } = info.offset
-    if (Math.abs(x) > SWIPE && Math.abs(x) > Math.abs(y) * 2) go(x < 0 ? 1 : -1)
   }
 
   useEffect(() => {
@@ -75,7 +71,7 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
   return (
     // the library renders `motion.*`; the app's LazyMotion is strict, so relax it for this subtree only
     <LazyMotion features={loadFeatures}>
-      <Sheet isOpen={open} onClose={close} snapPoints={SNAPS} initialSnap={HALF} unstyled>
+      <Sheet isOpen={open} onClose={close} detent="content" unstyled>
         <Sheet.Container
           role="dialog"
           aria-modal="true"
@@ -94,7 +90,7 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
             </span>
           </Sheet.Header>
 
-          <Sheet.Content scrollClassName="overscroll-contain px-4 pb-[calc(6.5rem+env(safe-area-inset-bottom))]">
+          <Sheet.Content scrollClassName="overscroll-contain px-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
             <AnimatePresence mode="popLayout" initial={false} custom={dir}>
               <m.div
                 key={w.id}
@@ -108,7 +104,6 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
                 animate="center"
                 exit="exit"
                 transition={{ duration: dur.fast }}
-                onPanEnd={onPanEnd}
                 className="space-y-3"
               >
                 <button onClick={() => void play(w.audio)} className="flex w-full flex-col items-center gap-1.5 text-center">
@@ -128,35 +123,41 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
                 >
                   <Volume2 size={20} /> {t('cards.hearWord')}
                 </Pressable>
-                <WordExamples word={w} />
+                <details
+                  open={examplesOpen}
+                  onToggle={(e) => setExamplesOpen(e.currentTarget.open)}
+                  className="group rounded-2xl border border-line"
+                >
+                  <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-2 px-3 font-semibold [&::-webkit-details-marker]:hidden">
+                    {tg('cards.examples')}
+                    <ChevronDown size={20} className="shrink-0 text-muted transition-transform group-open:rotate-180" />
+                  </summary>
+                  <div className="space-y-2 px-3 pb-3">
+                    <WordExamples word={w} title={false} />
+                  </div>
+                </details>
               </m.div>
             </AnimatePresence>
+            <div className="mt-4 flex gap-3">
+              <Pressable
+                onClick={() => go(-1)}
+                disabled={shownIndex === 0}
+                className="flex min-h-13 flex-1 items-center justify-center gap-1 rounded-2xl bg-leaf-100 text-lg font-semibold text-leaf-700 disabled:opacity-40"
+              >
+                <ChevronLeft size={22} /> {t('cards.prevWord')}
+              </Pressable>
+              <Pressable
+                onClick={() => go(1)}
+                disabled={shownIndex === words.length - 1}
+                className="flex min-h-13 flex-1 items-center justify-center gap-1 rounded-2xl bg-leaf-500 text-lg font-semibold text-white disabled:opacity-40"
+              >
+                {t('cards.nextWord')} <ChevronRight size={22} />
+              </Pressable>
+            </div>
           </Sheet.Content>
         </Sheet.Container>
         <Sheet.Backdrop onTap={close} className="bg-ink/40" />
 
-        {/* pinned to the screen (not the sheet), so it stays reachable at the 60% snap */}
-        <m.div
-          className="pointer-events-auto absolute inset-x-0 bottom-0 z-[3] mx-auto flex max-w-lg gap-3 border-t border-line bg-surface px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
-          initial={{ y: '100%' }}
-          animate={{ y: open ? 0 : '100%' }}
-          transition={{ duration: dur.base }}
-        >
-          <Pressable
-            onClick={() => go(-1)}
-            disabled={shownIndex === 0}
-            className="flex min-h-13 flex-1 items-center justify-center gap-1 rounded-2xl bg-leaf-100 text-lg font-semibold text-leaf-700 disabled:opacity-40"
-          >
-            <ChevronLeft size={22} /> {t('cards.prevWord')}
-          </Pressable>
-          <Pressable
-            onClick={() => go(1)}
-            disabled={shownIndex === words.length - 1}
-            className="flex min-h-13 flex-1 items-center justify-center gap-1 rounded-2xl bg-leaf-500 text-lg font-semibold text-white disabled:opacity-40"
-          >
-            {t('cards.nextWord')} <ChevronRight size={22} />
-          </Pressable>
-        </m.div>
       </Sheet>
     </LazyMotion>
   )
