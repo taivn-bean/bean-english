@@ -42,8 +42,10 @@ export type TopicMeta = {
   titleEn: string
   titleVi: string
   descriptionVi?: string
-  /** home-screen heading the topic is grouped under; none = main list */
+  /** heading the topic is listed under on the Offline page */
   section?: string
+  /** home-screen category (always set on topics; decks have none) */
+  category?: string
 }
 /** Summary audience: groups and CEFR levels present in a topic/deck. */
 type SummaryAudience = { audience: LearnerGroup[]; cefrs: CefrLevel[] }
@@ -51,6 +53,8 @@ type SummaryAudience = { audience: LearnerGroup[]; cefrs: CefrLevel[] }
 export type AudioIndex = { packs: string[]; index: Record<string, [number, number, number]> }
 export type TopicSummary = TopicMeta & SummaryAudience & {
   phraseIds: string[]
+  /** first sentence, shown under the title in category lists */
+  previewEn: string
   dialogueCount: number
   ages: AgeBand[]
   phrasesByAge: Record<AgeBand, string[]>
@@ -74,9 +78,23 @@ export type Word = AudienceFields & {
 }
 export type Deck = TopicMeta & { audio: AudioIndex; words: Word[] }
 
+/** Home-screen group of topics (content/categories.json); `audience` = groups its topics are for. */
+export type Category = {
+  id: string
+  order: number
+  icon: string
+  /** tile tint (hex) */
+  color: string
+  titleEn: string
+  titleVi: string
+  topicIds: string[]
+  audience: LearnerGroup[]
+}
+
 export type ContentIndex = {
   contentVersion: string
   audioPacks: { url: string; bytes: number }[]
+  categories: Category[]
   topics: TopicSummary[]
   decks: DeckSummary[]
 }

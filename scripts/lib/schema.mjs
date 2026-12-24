@@ -24,7 +24,20 @@ export const TopicMeta = z.object({
   descriptionVi: z.string().optional(),
   /** groups topics under a heading on the home screen (e.g. "common-phrases"); none = the main list */
   section: id(/^[a-z0-9-]+$/).optional(),
+  /** home-screen category (content/categories.json); required for topics, checked in build-content */
+  category: id(/^[a-z0-9-]+$/).optional(),
   audience: Audience.optional(),
+})
+
+/** content/categories.json: home-screen groups of topics. Audience comes from the topics in it. */
+export const CategoryMeta = z.object({
+  id: id(/^[a-z0-9-]+$/),
+  order: z.number().int(),
+  icon: z.string(),
+  /** tile tint (hex), mixed with the surface colour so it works in light and dark */
+  color: z.string().regex(/^#[0-9a-f]{6}$/i),
+  titleEn: z.string().min(1),
+  titleVi: z.string().min(1),
 })
 
 // slot.ipa: optional override for the whole filled sentence

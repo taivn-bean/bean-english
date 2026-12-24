@@ -60,7 +60,8 @@ Nguồn nội dung (do agent soạn) nằm ở `content/`. Script `scripts/build
 // content/topics.json
 { "id": "cp-greetings", "order": 100, "icon": "hand", "titleEn": "Greetings & goodbyes", "titleVi": "Chào hỏi & tạm biệt",
   "descriptionVi": "…",              // tuỳ chọn, hiện dưới tiêu đề trang chủ đề (giao diện VI)
-  "section": "common-phrases",        // tuỳ chọn: nhóm chủ đề dưới 1 tiêu đề riêng ở trang chủ (i18n `section.<id>`)
+  "category": "cp-basics",            // BẮT BUỘC: nhóm ở trang chủ (id trong content/categories.json), build lỗi nếu thiếu/sai
+  "section": "common-phrases",        // tuỳ chọn: nhóm chủ đề dưới 1 tiêu đề riêng ở trang Offline (i18n `section.<id>`)
   "audience": ["teens", "students", "adults"] }   // mặc định cho mọi câu/hội thoại trong chủ đề
 
 // content/topics/cp-greetings.json — phrase
@@ -70,6 +71,7 @@ Nguồn nội dung (do agent soạn) nằm ở `content/`. Script `scripts/build
   "noteVi": "…",                      // tuỳ chọn: mẹo dùng
   "reply": { "en": "Pretty good, thanks.", "vi": "Cũng ổn, cảm ơn nha." } }  // tuỳ chọn: câu đáp, có audio riêng `<phraseId>-r`
 ```
+- `content/categories.json`: `[{ id, order, icon (tên trong TopicIcon), color (#hex, màu ô), titleEn, titleVi }]`. Build xuất `categories` trong `index.json` kèm `topicIds` + `audience` (hợp audience các chủ đề) → trang chủ chỉ hiện nhóm của người học (`ownGroup`), "mọi độ tuổi" hiện hết. Không ảnh hưởng audio key.
 - `audience?: ("kids"|"teens"|"students"|"adults")[]` trên item ghi đè mặc định của topic/deck (mặc định cuối: `["kids"]`).
 - Có `kids` trong audience → **bắt buộc `ages`**, phrase bắt buộc `speaker` + `level`. Không có `kids` → **không được có `ages`**, **bắt buộc `cefr`**; `speaker` bỏ trống (người học tự nói), `level` tự tính theo số từ nếu thiếu.
 - Hội thoại: kids dùng `mom`/`dad`/`child`; nhóm khác dùng vai trung tính **`A`/`B`** (A bên trái, B bên phải). Build báo lỗi nếu trộn.

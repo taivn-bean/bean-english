@@ -1,0 +1,12 @@
+[
+  {"id": "daily", "order": 1, "icon": "house", "color": "#5aae54", "titleEn": "Daily routines", "titleVi": "Sinh hoạt hằng ngày"},
+  {"id": "feelings", "order": 2, "icon": "heart", "color": "#e57fa8", "titleEn": "Feelings & manners", "titleVi": "Cảm xúc & lễ phép"},
+  {"id": "explore", "order": 3, "icon": "globe", "color": "#3f9fd8", "titleEn": "Explore the world", "titleVi": "Khám phá thế giới"},
+  {"id": "outside", "order": 4, "icon": "car", "color": "#f2a65a", "titleEn": "Going out", "titleVi": "Đi ra ngoài"},
+  {"id": "school", "order": 5, "icon": "school", "color": "#8d7bdc", "titleEn": "School & friends", "titleVi": "Trường & bạn bè"},
+  {"id": "bigger", "order": 6, "icon": "brain", "color": "#d9a52e", "titleEn": "Growing up", "titleVi": "Bé lớn hơn"},
+  {"id": "cp-basics", "order": 101, "icon": "hand", "color": "#5aae54", "titleEn": "Basic communication", "titleVi": "Giao tiếp cơ bản"},
+  {"id": "cp-social", "order": 102, "icon": "users", "color": "#e57fa8", "titleEn": "Socialising", "titleVi": "Xã giao"},
+  {"id": "cp-work", "order": 103, "icon": "briefcase", "color": "#3f9fd8", "titleEn": "Work", "titleVi": "Công việc"},
+  {"id": "cp-services", "order": 104, "icon": "map-pin", "color": "#f2a65a", "titleEn": "Travel & services", "titleVi": "Đi lại & dịch vụ"}
+]

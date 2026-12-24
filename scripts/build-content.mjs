@@ -6,7 +6,7 @@
 import { createHash } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { AGE_BANDS, CEFR_LEVELS, DeckContent, DeckMeta, LEARNER_GROUPS, TopicContent, TopicMeta, audienceIssues, fill, levelOf } from './lib/schema.mjs'
+import { AGE_BANDS, CategoryMeta, CEFR_LEVELS, DeckContent, DeckMeta, LEARNER_GROUPS, TopicContent, TopicMeta, audienceIssues, fill, levelOf } from './lib/schema.mjs'
 import { toIpa } from './lib/ipa.mjs'
 import { PACK_DIR, loadLedger } from './lib/packs.mjs'
 
@@ -72,6 +72,10 @@ const summaryAudience = (items) => ({
 })
 
 const topics = TopicMeta.array().parse(readJson(join(SRC, 'topics.json'))).sort((a, b) => a.order - b.order)
+const categoryList = CategoryMeta.array().parse(readJson(join(SRC, 'categories.json'))).sort((a, b) => a.order - b.order)
+// every topic belongs to exactly one known category (home screen groups topics by it)
+for (const t of topics)
+  if (!categoryList.some((c) => c.id === t.category)) errors.push(`${t.id}: category ${t.category ? `"${t.category}" unknown` : 'missing'} (see content/categories.json)`)
 
 rmSync(OUT, { recursive: true, force: true })
 rmSync(PUBLIC_PACKS, { recursive: true, force: true })
@@ -142,6 +146,8 @@ for (const meta of topics) {
   index.push({
     ...meta,
     phraseIds: phrases.map((p) => p.id),
+    // first sentence, shown under the title in category lists (slot phrases: first filled-in sentence)
+    previewEn: phrases[0] ? (phrases[0].slots?.[0].fullEn ?? phrases[0].en) : '',
     dialogueCount: dialogues.length,
     // packs this topic needs for offline audio (base + any patches); the app downloads them on demand
     packs: audio.packs,
@@ -198,16 +204,23 @@ for (const meta of deckList) {
   })
 }
 
+// categories with their topics (in topic order) and the groups those topics are for
+const categories = categoryList.map((c) => {
+  const list = index.filter((t) => t.category === c.id)
+  if (!list.length) errors.push(`category ${c.id}: no topics`)
+  return { ...c, topicIds: list.map((t) => t.id), audience: LEARNER_GROUPS.filter((g) => list.some((t) => t.audience.includes(g))) }
+})
+
 if (errors.length) {
   console.error('✗ content errors:\n  ' + errors.join('\n  '))
   process.exit(1)
 }
 
-const body = JSON.stringify([index, decks])
+const body = JSON.stringify([index, decks, categories])
 const contentVersion = versionHash.update(body).digest('hex').slice(0, 10)
 for (const file of usedPacks) copyFileSync(join(PACK_DIR, file), join(PUBLIC_PACKS, file))
 const audioPacks = [...usedPacks].map((f) => ({ url: `/audio-packs/${f}`, bytes: ledger.packs[f].bytes }))
-writeFileSync(join(OUT, 'index.json'), JSON.stringify({ contentVersion, audioPacks, topics: index, decks }))
+writeFileSync(join(OUT, 'index.json'), JSON.stringify({ contentVersion, audioPacks, categories, topics: index, decks }))
 writeFileSync(join(GEN, 'utterances.json'), JSON.stringify(utterances, null, 1))
 
 const missingAudio = utterances.filter((u) => !ledger.clips[u.key])
