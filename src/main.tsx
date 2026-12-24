@@ -4,6 +4,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { i18nReady } from '@/i18n'
 import { useSettings } from '@/shared/settings'
+import { preventZoom } from '@/shared/noZoom'
 import { applyTheme } from '@/shared/theme'
 import { MotionProvider } from '@/shared/ui/MotionProvider'
 import { PageSkeleton } from '@/shared/ui/Layout'
@@ -77,8 +78,9 @@ setTimeout(hideSplash, 8000)
 applyTheme(useSettings.getState().theme)
 useSettings.subscribe((s, prev) => s.theme !== prev.theme && applyTheme(s.theme))
 
-// iOS Safari only applies :active (the press bounce in styles.css) when a touch listener exists.
-document.addEventListener('touchstart', () => {}, { passive: true })
+// iOS Safari only applies :active (the press bounce in styles.css) when a touch listener exists —
+// preventZoom() adds one (and blocks pinch/double-tap zoom in the installed app).
+preventZoom()
 
 void i18nReady.then(() =>
   createRoot(document.getElementById('root')!).render(

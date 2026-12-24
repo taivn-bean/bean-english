@@ -57,6 +57,14 @@
   --silhouette-invert: 1;
 }
 
+/* No page zoom in the installed app (user request: pinch/double-tap zoom kept triggering while handing the phone
+   to a child). `manipulation` keeps pan + pinch-free taps and drops the double-tap zoom (and its 300ms delay).
+   Pinch is blocked by the viewport meta + the gesture guard in src/shared/noZoom.ts. Trade-off: no zoom for low
+   vision — the UI already uses large text (EN ≥22px) and respects Dynamic Type via rem units. */
+html,
+body {
+  touch-action: manipulation;
+}
 html {
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
@@ -66,6 +74,14 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   overscroll-behavior-y: none;
+}
+/* iOS zooms into any focused field under 16px: keep every field at ≥16px (utilities may only go bigger). */
+@layer base {
+  input,
+  textarea,
+  select {
+    font-size: max(1rem, 16px);
+  }
 }
 button {
   cursor: pointer;

@@ -107,7 +107,7 @@ function DiaryEntry({ entry, phrase }: { entry: Progress; phrase?: Phrase }) {
           const note = e.target.value.trim()
           if (note !== (entry.note ?? '')) db.progress.update([entry.profileId, entry.phraseId], { note: note || undefined })
         }}
-        className="mt-2 w-full rounded-xl bg-leaf-50 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-leaf-400"
+        className="mt-2 w-full rounded-xl bg-leaf-50 px-3 py-2 text-base outline-none focus:ring-2 focus:ring-leaf-400"
       />
     </li>
   )
