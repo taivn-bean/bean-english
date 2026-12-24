@@ -45,7 +45,14 @@ export default defineConfig({
           { name: 'Tìm mẫu câu', short_name: 'Tìm', url: '/search', icons: [{ src: '/pwa-192x192.png', sizes: '192x192' }] },
           { name: 'Câu yêu thích', short_name: 'Yêu thích', url: '/favorites', icons: [{ src: '/pwa-192x192.png', sizes: '192x192' }] },
         ],
-        // screenshots: add narrow (1080x1920) + wide shots to public/screenshots/ for the richer install UI
+        // install-UI screenshots (webp: not precached). Regenerate from a running preview when the UI changes.
+        screenshots: [
+          { src: '/screenshots/narrow-1-home.webp', sizes: '780x1688', type: 'image/webp', form_factor: 'narrow', label: 'Trang chủ: học tiếp, gợi ý theo giờ, nhóm chủ đề' },
+          { src: '/screenshots/narrow-2-category.webp', sizes: '780x1688', type: 'image/webp', form_factor: 'narrow', label: 'Chủ đề theo nhóm' },
+          { src: '/screenshots/narrow-3-topic.webp', sizes: '780x1688', type: 'image/webp', form_factor: 'narrow', label: 'Mẫu câu có audio và phiên âm' },
+          { src: '/screenshots/narrow-4-cards.webp', sizes: '780x1688', type: 'image/webp', form_factor: 'narrow', label: 'Thẻ từ vựng' },
+          { src: '/screenshots/wide-1-home.webp', sizes: '2560x1600', type: 'image/webp', form_factor: 'wide', label: 'Bean English trên máy tính' },
+        ],
       },
       workbox: {
         // Precache the app shell + all content JSON (small) + the reward badge pack (~350 KB, badges/*.bin).
