@@ -71,7 +71,7 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
   return (
     // the library renders `motion.*`; the app's LazyMotion is strict, so relax it for this subtree only
     <LazyMotion features={loadFeatures}>
-      <Sheet isOpen={open} onClose={close} detent="content" unstyled>
+      <Sheet isOpen={open} onClose={close} detent="content" avoidKeyboard={false} unstyled>
         <Sheet.Container
           role="dialog"
           aria-modal="true"
@@ -90,7 +90,7 @@ export function WordSheet({ words, index, onIndex, icon, sticker, status }: Prop
             </span>
           </Sheet.Header>
 
-          <Sheet.Content scrollClassName="overscroll-contain px-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+          <Sheet.Content scrollClassName="overscroll-contain px-4 pb-[max(1.25rem,calc(env(safe-area-inset-bottom)+0.5rem))]">
             <AnimatePresence mode="popLayout" initial={false} custom={dir}>
               <m.div
                 key={w.id}
