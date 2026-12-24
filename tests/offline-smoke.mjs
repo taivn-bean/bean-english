@@ -121,6 +121,8 @@ await page.locator('main a[href^="/topics/"]').first().waitFor({ timeout: 5000 }
 check('category page offline', (await page.locator('main a[href^="/topics/"]').count()) === 7)
 await page.screenshot({ path: `${outDir}/category.png` })
 await page.goto(`${base}/topics/bedtime`)
+// the app boots after the splash's first paint (vite.config.ts bootAfterPaint), i.e. possibly after `load`
+await page.getByText('Bedtime').first().waitFor({ timeout: 5000 }).catch(() => {})
 check('deep link offline', await page.getByText('Bedtime').first().isVisible())
 await page.screenshot({ path: `${outDir}/topic.png`, fullPage: false })
 
