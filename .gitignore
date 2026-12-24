@@ -42,3 +42,4 @@ art/raw
 
 # vocab sticker sources stay local; stickers/*.bin packs are committed
 art/stickers/v-*.webp
+__pycache__/
