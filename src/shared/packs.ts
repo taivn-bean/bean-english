@@ -2,6 +2,12 @@
 // One fetch per pack; each item becomes a Blob slice (no copy) behind a cached object URL.
 // Used for audio clips (features/audio) and reward badge images (features/rewards).
 
+// A pack can be MBs (a topic's audio ≈ 1.5 MB). Prefetching starts only once the first screen has had time to
+// paint, so it never competes with the app shell and content JSON for bandwidth while the app opens.
+// A tap before then still loads the pack right away (url() → load()).
+const STARTUP_MS = 3000
+const afterStartup = new Promise((resolve) => setTimeout(resolve, Math.max(0, STARTUP_MS - performance.now())))
+
 /** pack URLs + item key → [packIdx, byteOffset, byteLength] */
 export type PackIndex = { packs: string[]; index: Record<string, [number, number, number]> }
 
@@ -19,10 +25,10 @@ export class PackStore {
     this.read = read
   }
 
-  /** Make items resolvable and start loading their packs. */
+  /** Make items resolvable and start loading their packs (in the background, after startup). */
   register({ packs, index }: PackIndex) {
     for (const [key, [i, off, len]] of Object.entries(index)) this.items.set(key, { pack: packs[i], start: off, end: off + len })
-    packs.forEach((url) => void this.load(url).catch(() => {}))
+    void afterStartup.then(() => packs.forEach((url) => void this.load(url).catch(() => {})))
   }
 
   load(url: string) {

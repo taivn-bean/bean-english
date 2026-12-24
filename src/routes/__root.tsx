@@ -1,5 +1,5 @@
 import { type QueryClient, useQuery } from '@tanstack/react-query'
-import { createRootRouteWithContext, Outlet, useLocation, useNavigate } from '@tanstack/react-router'
+import { createRootRouteWithContext, Outlet, redirect, useLocation, useNavigate } from '@tanstack/react-router'
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import { BottomNav, ErrorState } from '@/shared/ui/Layout'
@@ -18,6 +18,14 @@ import { NewStickerPopup } from '@/features/rewards/NewStickerPopup'
 import { StreakToast } from '@/features/profile/StreakToast'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  // Fresh install: go straight to /onboarding instead of rendering (and fetching for) the home page first.
+  // Only when the app opens (the root route is entered once); afterwards the effect in RootLayout handles it.
+  beforeLoad: async ({ location, cause }) => {
+    if (cause !== 'enter' || location.pathname === '/onboarding') return
+    const { activeProfileId } = useSettings.getState()
+    const profile = (activeProfileId != null && (await db.profiles.get(activeProfileId))) || (await db.profiles.orderBy('createdAt').first())
+    if (!profile || profile.onboarding) throw redirect({ to: '/onboarding', replace: true })
+  },
   component: RootLayout,
   errorComponent: ({ error, reset }) => <ErrorState message={error instanceof Error ? error.message : String(error)} onRetry={reset} />,
 })
@@ -45,10 +53,11 @@ function RootLayout() {
   const onOnboarding = useLocation({ select: (l) => l.pathname === '/onboarding' })
   const navigate = useNavigate()
   const redirectedFor = useRef<number | null>(null)
+  // (Already on /onboarding — e.g. sent there by beforeLoad — counts as the one redirect.)
   useEffect(() => {
-    if (pendingId == null || onOnboarding || redirectedFor.current === pendingId) return
+    if (pendingId == null || redirectedFor.current === pendingId) return
     redirectedFor.current = pendingId
-    navigate({ to: '/onboarding', replace: true })
+    if (!onOnboarding) navigate({ to: '/onboarding', replace: true })
   }, [pendingId, onOnboarding, navigate])
 
   // Offline audio: pull new patches for downloaded topics, drop packs no longer needed.

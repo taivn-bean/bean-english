@@ -88,7 +88,8 @@ function Onboarding() {
 
       <m.main
         key={step}
-        initial={{ opacity: 0, x: 12 }}
+        // first screen paints at once (it is the page's LCP); only later steps slide in
+        initial={step === 'who' && !group ? false : { opacity: 0, x: 12 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ type: 'tween', duration: dur.fast, ease: 'easeOut' }}
         className="space-y-4 px-4 pb-8"
